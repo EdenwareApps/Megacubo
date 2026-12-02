@@ -1,0 +1,62 @@
+name: Build Megacubo 17.8.1 DMG
+
+on:
+  push:
+    branches: [ci/dmg-v17.8.1]
+
+permissions:
+  contents: read
+
+jobs:
+  dmg:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: macos-15-intel
+            arch: x64
+            macho: x86_64
+          - runner: macos-15
+            arch: arm64
+            macho: arm64
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: v17.8.1
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --legacy-peer-deps
+      - run: npm run build
+      - name: Package DMG
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+          ARCH: ${{ matrix.arch }}
+        run: |
+          set -euo pipefail
+          test "$(node -p "require('./package.json').version")" = 17.8.1
+          npx electron-builder --config electron-builder.config.mjs --mac dmg "--$ARCH" --publish=never -c.artifactName='Megacubo-${version}-${arch}.${ext}'
+      - name: Verify DMG and bundled application
+        env:
+          ARCH: ${{ matrix.arch }}
+          MACHO: ${{ matrix.macho }}
+        run: |
+          set -euo pipefail
+          dmg="dist/Megacubo-17.8.1-$ARCH.dmg"
+          hdiutil verify "$dmg"
+          mount="$(mktemp -d)"
+          hdiutil attach -readonly -nobrowse -mountpoint "$mount" "$dmg"
+          trap 'hdiutil detach "$mount"' EXIT
+          contents="$mount/Megacubo.app/Contents"
+          test "$(lipo -archs "$contents/MacOS/Megacubo")" = "$MACHO"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$contents/Info.plist")" = 17.8.1
+          node node_modules/@electron/asar/bin/asar.js list "$contents/Resources/app.asar" > "$RUNNER_TEMP/asar-files"
+          grep -Fx '/www/nodejs/dist/electron.js' "$RUNNER_TEMP/asar-files"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Megacubo-17.8.1-mac-${{ matrix.arch }}
+          path: dist/Megacubo-17.8.1-${{ matrix.arch }}.dmg
+          if-no-files-found: error
