@@ -214,7 +214,7 @@
     },
     {
       "name": "TVN",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvn.cl",
       "priority": 5
     },
@@ -326,7 +326,7 @@
     },
     {
       "name": "AMC",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.amcmedios.cl/",
       "priority": 5
     },
@@ -338,7 +338,7 @@
     },
     {
       "name": "Astro",
-      "isFree": false,
+      "isFree": true,
       "website": "https://astrotv.cl/",
       "priority": 5
     },
@@ -715,7 +715,7 @@
     },
     {
       "name": "FX",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.canalfx.tv/",
       "priority": 5
     },
@@ -1522,232 +1522,232 @@
     },
     {
       "name": "Paramount Skydance",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Mega Media",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Albavisión",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "NTV",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "PBS Chile/Public Broadcasting Services",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "ARTV",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "TVI Chile",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "El Mostrador",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "CDtv S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Carey Media Holdings",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal 24 Horas",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal 13 S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "RTM",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Arica TV S",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Tarapaca Televisión S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "NorTv S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Antofagasta TV S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "VLP S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Digital Channel S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Siete S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Holvoet S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "STM S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Andacollo Televisión S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "TV2 Choapa S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Thema Comunicaciones",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal 4 S",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "QU",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Girovisual television S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Valle Televisión S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal 2 San Antonio S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Bio Bio Comunicaciones",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal 21 S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "TV8 S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "NCC S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "U. Autónoma Chile Televisión",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Pucón TV S",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "ATV S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal 5 S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "TVA de Ancud S",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Telesur S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "TV Allakintuy S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Magallanes Region",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "ITV S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Patagónica Publicaciones S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Polar TV S.A",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Media of Chile",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     }
   ],
@@ -2220,18 +2220,15 @@
   "Sports": [
     {
       "name": "RedBull Batalla de Gallos",
-      "isFree": true,
       "priority": 5
     },
     {
       "name": "Teletrak",
-      "isFree": true,
       "website": "https://www.teletrak.cl/",
       "priority": 5
     },
     {
       "name": "Turf Móvil",
-      "isFree": true,
       "priority": 5,
       "website": "https://tvturf.cl/"
     },
@@ -2268,7 +2265,7 @@
     },
     {
       "name": "Claro Sports Chile",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.marca.com/claro-mx/",
       "priority": 10
     },
@@ -2280,12 +2277,12 @@
     },
     {
       "name": "ESPN Premium",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "FOX Sports",
-      "isFree": false,
+      "isFree": true,
       "website": "http://foxsportspremium.cl/",
       "priority": 10
     },
@@ -2297,20 +2294,20 @@
     },
     {
       "name": "TNT Sports",
-      "isFree": false,
+      "isFree": true,
       "keywords": "tnt sports -2 -3",
       "website": "https://www.tntsports.cl/",
       "priority": 10
     },
     {
       "name": "TNT Sports 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tntsports.cl/",
       "priority": 10
     },
     {
       "name": "TNT Sports 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tntsports.cl/",
       "priority": 10
     }
@@ -2362,7 +2359,7 @@
     },
     {
       "name": "History",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.historyplay.tv/",
       "priority": 7
     },
@@ -2707,12 +2704,10 @@
   "Movies & Series": [
     {
       "name": "Planetatv Movie",
-      "isFree": true,
       "priority": 5
     },
     {
       "name": "Retro Plus 3",
-      "isFree": true,
       "priority": 5
     },
     {
@@ -2741,7 +2736,7 @@
     },
     {
       "name": "TVN 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvn.cl/tvn3",
       "priority": 5
     },

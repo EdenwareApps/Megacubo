@@ -458,6 +458,19 @@ export const insertEntry = (entry, entries, before, after) => {
     entries.splice(position, 0, entry)
 }
 
+export function normalizeChannelName(name) {
+    return name.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC')
+        .replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
+}
+
+export function affiliateNameKeys(name) {
+    if (typeof name !== 'string') return []
+    const exact = normalizeChannelName(name)
+    const plain = normalizeChannelName(name.replace(/\.br$/i, '')).replace(/^(?:br|bra|brasil|brazil) /, '')
+        .replace(/(?: (?:sd|hd|fhd|uhd|4k|8k|1080p|720p|hevc|h264|h265|backup|alter))+$/, '')
+    return [exact, plain, plain.replaceAll(' ', '')]
+}
+
 export const translateCategoryName = (name, lang) => {
     if (!lang) {
         lang = globalThis.lang

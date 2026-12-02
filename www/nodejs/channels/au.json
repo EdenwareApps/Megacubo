@@ -9,7 +9,7 @@
     },
     {
       "name": "ABC Entertains",
-      "isFree": null,
+      "isFree": true,
       "website": "https://iview.abc.net.au/channel/abc2",
       "priority": 5
     },
@@ -21,13 +21,13 @@
     },
     {
       "name": "Boomerang",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.boomerangtv.com.au/",
       "priority": 5
     },
     {
       "name": "Cartoon Network",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cartoonnetwork.com.au/",
       "priority": 5
     },
@@ -39,29 +39,29 @@
     },
     {
       "name": "Discovery Kids",
-      "isFree": false,
+      "isFree": true,
       "priority": 7
     },
     {
       "name": "DreamWorks",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Foxtel Movies Kids",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/Foxtel-Movies-Kids/MO9/",
       "priority": 5
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nick.com.au/",
       "priority": 5
     },
     {
       "name": "Nick Jr.",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nickjr.com.au/",
       "priority": 5
     },
@@ -72,12 +72,12 @@
     },
     {
       "name": "Baby TV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Disney Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
@@ -98,7 +98,7 @@
     },
     {
       "name": "Australia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -120,12 +120,11 @@
     },
     {
       "name": "FOX Sports News",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Sky News Australia",
-      "isFree": true,
       "keywords": "sky news australia -extra -1 -2 -3",
       "shortName": "Sky News AU",
       "website": "https://www.skynews.com.au",
@@ -166,55 +165,55 @@
     },
     {
       "name": "ausbiz",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "10HD",
-      "isFree": null,
+      "isFree": true,
       "keywords": "10 sydney | 10 melbourne | 10 brisbane | 10 adelaide | 10 perth | 10 hobart",
       "website": "http://10play.com.au/",
       "priority": 5
     },
     {
       "name": "2GB",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.2gb.com/",
       "priority": 5
     },
     {
       "name": "4BC",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.4bc.com.au/",
       "priority": 5
     },
     {
       "name": "6PR",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.6pr.com.au/",
       "priority": 5
     },
     {
       "name": "ADH",
-      "isFree": null,
+      "isFree": true,
       "website": "https://adh.tv",
       "priority": 5
     },
     {
       "name": "Business",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.firstnationsbroadcasting.org/television",
       "priority": 5
     },
     {
       "name": "CNBC Australia",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cnbc.com/australia-and-new-zealand-television/",
       "priority": 5
     },
     {
       "name": "Dedebit",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -237,13 +236,13 @@
     },
     {
       "name": "ticker News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tickernews.co/where-to-watch/",
       "priority": 5
     },
     {
       "name": "WeatherSpy",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.weatherspy.tv/",
       "priority": 5
     },
@@ -284,7 +283,7 @@
     },
     {
       "name": "CNBC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -294,7 +293,7 @@
     },
     {
       "name": "MS NOW",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -357,144 +356,143 @@
   "Sports": [
     {
       "name": "Snowy Mountains Television",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Cricket Gold",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cricket.com.au/cricket-gold",
       "priority": 5
     },
     {
       "name": "ESPN",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.espn.com.au/",
       "priority": 10
     },
     {
       "name": "ESPN 2",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.espn.com.au/",
       "priority": 10
     },
     {
       "name": "FOX Cricket",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/FOX-CRICKET/FS1/",
       "priority": 5
     },
     {
       "name": "FOX Footy",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/Fox-Footy/FAF/",
       "priority": 5
     },
     {
       "name": "FOX Sports 503",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/FOX-SPORTS-503/FS3/",
       "priority": 10
     },
     {
       "name": "FOX Sports 505",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/FOX-SPORTS-505/FSP/",
       "priority": 10
     },
     {
       "name": "FOX Sports 506",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/FOX-SPORTS-506/SPS/",
       "priority": 10
     },
     {
       "name": "FOX Sports More+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/FOX-SPORTS-MORE-HD/FSM/",
       "priority": 10
     },
     {
       "name": "Main Event",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mainevent.com.au/",
       "priority": 5
     },
     {
       "name": "Optus Sport",
-      "isFree": false,
+      "isFree": true,
       "website": "http://sport.optus.com.au/",
       "priority": 10
     },
     {
       "name": "Optus Sport 10",
-      "isFree": false,
+      "isFree": true,
       "website": "http://sport.optus.com.au/",
       "priority": 10
     },
     {
       "name": "Optus Sport 11",
-      "isFree": false,
+      "isFree": true,
       "website": "http://sport.optus.com.au/",
       "priority": 10
     },
     {
       "name": "Optus Sport 12",
-      "isFree": false,
+      "isFree": true,
       "website": "http://sport.optus.com.au/",
       "priority": 10
     },
     {
       "name": "Optus Sport 2",
-      "isFree": false,
+      "isFree": true,
       "website": "http://sport.optus.com.au/",
       "priority": 10
     },
     {
       "name": "Optus Sport 3",
-      "isFree": false,
+      "isFree": true,
       "website": "http://sport.optus.com.au/",
       "priority": 10
     },
     {
       "name": "Optus Sport 4",
-      "isFree": false,
+      "isFree": true,
       "website": "http://sport.optus.com.au/",
       "priority": 10
     },
     {
       "name": "Optus Sport 5",
-      "isFree": false,
+      "isFree": true,
       "website": "http://sport.optus.com.au/",
       "priority": 10
     },
     {
       "name": "Optus Sport 6",
-      "isFree": false,
+      "isFree": true,
       "website": "http://sport.optus.com.au/",
       "priority": 10
     },
     {
       "name": "Optus Sport 7",
-      "isFree": false,
+      "isFree": true,
       "website": "http://sport.optus.com.au/",
       "priority": 10
     },
     {
       "name": "Optus Sport 8",
-      "isFree": false,
+      "isFree": true,
       "website": "http://sport.optus.com.au/",
       "priority": 10
     },
     {
       "name": "Optus Sport 9",
-      "isFree": false,
+      "isFree": true,
       "website": "http://sport.optus.com.au/",
       "priority": 10
     },
     {
       "name": "SKI",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.skitv.tv/",
       "priority": 5
     },
@@ -505,113 +503,113 @@
     },
     {
       "name": "beIN Sports",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SPOTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "beIN Sports 1",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "beIN Sports 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Entertainment": [
     {
       "name": "10 Bold",
-      "isFree": null,
+      "isFree": true,
       "website": "https://10play.com.au",
       "priority": 5
     },
     {
       "name": "10 Peach",
-      "isFree": null,
+      "isFree": true,
       "website": "https://10play.com.au",
       "priority": 5
     },
     {
       "name": "10 Shake",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "3AW",
-      "isFree": null,
+      "isFree": true,
       "keywords": "3aw -melburne",
       "priority": 5
     },
     {
       "name": "3AW Melburne",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "7flix",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "7mate",
-      "isFree": null,
+      "isFree": true,
       "website": "https://7plus.com.au",
       "priority": 5
     },
     {
       "name": "7two",
-      "isFree": null,
+      "isFree": true,
       "website": "https://7plus.com.au",
       "priority": 5
     },
     {
       "name": "9Gem",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.9now.com.au",
       "priority": 5
     },
     {
       "name": "9Go!",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.9now.com.au",
       "priority": 5
     },
     {
       "name": "9Life",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.9now.com.au",
       "priority": 5
     },
     {
       "name": "9Rush",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ABC Adelaide",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ABC Comedy",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.abc.net.au/abc-comedy",
       "priority": 5
     },
     {
       "name": "ABC Darwin",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ABC Hobart",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -629,22 +627,22 @@
     },
     {
       "name": "ABC Melbourne",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ABC Perth",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ABC Sydney",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ABC",
-      "isFree": null,
+      "isFree": true,
       "keywords": "abc tv -plus",
       "priority": 5
     },
@@ -655,113 +653,113 @@
     },
     {
       "name": "ACCTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Aflam Mohtrama",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Aus Biz",
-      "isFree": null,
+      "isFree": true,
       "keywords": "aus biz tv | ausbiz tv",
       "priority": 5
     },
     {
       "name": "Aus Tamil",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Bounty Plus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "C31 Melbourne",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Channel 44",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DUST",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Dry Bar Comedy",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Filmstream",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Fuel",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Gusto",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Horse and Country",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Insight",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Introuble",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Inwild",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Inwonder",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "JonmoBhumi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Juice",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "M4TV Malayalam",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MAVTV Motor Sports",
-      "isFree": null,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "MIS Televizija",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -771,52 +769,52 @@
     },
     {
       "name": "Nine",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Outdoor",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Pulse",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "QUEST TV Classical",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "QUEST TV Jazz and Beyond",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "QUEST TV MIX",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Racing.com",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Real Stories",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rialto",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Ryan and Friends",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -826,92 +824,92 @@
     },
     {
       "name": "Seven",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sky Racing",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sky Racing 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sky Thoroughbred Central",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Smithsonian",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Snowy Mountains",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TVSN",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Time Line Australia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Toon Goggles",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Travel XP",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "VENN",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zoo Moo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "13th Street",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.13thstreet.com.au/",
       "priority": 5
     },
     {
       "name": "3 Tamil",
-      "isFree": null,
+      "isFree": true,
       "website": "https://threetamil.tv/",
       "priority": 5
     },
     {
       "name": "7bravo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://7plus.com.au/",
       "priority": 5
     },
     {
       "name": "7HD",
-      "isFree": null,
+      "isFree": true,
       "keywords": "7 sydney | 7 melbourne | 7 brisbane | 7 adelaide | 7 perth",
       "website": "https://7plus.com.au/",
       "priority": 5
     },
     {
       "name": "9HD",
-      "isFree": null,
+      "isFree": true,
       "keywords": "9 sydney | 9 melbourne | 9 brisbane | 9 adelaide | 9 perth",
       "website": "https://www.nine.com.au/",
       "priority": 5
@@ -924,32 +922,32 @@
     },
     {
       "name": "A&E",
-      "isFree": false,
+      "isFree": true,
       "keywords": "a e | a&e | aee | arts entertainment",
       "website": "https://www.foxtel.com.au/tv-guide/channel/AE/AES/",
       "priority": 5
     },
     {
       "name": "Arena",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.arenatv.com.au/",
       "priority": 5
     },
     {
       "name": "Aurora",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.aurora.tv/",
       "priority": 5
     },
     {
       "name": "BBC UKTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bbcstudios.co.nz/channels",
       "priority": 5
     },
     {
       "name": "BoxSets",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.boxsetschannel.com.au/",
       "priority": 5
     },
@@ -967,93 +965,93 @@
     },
     {
       "name": "Comedy",
-      "isFree": null,
+      "isFree": true,
       "keywords": "comedy -central",
       "website": "https://www.foxtel.com.au/tv-guide/channel/FOX-Comedy/HIT/",
       "priority": 5
     },
     {
       "name": "Comedy Central",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.comedycentral.com.au/",
       "priority": 5
     },
     {
       "name": "Crime + Investigation",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.citv.com.au/",
       "priority": 5
     },
     {
       "name": "CTB Perth",
-      "isFree": null,
+      "isFree": true,
       "keywords": "ctb perth -movies -channel",
       "website": "https://ctbperth.net.au/",
       "priority": 5
     },
     {
       "name": "Darwin",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.firstnationsbroadcasting.org/television",
       "priority": 5
     },
     {
       "name": "Discovery",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.yourdiscovery.com/au/",
       "priority": 7
     },
     {
       "name": "Discovery Turbo",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.discoverychannel.com.au/",
       "priority": 7
     },
     {
       "name": "E!",
-      "isFree": false,
+      "isFree": true,
       "website": "http://au.eonline.com/",
       "priority": 5
     },
     {
       "name": "ETVN",
-      "isFree": null,
+      "isFree": true,
       "website": "https://entrepreneursnetwork.tv/",
       "priority": 5
     },
     {
       "name": "FOX 8",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/FOX8/FOX",
       "priority": 5
     },
     {
       "name": "FOX Funny",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/FOX-Funny/FFS/",
       "priority": 5
     },
     {
       "name": "FOX League",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/FOX-LEAGUE/SP2/",
       "priority": 5
     },
     {
       "name": "Foxtel Movies Comedy",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/Foxtel-Movies-Comedy/SHY/",
       "priority": 5
     },
     {
       "name": "Foxtel Movies Family",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/Foxtel-Movies-Family/SHF/",
       "priority": 5
     },
     {
       "name": "Foxtel One",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/FOX-One/F1S/",
       "priority": 5
     },
@@ -1065,7 +1063,7 @@
     },
     {
       "name": "HGTV",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.hgtv.com/",
       "priority": 5
     },
@@ -1077,131 +1075,131 @@
     },
     {
       "name": "Indo Oz",
-      "isFree": null,
+      "isFree": true,
       "website": "https://indoozaustralia.com.au/web-channel/",
       "priority": 5
     },
     {
       "name": "LifeStyle",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/watch/lifestyle.html",
       "priority": 5
     },
     {
       "name": "Lifestyle Food",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/watch/lifestyle/food.html",
       "priority": 5
     },
     {
       "name": "Lifestyle Home",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/watch/lifestyle/home.html",
       "priority": 5
     },
     {
       "name": "Love Destination",
-      "isFree": null,
+      "isFree": true,
       "website": "https://lovedestination.com/",
       "priority": 5
     },
     {
       "name": "M4TV English",
-      "isFree": null,
+      "isFree": true,
       "website": "https://m4tv.com.au/",
       "priority": 5
     },
     {
       "name": "MTV",
-      "isFree": false,
+      "isFree": true,
       "keywords": "mtv -classic -hits",
       "website": "https://www.mtv.com.au/tv-schedule/mtv-australia",
       "priority": 5
     },
     {
       "name": "My Nepal",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mntvonline.com/",
       "priority": 5
     },
     {
       "name": "PacificAus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.pacificaustv.com/",
       "priority": 5
     },
     {
       "name": "ParlView",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/",
       "priority": 5
     },
     {
       "name": "Real Families",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Real Life",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SBS",
-      "isFree": null,
+      "isFree": true,
       "keywords": "sbs -food -viceland -world -movies -worldwatch",
       "website": "https://www.sbs.com.au/guide/channel/SBS",
       "priority": 5
     },
     {
       "name": "Sci-Fi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/FOX-Sci-Fi/FIS/",
       "priority": 5
     },
     {
       "name": "Showcase",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.foxshowcase.com.au/",
       "priority": 5
     },
     {
       "name": "Sleuth",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/FOX-Sleuth/FSU/",
       "priority": 5
     },
     {
       "name": "Spree",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tlcchannel.com.au/",
       "priority": 5
     },
     {
       "name": "Tourism",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.firstnationsbroadcasting.org/television",
       "priority": 5
     },
     {
       "name": "Travel",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.travelchanneltv.eu/",
       "priority": 5
     },
     {
       "name": "Universal",
-      "isFree": null,
+      "isFree": true,
       "website": "https://universaltv.com.au/",
       "priority": 5
     },
@@ -1217,37 +1215,37 @@
     },
     {
       "name": "AXN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "tvN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BBC Earth",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Discovery Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Food Network",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lifetime",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "UKTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1257,112 +1255,110 @@
     },
     {
       "name": "Antenna Pacific",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CMC",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DocPlay",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BoxSet",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Movies & Series": [
     {
       "name": "Action Hollywood Movies",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "SBS World Movies",
-      "isFree": true,
       "priority": 5
     },
     {
       "name": "Classics",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.foxclassics.com.au/",
       "priority": 5
     },
     {
       "name": "Crime",
-      "isFree": null,
+      "isFree": true,
       "keywords": "crime -plus -investigation",
       "website": "https://www.foxtel.com.au/tv-guide/channel/FOX-Crime/IOI/",
       "priority": 5
     },
     {
       "name": "CTB Perth Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://movies.ctbperth.net.au/",
       "priority": 5
     },
     {
       "name": "FOX Crime",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/FOX-Crime-2/IO2/",
       "priority": 5
     },
     {
       "name": "Foxtel Movies Action",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/Foxtel-Movies-Action/SHA/",
       "priority": 5
     },
     {
       "name": "Foxtel Movies Drama",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/Foxtel-Movies-Drama/MO6/",
       "priority": 5
     },
     {
       "name": "Foxtel Movies Greats",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/Foxtel-Movies-Greats/GRR/",
       "priority": 5
     },
     {
       "name": "Foxtel Movies Hits",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/Foxtel-Movies-Hits/MVS/",
       "priority": 5
     },
     {
       "name": "Foxtel Movies Premiere",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/Foxtel-Movies-Premiere/SHO/",
       "priority": 5
     },
     {
       "name": "Foxtel Movies Romance",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/Foxtel-Movies-Romance/SHD/",
       "priority": 5
     },
     {
       "name": "Foxtel Movies Thriller",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/Foxtel-Movies-Thriller/SHH/",
       "priority": 5
     },
     {
       "name": "Foxtel Movies Ultra",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/Foxtel-Movies-Ultra-HD/K02/",
       "priority": 5
     },
     {
       "name": "LMN",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.foxtel.com.au/tv-guide/channel/Lifetime-Movie-Network-HD/LMH/",
       "priority": 5
     }
@@ -1376,7 +1372,7 @@
     },
     {
       "name": "Animal Planet",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.animalplanet.com/",
       "priority": 5
     },
@@ -1400,7 +1396,7 @@
     },
     {
       "name": "History",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.historychannel.com.au/",
       "priority": 7
     },
@@ -1412,26 +1408,26 @@
     },
     {
       "name": "Investigation Discovery",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.investigationdiscovery.com/",
       "priority": 7
     },
     {
       "name": "Nat Geo People",
-      "isFree": false,
+      "isFree": true,
       "website": "http://natgeotv.com.au/",
       "priority": 5
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": true,
       "keywords": "national geographic -wild",
       "website": "http://natgeotv.com.au/",
       "priority": 7
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "website": "http://natgeotv.com.au/",
       "priority": 7
     },
@@ -1451,48 +1447,48 @@
   "Music Videos": [
     {
       "name": "Club MTV",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.mtv.com.au/tv-schedule/club-mtv-australia",
       "priority": 5
     },
     {
       "name": "CMT",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.mtv.com.au/tv-schedule/cmt",
       "priority": 5
     },
     {
       "name": "Folk Klub",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Foxtel Smooth",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.smooth.com.au/smooth/tv",
       "priority": 5
     },
     {
       "name": "INTV Australia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://intvaustralia.com/",
       "priority": 5
     },
     {
       "name": "MTV Classic",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.mtv.com.au/tv-schedule/mtv-classic-australia",
       "priority": 5
     },
     {
       "name": "MTV Hits",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.mtv.com.au/tv-schedule/mtv-hits-australia",
       "priority": 5
     },
     {
       "name": "NickMusic",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.nick.com.au/",
       "priority": 5
     }
@@ -1543,7 +1539,6 @@
   "Added": [
     {
       "name": "Ten",
-      "isFree": null,
       "priority": 5
     }
   ]

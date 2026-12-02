@@ -192,7 +192,9 @@ const rendererInputs = [
 ]
 const sharedIgnore = ['node_modules/**', 'www/nodejs/dist/**', 'www/nodejs/renderer/dist/**', '**/*.map', '.git/**', 'temp/**', 'releases/**', 'android/app/src/main/assets/**']
 
-const fileStore = new FileStore({ cacheDir: '.rollup-smart-cache', lockTimeout: 300000, includeNode: true, includePlatform: true })
+// The cache library acquires locks without resolving junctions and resolves them when unlocking.
+const cacheDir = path.join(fs.realpathSync(__dirname), '.rollup-smart-cache')
+const fileStore = new FileStore({ cacheDir, lockTimeout: 300000, includeNode: true, includePlatform: true })
 
 console.log('🔍 Smart cache: checking if rebuild is needed...')
 

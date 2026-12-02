@@ -51,22 +51,18 @@
   "Movies & Series": [
     {
       "name": "&Pictures",
-      "isFree": true,
       "priority": 5
     },
     {
       "name": "&TV",
-      "isFree": true,
       "priority": 5
     },
     {
       "name": "&privé",
-      "isFree": true,
       "priority": 5
     },
     {
       "name": "Thrill",
-      "isFree": true,
       "priority": 5
     }
   ],
@@ -78,7 +74,7 @@
     },
     {
       "name": "AMC",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.amctv.media/",
       "priority": 5
     },

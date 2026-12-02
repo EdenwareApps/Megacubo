@@ -39,28 +39,28 @@
     },
     {
       "name": "TV 2/Bornholm",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tv 2 bornholm | tv2 bornholm",
       "shortName": "TV 2/Bornholm",
       "priority": 5
     },
     {
       "name": "TV 2/Lorry",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tv 2 lorry | tv2 lorry",
       "shortName": "TV 2/Lorry",
       "priority": 5
     },
     {
       "name": "TV 2/Østjylland",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tv 2 østjylland | tv2 østjylland",
       "shortName": "TV 2/Østjylland",
       "priority": 5
     },
     {
       "name": "0-TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://0-tv.dk/",
       "priority": 5
     },
@@ -72,55 +72,55 @@
     },
     {
       "name": "Canal6000",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.canal6000.dk/",
       "priority": 5
     },
     {
       "name": "Canal 9",
-      "isFree": null,
+      "isFree": true,
       "website": "http://canal9.dk/",
       "priority": 5
     },
     {
       "name": "Christiania",
-      "isFree": null,
+      "isFree": true,
       "website": "https://christiania.tv/",
       "priority": 5
     },
     {
       "name": "DanmarkC",
-      "isFree": null,
+      "isFree": true,
       "website": "https://danmarkc.tv/",
       "priority": 5
     },
     {
       "name": "Deaf",
-      "isFree": null,
+      "isFree": true,
       "website": "https://deaftv.dk/",
       "priority": 5
     },
     {
       "name": "Discovery",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.discoveryplus.dk/kanaler/discovery/",
       "priority": 7
     },
     {
       "name": "Dit lokal",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ditlokaltv.dk/",
       "priority": 5
     },
     {
       "name": "dk 4",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.dk4.dk/",
       "priority": 5
     },
     {
       "name": "DR",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.dr.dk/dr1/",
       "priority": 5
     },
@@ -132,25 +132,25 @@
     },
     {
       "name": "DRTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dr.dk/drtv/",
       "priority": 5
     },
     {
       "name": "Frederiksberg Lokal",
-      "isFree": null,
+      "isFree": true,
       "website": "https://frederiksberglokaltv.dk/",
       "priority": 5
     },
     {
       "name": "Fynbo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://fynbotv.dk/",
       "priority": 5
     },
     {
       "name": "HAS",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hastv.dk/",
       "priority": 5
     },
@@ -174,7 +174,7 @@
     },
     {
       "name": "Kanalvest",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kanalvest.dk/",
       "priority": 5
     },
@@ -186,55 +186,55 @@
     },
     {
       "name": "Koge.tv",
-      "isFree": null,
+      "isFree": true,
       "website": "https://koege.tv/",
       "priority": 5
     },
     {
       "name": "KulturKanalen",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kultur-kanalen.dk",
       "priority": 5
     },
     {
       "name": "Middelfart Lokal",
-      "isFree": null,
+      "isFree": true,
       "website": "https://middelfart.tv/",
       "priority": 5
     },
     {
       "name": "MTV Denmark",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.mtv.dk/",
       "priority": 5
     },
     {
       "name": "Provins",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.provinstv.dk/",
       "priority": 5
     },
     {
       "name": "Roskilde",
-      "isFree": null,
+      "isFree": true,
       "website": "https://roskildetv.dk/",
       "priority": 5
     },
     {
       "name": "Sydfyn",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sydfyntv.dk/",
       "priority": 5
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tlcdanmark.dk/",
       "priority": 5
     },
     {
       "name": "TV 2",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tv 2 -charlie -fri -fyn -kosmopol -news -nord -salto -sport -x -zulu",
       "website": "https://tv2.dk/",
       "priority": 5
@@ -265,13 +265,13 @@
     },
     {
       "name": "TV 2 Zulu",
-      "isFree": null,
+      "isFree": true,
       "website": "http://zulu.tv2.dk/",
       "priority": 5
     },
     {
       "name": "TV 3",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tv3 -max -puls -sport",
       "website": "https://www.viafree.dk/kanal/tv3",
       "priority": 5
@@ -296,103 +296,103 @@
     },
     {
       "name": "TV Avisen",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dr.dk/drtv/kanal/drtv_192099",
       "priority": 5
     },
     {
       "name": "TV Fano",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvfano.dk/",
       "priority": 5
     },
     {
       "name": "TV Fionia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvfionia.dk/",
       "priority": 5
     },
     {
       "name": "TV from the Danish Parliament",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ft.dk/da/aktuelt/tv-fra-folketinget",
       "priority": 5
     },
     {
       "name": "TV Glad",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tv-glad.dk/",
       "priority": 5
     },
     {
       "name": "TV Kant",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvkant.dk/",
       "priority": 5
     },
     {
       "name": "TV Kobenhavn",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvkobenhavn.dk/",
       "priority": 5
     },
     {
       "name": "TV Kronjylland",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tv-kronjylland.dk/",
       "priority": 5
     },
     {
       "name": "TVMarineret",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvmarineret.org/",
       "priority": 5
     },
     {
       "name": "TV Midtvest",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvmidtvest.dk/",
       "priority": 5
     },
     {
       "name": "TV Nordkysten",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvnordkysten.dk/",
       "priority": 5
     },
     {
       "name": "TV Storbyen",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.kanalnordvest.dk/",
       "priority": 5
     },
     {
       "name": "TV SYD",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvsyd.dk/",
       "priority": 5
     },
     {
       "name": "TV Vestjylland",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvvestjylland.dk/",
       "priority": 5
     },
     {
       "name": "TV Vestsjaelland",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvvestsjaelland.dk/",
       "priority": 5
     },
     {
       "name": "Vesterbro Lokal",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vesterbrolokaltv.dk/",
       "priority": 5
     },
     {
       "name": "Xee",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -407,7 +407,7 @@
     },
     {
       "name": "TV 2 Sport",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
@@ -417,7 +417,7 @@
     },
     {
       "name": "TV 2/Nord",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -437,12 +437,12 @@
     },
     {
       "name": "V Sport Golf",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "V Sport",
-      "isFree": false,
+      "isFree": null,
       "keywords": "v sport -golf",
       "priority": 10
     },
@@ -453,58 +453,58 @@
     },
     {
       "name": "Viasat Film",
-      "isFree": false,
+      "isFree": null,
       "keywords": "viasat film -classic -comedy -drama -nordic",
       "priority": 5
     },
     {
       "name": "Viasat Film Classic",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Viasat Film Comedy",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Viasat Film Drama",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Viasat Film Nordic",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "TV3 Sport 2",
-      "isFree": true,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "MTV",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Nickelodeon Global",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Nick Jr.",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Nicktoons",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Paramount Network",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -514,37 +514,37 @@
     },
     {
       "name": "VH1 Classic",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Club MTV",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV Hits",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV Live",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV 80s",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV 90s",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV 00s",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -574,32 +574,32 @@
     },
     {
       "name": "C More Sport",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "C More Action",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "C More Emotion",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "C More Film",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV Aitio",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "C More Kids",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -609,42 +609,42 @@
     },
     {
       "name": "MTV Viihde",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "C More Tennis",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Investigation Discovery Europe",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Eurosport",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Eurosport 2",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Discovery Channel Denmark",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Discovery Science",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Cartoonito",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -654,7 +654,7 @@
     },
     {
       "name": "Travel Channel International",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -664,47 +664,47 @@
     },
     {
       "name": "Discovery World",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Boomerang Europe#Nordics",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Disney",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Disney Junior",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Disney XD",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Nat Geo People",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "BBC News",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -719,7 +719,7 @@
     },
     {
       "name": "BBC Earth",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -734,22 +734,22 @@
     },
     {
       "name": "Al Jazeera English",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Bloomberg Television",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "DW-TV",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Euronews",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -759,17 +759,17 @@
     },
     {
       "name": "France 24",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Mezzo",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "History",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
@@ -779,27 +779,27 @@
     },
     {
       "name": "Viasat Explore",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Viasat History",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "E!",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "CNBC Europe",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sky News",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -829,12 +829,12 @@
     },
     {
       "name": "Kanal København",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "KTV Kolding",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -892,13 +892,13 @@
     },
     {
       "name": "DR Ultra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dr.dk/ultra",
       "priority": 5
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": true,
       "website": "http://nickelodeon.dk/",
       "priority": 5
     }
@@ -920,13 +920,13 @@
   "News": [
     {
       "name": "KobenhavnLIV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kobenhavnliv.dk/",
       "priority": 5
     },
     {
       "name": "TV 2 News",
-      "isFree": null,
+      "isFree": true,
       "website": "http://news.tv2.dk/",
       "priority": 5
     }
@@ -935,13 +935,13 @@
   "Sports": [
     {
       "name": "Sport Live",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sport-live.dk/",
       "priority": 10
     },
     {
       "name": "TV 2 Sport X",
-      "isFree": false,
+      "isFree": true,
       "website": "https://sport.tv2.dk/sportx",
       "priority": 10
     },
@@ -955,19 +955,19 @@
   "Music Videos": [
     {
       "name": "Uptown Classic",
-      "isFree": null,
+      "isFree": true,
       "website": "https://uptown.tv/",
       "priority": 5
     },
     {
       "name": "Uptown Dansk Musik",
-      "isFree": null,
+      "isFree": true,
       "website": "https://uptown.tv/",
       "priority": 5
     },
     {
       "name": "Uptown Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://uptown.tv/",
       "priority": 5
     }

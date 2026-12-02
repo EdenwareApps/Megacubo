@@ -2,56 +2,46 @@
   "Sports": [
     {
       "name": "Abu Dhabi Sports",
-      "isFree": true,
       "shortName": "ADS",
       "priority": 10
     },
     {
       "name": "Abu Dhabi Sports 2",
-      "isFree": true,
       "shortName": "ADS 2",
       "priority": 10
     },
     {
       "name": "Abu Dhabi Sports 3",
-      "isFree": true,
       "shortName": "ADS 3",
       "priority": 10
     },
     {
       "name": "Abu Dhabi Sports 4",
-      "isFree": true,
       "shortName": "ADS 4",
       "priority": 10
     },
     {
       "name": "Dubai Racing 3",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Dubai Sports",
-      "isFree": null,
       "priority": 10
     },
     {
       "name": "Dubai Sports 2",
-      "isFree": null,
       "priority": 10
     },
     {
       "name": "Dubai Sports 3",
-      "isFree": null,
       "priority": 10
     },
     {
       "name": "National Geographic Abu Dhabi",
-      "isFree": false,
       "priority": 7
     },
     {
       "name": "Yas",
-      "isFree": null,
       "website": "https://adtv.ae/ar/live/YAS%20Sports%20Channel",
       "priority": 5
     },
@@ -88,12 +78,12 @@
     },
     {
       "name": "Al Yaum",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Alaraby",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -113,7 +103,7 @@
     },
     {
       "name": "RT Arabic",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -134,43 +124,43 @@
     },
     {
       "name": "Alarabiya Portrait",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.alarabiya.net",
       "priority": 5
     },
     {
       "name": "Al Mashhad",
-      "isFree": null,
+      "isFree": true,
       "website": "https://almashhad.com",
       "priority": 5
     },
     {
       "name": "Al Safwa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://alfatv.com/tv/",
       "priority": 5
     },
     {
       "name": "CNBC Arabiya",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cnbcarabia.com/",
       "priority": 5
     },
     {
       "name": "CNN Arabic",
-      "isFree": null,
+      "isFree": true,
       "website": "https://arabic.cnn.com/",
       "priority": 5
     },
     {
       "name": "Media Office",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mediaoffice.ae/",
       "priority": 5
     },
     {
       "name": "OSN News",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.osn.com/en-ae/explore/channels/ons/osn-news",
       "priority": 5
     },
@@ -182,7 +172,7 @@
     },
     {
       "name": "Al Aan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.alaan.tv/",
       "priority": 5
     }
@@ -205,18 +195,18 @@
     },
     {
       "name": "Ajman",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ajmantv.com/",
       "priority": 5
     },
     {
       "name": "Al Dafrah",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Al Qamar",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -226,17 +216,17 @@
     },
     {
       "name": "Al Wousta",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Alhiwar",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Bee Theater",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -246,28 +236,28 @@
     },
     {
       "name": "Dubai Racing",
-      "isFree": null,
+      "isFree": true,
       "keywords": "dubai racing -2 -3",
       "priority": 5
     },
     {
       "name": "Dubai Racing 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Dubai",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "EXPO 2020",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Hawas",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -307,7 +297,7 @@
     },
     {
       "name": "Minbij",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -322,32 +312,32 @@
     },
     {
       "name": "Weyyak Action",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Weyyak Mix",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Weyyak Nawaem",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Aflam",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Alwan",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "3eesh Al Aan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.alaan.tv/program/3eesh-alaan",
       "priority": 5
     },
@@ -366,31 +356,31 @@
     },
     {
       "name": "Alfa Series",
-      "isFree": null,
+      "isFree": true,
       "website": "https://alfatv.com/tv/",
       "priority": 5
     },
     {
       "name": "Al Shallal",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.alshallalchannel.com/",
       "priority": 5
     },
     {
       "name": "Al Yawm",
-      "isFree": null,
+      "isFree": true,
       "website": "https://alfatv.com/tv/",
       "priority": 5
     },
     {
       "name": "Butterfly HDTV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.butterflyhdtv.com/",
       "priority": 5
     },
     {
       "name": "DMAX MENA",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -401,48 +391,48 @@
     },
     {
       "name": "DXB One",
-      "isFree": null,
+      "isFree": true,
       "website": "http://royalcitizenvip.tv/",
       "priority": 5
     },
     {
       "name": "Ellay.com",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Fann",
-      "isFree": null,
+      "isFree": true,
       "website": "https://alfatv.com/tv/",
       "priority": 5
     },
     {
       "name": "Fatafeat",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.fatafeat.com/",
       "priority": 5
     },
     {
       "name": "FOX Arabia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://foxarabia.tv//",
       "priority": 5
     },
     {
       "name": "Fujairah",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.fujairahtv.ae/",
       "priority": 5
     },
     {
       "name": "Just Vogue",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.justvoguetv.com/",
       "priority": 5
     },
     {
       "name": "MBC",
-      "isFree": null,
+      "isFree": true,
       "keywords": "mbc 1 -ksa -usa",
       "website": "http://www.mbc.net/mbc1",
       "priority": 5
@@ -468,85 +458,85 @@
     },
     {
       "name": "MBC+ Power",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.mbc.net/",
       "priority": 5
     },
     {
       "name": "MBC+ Variety",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.mbc.net/",
       "priority": 5
     },
     {
       "name": "Narayana",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.guruvisiontv.in/",
       "priority": 5
     },
     {
       "name": "NTV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.ntvuae.tv/",
       "priority": 5
     },
     {
       "name": "OSN Comedy",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.osn.com/en-ae/explore/channels/oco/osn-comedy",
       "priority": 5
     },
     {
       "name": "OSN Family",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.osn.com/en-ae/explore/channels/ofm/osn-family",
       "priority": 5
     },
     {
       "name": "OSN Living",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.osn.com/en-ae/explore/channels/olh/osn-living",
       "priority": 5
     },
     {
       "name": "OSN Pop Up",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.osn.com/en-ae/explore/channels/pop/osn-lego-popup",
       "priority": 5
     },
     {
       "name": "OSN Showcase",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.osn.com/en-ae/explore/channels/ofh/osn-showcase",
       "priority": 5
     },
     {
       "name": "OSN W",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.osn.com/en-ae/explore/channels/osw/osn-w",
       "priority": 5
     },
     {
       "name": "OSN Yahala",
-      "isFree": false,
+      "isFree": true,
       "keywords": "osn yahala -aflam -bil -arabi",
       "website": "https://www.osn.com/en-ae/explore/channels/oyh/osn-yahala",
       "priority": 5
     },
     {
       "name": "OSN Yahala Bil Arabi",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.osn.com/en-ae/explore/channels/oya/osn-yahala-bil-arabi",
       "priority": 5
     },
     {
       "name": "Pulse95 Radio",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RBC",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rbctv.ae/",
       "priority": 5
     },
@@ -558,47 +548,47 @@
     },
     {
       "name": "Sony Max UAE",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sonymax.tv/ar_AE/",
       "priority": 5
     },
     {
       "name": "Star World Middle East",
-      "isFree": null,
+      "isFree": true,
       "website": "http://foxarabia.tv/",
       "priority": 5
     },
     {
       "name": "UBL",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ubllive.com/live-tv",
       "priority": 5
     },
     {
       "name": "Urdu 1 Middle East",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.urdu1.tv/",
       "priority": 5
     },
     {
       "name": "Watar Radio",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Weyyak Smashi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee TV Middle East",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.zeetvme.com/",
       "priority": 5
     },
     {
       "name": "Zorins",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.zorins.tv/",
       "priority": 5
     }
@@ -606,7 +596,7 @@
   "Kids": [
     {
       "name": "Cartoon Network Arabic",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -627,66 +617,66 @@
     },
     {
       "name": "SAT-7 KIDS",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DKids",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Majid",
-      "isFree": null,
+      "isFree": true,
       "keywords": "majid",
       "website": "https://adtv.ae/ar/kids/majid-tv",
       "priority": 5
     },
     {
       "name": "Nickelodeon Arabia",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nickelodeonarabia.com/",
       "priority": 5
     },
     {
       "name": "Nick Jr. Arabia",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nickelodeonarabia.com/",
       "priority": 5
     },
     {
       "name": "Nicktoons Arabia",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nickelodeonarabia.com/",
       "priority": 5
     },
     {
       "name": "OSN Kids",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.osn.com/en-ae/explore/channels/omk/osn-kids",
       "priority": 5
     },
     {
       "name": "OSN Kidzone",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.osn.com/en-ae/explore/channels/kdz/osn-kidzone",
       "priority": 5
     },
     {
       "name": "Spacetoon Arabic",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.spacetoon.com/",
       "priority": 5
     },
     {
       "name": "TeenNick Arabia",
-      "isFree": null,
+      "isFree": true,
       "website": "http://nickelodeonarabia.com/",
       "priority": 5
     },
     {
       "name": "U Toon",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
@@ -762,7 +752,7 @@
     },
     {
       "name": "National Geographic Wild Asia",
-      "isFree": false,
+      "isFree": true,
       "priority": 7
     },
     {
@@ -791,7 +781,7 @@
     },
     {
       "name": "OSN Mezze",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.osn.com/en-ae/explore/channels/omz/osn-mezze",
       "priority": 5
     }
@@ -799,117 +789,108 @@
   "Movies & Series": [
     {
       "name": "AXN East Asia",
-      "isFree": false,
       "priority": 5
     },
     {
       "name": "Bee Movies",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Dubai Zaman",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "FOX Movies Asia",
-      "isFree": false,
       "priority": 5
     },
     {
       "name": "MBC Action",
-      "isFree": true,
       "priority": 5
     },
     {
       "name": "MBC Max",
-      "isFree": true,
       "priority": 5
     },
     {
       "name": "MBC Plus Drama",
-      "isFree": false,
       "priority": 5
     },
     {
       "name": "MBC Plus Variety",
-      "isFree": false,
       "priority": 5
     },
     {
       "name": "Weyyak Drama",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "B4U Aflam",
-      "isFree": null,
+      "isFree": true,
       "website": "http://b4uaflam.b4utv.com/",
       "priority": 5
     },
     {
       "name": "Cinema",
-      "isFree": null,
+      "isFree": true,
       "website": "https://alfatv.com/tv/",
       "priority": 5
     },
     {
       "name": "Cinema 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://alfatv.com/tv/",
       "priority": 5
     },
     {
       "name": "Damac Persian",
-      "isFree": null,
+      "isFree": true,
       "website": "https://damactv.tv/",
       "priority": 5
     },
     {
       "name": "FOX Life Middle East",
-      "isFree": false,
+      "isFree": true,
       "website": "http://foxarabia.tv/",
       "priority": 5
     },
     {
       "name": "OSN Movies Action",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.osn.com/en-ae/explore/channels/ahd/osn-action",
       "priority": 5
     },
     {
       "name": "OSN Movies Hollywood",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.osn.com/en-ae/explore/channels/opr/osn-movies",
       "priority": 5
     },
     {
       "name": "OSN Movies Premiere",
-      "isFree": false,
+      "isFree": null,
       "website": "https://www.osn.com/en-ae/explore/channels/ahd/osn-action",
       "priority": 5
     },
     {
       "name": "OSN Series Prime",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.osn.com/en-ae/explore/channels/obg/osn-series-prime",
       "priority": 6
     },
     {
       "name": "OSN Yahala Aflam",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.osn.com/en-ae/explore/channels/oyc/osn-yahala-aflam",
       "priority": 5
     },
     {
       "name": "Paramount Network MENA",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Star Movies Middle East",
-      "isFree": false,
+      "isFree": true,
       "website": "http://foxarabia.tv/",
       "priority": 5
     }
@@ -917,7 +898,7 @@
   "Music Videos": [
     {
       "name": "Wanasah",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -928,26 +909,26 @@
     },
     {
       "name": "Music Now",
-      "isFree": null,
+      "isFree": true,
       "website": "https://alfatv.com/tv/",
       "priority": 5
     },
     {
       "name": "Nojoum",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nojoumtv.com/",
       "priority": 5
     },
     {
       "name": "PMC",
-      "isFree": null,
+      "isFree": true,
       "keywords": "pmc -royale",
       "website": "https://www.pmc.tv/",
       "priority": 5
     },
     {
       "name": "PMC Royale",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.pmc.tv/",
       "priority": 5
     }

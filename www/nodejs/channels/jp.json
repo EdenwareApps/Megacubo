@@ -27,88 +27,88 @@
   "Entertainment": [
     {
       "name": "ABC",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BS 12",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BS Asahi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bs-asahi.co.jp",
       "priority": 5
     },
     {
       "name": "BS Nippon",
-      "isFree": null,
+      "isFree": true,
       "shortName": "BS NTV",
       "website": "https://www.bs4.jp",
       "priority": 5
     },
     {
       "name": "BS TV Tokyo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bs-tvtokyo.co.jp",
       "priority": 5
     },
     {
       "name": "BS-TBS",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.bs-tbs.co.jp",
       "priority": 5
     },
     {
       "name": "CGNTV",
-      "isFree": null,
+      "isFree": true,
       "keywords": "cgntv -japan",
       "priority": 5
     },
     {
       "name": "Disney Channel Japan",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Family Gekijo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Fuji",
-      "isFree": null,
+      "isFree": true,
       "keywords": "fuji tv -one",
       "website": "https://www.fujitv.co.jp",
       "priority": 5
     },
     {
       "name": "Fuji TV One",
-      "isFree": null,
-      "retransmits": "Fuji TV",
+      "isFree": true,
+      "retransmits": "Fuji",
       "shortName": "Fuji",
       "website": "https://www.fujitv.co.jp",
       "priority": 8
     },
     {
       "name": "GAORA",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GTN Typhome",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Hiroshima Weather Information",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Japanet Channel DX",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -118,30 +118,38 @@
     },
     {
       "name": "MBS",
-      "isFree": null,
-      "priority": 5
+      "isFree": true,
+      "priority": 8,
+      "retransmits": "TBS"
     },
     {
       "name": "MX Live",
-      "isFree": null,
+      "isFree": true,
+      "priority": 5
+    },
+    {
+      "name": "NHK",
+      "isFree": true,
+      "keywords": "nhk -world -g -e -bs -educational -premium -chinese -kishou-saigai",
+      "website": "https://www.nhk.or.jp",
       "priority": 5
     },
     {
       "name": "NHK BS",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/bs",
       "priority": 5
     },
     {
       "name": "NHK BSP",
-      "isFree": null,
+      "isFree": true,
       "shortName": "NHK BS PremiuM",
       "website": "https://www.nhk.or.jp/bs",
       "priority": 5
     },
     {
       "name": "NHK E Osaka",
-      "isFree": null,
+      "isFree": true,
       "retransmits": "NHK",
       "shortName": "NHK E",
       "website": "https://www.nhk.or.jp",
@@ -149,7 +157,7 @@
     },
     {
       "name": "NHK E Tokyo",
-      "isFree": null,
+      "isFree": true,
       "retransmits": "NHK",
       "shortName": "NHK E",
       "website": "https://www.nhk.or.jp",
@@ -157,7 +165,7 @@
     },
     {
       "name": "NHK G Osaka",
-      "isFree": null,
+      "isFree": true,
       "retransmits": "NHK",
       "shortName": "NHK G",
       "website": "https://www.nhk.or.jp",
@@ -165,7 +173,7 @@
     },
     {
       "name": "NHK G Tokyo",
-      "isFree": null,
+      "isFree": true,
       "retransmits": "NHK",
       "shortName": "NHK G",
       "website": "https://www.nhk.or.jp",
@@ -173,7 +181,7 @@
     },
     {
       "name": "NHK General",
-      "isFree": null,
+      "isFree": true,
       "retransmits": "NHK",
       "shortName": "NHK G",
       "website": "https://www.nhk.or.jp",
@@ -187,84 +195,79 @@
       "priority": 5
     },
     {
-      "name": "NHK华语视界",
-      "isFree": null,
-      "priority": 5
-    },
-    {
       "name": "Nippon",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ntv.co.jp",
       "priority": 5
     },
     {
       "name": "Star",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Star 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Star 3",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TBS",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tbs.co.jp",
       "priority": 5
     },
     {
       "name": "TV Asahi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tv-asahi.co.jp",
       "priority": 5
     },
     {
       "name": "TV Tokyo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tv-tokyo.co.jp",
       "priority": 5
     },
     {
       "name": "Weather",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ABEMA Drama",
-      "isFree": null,
+      "isFree": true,
       "keywords": "abema drama -2",
       "website": "https://abema.tv/now-on-air/drama?lang=en",
       "priority": 5
     },
     {
       "name": "ABEMA Gold",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abema.tv/",
       "priority": 5
     },
     {
       "name": "ABEMA Korean & Chinese",
-      "isFree": null,
+      "isFree": true,
       "keywords": "abema korean chinese -2",
       "website": "https://abema.tv/",
       "priority": 5
     },
     {
       "name": "ABEMA Special",
-      "isFree": null,
+      "isFree": true,
       "keywords": "abema special -2",
       "website": "https://abema.tv/",
       "priority": 5
     },
     {
       "name": "ABEMA Special 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abema.tv/now-on-air/special-plus?lang=en",
       "priority": 5
     },
@@ -276,19 +279,19 @@
     },
     {
       "name": "BS 11",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bs11.jp/",
       "priority": 5
     },
     {
       "name": "BS Asahi 4K",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bs-asahi.co.jp/",
       "priority": 5
     },
     {
       "name": "BS Fuji",
-      "isFree": null,
+      "isFree": true,
       "keywords": "bs fuji -4k",
       "shortName": "BS Fuji",
       "website": "https://www.bsfuji.tv/",
@@ -296,73 +299,73 @@
     },
     {
       "name": "BS Fuji 4K",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bsfuji.tv/top/list/4k.html",
       "priority": 5
     },
     {
       "name": "BS Nippon TV 4K",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bs4.jp/4k/",
       "priority": 5
     },
     {
       "name": "BSN YouTube",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bsnnet.co.jp/",
       "priority": 5
     },
     {
       "name": "BS Open University Main",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ouj.ac.jp/",
       "priority": 5
     },
     {
       "name": "BS Open University Sub",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ouj.ac.jp/",
       "priority": 5
     },
     {
       "name": "BS Shochiku Tokyu",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.shochiku-tokyu.co.jp/",
       "priority": 5
     },
     {
       "name": "BS SKY PerfecTV!",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.bs-sptv.com/",
       "priority": 5
     },
     {
       "name": "BS-TBS 4K",
-      "isFree": false,
+      "isFree": true,
       "website": "https://bs.tbs.co.jp/4k/",
       "priority": 5
     },
     {
       "name": "BS TV Tokyo 4K",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tv-tokyo.co.jp/",
       "priority": 5
     },
     {
       "name": "BS Yoshimoto",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bsy.co.jp/",
       "priority": 5
     },
     {
       "name": "Cable 4K",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cable4k.jp/",
       "priority": 5
     },
     {
       "name": "Channel Ginga",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ch-ginga.jp/",
       "priority": 5
     },
@@ -380,7 +383,7 @@
     },
     {
       "name": "Discovery Turbo",
-      "isFree": false,
+      "isFree": true,
       "priority": 7
     },
     {
@@ -397,19 +400,19 @@
     },
     {
       "name": "Entermei Tele",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.entermeitele.com/",
       "priority": 5
     },
     {
       "name": "Family Gekijyo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.fami-geki.com/",
       "priority": 5
     },
     {
       "name": "Fishing Vision",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.broadmedia.co.jp/en/broadcast/fishing-tv/",
       "priority": 5
     },
@@ -421,540 +424,540 @@
     },
     {
       "name": "FOX",
-      "isFree": null,
+      "isFree": true,
       "website": "https://foxnetworks.jp/",
       "priority": 5
     },
     {
       "name": "Fuji TV NEXT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://otn.fujitv.co.jp/",
       "priority": 5
     },
     {
       "name": "Fuji TV TWO",
-      "isFree": null,
+      "isFree": true,
       "website": "https://otn.fujitv.co.jp/",
       "priority": 5
     },
     {
       "name": "Green",
-      "isFree": null,
+      "isFree": true,
       "keywords": "green channel -2",
       "website": "https://www.greenchannel.jp/",
       "priority": 5
     },
     {
       "name": "Green Channel 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.greenchannel.jp/",
       "priority": 5
     },
     {
       "name": "Hikari",
-      "isFree": null,
+      "isFree": true,
       "keywords": "hikari tv channel -2 -4k",
       "website": "https://www.hikaritv.net/entry/lineup/tv/channel/101/",
       "priority": 5
     },
     {
       "name": "Hikari TV Channel 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hikaritv.net/entry/lineup/tv/channel/102/",
       "priority": 5
     },
     {
       "name": "Hikari TV Channel 4K",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hikaritv.net/entry/lineup/tv/channel/101/",
       "priority": 5
     },
     {
       "name": "Home Drama",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.homedrama-ch.com/",
       "priority": 5
     },
     {
       "name": "House of Councillors",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.webtv.sangiin.go.jp/webtv/index.php",
       "priority": 5
     },
     {
       "name": "House of Representatives Internet",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.shugiintv.go.jp/en/",
       "priority": 5
     },
     {
       "name": "IBC 6 Box YouTube",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "IPCTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Japanese Government Internet",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nettv.gov-online.go.jp/index.html",
       "priority": 5
     },
     {
       "name": "J:COM Higashi Kanto",
-      "isFree": null,
+      "isFree": true,
       "website": "https://c.myjcom.jp/town/higashi-kanto/",
       "priority": 5
     },
     {
       "name": "J:COM Premier",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "J:COM",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Jidaigeki Senmon",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.jidaigeki.com/",
       "priority": 5
     },
     {
       "name": "JLC",
-      "isFree": null,
+      "isFree": true,
       "keywords": "jlc -680 -681 -682 -683 -684",
       "website": "https://www.jlc.ne.jp/",
       "priority": 5
     },
     {
       "name": "JLC 680",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.jlc.ne.jp/",
       "priority": 5
     },
     {
       "name": "JLC 681",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.jlc.ne.jp/",
       "priority": 5
     },
     {
       "name": "JLC 682",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.jlc.ne.jp/",
       "priority": 5
     },
     {
       "name": "JLC 683",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.jlc.ne.jp/",
       "priority": 5
     },
     {
       "name": "JLC 684",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.jlc.ne.jp/",
       "priority": 5
     },
     {
       "name": "JOAG-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/nagasaki/",
       "priority": 5
     },
     {
       "name": "JOAI-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.atv.jp/",
       "priority": 5
     },
     {
       "name": "JOAK-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/shutoken/",
       "priority": 5
     },
     {
       "name": "JOAP-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/okinawa/",
       "priority": 5
     },
     {
       "name": "JOAX-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ntv.co.jp/",
       "priority": 5
     },
     {
       "name": "JOAY-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.asahi.co.jp/",
       "priority": 5
     },
     {
       "name": "JOBH-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tv-osaka.co.jp/",
       "priority": 5
     },
     {
       "name": "JOBK-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/osaka/",
       "priority": 5
     },
     {
       "name": "JOBP-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/utsunomiya/",
       "priority": 5
     },
     {
       "name": "JOBR-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kbs-kyoto.co.jp/",
       "priority": 5
     },
     {
       "name": "JOCK-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/nagoya/",
       "priority": 5
     },
     {
       "name": "JOCX-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.fujitv.co.jp/",
       "priority": 5
     },
     {
       "name": "JODF-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ibc.co.jp/",
       "priority": 5
     },
     {
       "name": "JODR-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ohbsn.com/",
       "priority": 5
     },
     {
       "name": "JODX-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ktv.jp/",
       "priority": 5
     },
     {
       "name": "JOEP-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/mito/",
       "priority": 5
     },
     {
       "name": "JOEX-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tv-asahi.co.jp/",
       "priority": 5
     },
     {
       "name": "JOFG-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/fukui/",
       "priority": 5
     },
     {
       "name": "JOFK-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/hiroshima/",
       "priority": 5
     },
     {
       "name": "JOFP-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/fukushima/",
       "priority": 5
     },
     {
       "name": "JOGK-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/kumamoto/",
       "priority": 5
     },
     {
       "name": "JOHG-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/kagoshima/",
       "priority": 5
     },
     {
       "name": "JOHK-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/sendai/",
       "priority": 5
     },
     {
       "name": "JOHP-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/takamatsu/",
       "priority": 5
     },
     {
       "name": "JOIG-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/toyoma/",
       "priority": 5
     },
     {
       "name": "JOIK-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/hokkaido/",
       "priority": 5
     },
     {
       "name": "JOIP-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/oita/",
       "priority": 5
     },
     {
       "name": "JOIX-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ytv.co.jp/",
       "priority": 5
     },
     {
       "name": "JOJG-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/yamagata/",
       "priority": 5
     },
     {
       "name": "JOJH-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tulip-tv.co.jp/",
       "priority": 5
     },
     {
       "name": "JOJK-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/kanazawa/",
       "priority": 5
     },
     {
       "name": "JOKG-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/kofu/",
       "priority": 5
     },
     {
       "name": "JOKK-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/okayama/",
       "priority": 5
     },
     {
       "name": "JOKM-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvk-yokohama.com/",
       "priority": 5
     },
     {
       "name": "JOLG-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/tottori/",
       "priority": 5
     },
     {
       "name": "JOLK-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/fukuoka/",
       "priority": 5
     },
     {
       "name": "JOMG-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/miyazaki/",
       "priority": 5
     },
     {
       "name": "JOML-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.gtv.co.jp/",
       "priority": 5
     },
     {
       "name": "JOMX-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://s.mxtv.jp/",
       "priority": 5
     },
     {
       "name": "JONK-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/nagano/",
       "priority": 5
     },
     {
       "name": "JONP-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/tsu/",
       "priority": 5
     },
     {
       "name": "JOOK-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/kyoto/",
       "priority": 5
     },
     {
       "name": "JOOP-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/gifu/",
       "priority": 5
     },
     {
       "name": "JOOY-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mbs.jp/",
       "priority": 5
     },
     {
       "name": "JOPK-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/shizuoka/",
       "priority": 5
     },
     {
       "name": "JOPP-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/kobe/",
       "priority": 5
     },
     {
       "name": "JOQG-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/morioka",
       "priority": 5
     },
     {
       "name": "JOQK-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/niigata/",
       "priority": 5
     },
     {
       "name": "JOQP-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/otsu/",
       "priority": 5
     },
     {
       "name": "JORK-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/kochi/",
       "priority": 5
     },
     {
       "name": "JORP-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/wakayama/",
       "priority": 5
     },
     {
       "name": "JORX-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tbs.co.jp/",
       "priority": 5
     },
     {
       "name": "JOSK-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/kitakyushu/",
       "priority": 5
     },
     {
       "name": "JOSP-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/saga/",
       "priority": 5
     },
     {
       "name": "JOTG-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/aomori/",
       "priority": 5
     },
     {
       "name": "JOTK-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/matsue/",
       "priority": 5
     },
     {
       "name": "JOTP-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/maebashi/",
       "priority": 5
     },
     {
       "name": "JOTX-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tv-tokyo.co.jp/",
       "priority": 5
     },
     {
       "name": "JOUG-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/yamaguchi/",
       "priority": 5
     },
     {
       "name": "JOUH-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://sun-tv.co.jp/",
       "priority": 5
     },
     {
       "name": "JOUK-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/akita/",
       "priority": 5
     },
     {
       "name": "JOUP-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/nara/",
       "priority": 5
     },
     {
       "name": "JOUS-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.teletama.jp/",
       "priority": 5
     },
     {
       "name": "JOWI-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tuy.co.jp",
       "priority": 5
     },
     {
       "name": "JOXK-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/tokushima/",
       "priority": 5
     },
     {
       "name": "JOZK-DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/matsuyama/",
       "priority": 5
     },
@@ -978,13 +981,13 @@
     },
     {
       "name": "LaLa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.discoveryjapan.jp/lalatv/",
       "priority": 5
     },
     {
       "name": "Medekiku",
-      "isFree": null,
+      "isFree": true,
       "website": "http://medekiku.jp/",
       "priority": 5
     },
@@ -996,37 +999,37 @@
     },
     {
       "name": "MONDO",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.discoveryjapan.jp/mondotv/",
       "priority": 5
     },
     {
       "name": "MTV",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.mtvjapan.com/",
       "priority": 5
     },
     {
       "name": "Mystery",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mystery.co.jp/",
       "priority": 5
     },
     {
       "name": "NHK BS8K",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/bs4k8k/",
       "priority": 5
     },
     {
       "name": "NHK BSP4K",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/bs4k8k/",
       "priority": 5
     },
     {
       "name": "NHK BS Premium",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nhk.or.jp/",
       "priority": 5
     },
@@ -1038,25 +1041,25 @@
     },
     {
       "name": "Nihon Jidai 4K",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nihon-eiga.com/nihon-jidai4k/",
       "priority": 5
     },
     {
       "name": "Nippon TV Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ntv.co.jp/",
       "priority": 5
     },
     {
       "name": "Nittele Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.nitteleplus.com/",
       "priority": 5
     },
     {
       "name": "Pachinko Pachislo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.pachitele.com/",
       "priority": 5
     },
@@ -1080,7 +1083,7 @@
     },
     {
       "name": "Power Plat's",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.powerplats.co.jp/powerplats/",
       "priority": 5
     },
@@ -1114,43 +1117,43 @@
     },
     {
       "name": "Select Shopping",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.pod.tv/works/broadcast/",
       "priority": 5
     },
     {
       "name": "Shigeki Strong",
-      "isFree": null,
+      "isFree": true,
       "website": "https://shigeki-strong.jp/",
       "priority": 5
     },
     {
       "name": "Shinnyo-en",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.shinnyoen.org/",
       "priority": 5
     },
     {
       "name": "SITE777TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://site777.tv/",
       "priority": 5
     },
     {
       "name": "Sky A",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky-a.co.jp/",
       "priority": 5
     },
     {
       "name": "Sky Perfect! Promo 599",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.skyperfectv.co.jp/plan/channel/premium/599",
       "priority": 5
     },
     {
       "name": "Speed Channel",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.speedchannel.co.jp/",
       "priority": 5
     },
@@ -1204,7 +1207,7 @@
     },
     {
       "name": "Speed Plus One 695",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.speedchannel.co.jp/",
       "priority": 5
     },
@@ -1216,165 +1219,165 @@
     },
     {
       "name": "Star 4K",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.star-ch.jp/",
       "priority": 5
     },
     {
       "name": "Star BS 10",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sukachan",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sukachan 12",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sukachan 4K",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sukachan 4K 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sukachan 5",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sukachan 6",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sukachan 7",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TABI",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.discoveryjapan.jp/tabichannel/",
       "priority": 5
     },
     {
       "name": "Tachikawa & Seibuen Keirin",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tachikawa-seibuen-keirin.com/",
       "priority": 5
     },
     {
       "name": "TAKARAZUKA SKY STAGE",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tca-pictures.net/skystage/",
       "priority": 5
     },
     {
       "name": "TBS Channel",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tbs.co.jp/tbs-ch/tch1/",
       "priority": 5
     },
     {
       "name": "TBS Channel 2",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tbs.co.jp/tbs-ch/tch2/",
       "priority": 5
     },
     {
       "name": "Tetsudo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tetsudo-ch.com/",
       "priority": 5
     },
     {
       "name": "The Filipino Channel Japan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mytfc.com/",
       "priority": 5
     },
     {
       "name": "Toei",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.toeich.jp/",
       "priority": 5
     },
     {
       "name": "TSS",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tss-tv.co.jp/index.html",
       "priority": 5
     },
     {
       "name": "Tsuri Vision",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tulip TV YouTube",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TUY 6 Ch YouTube",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Asahi Channel",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tv-asahi.co.jp/ch/contents/osusume/ch1/",
       "priority": 5
     },
     {
       "name": "TV Asahi Channel 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tv-asahi.co.jp/ch/contents/osusume/ch2/",
       "priority": 5
     },
     {
       "name": "TV Japan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvjapan.net/",
       "priority": 5
     },
     {
       "name": "Vanilla Sky",
-      "isFree": false,
+      "isFree": null,
       "website": "http://vanillasky-ch.jp/",
       "priority": 5
     },
     {
       "name": "WakuWaku Japan",
-      "isFree": null,
+      "isFree": true,
       "keywords": "wakuwaku japan -south -east -asia -taiwan",
       "website": "https://www.wakuwakujapan.com/",
       "priority": 5
     },
     {
       "name": "WakuWaku Japan South East Asia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.wakuwakujapan.com/",
       "priority": 5
     },
     {
       "name": "WakuWaku Japan Taiwan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.wakuwakujapan.com/",
       "priority": 5
     },
     {
       "name": "Worldmate",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.worldmate.or.jp/",
       "priority": 5
     },
@@ -1397,7 +1400,7 @@
     },
     {
       "name": "Yose",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1413,52 +1416,52 @@
     },
     {
       "name": "tvN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BBC Earth",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Discovery Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Food Network",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HGTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lifetime",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Crime & Investigation",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Comedy Central",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CNA",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
@@ -1518,163 +1521,158 @@
   "Sports": [
     {
       "name": "J Sports",
-      "isFree": null,
       "priority": 10
     },
     {
       "name": "J Sports 2",
-      "isFree": null,
       "priority": 10
     },
     {
       "name": "J Sports 3",
-      "isFree": null,
       "priority": 10
     },
     {
       "name": "J Sports 4",
-      "isFree": null,
       "priority": 10
     },
     {
       "name": "New Japan Pro Wrestling World",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "ABEMA Fighting",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abema.tv/now-on-air/fighting-sports?lang=en",
       "priority": 5
     },
     {
       "name": "ABEMA Fishing",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abema.tv/channels/fishing/slots/AXVjCD1BnwWZqR?lang=en",
       "priority": 5
     },
     {
       "name": "ABEMA Keirin & Auto Racing",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abema.tv/now-on-air/keirin-auto?lang=en",
       "priority": 5
     },
     {
       "name": "ABEMA Mahjong",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abema.tv/now-on-air/mahjong?lang=en",
       "priority": 5
     },
     {
       "name": "ABEMA Shogi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abema.tv/now-on-air/shogi?lang=en",
       "priority": 5
     },
     {
       "name": "ABEMA Sports",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abema.tv/now-on-air/world-sports?lang=en",
       "priority": 10
     },
     {
       "name": "Exciting Grand Prix",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.exciting-gp.com/request.php",
       "priority": 5
     },
     {
       "name": "FIGHTING TV Samurai!",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.samurai-tv.com/",
       "priority": 5
     },
     {
       "name": "GAORA SPORTS",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.gaora.co.jp/",
       "priority": 10
     },
     {
       "name": "Golf Network",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.golfnetwork.co.jp/",
       "priority": 5
     },
     {
       "name": "Igo & Shogi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.igoshogi.net/",
       "priority": 5
     },
     {
       "name": "Local Horse Racing Nine 701",
-      "isFree": null,
+      "isFree": true,
       "website": "https://keiba9.com/",
       "priority": 5
     },
     {
       "name": "Local Horse Racing Nine 702",
-      "isFree": null,
+      "isFree": true,
       "website": "https://keiba9.com/",
       "priority": 5
     },
     {
       "name": "Local Horse Racing Nine 703",
-      "isFree": null,
+      "isFree": true,
       "website": "https://keiba9.com/",
       "priority": 5
     },
     {
       "name": "Local Horse Racing Nine SELECT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://select.keiba9.com/",
       "priority": 5
     },
     {
       "name": "Nittele G+",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.gtasu.com/",
       "priority": 5
     },
     {
       "name": "Southern Kanto Regional Horse Racing",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nankan-tv.com/",
       "priority": 5
     },
     {
       "name": "Sports Live +",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sportslive-plus.com/",
       "priority": 10
     },
     {
       "name": "beIN Sports",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SPOTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
   "News": [
     {
       "name": "NHK Chinese Vision",
-      "isFree": null,
+      "isFree": true,
       "retransmits": "NHK",
       "priority": 8
     },
     {
       "name": "NTV News 24",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Weather News",
-      "isFree": null,
+      "isFree": true,
       "keywords": "weather news | weathernews",
       "priority": 5
     },
@@ -1686,86 +1684,86 @@
     },
     {
       "name": "ABEMA News",
-      "isFree": null,
+      "isFree": true,
       "keywords": "abema news -press -conference",
       "website": "https://abema.tv/",
       "priority": 5
     },
     {
       "name": "ABEMA News Press Conference",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abema.tv/",
       "priority": 5
     },
     {
       "name": "Asahi Shimbun Digital",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.asahi.com/",
       "priority": 5
     },
     {
       "name": "Business Breakthrough",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bb.bbt757.com/",
       "priority": 5
     },
     {
       "name": "Chukyo TV News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ctv.co.jp/news/",
       "priority": 5
     },
     {
       "name": "CNNj",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www2.jctv.co.jp/cnnj/",
       "priority": 5
     },
     {
       "name": "HBC Hokkaido News 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hbc.co.jp/news/",
       "priority": 5
     },
     {
       "name": "Hokkaido News UHB",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.uhb.jp/news/",
       "priority": 5
     },
     {
       "name": "HOME Hiroshima News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.home-tv.co.jp/",
       "priority": 5
     },
     {
       "name": "HTB Hokkaido News 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.htb.co.jp/news/",
       "priority": 5
     },
     {
       "name": "Iwate Menkoi Television",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.menkoi-tv.co.jp/sp/index.html",
       "priority": 5
     },
     {
       "name": "JapaNews 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://news.tv-asahi.co.jp/",
       "priority": 5
     },
     {
       "name": "Kagoshima News 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kts-tv.co.jp/news/",
       "priority": 5
     },
     {
       "name": "KANSAI News 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.asahi.co.jp/",
       "priority": 5
     },
@@ -1777,25 +1775,25 @@
     },
     {
       "name": "MBS News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mbs.jp/news/",
       "priority": 5
     },
     {
       "name": "Metele News Live 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nagoyatv.com/news/",
       "priority": 5
     },
     {
       "name": "NBC Nagasaki",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nbc-nagasaki.co.jp/",
       "priority": 5
     },
     {
       "name": "NHK Chinese",
-      "isFree": null,
+      "isFree": true,
       "keywords": "nhk chinese -vision",
       "retransmits": "NHK",
       "website": "https://www.nhk.or.jp/nhkworld/zh/",
@@ -1803,7 +1801,7 @@
     },
     {
       "name": "NHK Kishou-Saigai",
-      "isFree": null,
+      "isFree": true,
       "retransmits": "NHK",
       "website": "https://www.nhk.or.jp/kishou-saigai/live/",
       "priority": 8
@@ -1823,31 +1821,31 @@
     },
     {
       "name": "Niigata News NST",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nsttv.com/news/",
       "priority": 5
     },
     {
       "name": "Nikkei CNBC",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nikkei-cnbc.co.jp/",
       "priority": 5
     },
     {
       "name": "RBC NEWS Link",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rbc.co.jp/tv/tv_program/rbc-news-link/",
       "priority": 5
     },
     {
       "name": "RBC Okinawa News 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://newsdig.tbs.co.jp/list/rbc",
       "priority": 5
     },
     {
       "name": "RKB NEWS 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rkb.jp/",
       "priority": 5
     },
@@ -1859,49 +1857,49 @@
     },
     {
       "name": "SORA Weather",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sora-otenkich.com/",
       "priority": 5
     },
     {
       "name": "STV News Hokkaido",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.stv.jp/news/",
       "priority": 5
     },
     {
       "name": "Sun-TV News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sun-tv.co.jp/suntvnews/",
       "priority": 5
     },
     {
       "name": "TBS News CS",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tbs.co.jp/cstbsnews/",
       "priority": 5
     },
     {
       "name": "TBS News Dig",
-      "isFree": false,
+      "isFree": true,
       "website": "https://newsdig.tbs.co.jp/",
       "priority": 5
     },
     {
       "name": "TOS News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tosonline.jp/",
       "priority": 5
     },
     {
       "name": "TV Shizuoka",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sut-tv.com/",
       "priority": 5
     },
     {
       "name": "Weathernews",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1941,7 +1939,7 @@
     },
     {
       "name": "CNBC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1963,97 +1961,97 @@
   "Kids": [
     {
       "name": "AT-X",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Animax Japan",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ABEMA Anime",
-      "isFree": null,
+      "isFree": true,
       "keywords": "abema anime -2 -80 -s -90 -live",
       "website": "https://abema.tv/now-on-air/abema-anime?lang=en",
       "priority": 5
     },
     {
       "name": "ABEMA Anime 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abema.tv/",
       "priority": 5
     },
     {
       "name": "ABEMA Anime 80's",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abema.tv/",
       "priority": 5
     },
     {
       "name": "ABEMA Anime 90's",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abema.tv/",
       "priority": 5
     },
     {
       "name": "ABEMA Anime LIVE",
-      "isFree": null,
+      "isFree": true,
       "keywords": "abema anime live -2",
       "website": "https://abema.tv/now-on-air/anime-live?lang=en",
       "priority": 5
     },
     {
       "name": "ABEMA Anime LIVE 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abema.tv/",
       "priority": 5
     },
     {
       "name": "ABEMA Everyones Anime",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abema.tv/",
       "priority": 5
     },
     {
       "name": "ABEMA Family Anime",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abema.tv/",
       "priority": 5
     },
     {
       "name": "Cartoon Network",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cartoonnetwork.jp/",
       "priority": 5
     },
     {
       "name": "Disney",
-      "isFree": false,
+      "isFree": true,
       "keywords": "disney channel -japan",
       "website": "https://www.disney.co.jp/tv/dc",
       "priority": 5
     },
     {
       "name": "Disney Junior",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.disney.co.jp/tv/junior",
       "priority": 5
     },
     {
       "name": "Kids Station",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.kids-station.com/",
       "priority": 5
     },
     {
       "name": "Pokemon Kids TV English",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Pokemon Kids TV Japanese",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2063,135 +2061,135 @@
     },
     {
       "name": "Baby TV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Disney Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Movies & Series": [
     {
       "name": "ABEMA Drama 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abema.tv/",
       "priority": 5
     },
     {
       "name": "ABEMA Korean & Chinese 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abema.tv/",
       "priority": 5
     },
     {
       "name": "Action",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.axn.co.jp/",
       "priority": 5
     },
     {
       "name": "Asia Dramatic",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.asiadramatictv.com/",
       "priority": 5
     },
     {
       "name": "AXN",
-      "isFree": false,
+      "isFree": true,
       "keywords": "axn -mystery",
       "website": "https://www.axn.co.jp/",
       "priority": 5
     },
     {
       "name": "AXN Mystery",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.mystery.co.jp/",
       "priority": 5
     },
     {
       "name": "Channel NECO",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.necoweb.com/neco/",
       "priority": 5
     },
     {
       "name": "Channel Neco International",
-      "isFree": null,
+      "isFree": true,
       "website": "https://jedge.tv/en/nippon-tv-2/",
       "priority": 5
     },
     {
       "name": "Dlife",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dlife.jp",
       "priority": 5
     },
     {
       "name": "Eisei Gekijo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://eigeki.com/",
       "priority": 5
     },
     {
       "name": "FOX Movies",
-      "isFree": false,
+      "isFree": true,
       "website": "http://tv.foxjapan.com/movies/",
       "priority": 5
     },
     {
       "name": "Movie Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.discoveryjapan.jp/movieplus/",
       "priority": 5
     },
     {
       "name": "Nihon Eiga Senmon",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nihon-eiga.com/",
       "priority": 5
     },
     {
       "name": "Star Channel 2",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.star-ch.jp/",
       "priority": 5
     },
     {
       "name": "Star Channel 3",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.star-ch.jp/",
       "priority": 5
     },
     {
       "name": "Super! Drama",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.superdramatv.com/",
       "priority": 5
     },
     {
       "name": "The Cinema",
-      "isFree": null,
+      "isFree": true,
       "keywords": "the cinema -4k",
       "website": "https://www.thecinema.jp/",
       "priority": 5
     },
     {
       "name": "The Cinema 4K",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.thecinema.jp/cinema4k/",
       "priority": 5
     },
     {
       "name": "Universal",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.universalchannel.jp/",
       "priority": 5
     },
     {
       "name": "V Paradise",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.vpara.com/",
       "priority": 5
     },
@@ -2211,74 +2209,74 @@
   "Music Videos": [
     {
       "name": "ABEMA Hip Hop",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abema.tv/now-on-air/hiphop?lang=en",
       "priority": 5
     },
     {
       "name": "ABEMA K World",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abema.tv/now-on-air/k-world?lang=en",
       "priority": 5
     },
     {
       "name": "ABEMA MTV Hits",
-      "isFree": false,
+      "isFree": true,
       "website": "https://abema.tv/now-on-air/mahjong?lang=en",
       "priority": 5
     },
     {
       "name": "Dance",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dance-ch.jp/",
       "priority": 5
     },
     {
       "name": "Kayo Pops",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.kayopops.jp/",
       "priority": 5
     },
     {
       "name": "Mnet Japan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mnetjp.com/",
       "priority": 5
     },
     {
       "name": "Music Air",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.musicair.co.jp/",
       "priority": 5
     },
     {
       "name": "Music Graffiti",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.graffititv.jp",
       "priority": 5
     },
     {
       "name": "Music Japan",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.mjtv.jp/",
       "priority": 5
     },
     {
       "name": "MUSIC ON!",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.m-on.jp/",
       "priority": 5
     },
     {
       "name": "Space Shower",
-      "isFree": false,
+      "isFree": true,
       "keywords": "space shower tv -plus",
       "website": "http://www.spaceshowertv.com/",
       "priority": 5
     },
     {
       "name": "Space Shower TV Plus",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.spaceshowertvplus.com/",
       "priority": 5
     }
@@ -2286,19 +2284,19 @@
   "Education & Culture": [
     {
       "name": "ABEMA QUEST by Discovery",
-      "isFree": false,
+      "isFree": true,
       "website": "https://abema.tv/now-on-air/mahjong?lang=en",
       "priority": 7
     },
     {
       "name": "Animal Planet",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.discoverychannel.jp/ja/ch/ap.html",
       "priority": 5
     },
     {
       "name": "History",
-      "isFree": false,
+      "isFree": true,
       "website": "https://jp.history.com/",
       "priority": 7
     },
@@ -2310,14 +2308,14 @@
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": true,
       "keywords": "national geographic -wild",
       "website": "http://natgeotv.jp/tv/",
       "priority": 7
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "website": "http://natgeotv.com/asia",
       "priority": 7
     },

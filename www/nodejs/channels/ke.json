@@ -35,67 +35,67 @@
     },
     {
       "name": "SHAMMAH",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Africa 24",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "LOOK UP",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Kenya Broadcasting Corporation",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Kenya Television Network",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "NTV",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "KTN News Kenya",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "CHRISTIAN FAITH",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "GIKUYU",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Romanza+ África",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Media of Kenya",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Ukombozi",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "El Shaddai",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     }
   ],
@@ -478,13 +478,13 @@
     },
     {
       "name": "Zuku Novella",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.zuku.co.ke/",
       "priority": 5
     },
     {
       "name": "Zuku Zone",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.zuku.co.ke/",
       "priority": 5
     }

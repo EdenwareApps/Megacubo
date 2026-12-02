@@ -61,7 +61,7 @@
     },
     {
       "name": "Canal+ Haiti",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.canalplus-haiti.com/contacts",
       "priority": 5
     },
@@ -151,7 +151,7 @@
     },
     {
       "name": "Radio Television Sky",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {

@@ -139,12 +139,12 @@
     },
     {
       "name": "Asharq",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Al Alam Al Yawm",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -160,32 +160,32 @@
     },
     {
       "name": "Asharq News",
-      "isFree": null,
+      "isFree": true,
       "keywords": "asharq news -portrait",
       "website": "https://asharq.com/",
       "priority": 5
     },
     {
       "name": "Asharq News Portrait",
-      "isFree": null,
+      "isFree": true,
       "website": "https://asharq.com/",
       "priority": 5
     },
     {
       "name": "Asharq Radio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://asharqbusiness.com/radio/",
       "priority": 5
     },
     {
       "name": "Channel 24 Saudi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://24mediagroup.net/",
       "priority": 5
     },
     {
       "name": "Oyoun Al-Watan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.oyounalwatan.com/",
       "priority": 5
     }
@@ -193,28 +193,28 @@
   "Kids": [
     {
       "name": "Atfal Wa Mawaheb",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rotana Kids",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Al-Majd Kids",
-      "isFree": null,
+      "isFree": true,
       "website": "https://almajdtv.com/",
       "priority": 5
     },
     {
       "name": "Anime",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Atfal & Mawaheb",
-      "isFree": null,
+      "isFree": true,
       "website": "https://atfal1.com/",
       "priority": 5
     }
@@ -222,40 +222,35 @@
   "Travel": [
     {
       "name": "Jasco Events",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Sports": [
     {
       "name": "KSA Sports",
-      "isFree": true,
       "priority": 10
     },
     {
       "name": "KSA Sports 2",
-      "isFree": true,
       "priority": 10
     },
     {
       "name": "SSC Action Waleed",
-      "isFree": true,
       "keywords": "ssc action waleed -extra",
       "priority": 5
     },
     {
       "name": "SSC Action Waleed Extra",
-      "isFree": true,
       "priority": 5
     },
     {
       "name": "SSC",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Channel 24 Sports",
-      "isFree": null,
+      "isFree": true,
       "website": "https://24mediagroup.net/%d9%82%d9%86%d8%a7%d8%a9-24-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a%d8%a9",
       "priority": 10
     },
@@ -313,19 +308,19 @@
     },
     {
       "name": "Thmanyah",
-      "isFree": null,
+      "isFree": true,
       "website": "https://thmanyah.com/",
       "priority": 5
     },
     {
       "name": "Thmanyah 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://thmanyah.com/",
       "priority": 5
     },
     {
       "name": "Thmanyah 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://thmanyah.com/",
       "priority": 5
     }
@@ -333,35 +328,35 @@
   "Comedy": [
     {
       "name": "Rotana Comedy",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Entertainment": [
     {
       "name": "AL HOKAIR Group",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Al Khalij",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.al-khalij.tv/",
       "priority": 5
     },
     {
       "name": "Al Saudiya",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rotana Drama",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rotana+",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -371,139 +366,139 @@
     },
     {
       "name": "22 Arab",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "7lim BIGOTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://7lim.com/",
       "priority": 5
     },
     {
       "name": "Al Amaken",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Alkhuzama Radio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://radioplus.sba.sa/en/live/7",
       "priority": 5
     },
     {
       "name": "Al-Majd Al Tabeeaiyah",
-      "isFree": null,
+      "isFree": true,
       "website": "https://almajdtv.com/",
       "priority": 5
     },
     {
       "name": "Al-Majd Public",
-      "isFree": null,
+      "isFree": true,
       "website": "https://almajdtv.com/",
       "priority": 5
     },
     {
       "name": "Al Mergab",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Al Riyadh Radio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.aloula.sa/en/live/riyadhradio",
       "priority": 5
     },
     {
       "name": "Al Saudiya Alaan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.aloula.sa/live/ksa-now",
       "priority": 5
     },
     {
       "name": "Alwesam",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ART America",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.artonline.tv/",
       "priority": 5
     },
     {
       "name": "Ayat",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Bedaya",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.bedaya.tv/",
       "priority": 5
     },
     {
       "name": "Beity",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Besma",
-      "isFree": null,
+      "isFree": true,
       "website": "https://almajdtv.com/",
       "priority": 5
     },
     {
       "name": "Big Time Plus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Bin Othaimeen",
-      "isFree": null,
+      "isFree": true,
       "website": "http://binothaimeen.net/channel/",
       "priority": 5
     },
     {
       "name": "Dahk wa Bass",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Duhk Wa Bas",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "EN",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Khaliji Comedy",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "LBC",
-      "isFree": null,
+      "isFree": true,
       "website": "http://rotana.net/vod-channels/lbc/",
       "priority": 5
     },
     {
       "name": "Masah",
-      "isFree": null,
+      "isFree": true,
       "website": "https://almajdtv.com/",
       "priority": 5
     },
     {
       "name": "MBC Gaming",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Qur'an Hidayah English",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.quran-hidayah.com/main/en/",
       "priority": 5
     },
@@ -514,236 +509,232 @@
     },
     {
       "name": "Ramez",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rawdah",
-      "isFree": null,
+      "isFree": true,
       "website": "https://almajdtv.com/",
       "priority": 5
     },
     {
       "name": "Romance",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rotana Aflam+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://rotana.net/",
       "priority": 5
     },
     {
       "name": "Rotana America",
-      "isFree": false,
+      "isFree": true,
       "website": "https://rotana.net/",
       "priority": 5
     },
     {
       "name": "Rotana Clip",
-      "isFree": false,
+      "isFree": true,
       "website": "https://rotana.net/",
       "priority": 5
     },
     {
       "name": "Rotana D 7",
-      "isFree": false,
+      "isFree": true,
       "website": "https://rotana.net/ar/channels#/live/rotana_D7kwbs",
       "priority": 5
     },
     {
       "name": "Rotana Sydtelshasha",
-      "isFree": false,
+      "isFree": true,
       "website": "https://rotana.net/ar/channels#/live/rotana_Sydtelshasha",
       "priority": 5
     },
     {
       "name": "Saudia Radio",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sayedat Alshasha",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Shareeyah",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sunna",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Waqie",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Music Videos": [
     {
       "name": "Rotana Khalijia",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Abdulmajeed Abdullah",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ART Tarab",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.artonline.tv/",
       "priority": 5
     },
     {
       "name": "Fairuz",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Jeddah Radio",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Majid Al Mohandis",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MBC Loud",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mbcloud.fm",
       "priority": 5
     },
     {
       "name": "Mohammed Abdo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "M+",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rotana.net/",
       "priority": 5
     },
     {
       "name": "Nidae AlIslam Radio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.aloula.sa/en/live/nidaalislam",
       "priority": 5
     },
     {
       "name": "Rabeh Saqer",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rashid AlMajed",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rotana FM KSA",
-      "isFree": false,
+      "isFree": true,
       "website": "https://rotanaradios.com/",
       "priority": 5
     },
     {
       "name": "Rotana Music",
-      "isFree": false,
+      "isFree": true,
       "website": "https://rotana.net/",
       "priority": 5
     },
     {
       "name": "Tarab",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Movies & Series": [
     {
       "name": "Rotana Cinema",
-      "isFree": false,
       "keywords": "rotana cinema -ksa",
       "priority": 5
     },
     {
       "name": "Rotana Cinema KSA",
-      "isFree": false,
       "priority": 5
     },
     {
       "name": "Rotana Classic",
-      "isFree": false,
       "priority": 5
     },
     {
       "name": "Thikrayat",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Aflam",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ART Aflam",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.artonline.tv/",
       "priority": 5
     },
     {
       "name": "ART Aflam 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.artonline.tv/",
       "priority": 5
     },
     {
       "name": "Art Cima",
-      "isFree": null,
+      "isFree": true,
       "website": "https://my.dish.com/station/ARTCM",
       "priority": 5
     },
     {
       "name": "ART Cinema",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.artonline.tv/",
       "priority": 5
     },
     {
       "name": "ART Hekayat",
-      "isFree": null,
+      "isFree": true,
       "keywords": "art hekayat -2",
       "website": "https://www.artonline.tv/",
       "priority": 5
     },
     {
       "name": "ART Hekayat 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.artonline.tv/",
       "priority": 5
     },
     {
       "name": "Bab Al Hara",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Drama Badawia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Maraya",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -766,17 +757,17 @@
     },
     {
       "name": "Movies Action",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Movies Thriller",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Spooky Nights",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
@@ -801,7 +792,7 @@
     },
     {
       "name": "Asharq Discovery",
-      "isFree": false,
+      "isFree": true,
       "website": "https://asharqdiscovery.com",
       "priority": 7
     },

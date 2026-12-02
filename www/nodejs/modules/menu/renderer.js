@@ -752,7 +752,7 @@ export class Menu extends MenuNav {
         this.dialogs.select(name, entries, fa, def, ret => {
             if (ret === '__affiliates') {
                 // the list is opened as a regular menu page, see menu.openAffiliates()
-                main.emit('menu-affiliates', { name })
+                main.emit('menu-affiliates', { name: info.affiliateChannel || name })
                 this.lastSelectTriggerer && setTimeout(() => {
                     this.emit('focus', this.lastSelectTriggerer)
                     this.lastSelectTriggerer = null

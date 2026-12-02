@@ -2,127 +2,127 @@
   "Sports": [
     {
       "name": "Astro Arena",
-      "isFree": false,
+      "isFree": true,
       "keywords": "astro arena -2",
       "priority": 5
     },
     {
       "name": "Astro Cricket",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.astro.com.my/",
       "priority": 5
     },
     {
       "name": "Astro Football",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Astro Premier League",
-      "isFree": false,
+      "isFree": true,
       "keywords": "astro premier league -2 -3",
       "priority": 5
     },
     {
       "name": "Astro Premier League 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Astro Premier League 3",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Astro SuperSport",
-      "isFree": false,
+      "isFree": true,
       "keywords": "astro supersport -2 -3 -4 -5",
       "website": "https://www.astro.com.my/",
       "priority": 10
     },
     {
       "name": "Astro SuperSport 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.astro.com.my/",
       "priority": 10
     },
     {
       "name": "Astro SuperSport 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.astro.com.my/",
       "priority": 10
     },
     {
       "name": "Astro SuperSport 4",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.astro.com.my/",
       "priority": 10
     },
     {
       "name": "Astro SuperSport 5",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.astro.com.my/",
       "priority": 10
     },
     {
       "name": "eGG Network",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.egg.network/",
       "priority": 5
     },
     {
       "name": "Golf",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.golfchannel.com/",
       "priority": 5
     },
     {
       "name": "PRO Sport International",
-      "isFree": null,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "SPOTV 2 Stadia",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SPOTV Stadia",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Unifi Sports",
-      "isFree": null,
+      "isFree": true,
       "website": "https://unifi.com.my/tv",
       "priority": 10
     },
     {
       "name": "Unifi Sports 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://unifi.com.my/tv",
       "priority": 10
     },
     {
       "name": "Unifi Sports 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://unifi.com.my/tv",
       "priority": 10
     },
     {
       "name": "Unifi Sports 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://unifi.com.my/tv",
       "priority": 10
     },
     {
       "name": "Astro",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Astro NJOI",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -157,67 +157,67 @@
     },
     {
       "name": "TV 6",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "8TV",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Bernama",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "beIN Sports 1",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "beIN Sports 3",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "RugbyPass",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Astro Grandstand 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Astro Premier League 4",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Astro Sports+",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Astro Arena 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TVN Movies",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HBO Hits",
-      "isFree": false,
+      "isFree": true,
       "priority": 6
     },
     {
       "name": "Ria",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -227,12 +227,12 @@
     },
     {
       "name": "Citra",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Awani",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -242,32 +242,32 @@
     },
     {
       "name": "Tutor TV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Ceria",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vaanavil",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Hua Hee Dai",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "AEC",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Discovery Asia",
-      "isFree": false,
+      "isFree": true,
       "priority": 7
     },
     {
@@ -277,7 +277,7 @@
     },
     {
       "name": "TV 3",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -287,37 +287,37 @@
     },
     {
       "name": "TV 9",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "AFN",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Al Hijrah",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Okey",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HGTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Hits",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Boo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -327,12 +327,12 @@
     },
     {
       "name": "SPO TV 1",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SPO TV 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -342,37 +342,37 @@
     },
     {
       "name": "Dewan Rakyat",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Dewan Negara",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "beIN Sports",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SPOTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "beIN Sports 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Premier Sports",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "W-Sport",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
@@ -384,12 +384,12 @@
     },
     {
       "name": "Astro Ceria",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Astro Vaanavil",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -399,80 +399,80 @@
     },
     {
       "name": "Hello",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kix",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Maah",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TVB Xing He 星河",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Astro AEC",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.astro.com.my/channels/",
       "priority": 5
     },
     {
       "name": "Astro AOD",
-      "isFree": false,
+      "isFree": true,
       "keywords": "astro aod -311 -352 -353 -354 -355",
       "website": "https://www.watchod.com/",
       "priority": 5
     },
     {
       "name": "Astro AOD 311",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Astro AOD 352",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.watchod.com/",
       "priority": 5
     },
     {
       "name": "Astro AOD 353",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.watchod.com/",
       "priority": 5
     },
     {
       "name": "Astro AOD 354",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.watchod.com/",
       "priority": 5
     },
     {
       "name": "Astro AOD 355",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.watchod.com/",
       "priority": 5
     },
     {
       "name": "Astro Aura",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.astro.com.my/",
       "priority": 5
     },
     {
       "name": "Astro Ch 100",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Astro Hua Hee Dai",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -483,97 +483,97 @@
     },
     {
       "name": "Astro QJ",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.astro.com.my/",
       "priority": 5
     },
     {
       "name": "Astro Rania",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.astro.com.my/",
       "priority": 5
     },
     {
       "name": "Astro Ria",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.astro.com.my/channels/",
       "priority": 5
     },
     {
       "name": "Astro Shuang Xing",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.astro.com.my",
       "priority": 5
     },
     {
       "name": "Astro Thangathirai",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.astro.com.my/",
       "priority": 5
     },
     {
       "name": "Astro UHD",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.astro.com.my/",
       "priority": 5
     },
     {
       "name": "Astro Vinmeen",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.astroulagam.com.my/",
       "priority": 5
     },
     {
       "name": "Astro Wah Lai Toi",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.xuan.com.my/channels/wlt",
       "priority": 5
     },
     {
       "name": "Awesome",
-      "isFree": null,
+      "isFree": true,
       "website": "https://awesometv.my/",
       "priority": 5
     },
     {
       "name": "Colors Malaysia",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.colorstv.com/",
       "priority": 5
     },
     {
       "name": "Inspirasi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://unifi.com.my/tv",
       "priority": 5
     },
     {
       "name": "Laku Mall",
-      "isFree": null,
+      "isFree": true,
       "website": "https://unifi.com.my/tv",
       "priority": 5
     },
     {
       "name": "Njoi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.njoi.com.my/",
       "priority": 5
     },
     {
       "name": "NTV 7",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.xtra.com.my/",
       "priority": 5
     },
     {
       "name": "Parlimen Malaysia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://unifi.com.my/tv",
       "priority": 5
     },
     {
       "name": "PRIMEtime",
-      "isFree": null,
+      "isFree": true,
       "priority": 6
     },
     {
@@ -590,30 +590,30 @@
     },
     {
       "name": "SelangorTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://selangortv.my/",
       "priority": 5
     },
     {
       "name": "Sensasi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://unifi.com.my/tv",
       "priority": 5
     },
     {
       "name": "Seri",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.siriusmalaysia.tv/",
       "priority": 5
     },
     {
       "name": "Sun TV Malaysia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TA DAA!",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.astro.com.my/",
       "priority": 5
     },
@@ -635,57 +635,57 @@
     },
     {
       "name": "AXN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "tvN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BBC Earth",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cartoon Network",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "History",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Discovery Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Food Network",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lifetime",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Crime & Investigation",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Comedy Central",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -695,12 +695,12 @@
     },
     {
       "name": "TV Sarawak",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TVB Classic",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -710,27 +710,27 @@
     },
     {
       "name": "Asian Food Network",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Aniplus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Celestial Movies",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "K-Plus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Love Nature",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -740,52 +740,52 @@
     },
     {
       "name": "Zee Cinema",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Tamil",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Colors Tamil",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Star Vijay",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sun TV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sun Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Mango TV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "iQIYI",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GOXUAN",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SHOWCASE",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -797,101 +797,99 @@
   "Movies & Series": [
     {
       "name": "Celestial Classic 天映经典",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "CinemaWorld",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Astro BollyOne",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.astro.com.my/whats-on/channel/astro-bollyone-hd/251",
       "priority": 5
     },
     {
       "name": "Astro Box Office Tayangan Hebat",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.astro.com.my/",
       "priority": 5
     },
     {
       "name": "Astro Box Office Thangathirai",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.astro.com.my/",
       "priority": 5
     },
     {
       "name": "Astro Citra",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.astro.com.my/epg/channel.php?id=413046",
       "priority": 5
     },
     {
       "name": "Astro Vellithirai",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.astro.com.my/",
       "priority": 5
     },
     {
       "name": "Astro Warna",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.astro.com.my/",
       "priority": 5
     },
     {
       "name": "Celestial Classic Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cmclassic.tv/index.php?location/MY",
       "priority": 5
     },
     {
       "name": "Celestial Movies Malaysia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.celestialmovies.com/schedule.php?location/MY",
       "priority": 5
     },
     {
       "name": "Drama Sangat",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.xtra.com.my/",
       "priority": 5
     },
     {
       "name": "Dunia Sinema",
-      "isFree": null,
+      "isFree": true,
       "website": "https://unifi.com.my/tv",
       "priority": 5
     },
     {
       "name": "Paramount Network",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.paramountnetwork.com/",
       "priority": 5
     },
     {
       "name": "Pesona",
-      "isFree": null,
+      "isFree": true,
       "website": "https://unifi.com.my/tv",
       "priority": 5
     },
     {
       "name": "Showcase Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.astro.com.my/",
       "priority": 5
     },
     {
       "name": "SIAR",
-      "isFree": null,
+      "isFree": true,
       "website": "https://unifi.com.my/tv",
       "priority": 5
     },
     {
       "name": "TVB Classic Malaysia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://xuan.com.my/",
       "priority": 5
     }
@@ -899,7 +897,7 @@
   "Religious": [
     {
       "name": "Astro Oasis",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.astro.com.my/channels/",
       "priority": 4
     },
@@ -924,25 +922,25 @@
   "Education & Culture": [
     {
       "name": "Astro Tutor TV PT 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://content.astro.com.my/channels/Astro-Tutor-TV-PT3-127",
       "priority": 5
     },
     {
       "name": "Astro Tutor TV SPM",
-      "isFree": false,
+      "isFree": true,
       "website": "https://content.astro.com.my/channels/Astro-Tutor-TV-SPM-128",
       "priority": 5
     },
     {
       "name": "Astro Tutor TV UPSR",
-      "isFree": false,
+      "isFree": true,
       "website": "https://content.astro.com.my/channels/Astro-Tutor-TV-SPM-128",
       "priority": 5
     },
     {
       "name": "Astro TVIQ",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.astro.com.my/",
       "priority": 5
     },
@@ -954,19 +952,19 @@
     },
     {
       "name": "Nat Geo People",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": true,
       "keywords": "national geographic -wild",
       "website": "http://natgeotv.com/asia",
       "priority": 7
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "website": "http://natgeotv.com/asia",
       "priority": 7
     }
@@ -974,19 +972,19 @@
   "Kids": [
     {
       "name": "Astro Xiao Tai Yang",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.astro.com.my/",
       "priority": 5
     },
     {
       "name": "Chutti TV Malaysia",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/tv-channel-details.aspx?Channelid=14&channelname=CHUTTI%20TV&type=1",
       "priority": 5
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nick-asia.com/",
       "priority": 5
     },
@@ -997,17 +995,17 @@
     },
     {
       "name": "Baby TV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Disney Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nick Jr.",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
@@ -1065,7 +1063,7 @@
     },
     {
       "name": "CNBC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1095,7 +1093,7 @@
     },
     {
       "name": "Sun News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1105,12 +1103,12 @@
     },
     {
       "name": "CNA",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CNN",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1172,7 +1170,7 @@
   "Music Videos": [
     {
       "name": "Hot",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hotfm.audio/",
       "priority": 5
     }

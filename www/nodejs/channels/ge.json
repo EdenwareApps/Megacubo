@@ -485,7 +485,7 @@
     },
     {
       "name": "Setanta Sports Georgia",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {

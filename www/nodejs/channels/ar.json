@@ -380,13 +380,15 @@
       "name": "America Internacional",
       "isFree": true,
       "website": "https://www.americatv.com.ar/",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "America"
     },
     {
       "name": "America Satellite",
       "isFree": true,
       "website": "https://www.americatv.com.ar/",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "America"
     },
     {
       "name": "America",
@@ -402,7 +404,7 @@
     },
     {
       "name": "Astro Net",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -448,7 +450,7 @@
     },
     {
       "name": "Bravo",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1412,7 +1414,7 @@
     },
     {
       "name": "El Gourmet",
-      "isFree": false,
+      "isFree": true,
       "website": "http://elgourmet.com/",
       "priority": 5
     },
@@ -1462,19 +1464,22 @@
       "name": "El Trece Internacional Europe",
       "isFree": true,
       "website": "https://www.eltrecetv.com.ar/",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "El Trece"
     },
     {
       "name": "El Trece Internacional Latin America",
       "isFree": true,
       "website": "https://www.eltrecetv.com.ar/",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "El Trece"
     },
     {
       "name": "El Trece Satelital",
       "isFree": true,
       "website": "https://www.eltrecetv.com.ar/",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "El Trece"
     },
     {
       "name": "ENTV Viedma",
@@ -1588,7 +1593,7 @@
     },
     {
       "name": "Mas Chic",
-      "isFree": false,
+      "isFree": true,
       "website": "https://maschic.com/",
       "priority": 5
     },
@@ -1813,13 +1818,13 @@
     },
     {
       "name": "Sony",
-      "isFree": false,
+      "isFree": true,
       "website": "https://la.sonychannel.com/",
       "priority": 5
     },
     {
       "name": "Space",
-      "isFree": false,
+      "isFree": true,
       "website": "https://canalspacela.com/",
       "priority": 5
     },
@@ -1881,7 +1886,8 @@
       "name": "Telefe Bahia Blanca",
       "isFree": true,
       "website": "http://bahia.mitelefe.com/",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "Telefe"
     },
     {
       "name": "Telefe Buenos Aires",
@@ -1893,37 +1899,43 @@
       "name": "Telefe Cordoba",
       "isFree": true,
       "website": "http://cordoba.telefe.com/",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "Telefe"
     },
     {
       "name": "Telefe Internacional",
       "isFree": true,
       "website": "http://telefeinternacional.com.ar/",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "Telefe"
     },
     {
       "name": "Telefe Mar del Plata",
       "isFree": true,
       "website": "http://mardelplata.mitelefe.com/",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "Telefe"
     },
     {
       "name": "Telefe Salta",
       "isFree": true,
       "website": "http://salta.mitelefe.com/",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "Telefe"
     },
     {
       "name": "Telefe Santa Fe",
       "isFree": true,
       "website": "http://santafe.mitelefe.com/",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "Telefe"
     },
     {
       "name": "Telefe Tucuman",
       "isFree": true,
       "website": "http://tucuman.telefe.com/",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "Telefe"
     },
     {
       "name": "TeleJunin",
@@ -2286,17 +2298,14 @@
   "Sports": [
     {
       "name": "AgrotendenciaTV",
-      "isFree": true,
       "priority": 5
     },
     {
       "name": "Claro Sports",
-      "isFree": false,
       "priority": 10
     },
     {
       "name": "DeporTV",
-      "isFree": true,
       "priority": 5
     },
     {
@@ -2318,25 +2327,25 @@
     },
     {
       "name": "ESPN Premium",
-      "isFree": false,
+      "isFree": true,
       "website": "http://espn.com.ar/",
       "priority": 10
     },
     {
       "name": "FOX Sports",
-      "isFree": false,
+      "isFree": true,
       "keywords": "fox sports -2 -3",
       "priority": 10
     },
     {
       "name": "FOX Sports 2",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.foxsportsla.com/",
       "priority": 10
     },
     {
       "name": "FOX Sports 3",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.foxsportsla.com/",
       "priority": 10
     },
@@ -2348,44 +2357,44 @@
     },
     {
       "name": "TNT Sports",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tntsports.com.ar/",
       "priority": 10
     },
     {
       "name": "TyC Sports",
-      "isFree": false,
+      "isFree": true,
       "keywords": "tyc sports -2 -3 -4 -latin -america -usa",
       "website": "http://www.tycsports.com/",
       "priority": 10
     },
     {
       "name": "TyC Sports 2",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tycsports.com/",
       "priority": 10
     },
     {
       "name": "TyC Sports 3",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tycsports.com/",
       "priority": 10
     },
     {
       "name": "TyC Sports 4",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tycsports.com/",
       "priority": 10
     },
     {
       "name": "TyC Sports Latin America",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tycsports.com/global/internacional.php",
       "priority": 10
     },
     {
       "name": "TyC Sports USA",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tycsports.com/global/internacional.php",
       "priority": 10
     }
@@ -2440,7 +2449,8 @@
     {
       "name": "Telefe Rosario",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "Telefe"
     },
     {
       "name": "Telenord Corrientes",
@@ -2456,7 +2466,7 @@
     },
     {
       "name": "Boomerang Latinoamérica",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2482,13 +2492,13 @@
     },
     {
       "name": "Disney Channel Latin America",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.disneylatino.com/tv",
       "priority": 5
     },
     {
       "name": "Disney Jr. Latin America",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.disneylatino.com/",
       "priority": 5
     },
@@ -2850,12 +2860,10 @@
   "Movies & Series": [
     {
       "name": "CINE.AR",
-      "isFree": true,
       "priority": 5
     },
     {
       "name": "SEO TV Novelas",
-      "isFree": true,
       "priority": 5
     },
     {

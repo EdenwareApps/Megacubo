@@ -15,12 +15,12 @@
   "Kids": [
     {
       "name": "Zoo Moo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -30,30 +30,30 @@
     },
     {
       "name": "Baby TV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Disney Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Music Videos": [
     {
       "name": "Breeze",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "The Edge",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.theedge.co.nz/home/shows/edge-tv.html",
       "priority": 5
     },
     {
       "name": "MTV Hits",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.mtv.com.au/tv-schedule/mtv-hits-new-zealand",
       "priority": 5
     }
@@ -61,37 +61,37 @@
   "Entertainment": [
     {
       "name": "Firstlight",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Juice",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kordia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Maori",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Maori Television",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rialto",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TVNZ",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -107,240 +107,240 @@
     },
     {
       "name": "TVSN",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Te Reo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Three",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Wairarapa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Bravo",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.bravotv.co.nz/",
       "priority": 5
     },
     {
       "name": "Channel 200",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ch200.co.nz/watch-live/",
       "priority": 5
     },
     {
       "name": "Comedy Central",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.skygo.co.nz/",
       "priority": 5
     },
     {
       "name": "Country",
-      "isFree": null,
+      "isFree": true,
       "website": "https://countrytv.co.nz/",
       "priority": 5
     },
     {
       "name": "Discovery",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.discoverychannel.co.uk/au/",
       "priority": 7
     },
     {
       "name": "E!",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "eden",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.threenow.co.nz/search?genre=eden",
       "priority": 5
     },
     {
       "name": "Face",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.facetv.co.nz/",
       "priority": 5
     },
     {
       "name": "Food Network",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/food-network",
       "priority": 5
     },
     {
       "name": "HGTV",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.hgtv.co.nz/",
       "priority": 5
     },
     {
       "name": "JONES!",
-      "isFree": null,
+      "isFree": true,
       "keywords": "jones -too",
       "website": "https://www.sky.co.nz/jones",
       "priority": 5
     },
     {
       "name": "JONES! too",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sky.co.nz/jones",
       "priority": 5
     },
     {
       "name": "Living",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sky.co.nz/living-channel",
       "priority": 5
     },
     {
       "name": "MTV",
-      "isFree": false,
+      "isFree": true,
       "keywords": "mtv -hits",
       "website": "https://www.mtv.com.au/tv-schedule/mtv-new-zealand",
       "priority": 5
     },
     {
       "name": "Pasifika",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.pasifikatv.co.nz/",
       "priority": 5
     },
     {
       "name": "RNZ",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rnz.co.nz/",
       "priority": 5
     },
     {
       "name": "Rush",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.threenow.co.nz/search?genre=rush",
       "priority": 5
     },
     {
       "name": "Shine",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.shinetv.co.nz/",
       "priority": 5
     },
     {
       "name": "Sky 5",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/discover/sky-starter",
       "priority": 5
     },
     {
       "name": "Sky Arena",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-arena",
       "priority": 5
     },
     {
       "name": "Sky Arts",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.co.nz/sky-arts",
       "priority": 5
     },
     {
       "name": "Sky Box Office 040",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-box-office",
       "priority": 5
     },
     {
       "name": "Sky Box Office 041",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-box-office",
       "priority": 5
     },
     {
       "name": "Sky Box Office 042",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-box-office",
       "priority": 5
     },
     {
       "name": "Sky Box Office 043",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-box-office",
       "priority": 5
     },
     {
       "name": "Sky Box Sets",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/boxsets",
       "priority": 5
     },
     {
       "name": "Sky Movies Comedy",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-movies",
       "priority": 5
     },
     {
       "name": "Sky Open",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/skyopen",
       "priority": 5
     },
     {
       "name": "SoHo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sky.co.nz/soho",
       "priority": 5
     },
     {
       "name": "SoHo 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sky.co.nz/soho",
       "priority": 5
     },
     {
       "name": "TAB Trackside",
-      "isFree": null,
+      "isFree": true,
       "keywords": "trackside 1 | trackside",
       "website": "http://www.tab.co.nz/",
       "priority": 5
     },
     {
       "name": "TAB Trackside 2",
-      "isFree": null,
+      "isFree": true,
       "keywords": "trackside 2",
       "website": "http://www.tab.co.nz/",
       "priority": 5
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/tlc",
       "priority": 5
     },
     {
       "name": "TV 32",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bne.co.nz/",
       "priority": 5
     },
     {
       "name": "Universal",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sky.co.nz/universal-tv",
       "priority": 5
     },
     {
       "name": "Vibe",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.skytv.co.nz/vibe/",
       "priority": 5
     },
@@ -362,89 +362,89 @@
     },
     {
       "name": "AXN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "tvN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BBC Earth",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cartoon Network",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "History",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Discovery Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lifetime",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Crime & Investigation",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "PRIME",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Animal Planet",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BBC First",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BBC UKTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CNN",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Colors",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Star Plus",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Star Gold",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
   "News": [
     {
       "name": "Parliament",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -495,7 +495,7 @@
     },
     {
       "name": "CNBC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -510,7 +510,7 @@
     },
     {
       "name": "Fox News",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -534,7 +534,7 @@
     },
     {
       "name": "Investigation Discovery",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/id",
       "priority": 7
     }
@@ -556,43 +556,43 @@
   "Movies & Series": [
     {
       "name": "Sky Movies Action",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-movies",
       "priority": 5
     },
     {
       "name": "Sky Movies Classics",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-movies",
       "priority": 5
     },
     {
       "name": "Sky Movies Collection",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-movies",
       "priority": 5
     },
     {
       "name": "Sky Movies Family",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/kids-family-movies",
       "priority": 5
     },
     {
       "name": "Sky Movies Greats",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-movies",
       "priority": 5
     },
     {
       "name": "Sky Movies Premiere",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-movies",
       "priority": 5
     },
     {
       "name": "Sky Movies Vintage",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-movies",
       "priority": 5
     }
@@ -600,95 +600,95 @@
   "Sports": [
     {
       "name": "Sky Sport",
-      "isFree": false,
+      "isFree": true,
       "keywords": "sky sport -1 -2 -3 -4 -5 -6 -7 -8 -9 -news -premier -league -select",
       "website": "https://www.sky.co.nz/sky-sport",
       "priority": 10
     },
     {
       "name": "Sky Sport 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-sport",
       "priority": 10
     },
     {
       "name": "Sky Sport 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-sport",
       "priority": 10
     },
     {
       "name": "Sky Sport 4",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-sport",
       "priority": 10
     },
     {
       "name": "Sky Sport 5",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-sport",
       "priority": 10
     },
     {
       "name": "Sky Sport 6",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-sport",
       "priority": 10
     },
     {
       "name": "Sky Sport 7",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-sport",
       "priority": 10
     },
     {
       "name": "Sky Sport 8",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-sport",
       "priority": 10
     },
     {
       "name": "Sky Sport 9",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-sport",
       "priority": 10
     },
     {
       "name": "Sky Sport News",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-sport",
       "priority": 10
     },
     {
       "name": "Sky Sport Premier League",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-sport",
       "priority": 10
     },
     {
       "name": "Sky Sport Select",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.co.nz/sky-sport",
       "priority": 10
     },
     {
       "name": "beIN Sports",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SPOTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ESPN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ESPN2",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ]

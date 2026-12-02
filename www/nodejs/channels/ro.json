@@ -2,17 +2,17 @@
   "News": [
     {
       "name": "Aleph News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "B",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Aleph Business",
-      "isFree": null,
+      "isFree": true,
       "website": "https://alephbusiness.ro/",
       "priority": 5
     },
@@ -24,18 +24,18 @@
     },
     {
       "name": "Canal 33",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Digi 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.digi24.ro/",
       "priority": 5
     },
     {
       "name": "Dotto",
-      "isFree": null,
+      "isFree": true,
       "website": "https://dottotv.ro/",
       "priority": 5
     },
@@ -47,37 +47,37 @@
     },
     {
       "name": "Informatia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://informatia-zilei.ro/live-informatia-tv/",
       "priority": 5
     },
     {
       "name": "Info TV Romania",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.infotvromania.ro/",
       "priority": 5
     },
     {
       "name": "JOB",
-      "isFree": null,
+      "isFree": true,
       "website": "https://jobtv.ro/",
       "priority": 5
     },
     {
       "name": "MeteoTV.TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://meteotv.tv/",
       "priority": 5
     },
     {
       "name": "Observator News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://observatornews.ro/",
       "priority": 5
     },
     {
       "name": "Ploiesti",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -88,19 +88,19 @@
     },
     {
       "name": "Profit News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.profit.ro/",
       "priority": 5
     },
     {
       "name": "PROTV News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://stirileprotv.ro/protvnews/",
       "priority": 5
     },
     {
       "name": "TeleMoldova +",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.telemoldovaplus.ro/",
       "priority": 5
     },
@@ -112,18 +112,18 @@
     },
     {
       "name": "TV SUD",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvsud.ro/",
       "priority": 5
     },
     {
       "name": "TVRi",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "TVR Moldova",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -139,12 +139,12 @@
     },
     {
       "name": "Pro TV Chișinău",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Pro TV Internațional",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -154,7 +154,7 @@
     },
     {
       "name": "Happy",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -164,7 +164,7 @@
     },
     {
       "name": "Kanal D Romania",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -190,18 +190,18 @@
     },
     {
       "name": "Prima History",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Prima Sport",
-      "isFree": true,
+      "isFree": null,
       "keywords": "prima sport -1 -2 -3 -4 -5",
       "priority": 10
     },
     {
       "name": "Prima TV Moldova",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -233,7 +233,7 @@
     },
     {
       "name": "OTV",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -278,28 +278,28 @@
     },
     {
       "name": "Animal Planet Europe",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Cartoon Network",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Cartoonito",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Cinemax",
-      "isFree": false,
+      "isFree": null,
       "keywords": "cinemax -2",
       "priority": 5
     },
     {
       "name": "Cinemax 2",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -309,58 +309,58 @@
     },
     {
       "name": "Discovery Channel Romania",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Eurosport",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Eurosport 2",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "HBO",
-      "isFree": false,
+      "isFree": null,
       "priority": 6
     },
     {
       "name": "HGTV",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Investigation Discovery",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "AXN",
-      "isFree": false,
+      "isFree": null,
       "keywords": "axn -black -crime -sci -fi -spin -white",
       "priority": 5
     },
     {
       "name": "AXN Black",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "AXN Spin",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "AXN White",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -370,7 +370,7 @@
     },
     {
       "name": "MTV",
-      "isFree": false,
+      "isFree": null,
       "priority": 5,
       "_alt_origName": [
         "MTV (Romanian TV channel)"
@@ -378,17 +378,17 @@
     },
     {
       "name": "Nick Jr.",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Nickelodeon Global",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "AMC",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -413,42 +413,42 @@
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Disney",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Disney Junior",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Viasat Kino",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Viasat Explore",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Viasat History",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "BBC News",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "BBC Earth",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -463,17 +463,17 @@
     },
     {
       "name": "E! Entertainment",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Crime & Investigation Network",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "The History",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
@@ -503,12 +503,12 @@
     },
     {
       "name": "Al Jazeera Media Network",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Arte",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -518,22 +518,22 @@
     },
     {
       "name": "Balkanika MTV",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Bloomberg Television",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "China Global Television Network",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Deutsche Welle",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -553,22 +553,22 @@
     },
     {
       "name": "France 24",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "KBS World",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Mezzo",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "ProSieben",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -578,7 +578,7 @@
     },
     {
       "name": "Rai 3",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -588,7 +588,7 @@
     },
     {
       "name": "RTL Television",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -603,12 +603,12 @@
     },
     {
       "name": "TV5Monde Europe",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "TVR Tîrgu-Mureș",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -623,12 +623,12 @@
     },
     {
       "name": "Hallmark",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV Two",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -644,28 +644,28 @@
     },
     {
       "name": "Playhouse Disney",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sport Klub",
-      "isFree": false,
+      "isFree": null,
       "keywords": "sport klub -prime",
       "priority": 10
     },
     {
       "name": "Discovery Travel & Living",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "AXN Crime",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "AXN Sci Fi",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -680,7 +680,7 @@
     },
     {
       "name": "Animax",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -695,12 +695,12 @@
     },
     {
       "name": "TVR News",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Turner Classic Movies",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -710,12 +710,12 @@
     },
     {
       "name": "Comedy Central Extra",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Discovery World",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
@@ -726,7 +726,7 @@
     },
     {
       "name": "Nat Geo Wild",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -741,12 +741,12 @@
     },
     {
       "name": "MTV Rocks",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "VH1 Classic",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -766,17 +766,17 @@
     },
     {
       "name": "TNT",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Boomerang",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Discovery Science",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
@@ -796,32 +796,32 @@
     },
     {
       "name": "MTV Hits",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Club MTV",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV 00s",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV 80s",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV 90s",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV Live",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -831,17 +831,17 @@
     },
     {
       "name": "ESPN America",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "ESPN Classic",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Motorsport.tv",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
@@ -861,7 +861,7 @@
     },
     {
       "name": "Sundance",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -918,7 +918,7 @@
     },
     {
       "name": "DocuBox",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -974,7 +974,7 @@
     },
     {
       "name": "Motorvision",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -1004,7 +1004,7 @@
     },
     {
       "name": "Vox News",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -1059,7 +1059,7 @@
     },
     {
       "name": "HBO Comedy",
-      "isFree": false,
+      "isFree": null,
       "priority": 6
     },
     {
@@ -1084,7 +1084,7 @@
     },
     {
       "name": "Discovery HD Showcase",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
@@ -1119,7 +1119,7 @@
     },
     {
       "name": "Global News",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -1305,7 +1305,7 @@
     },
     {
       "name": "CMT",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -1335,27 +1335,27 @@
     },
     {
       "name": "Eurochannel",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Eurosport 3",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Eurosport 4",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Eurosport 5",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Eurosport 3D",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
@@ -1510,42 +1510,42 @@
     },
     {
       "name": "Pro TV Brașov",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Pro TV Arad",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Pro TV Buzău",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Pro TV Constanța",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Pro TV Iași",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Pro TV Oradea",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Pro TV Satu Mare",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Pro TV Tg. Mureș",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -1575,7 +1575,7 @@
     },
     {
       "name": "Sport Klub Prime",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
@@ -1615,7 +1615,7 @@
     },
     {
       "name": "TVR București",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -1692,48 +1692,47 @@
   "Sports": [
     {
       "name": "AntenaSport",
-      "isFree": null,
       "priority": 10
     },
     {
       "name": "Digi Sport 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://digisport.ro/",
       "priority": 10
     },
     {
       "name": "Digi Sport 3",
-      "isFree": null,
+      "isFree": true,
       "website": "http://digisport.ro/",
       "priority": 10
     },
     {
       "name": "Digi Sport 4",
-      "isFree": null,
+      "isFree": true,
       "website": "http://digisport.ro/",
       "priority": 10
     },
     {
       "name": "Liga Portugal",
-      "isFree": null,
+      "isFree": true,
       "website": "https://antenaplay.ro/",
       "priority": 5
     },
     {
       "name": "Orange Sport 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.orangesport.ro/",
       "priority": 10
     },
     {
       "name": "Orange Sport 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.orangesport.ro/",
       "priority": 10
     },
     {
       "name": "Orange Sport 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.orangesport.ro/",
       "priority": 10
     },
@@ -1769,19 +1768,19 @@
     },
     {
       "name": "Realitatea Sportiva",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.realitateasportiva.net/",
       "priority": 10
     },
     {
       "name": "Serie B",
-      "isFree": null,
+      "isFree": true,
       "website": "https://antenaplay.ro/",
       "priority": 5
     },
     {
       "name": "Sport Extra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sportextra.ro/",
       "priority": 10
     }
@@ -1806,92 +1805,92 @@
   "Cooking": [
     {
       "name": "Cook&Play",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Entertainment": [
     {
       "name": "7TV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "A7TV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Agro",
-      "isFree": null,
+      "isFree": true,
       "keywords": "agro tv | agrotv",
       "shortName": "AgroTV",
       "priority": 5
     },
     {
       "name": "Antena Comedy",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Antena Cook and PLay",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Antena Monden",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Bucovina",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CBN Family Romania",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cornea",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Credo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cromtel",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "H!t Music Channel Romania",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Iasi TV Life",
-      "isFree": null,
+      "isFree": true,
       "keywords": "iasi tv life | iasitv life",
       "priority": 5
     },
     {
       "name": "Infinit",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Info",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Intermedia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1901,42 +1900,42 @@
     },
     {
       "name": "Kapital",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Light",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lira",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MEDIA REGIONAL",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NEst",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nasul",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nova TV Brasov",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1946,12 +1945,12 @@
     },
     {
       "name": "Pro 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Pro",
-      "isFree": null,
+      "isFree": true,
       "keywords": "pro tv -international",
       "priority": 5
     },
@@ -1962,63 +1961,63 @@
     },
     {
       "name": "Pro X",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Profit",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Profit.ro",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Realitatea",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sangeorz",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Somax",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Speranta",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stars",
-      "isFree": null,
+      "isFree": true,
       "keywords": "stars -direct",
       "priority": 5
     },
     {
       "name": "Stars Direct",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SuperTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV SE",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TVPlus Suceava",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2066,160 +2065,160 @@
     },
     {
       "name": "TVSat",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Travel Mix",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "UTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "VP",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Acasa",
-      "isFree": null,
+      "isFree": true,
       "keywords": "acasa -gold",
       "website": "https://acasatv.ro/",
       "priority": 5
     },
     {
       "name": "Acasa Gold",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.acasagold.ro/",
       "priority": 5
     },
     {
       "name": "Alba Carolina",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.carolinatv.ro/",
       "priority": 5
     },
     {
       "name": "Antena International",
-      "isFree": null,
+      "isFree": true,
       "website": "http://antenainternational.ro/",
       "priority": 5
     },
     {
       "name": "Antena Stars",
-      "isFree": null,
+      "isFree": true,
       "website": "http://antenastars.ro/",
       "priority": 5
     },
     {
       "name": "Arcadia Television",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.arcadiatelevision.ro/",
       "priority": 5
     },
     {
       "name": "Ardeal",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ardealtv.ro/",
       "priority": 5
     },
     {
       "name": "Arges",
-      "isFree": null,
+      "isFree": true,
       "website": "https://argestv.ro/",
       "priority": 5
     },
     {
       "name": "Banat",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.btv.ro/",
       "priority": 5
     },
     {
       "name": "Cardio TV SRC",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cardiotvsrc.ro/",
       "priority": 5
     },
     {
       "name": "CaTine",
-      "isFree": null,
+      "isFree": true,
       "website": "https://catine.ro/",
       "priority": 5
     },
     {
       "name": "CBS Reality",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cbsreality.tv/eu/",
       "priority": 5
     },
     {
       "name": "Comedy Central",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.comedycentral.com.ro/",
       "priority": 5
     },
     {
       "name": "Comedy Play",
-      "isFree": null,
+      "isFree": true,
       "website": "https://antenaplay.ro/",
       "priority": 5
     },
     {
       "name": "Digi 4K",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.digi4k.ro/",
       "priority": 5
     },
     {
       "name": "Digi Animal World",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.digi-animalworld.tv/",
       "priority": 5
     },
     {
       "name": "Digi Life",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.digi-life.tv/",
       "priority": 5
     },
     {
       "name": "Digi World",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.digi-world.tv/",
       "priority": 5
     },
     {
       "name": "Discovery",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.discovery.ro/",
       "priority": 7
     },
     {
       "name": "Diva",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.divaromania.tv/",
       "priority": 5
     },
     {
       "name": "Dobrogea",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dobrogea.tv/",
       "priority": 5
     },
     {
       "name": "E!",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.eonline.com/",
       "priority": 5
     },
     {
       "name": "Erdely",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.erdely.tv",
       "priority": 5
     },
@@ -2230,49 +2229,49 @@
     },
     {
       "name": "Etno",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.etno.ro/",
       "priority": 5
     },
     {
       "name": "Favorit",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.favorittv.ro/",
       "priority": 5
     },
     {
       "name": "Food Network",
-      "isFree": false,
+      "isFree": true,
       "website": "http://foodnetwork.com/",
       "priority": 5
     },
     {
       "name": "HBO 3",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.hbo.ro/",
       "priority": 6
     },
     {
       "name": "HD365",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hd365.tv/",
       "priority": 5
     },
     {
       "name": "Hello Taste",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hellotaste.ro/",
       "priority": 5
     },
     {
       "name": "Hunedoara",
-      "isFree": null,
+      "isFree": true,
       "website": "https://netstreaming.eu/hunedoara1.htm",
       "priority": 5
     },
     {
       "name": "Inedit",
-      "isFree": null,
+      "isFree": true,
       "website": "http://inedittv.ro/",
       "priority": 5
     },
@@ -2284,180 +2283,180 @@
     },
     {
       "name": "M9TV Romania",
-      "isFree": null,
+      "isFree": true,
       "website": "http://m9tv.ro/",
       "priority": 5
     },
     {
       "name": "MediCOOL",
-      "isFree": null,
+      "isFree": true,
       "website": "https://antenaplay.ro/live/medicool-tv",
       "priority": 5
     },
     {
       "name": "Metropola",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.metropolatv.ro/",
       "priority": 5
     },
     {
       "name": "Mireasa Extra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://antenaplay.ro/live/mireasa-extra",
       "priority": 5
     },
     {
       "name": "Mireasa+",
-      "isFree": null,
+      "isFree": true,
       "website": "https://antenaplay.ro/live/mireasa-plus",
       "priority": 5
     },
     {
       "name": "Muscel",
-      "isFree": null,
+      "isFree": true,
       "website": "http://musceltv.ro/site/",
       "priority": 5
     },
     {
       "name": "National 24 Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.n24plus.ro/",
       "priority": 5
     },
     {
       "name": "National",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nationaltv.ro/",
       "priority": 5
     },
     {
       "name": "Pro Arena",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.proarena.ro/",
       "priority": 5
     },
     {
       "name": "PROFI 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://profi24.ro/",
       "priority": 5
     },
     {
       "name": "Qub",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.qubtv.ro/",
       "priority": 5
     },
     {
       "name": "Radio Televizunea Diasporei",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtvd.ro/",
       "priority": 5
     },
     {
       "name": "Rapsodia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rapsodiatv.ro/",
       "priority": 5
     },
     {
       "name": "Realitatea Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.realitatea.net/",
       "priority": 5
     },
     {
       "name": "Realitatea Star",
-      "isFree": null,
+      "isFree": true,
       "website": "https://realitateastar.net/",
       "priority": 5
     },
     {
       "name": "Romance",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Romania",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.romaniatv.net/",
       "priority": 5
     },
     {
       "name": "Roman",
-      "isFree": null,
+      "isFree": true,
       "website": "https://romantv.ro/",
       "priority": 5
     },
     {
       "name": "Salajeanul INFO",
-      "isFree": null,
+      "isFree": true,
       "website": "https://salajeanul.ro/",
       "priority": 5
     },
     {
       "name": "Senate of Romania",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.senat.ro/",
       "priority": 5
     },
     {
       "name": "Smart",
-      "isFree": null,
+      "isFree": true,
       "website": "https://smartv.media/",
       "priority": 5
     },
     {
       "name": "Taraf",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.taraftv.ro/",
       "priority": 5
     },
     {
       "name": "TeleM Botosani",
-      "isFree": null,
+      "isFree": true,
       "website": "https://telembotosani.ro/",
       "priority": 5
     },
     {
       "name": "TeleM Iasi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://telem.ro/",
       "priority": 5
     },
     {
       "name": "Timeless Dizi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://timelessdramachannel.com/dizi-romania/",
       "priority": 5
     },
     {
       "name": "Travel Mix 4K",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.travelmix.ro/",
       "priority": 5
     },
     {
       "name": "Trinitas",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.trinitas.tv/",
       "priority": 5
     },
     {
       "name": "TV Arad",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvarad.ro/",
       "priority": 5
     },
     {
       "name": "TV Buzau",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvbuzau.ro/",
       "priority": 5
     },
     {
       "name": "TV Paprika",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvpaprika.ro/",
       "priority": 5
     },
@@ -2483,111 +2482,111 @@
   "Music Videos": [
     {
       "name": "Mooz Dance",
-      "isFree": null,
+      "isFree": true,
       "keywords": "mooz dance | moozdance",
       "shortName": "Mooz Dance",
       "priority": 5
     },
     {
       "name": "Mooz Hits",
-      "isFree": null,
+      "isFree": true,
       "keywords": "mooz hits | moozhits",
       "shortName": "Mooz Hits",
       "priority": 5
     },
     {
       "name": "Rock",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Atomic",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.atomictv.ro/",
       "priority": 5
     },
     {
       "name": "EMI",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.emitv.ro/",
       "priority": 5
     },
     {
       "name": "Exclusiv",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.exclusivtv.ro/",
       "priority": 5
     },
     {
       "name": "H!t Music",
-      "isFree": null,
+      "isFree": true,
       "keywords": "h t music channel -romania",
       "website": "http://hitmusic.hu/",
       "priority": 5
     },
     {
       "name": "Impact TV Dance",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tvimpact.live/",
       "priority": 5
     },
     {
       "name": "Impact TV Manele",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tvimpact.live/",
       "priority": 5
     },
     {
       "name": "Magic",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.magicfm.ro/magictv",
       "priority": 5
     },
     {
       "name": "Moinesti",
-      "isFree": null,
+      "isFree": true,
       "website": "https://moinestifm.ro",
       "priority": 5
     },
     {
       "name": "Mooz",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mooz.tv/mooz-hd/",
       "priority": 5
     },
     {
       "name": "Mooz Ro!",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mooz.tv/mooz-ro/",
       "priority": 5
     },
     {
       "name": "Super",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.supertv.ro/",
       "priority": 5
     },
     {
       "name": "Tele7music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tele7music.ro/",
       "priority": 5
     },
     {
       "name": "Tezaur",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tezaurtv.ro/",
       "priority": 5
     },
     {
       "name": "Traditional",
-      "isFree": null,
+      "isFree": true,
       "website": "https://traditionaltv.net/",
       "priority": 5
     },
     {
       "name": "ZU",
-      "isFree": null,
+      "isFree": true,
       "website": "https://zutv.ro/",
       "priority": 5
     }
@@ -2603,55 +2602,54 @@
   "Movies & Series": [
     {
       "name": "Pro Cinema",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Bollywood Classic",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.bollywoodtv.ro/",
       "priority": 5
     },
     {
       "name": "Bollywood Film",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.bollywoodtv.ro/",
       "priority": 5
     },
     {
       "name": "Bollywood",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.isgmedia.com/channels.php?channel=bollywood-hd",
       "priority": 5
     },
     {
       "name": "Film Now",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.digi-film.ro/",
       "priority": 5
     },
     {
       "name": "HBO 2",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.hbo.ro/",
       "priority": 6
     },
     {
       "name": "Mireasa",
-      "isFree": null,
+      "isFree": true,
       "keywords": "mireasa -extra",
       "website": "https://antenaplay.ro/live/mireasa",
       "priority": 5
     },
     {
       "name": "Paramount Network",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.paramountnetwork.hu/",
       "priority": 5
     },
     {
       "name": "Warner",
-      "isFree": null,
+      "isFree": true,
       "website": "https://warnertv.ro/",
       "priority": 5
     }
@@ -2673,18 +2671,18 @@
     },
     {
       "name": "History",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.historytv.ro/",
       "priority": 7
     },
     {
       "name": "Nat Geo People",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.natgeowild.ro/",
       "priority": 7
     },
@@ -2698,31 +2696,31 @@
   "Kids": [
     {
       "name": "JimJam",
-      "isFree": false,
+      "isFree": true,
       "website": "http://ro.jimjam.tv/",
       "priority": 5
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nickelodeon.ro/",
       "priority": 5
     },
     {
       "name": "Nicktoons",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nicktoons.ro/",
       "priority": 5
     },
     {
       "name": "TeenNick",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.nickelodeon.ro/",
       "priority": 5
     },
     {
       "name": "TraLaLa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv.tralala.ro/",
       "priority": 5
     }

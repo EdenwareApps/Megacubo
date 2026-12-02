@@ -2,13 +2,13 @@
   "Entertainment": [
     {
       "name": "Boom",
-      "isFree": null,
+      "isFree": true,
       "keywords": "boom",
       "priority": 5
     },
     {
       "name": "Canal Macau",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -18,18 +18,18 @@
     },
     {
       "name": "STV",
-      "isFree": null,
+      "isFree": true,
       "keywords": "stv | soico",
       "priority": 5
     },
     {
       "name": "TDM Info",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TDM Entertainment",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -45,29 +45,29 @@
     },
     {
       "name": "Zap Novelas",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zap Viva",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lotus",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.lotustv.cc/",
       "priority": 5
     },
     {
       "name": "MASTV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.imastv.com/",
       "priority": 5
     },
     {
       "name": "MCTV Channel",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.macaucabletv.com/",
       "priority": 5
     },
@@ -79,19 +79,19 @@
     },
     {
       "name": "TDM",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tdm.com.mo/c_tv/?ch=hdctvp",
       "priority": 5
     },
     {
       "name": "TDM-Macau Satellite",
-      "isFree": null,
+      "isFree": true,
       "website": "http://new.tdm.com.mo/c_tv/?ch=sat",
       "priority": 5
     },
     {
       "name": "TDM Ou Mun",
-      "isFree": null,
+      "isFree": true,
       "website": "http://new.tdm.com.mo/c_tv/?ch=ctvp",
       "priority": 5
     }
@@ -99,51 +99,49 @@
   "Kids": [
     {
       "name": "Boomerang",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Movies & Series": [
     {
       "name": "Blast",
-      "isFree": null,
       "priority": 5
     }
   ],
   "Music Videos": [
     {
       "name": "Afro Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Sports": [
     {
       "name": "TDM Sport",
-      "isFree": null,
       "priority": 10
     },
     {
       "name": "Football",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.macaucabletv.com/",
       "priority": 5
     },
     {
       "name": "MCTV Info-Sports",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.macaucabletv.com/",
       "priority": 10
     },
     {
       "name": "Sports",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.macaucabletv.com/",
       "priority": 10
     },
     {
       "name": "TDM Sports",
-      "isFree": null,
+      "isFree": true,
       "website": "http://new.tdm.com.mo/c_tv/?ch=sport",
       "priority": 10
     }
@@ -157,7 +155,7 @@
     },
     {
       "name": "TDM Information",
-      "isFree": null,
+      "isFree": true,
       "website": "http://new.tdm.com.mo/c_tv/?ch=info",
       "priority": 5
     }

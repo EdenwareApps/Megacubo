@@ -7,7 +7,7 @@ import mega from '../mega/mega.js'
 import config from '../config/config.js'
 import renderer from '../bridge/bridge.js'
 import { inWorker } from '../paths/paths.js'
-import channelEpgPosFilter from '../epg/posfilter.js'
+import channelEpgPosFilter from '../epg/posfilter.mjs'
 
 class Menu extends EventEmitter {
     constructor(opts) {
@@ -1370,7 +1370,8 @@ class Menu extends EventEmitter {
                     hero,
                     name: (parent && (parent.originalName || parent.name)) || null,
                     programme,
-                    affiliates: affiliateCount
+                    affiliates: affiliateCount,
+                    affiliateChannel: affiliateCount ? parent.programme?.channel || parent.originalName || parent.name : null
                 }
                 renderer.ui.emit('menu-select', ret.entries, destPath, icon, info)
             } else {
@@ -1442,6 +1443,7 @@ class Menu extends EventEmitter {
                 name: affiliate.name,
                 type: 'stream',
                 fa: 'fas fa-play',
+                affiliate: true,
                 terms,
                 url: mega.build(affiliate.name, params)
             }

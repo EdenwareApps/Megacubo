@@ -1298,11 +1298,12 @@ class Manager extends ManagerFetch {
             extraOpts
         });
         if (!id) {
+            if (atts.allowCancel) return false;
             throw 'No input';
         } else if (id == 'file') {
-            return this.addListDialogFile()
+            return this.addListDialogFile(atts.allowCancel)
         } else if (id == 'code') {
-            return this.addListCredentialsDialog()
+            return this.addListCredentialsDialog(atts.allowCancel)
         } else if (id == 'sh') {
             let active = await this.communityModeDialog()
             if (active) {
@@ -1311,15 +1312,16 @@ class Manager extends ManagerFetch {
                 return this.addListDialog(offerCommunityMode)
             }
         } else if (id == 'mac') {
-            return this.addListMacDialog()
+            return this.addListMacDialog(atts.allowCancel)
         } else {
             this.inputMemory['url'] = id
             return this.addList(id)
         }
     }
-    async addListDialogFile() {
+    async addListDialogFile(allowCancel) {
         const file = await menu.chooseFile('audio/x-mpegurl')
         if (!file) {
+            if (allowCancel) return false;
             throw 'No file selected'
         }
         return this.addList(file)
@@ -1340,19 +1342,22 @@ class Manager extends ManagerFetch {
             return true;
         }
     }
-    async addListCredentialsDialog() {
-        const url = await this.askListCredentials();
+    async addListCredentialsDialog(allowCancel) {
+        const url = await this.askListCredentials(allowCancel);
+        if (allowCancel && !url) return false;
         return this.addList(url);
     }
-    async askListCredentials() {
+    async askListCredentials(allowCancel) {
         let server = await menu.prompt({
             question: lang.PASTE_SERVER_ADDRESS,
             placeholder: 'http://host:port',
             defaultValue: this.inputMemory['server'] || '',
             fa: 'fas fa-globe'
         });
-        if (!server)
+        if (!server) {
+            if (allowCancel) return false;
             throw 'no server provided';
+        };
         if (server.charAt(server.length - 1) == '/') {
             server = server.substr(0, server.length - 1);
         }
@@ -1369,7 +1374,10 @@ class Manager extends ManagerFetch {
             defaultValue: this.inputMemory['user'] || '',
             fa: 'fas fa-user'
         });
-        if (!user) throw 'no user provided'
+        if (!user) {
+            if (allowCancel) return false;
+            throw 'no user provided';
+        }
         this.inputMemory['user'] = user
         const pass = await menu.prompt({
             question: lang.PASSWORD,
@@ -1378,7 +1386,10 @@ class Manager extends ManagerFetch {
             fa: 'fas fa-key',
             isPassword: true
         });
-        if (!pass) throw 'no pass provided'
+        if (!pass) {
+            if (allowCancel) return false;
+            throw 'no pass provided';
+        }
         this.inputMemory['pass'] = pass
         osd.show(lang.PROCESSING, 'fa-mega busy-x', 'add-list-pre', 'persistent');
         let url = await this.getM3UFromCredentials(server, user, pass).catch(err => console.error(err));
@@ -1439,13 +1450,15 @@ class Manager extends ManagerFetch {
         }
         throw 'Invalid credentials.';
     }
-    async addListMacDialog() {
-        const macAddress = this.formatMacAddress(await menu.prompt({
+    async addListMacDialog(allowCancel) {
+        const input = await menu.prompt({
             question: lang.MAC_ADDRESS,
             placeholder: '00:00:00:00:00:00',
             fa: 'fas fa-hdd',
             defaultValue: this.inputMemory['mac'] || ''
-        }));
+        });
+        if (allowCancel && !input) return false;
+        const macAddress = this.formatMacAddress(input);
         if (!macAddress || macAddress.length != 17)
             throw 'Invalid MAC address';
         this.inputMemory['mac'] = macAddress
@@ -1455,8 +1468,10 @@ class Manager extends ManagerFetch {
             fa: 'fas fa-globe',
             defaultValue: this.inputMemory['server'] || ''
         });
-        if (!server)
+        if (!server) {
+            if (allowCancel) return false;
             throw 'Invalid server provided';
+        }
         if (server.charAt(server.length - 1) == '/') {
             server = server.substr(0, server.length - 1);
         }

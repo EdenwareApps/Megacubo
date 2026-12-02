@@ -87,236 +87,236 @@
     },
     {
       "name": "Mass media in Bangladesh",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Telecommunications in Bangladesh",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Bangladesh Television",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "BTV News",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sangsad Bangladesh Television",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "BTV Khulna",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "BTV Mymensingh",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "BTV Rajshahi",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "BTV Rangpur",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "BTV Sylhet",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Channel i",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Ekushey Television",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "NTV",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "RTV",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Banglavision",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "My",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Mohona Television",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Maasranga Television",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Channel 9",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "GTV",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Global Television",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Green",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Channel S",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Somoy",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Independent Television",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Ekattor",
-      "isFree": true,
+      "isFree": null,
       "keywords": "ekattor",
       "priority": 5,
       "website": "https://ekattor.tv/"
     },
     {
       "name": "Jamuna Television",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Star News",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Nexus Television",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Ekhon",
-      "isFree": true,
+      "isFree": null,
       "keywords": "ekhon",
       "website": "https://www.ekhon.tv/",
       "priority": 5
     },
     {
       "name": "Gaan Bangla",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "STV-US",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Channel",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "CSB News",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Islamic",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Diganta Television",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Channel 16",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Amar",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Cambrian",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Channel 21",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Channel 52",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Khela",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Live",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Next",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Prime",
-      "isFree": true,
+      "isFree": null,
       "priority": 6
     },
     {
       "name": "TV Today",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     }
   ],

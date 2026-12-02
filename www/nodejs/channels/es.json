@@ -111,42 +111,42 @@
     },
     {
       "name": "Clan",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Squirrel",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TPA 8",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Radio Televisión Canaria",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Televisión Popular de Santander",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "La 7 CYL",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "La 8 CYL",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "CMM",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
@@ -157,1013 +157,1013 @@
     },
     {
       "name": "Compañía de Radio Televisión Ceuta",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Radio y Televisión de Andalucía",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Sociedad Gestora de Televisión Onda 6 Grupo Squirrel",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Grupo Squirrel",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Grupo Vocento",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Popular Television",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "La 8 Mediterráneo",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Squirrel Inversiones SL Grupo Squirrel",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Canal 4",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Ibiza and Formentera",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "El Hierro and La Gomera",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Localia*",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Majorca",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Santa Cruz de Tenerife",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Fuerteventura - Las Palmas De Gran Canaria",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Indalo",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Interalmería TV8TV",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "8",
-      "isFree": true,
+      "isFree": null,
       "keywords": "8 tv -cadiz -catalunya -estepaandalucia -digital -tvgiganet -tv -moron",
       "priority": 4
     },
     {
       "name": "Levante TV 9Indalo",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Onda Algeciras8 Campo de Gibraltar8 La LíneaCanal San Roque",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Canal Sierra de Cádiz8 TVSiete Andalucía",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Onda CádizRTV Tarifa8 TV CádizSiete Andalucía",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "RTV Tarifa8 TV Cádiz8 TV Chiclana8 TV El Puerto",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Onda Jerez TVCosta Noroeste TVSiete Andalucía 8",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Baena",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Córdoba",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Lucena",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Siete Andalucía",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TeleQuivirGuadalquivir",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Asociación Cultural Radio Televisión Adventista de Málaga*Kiss TV*",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Baza",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TG78 TV GranadaPublicaciones del SurPTV Granada",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Asociación Cultural Radio Televisión Adventista de Málaga*",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Publicaciones del Sur*",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TeleMotrilGCFTV",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Almonte",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Más TV Huelva",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Huelva TVCanal LuzEl SembradorCNH Canal Huelva",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Canal CostaTeleOnuba",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Canal 45 TVAlternativa TVPortal Azul TVNueva",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Cazorla",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Jaén",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Linares",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Diez TV Úbeda HD9 La Loma",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "101 TVSiete TVMálaga 24h",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "101 TVAntaquira Televisión Digital",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "101 TVEstepona TVMediterráneo TVSiete Andalucía",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Fuengirola TV73TVCosta del Sol TVSiete Andalucía",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Canal Málaga TV101 TV8 TV MálagaVer TTorrevisiónChatSiete AndalucíaPTV",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "101 TVRTV Marbella7 TV MarbellaM 95",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Axarquía TV101",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Axarquía TVAxartel TV101",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Écija Comarca TVTelécija8 TV Écija",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "8 TV EstepaAndalucía Digital TVGiganet",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "8 TV Morón",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Sevilla",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Uvitel",
-      "isFree": true,
+      "isFree": null,
       "keywords": "uvitel",
       "website": "https://www.uvitel.tv/directo/",
       "priority": 4
     },
     {
       "name": "Canal 25Huesca",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Fraga",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "La Tele TVANTV HuescaHuesca",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Tele Monzón",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "La Tele",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Alagón",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Ejea",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "La General",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "La 87NN",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Vinx",
-      "isFree": true,
+      "isFree": null,
       "keywords": "vinx",
       "website": "https://www.vinxtv.es/",
       "priority": 4
     },
     {
       "name": "Canal 10Vinx",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Ibiza Global TVTEF",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Inca",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Fibwi4Televisió MenorquinaFibwi",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Palma de Mallorca",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Llodio",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Vitoria",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TeleBilbaoHamaikaTele 7Bizkaia",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Bizkaia TVOizmendi TelebistaTeleBilbao",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TeleBilbaoBizkaia TVTele 7Hamaika",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Durango",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Tele 7HamaikaBizkaia",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TeledonostiGoierri TelebistaUrola Telebista",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TeledonostiHamaikaTeleDonostia",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TeledonostiHamaikaTeleDonostiaGlobal 7",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "GoitbTeledonosti",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TeledonostiHamaikaGlobal 7",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Tolosa",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TeledonostiErlo Telebistauk 4",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Lancelot TVMírame",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Gran Canaria TVTIC Canal 8Canal 4",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TV MogánCanal 4 TeldeMírame TVGran Canaria",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Este CanalCanal 4TIC Canal 8Gran Canaria",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Arona",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Canal 4Mírame",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Mírame TVCanal 11",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "11 TV CantabriaCantabria 7 Televisión",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Cantabria 7 Televisión",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Santander",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Hit TV*Telemadrid",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Telearanda*",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Hit TV*LaDeBurgos TV*",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Televisión Miranda*ETB 1ETB 2",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Astorga",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "León",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "987live*Televisión de Galicia",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Hit TV*",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Salamanca",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Canal 9 SoriaHit TVAragón TVCMM",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Telemedina Canal 9Eukast*",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Valladolid",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Benavente",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Zamora",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Visión 6",
-      "isFree": true,
+      "isFree": null,
       "keywords": "vision 6",
       "priority": 4
     },
     {
       "name": "Alcaraz",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Canal Imagen CaudeteVisión 6",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Visión 6TV Hellín",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TV La ManchaVisión 6Canal 4 Mancha Centro",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Mancha Centro",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Imás TVTV La ManchaCRTV",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Manzanares",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Imás TVTV La Mancha",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Imás TVPopular TV Valdepeñas",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TV La ManchaTV Pedroñeras",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Teletoledo",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Guada TVAlcarria TV (Intereconomía",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Guadalajara",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Illescas",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Madridejos",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TeletoledoCanal diocesano",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TeletoledoCanal Comercial",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Toledo",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Torrijos",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "BetevéBDN BadalonaTV HospitaletCanal 4 Catalunya",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "ETVTele Taxi TVGavà TelevisióTV 10",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "VOTVVallès VisióCanal 4 Catalunya",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "25TVCanal Taronja",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TV BerguedàCanal Taronja",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Mataró TVMar",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Hit TVCanal TerrassaCanal 4 CatalunyaMolahits TVTVSC VallèsTV Sabadell Vallès",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Vic",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Penedès TVCanal BlauTerramar TVTV El Vendrell",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Canal 10 EmpordàEmpordà",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Banyoles TelevisióTeve",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TV RipollèsOlot Televisió",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Lleida TVTOT",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Lleida TVTOT TVTeve",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Tot TVPirineus",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Lleida",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Canal Reus",
-      "isFree": true,
+      "isFree": null,
       "keywords": "canal reus",
       "website": "https://www.canalreustv.cat/",
       "priority": 4
     },
     {
       "name": "TAC 12Teve",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Canal TETE24Canal 21 Ebre",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Radio TV de CeutaCanal Sur",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "8madridEnlace",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "8madridTrece",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "8madridHit",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "8madrid",
-      "isFree": true,
+      "isFree": null,
       "keywords": "8madrid",
       "website": "https://8madrid.tv/",
       "priority": 4
     },
     {
       "name": "Consorcio Almendralejo Televisión",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "9TV Nuestra Comarca",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Mérida",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "RTV ZafraTeleZafra",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TV MiajadasComarcalia",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TelePlasencia",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Vía Plata",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "RTV EumeCanal Vía",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Ferrol",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Canal Vía",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TeleVinteCanal Vía",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Telelugo",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TelemiñoAuria",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Nós",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Canal Vía TVNós",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Vía PontevedraCanal Rías BaixasCanal Vía",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TelevigoHermes/Inter",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Canal Rías Baixas",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TV MelillaPopular TVCanal SurCanal Sur 2",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Pamplona/Iruña",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Zona Media TV30TVETB 3",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Tudela",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Lorca",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "La Opinión TVEnlace",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Canal 1 TV Mar MenorLa Opinión TVGTM Televisión",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Información TVTV IntercomarcaltvA",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Alicante/Alacant",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Información TVPunt B8 La Marina",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TV Comarcal8 La MarinaTele 7 Calderona",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Elche/Elx",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "UNE VinalopóTV Intercomarcal",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TV Vega BajaComarca",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Castellón/Castelló",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Morella",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Teve 4 La Vall",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TV de CastellóTVU VinarózCanal 56",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Alzira",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TV Comarcal SaforGandía TVTeleSafor",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "TV ComarcalMK",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Teve 4",
-      "isFree": true,
+      "isFree": null,
       "keywords": "teve 4 -la -vall",
       "priority": 4
     },
     {
       "name": "Torrent",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Valècia TelevisióLevante",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Canal 11",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "La Provincia",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Fuerteventura",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
       "name": "Guada TVAlcarria",
-      "isFree": true,
+      "isFree": null,
       "priority": 4
     },
     {
@@ -1263,12 +1263,12 @@
     },
     {
       "name": "DAZN 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Eurosport 1",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -1293,17 +1293,17 @@
     },
     {
       "name": "Nat Geo Wild",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "BBC History",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Discovery",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -1323,7 +1323,7 @@
     },
     {
       "name": "Baby TV",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -1333,17 +1333,17 @@
     },
     {
       "name": "MTV 00s",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Mezzo",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Mezzo Live",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -1438,7 +1438,7 @@
     },
     {
       "name": "DAZN 4",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -1448,12 +1448,12 @@
     },
     {
       "name": "Canal Historia",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "AMC",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -1463,12 +1463,12 @@
     },
     {
       "name": "beIN LaLiga MAX 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "beIN LaLiga MAX 3",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -1498,7 +1498,7 @@
     },
     {
       "name": "Sundance TV",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -1561,53 +1561,53 @@
     },
     {
       "name": "25",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "28 Kanala",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "7 La Rioja",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "7 Murcia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "8 TV Cádiz",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "https://www.8cadiz.es/directo/"
     },
     {
       "name": "9 la Loma",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "A3 Latino",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ATV Andorra",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Alacanti",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Alcarria",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1619,35 +1619,35 @@
     },
     {
       "name": "Aragon",
-      "isFree": null,
+      "isFree": true,
       "shortName": "Aragón",
       "website": "https://www.aragontelevision.es",
       "priority": 5
     },
     {
       "name": "Bailén",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "https://bailen.tv/"
     },
     {
       "name": "Beteve",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Big Name",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Bon Dia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CANAL 45",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1667,23 +1667,23 @@
     },
     {
       "name": "Cadena Elite",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Campiña Sur",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal 10 Empordà",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "https://www.canal10.cat/"
     },
     {
       "name": "Canal 2000 La Solana",
-      "isFree": null,
+      "isFree": true,
       "shortName": "C2LS",
       "priority": 5
     },
@@ -1694,72 +1694,72 @@
     },
     {
       "name": "Canal 25 Barbastro",
-      "isFree": null,
+      "isFree": true,
       "shortName": "C2B",
       "priority": 5
     },
     {
       "name": "Canal 33 Madrid",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal 4 Mancha Centro",
-      "isFree": null,
+      "isFree": true,
       "shortName": "C4MC",
       "priority": 5
     },
     {
       "name": "Canal 4 Tenerife",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal 56",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal Coín",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "https://canalcoin.com/tv-directo/"
     },
     {
       "name": "Canal Diocesano",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal Doñana",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "http://www.canaldonana.com/"
     },
     {
       "name": "Canal Malaga",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal Parlamento",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal San Roque",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal Sierra de Cádiz",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "https://www.canalsierradecadiz.com/"
     },
     {
       "name": "Canal Super 3",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1770,24 +1770,24 @@
     },
     {
       "name": "Canal Taronja Osona",
-      "isFree": null,
+      "isFree": true,
       "keywords": "canal taronja osona -i -moianes",
       "priority": 5
     },
     {
       "name": "Canal Taronja Osona i Moianés",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "http://www.canaltaronja.cat/osona/http://www.canaltaronja.cat/osona/"
     },
     {
       "name": "Canal Vasco",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canalcosta",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1797,22 +1797,22 @@
     },
     {
       "name": "Condavision",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cosmo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Costa Noroeste",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Costa del Sol",
-      "isFree": null,
+      "isFree": true,
       "keywords": "costa del sol tv | costadelsol tv",
       "priority": 5
     },
@@ -1824,18 +1824,18 @@
     },
     {
       "name": "Cáceres Tevé",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "https://caceresteve.es/video/directo-streaming-caceres-tv/"
     },
     {
       "name": "Diez",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Durangaldeko",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1850,133 +1850,133 @@
     },
     {
       "name": "EiTB",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "EiTB 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "El 33",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "El Sembrador TV Europa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "El Toro",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Elche 7",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "EsAsturiasTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Esport 3",
-      "isFree": null,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Estepona",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "EuropaPress",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Fibracat",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Fion",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GCM",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Goiena Eus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Guada",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Hamaika Telebista",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Harmony",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Huesca",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Humanity",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Ibiza Global",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Imás",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "http://imastv.es/ver-imastv-en-directo"
     },
     {
       "name": "Interalmeria",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Intercomarcal",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Islatel",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Junta Castilla y León",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "La 6",
-      "isFree": null,
+      "isFree": true,
       "keywords": "la 6 | la sexta",
       "priority": 5
     },
@@ -1988,23 +1988,23 @@
     },
     {
       "name": "La 8 Avila",
-      "isFree": null,
+      "isFree": true,
       "keywords": "la 8 | la oitava",
       "priority": 5
     },
     {
       "name": "La Mega Mundial",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "La Moncloa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "La Urban",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2014,22 +2014,22 @@
     },
     {
       "name": "LaOtra",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lancelot",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lebrija",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Levante",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2039,201 +2039,201 @@
     },
     {
       "name": "Logos",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MMA",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Maestrat",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Mar",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Marbella",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Mijas 3",
-      "isFree": null,
+      "isFree": true,
       "keywords": "mijas 3 40 tv | mijas 3 40tv",
       "priority": 5
     },
     {
       "name": "Mola",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Moods",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "My Surf",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Mírame",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NIUS",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NORTEvision",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Navarra",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Negocios",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Noroeste",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Oizmendi Telebista",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Olympics",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Onda Cádiz",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "https://ondacadiz.es/"
     },
     {
       "name": "Onda Madrid",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Onda Valencia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ondavalencia.es/en-directo/onda-valencia-tv",
       "priority": 5
     },
     {
       "name": "OndaMezquita 7",
-      "isFree": null,
+      "isFree": true,
       "shortName": "O7T",
       "priority": 5
     },
     {
       "name": "People are Awesome",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Planeta Kids",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Popular TV Cantabria",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Popular TV Murcia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Punt 3 Vall Uixó",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RT Spain",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTV Vida",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTVC",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTVCE",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rakuten Family",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rakuten Top Free",
-      "isFree": null,
+      "isFree": true,
       "shortName": "RTF",
       "priority": 5
     },
     {
       "name": "Rakuten Top Free 2",
-      "isFree": null,
+      "isFree": true,
       "shortName": "RTF 2",
       "priority": 5
     },
     {
       "name": "Rakuten Top Free 3",
-      "isFree": null,
+      "isFree": true,
       "shortName": "RTF 3",
       "priority": 5
     },
     {
       "name": "Rakuten Top Free 6",
-      "isFree": null,
+      "isFree": true,
       "shortName": "RTF 6",
       "priority": 5
     },
     {
       "name": "Rakuten Top Free 7",
-      "isFree": null,
+      "isFree": true,
       "shortName": "RTF 7",
       "priority": 5
     },
     {
       "name": "SEVILHA",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sal Televisión",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "https://saltv.es/"
     },
@@ -2244,64 +2244,64 @@
     },
     {
       "name": "Solidaria",
-      "isFree": null,
+      "isFree": true,
       "keywords": "solidaria tv -espana",
       "priority": 5
     },
     {
       "name": "Solidaria TV España",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sophia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Spotlight",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Supertoons",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TAC 12",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tac 12 | tac12",
       "priority": 5
     },
     {
       "name": "TEF",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Artequatre",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Extremeña",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Municipal Cordoba",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Shows",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Vega Baja",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2311,17 +2311,17 @@
     },
     {
       "name": "TV4 La Vall",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV5 Limares",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV7 Murcia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2370,38 +2370,38 @@
     },
     {
       "name": "Tele Crime",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tele Drama",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tele Safor",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tele safor | telesafor",
       "priority": 5
     },
     {
       "name": "TeleGilena",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TeleRibera",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TeleVigo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Teledeporte",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2411,70 +2411,70 @@
     },
     {
       "name": "Teleonuba",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Televisio Girona",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Television Galicia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tevequatre",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Torrevisión",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "https://www.torrevisiontelevision.es/"
     },
     {
       "name": "Tuya La Janda",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tuya La Janda Televisión",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "https://tuyatv.com/"
     },
     {
       "name": "Une Vinalopó",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "https://www.unevinalopo.es/directo/"
     },
     {
       "name": "Urban Revolution",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Urola Telebista",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Ventdelnord",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "WoW",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zafra",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2484,7 +2484,7 @@
     },
     {
       "name": "teve",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2494,109 +2494,109 @@
     },
     {
       "name": "101tv Antequera",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.101tv.es/antequera/",
       "priority": 5
     },
     {
       "name": "101tv Axarquia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.101tv.es/",
       "priority": 5
     },
     {
       "name": "101tv Cadiz",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.101tv.es/",
       "priority": 5
     },
     {
       "name": "101tv Ronda",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.101tv.es/ronda/",
       "priority": 5
     },
     {
       "name": "101tv Sevilla",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.101tv.es/",
       "priority": 5
     },
     {
       "name": "11",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.11tv.es/",
       "priority": 5
     },
     {
       "name": "12tv",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.12tv.es/",
       "priority": 5
     },
     {
       "name": "3Cat El bunquer",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.3cat.cat/3cat/directes/fc5/",
       "priority": 5
     },
     {
       "name": "7TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://7tvandalucia.es/",
       "priority": 5
     },
     {
       "name": "8 La Marina",
-      "isFree": null,
+      "isFree": true,
       "website": "https://8lamarinatv.com/",
       "priority": 5
     },
     {
       "name": "8 TV Catalunya",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.8tv.cat/en-directe.html",
       "priority": 5
     },
     {
       "name": "987tv",
-      "isFree": null,
+      "isFree": true,
       "website": "https://987tv.es/",
       "priority": 5
     },
     {
       "name": "AC Principado",
-      "isFree": null,
+      "isFree": true,
       "website": "https://actvprincipado.com/",
       "priority": 5
     },
     {
       "name": "Afortunadas",
-      "isFree": null,
+      "isFree": true,
       "website": "https://afortunadastv.com/",
       "priority": 5
     },
     {
       "name": "Ahora",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ahoratelevision.es/",
       "priority": 5
     },
     {
       "name": "Altoaragon",
-      "isFree": null,
+      "isFree": true,
       "website": "https://altoaragontelevision.es/",
       "priority": 5
     },
     {
       "name": "AMC Break",
-      "isFree": false,
+      "isFree": true,
       "website": "https://amcselekt.es/amc-break",
       "priority": 5
     },
     {
       "name": "Andalucia Television",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.canalsur.es/tv_directo-1193.html",
       "priority": 5
     },
@@ -2614,13 +2614,13 @@
     },
     {
       "name": "A Punt",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.apuntmedia.es/",
       "priority": 5
     },
     {
       "name": "Arabi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.arabitv.es/",
       "priority": 5
     },
@@ -2632,71 +2632,71 @@
     },
     {
       "name": "Atresplayer Comedia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Auria",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.auria.es/",
       "priority": 5
     },
     {
       "name": "Axarquia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Banyoles Televisio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://banyolestv.cat/",
       "priority": 5
     },
     {
       "name": "BCN Gospel",
-      "isFree": null,
+      "isFree": true,
       "website": "https://live1.ovalcast.com/broadcaster/bcngospeltv/hybrid/player",
       "priority": 5
     },
     {
       "name": "Be Mad",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bemad.es/",
       "priority": 5
     },
     {
       "name": "Biosfera",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.biosferadigital.com/estaticas/biosferatvdirecto/",
       "priority": 5
     },
     {
       "name": "¡BUENVIAJE!",
-      "isFree": null,
+      "isFree": true,
       "website": "https://amcselekt.es/buenviaje",
       "priority": 5
     },
     {
       "name": "BurrianaTeVe",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.burrianateve.com/",
       "priority": 5
     },
     {
       "name": "Cacavision",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cacavision.pt/",
       "priority": 5
     },
     {
       "name": "Calamocha",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mijilocatv.es/",
       "priority": 5
     },
     {
       "name": "Calle 13 Universal",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.calle13universal.es/",
       "priority": 5
     },
@@ -2714,7 +2714,7 @@
     },
     {
       "name": "Canal 15tv Zaragoza",
-      "isFree": null,
+      "isFree": true,
       "website": "https://diarioaragones.com/",
       "priority": 5
     },
@@ -2726,7 +2726,7 @@
     },
     {
       "name": "Canal 2000",
-      "isFree": null,
+      "isFree": true,
       "keywords": "canal 2000 -la -solana",
       "website": "http://www.canal2000.com/",
       "priority": 5
@@ -2739,31 +2739,31 @@
     },
     {
       "name": "Canal 3 TV Biar",
-      "isFree": null,
+      "isFree": true,
       "website": "http://canal3biar.es/",
       "priority": 5
     },
     {
       "name": "Canal 4 Catalunya",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.grup4.com/?page_id=14675&lang=ca",
       "priority": 5
     },
     {
       "name": "Canal 4 Mallorca",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.grup4.com/?page_id=14505",
       "priority": 5
     },
     {
       "name": "Canal 54",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.canal54.es/",
       "priority": 5
     },
     {
       "name": "Canal 6",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.totanaweb.es/",
       "priority": 5
     },
@@ -2775,25 +2775,25 @@
     },
     {
       "name": "Canal 9",
-      "isFree": null,
+      "isFree": true,
       "website": "https://canal9soria.com/",
       "priority": 5
     },
     {
       "name": "Canal Blau",
-      "isFree": null,
+      "isFree": true,
       "website": "https://canalblau.alacarta.cat/tv-en-directe",
       "priority": 5
     },
     {
       "name": "Canal C:",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.canalc.com/",
       "priority": 5
     },
     {
       "name": "Canal Cocina",
-      "isFree": null,
+      "isFree": true,
       "website": "https://canalcocina.es/",
       "priority": 5
     },
@@ -2805,23 +2805,23 @@
     },
     {
       "name": "Canal Luz Television",
-      "isFree": null,
+      "isFree": true,
       "website": "https://canalluztelevision.es/",
       "priority": 5
     },
     {
       "name": "Canal Malaga RTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal Portada",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal Rias Baixas",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.canalriasbaixas.com/",
       "priority": 5
     },
@@ -2840,192 +2840,192 @@
     },
     {
       "name": "Canal Taronja Anoia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.canaltaronja.cat/anoia/",
       "priority": 5
     },
     {
       "name": "Canal Taronja Comarques Centrals",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.canaltaronja.cat/central/",
       "priority": 5
     },
     {
       "name": "Canal Terrassa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://terrassadigital.cat/televisio/",
       "priority": 5
     },
     {
       "name": "Canal Terres de l'Ebre",
-      "isFree": null,
+      "isFree": true,
       "website": "https://canalte.cat/",
       "priority": 5
     },
     {
       "name": "Cancionero",
-      "isFree": null,
+      "isFree": true,
       "website": "http://89.140.229.4/cancionerotv/index.html",
       "priority": 5
     },
     {
       "name": "Cantabria",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cantabriatv.es/",
       "priority": 5
     },
     {
       "name": "Caza y Pesca",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.movistar.es/particulares/movistarplus/deportes",
       "priority": 5
     },
     {
       "name": "Ceuta",
-      "isFree": null,
+      "isFree": true,
       "website": "http://ceutatv.com/pag/ceuta-tv-en-directo",
       "priority": 5
     },
     {
       "name": "CincoMas",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cincomas.com/",
       "priority": 5
     },
     {
       "name": "Cine Feel Good",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.runtime.tv/linear/feelgood",
       "priority": 5
     },
     {
       "name": "Cines Verdi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.runtime.tv/linear/cines-verdi",
       "priority": 5
     },
     {
       "name": "Ciudades del Ocio",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.ciudadesdelocio.tv/",
       "priority": 5
     },
     {
       "name": "Ciudad Real",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ciudadreal.es/servicios-municipales/cr-tv.html",
       "priority": 5
     },
     {
       "name": "Clipmobile",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Comedy Central",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.comedycentral.es/",
       "priority": 5
     },
     {
       "name": "Corts Valencianes",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mediateca.cortsvalencianes.es/library/lives/",
       "priority": 5
     },
     {
       "name": "Cugat",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cugat.cat/",
       "priority": 5
     },
     {
       "name": "Decasa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tuamc.tv/canal-decasa",
       "priority": 5
     },
     {
       "name": "Dejate de Historias",
-      "isFree": null,
+      "isFree": true,
       "website": "https://dejatedehistorias.es/",
       "priority": 5
     },
     {
       "name": "Diez TV Ubeda",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dieztv.es/",
       "priority": 5
     },
     {
       "name": "Durangaldeko Telebista",
-      "isFree": null,
+      "isFree": true,
       "website": "https://dotb.eus/",
       "priority": 5
     },
     {
       "name": "El 9",
-      "isFree": null,
+      "isFree": true,
       "website": "https://el9nou.cat/el9tv/",
       "priority": 5
     },
     {
       "name": "El Club de la Comedia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.lasexta.com/programas/club-de-la-comedia/",
       "priority": 5
     },
     {
       "name": "El Hormiguero",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.antena3.com/programas/el-hormiguero/",
       "priority": 5
     },
     {
       "name": "Ellas Vamos por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.movistarplus.es/vamos",
       "priority": 5
     },
     {
       "name": "Emporda",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.empordadigital.cat/",
       "priority": 5
     },
     {
       "name": "Enfamilia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://amcselekt.es/enfamilia",
       "priority": 5
     },
     {
       "name": "Enguera",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.enguera.es/content/enguera-tv",
       "priority": 5
     },
     {
       "name": "Erlo Telebista",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.erlotelebista.eus/",
       "priority": 5
     },
     {
       "name": "Este Canal",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.estecanaltv.com/",
       "priority": 5
     },
     {
       "name": "Estepona Television",
-      "isFree": null,
+      "isFree": true,
       "website": "https://television.estepona.es/tvendirecto/",
       "priority": 5
     },
     {
       "name": "EsTuTele",
-      "isFree": null,
+      "isFree": true,
       "website": "https://estutele.com/",
       "priority": 5
     },
@@ -3049,107 +3049,107 @@
     },
     {
       "name": "Factoria de Ficcion",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.factoriadeficcion.com/",
       "priority": 5
     },
     {
       "name": "Famypanc",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Fitel",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.fitelnetwork.com/fitel-tv/",
       "priority": 5
     },
     {
       "name": "Flooxer",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.atresplayer.com/flooxer/",
       "priority": 5
     },
     {
       "name": "Fuengirola",
-      "isFree": null,
+      "isFree": true,
       "website": "https://fuengirolatv.com/",
       "priority": 5
     },
     {
       "name": "Galicia TV America",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.crtvg.es/tvg",
       "priority": 5
     },
     {
       "name": "Galicia TV Europa",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.crtvg.es/tvg",
       "priority": 5
     },
     {
       "name": "Garage",
-      "isFree": null,
+      "isFree": true,
       "website": "http://canalgaragetv.com/",
       "priority": 5
     },
     {
       "name": "Goierri Irrati Telebista",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.gitb.eus/",
       "priority": 5
     },
     {
       "name": "Gran Canaria",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.grancanariatv.com/?m=1",
       "priority": 5
     },
     {
       "name": "Hispasat 4K",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.hispasat.com/",
       "priority": 5
     },
     {
       "name": "Historia",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tuamc.tv/canal-historia/",
       "priority": 5
     },
     {
       "name": "HOLA! Play",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Huelva",
-      "isFree": null,
+      "isFree": true,
       "website": "http://huelvatv.com/directo/",
       "priority": 5
     },
     {
       "name": "Iberoamerica",
-      "isFree": null,
+      "isFree": true,
       "website": "https://iberoamericatelevision.com/",
       "priority": 5
     },
     {
       "name": "Informacion",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.informacion.es/",
       "priority": 5
     },
     {
       "name": "Junta de Castilla y Leon",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.jcyl.es/",
       "priority": 5
     },
     {
       "name": "Kidz",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -3178,85 +3178,85 @@
     },
     {
       "name": "La 7 de CyLTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cyltv.es/",
       "priority": 5
     },
     {
       "name": "La 8 Bierzo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cyltv.es/La8Bierzo",
       "priority": 5
     },
     {
       "name": "La 8 Burgos",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cyltv.es/La8Burgos",
       "priority": 5
     },
     {
       "name": "La 8 Leon",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cyltv.es/La8Leon",
       "priority": 5
     },
     {
       "name": "La 8 Mediterraneo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.laocho.tv/",
       "priority": 5
     },
     {
       "name": "La 8 Palencia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cyltv.es/La8Palencia",
       "priority": 5
     },
     {
       "name": "La 8 Salamanca",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cyltv.es/La8Salamanca",
       "priority": 5
     },
     {
       "name": "La 8 Segovia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cyltv.es/La8Segovia",
       "priority": 5
     },
     {
       "name": "La 8 Soria",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cyltv.es/La8Soria",
       "priority": 5
     },
     {
       "name": "La 8 Valladolid",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cyltv.es/La8Valladolid",
       "priority": 5
     },
     {
       "name": "La 8 Zamora",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cyltv.es/La8Zamora",
       "priority": 5
     },
     {
       "name": "La 8 Zaragoza",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.la8zaragoza.tv/",
       "priority": 5
     },
     {
       "name": "La de Burgos",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ladeburgos.com/",
       "priority": 5
     },
     {
       "name": "La Fabrica",
-      "isFree": null,
+      "isFree": true,
       "website": "https://app.lafabricatv.es/canal-en-directo",
       "priority": 5
     },
@@ -3268,13 +3268,13 @@
     },
     {
       "name": "Logos TV Salud",
-      "isFree": null,
+      "isFree": true,
       "website": "https://logostv.es/",
       "priority": 5
     },
     {
       "name": "Mannersache",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -3285,37 +3285,37 @@
     },
     {
       "name": "Mas Jerez",
-      "isFree": null,
+      "isFree": true,
       "website": "https://masjerez.com/programas-tv",
       "priority": 5
     },
     {
       "name": "Mataro Televisio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mataroaudiovisual.alacarta.cat/directe",
       "priority": 5
     },
     {
       "name": "Medi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.meditv.tv/",
       "priority": 5
     },
     {
       "name": "Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "keywords": "movistar plusplus -2",
       "website": "https://www.movistarplus.es/",
       "priority": 5
     },
     {
       "name": "Movistar Plus+ 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MTV",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.mtv.es/",
       "priority": 5
     },
@@ -3333,73 +3333,73 @@
     },
     {
       "name": "Nesting",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nesting.tv/",
       "priority": 5
     },
     {
       "name": "Nuestra Comarca",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nuestracomarca.com/",
       "priority": 5
     },
     {
       "name": "Olot",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.olot.tv/olot-televisio-en-directe/",
       "priority": 5
     },
     {
       "name": "Onda Algeciras",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ondaalgecirastv.com/en-directo/",
       "priority": 5
     },
     {
       "name": "Onda Gran Canaria",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ondagrancanaria.com/",
       "priority": 5
     },
     {
       "name": "Onda Mezquita",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ahoracordoba.es/",
       "priority": 5
     },
     {
       "name": "Oscars por Movistar+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/blog/movistar-plus/cuando-son-oscar-2024-donde-ver/",
       "priority": 5
     },
     {
       "name": "Parlamento de Andalucia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/actividadparlamentaria/parlamentoabierto/sesionesendirecto/programacion.do",
       "priority": 5
     },
     {
       "name": "Parlamento de Navarra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.parlamentodenavarra.es/",
       "priority": 5
     },
     {
       "name": "Penedes Televisio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rtvvilafranca.cat/penedes-televisio-en-directe/",
       "priority": 5
     },
     {
       "name": "Piera",
-      "isFree": null,
+      "isFree": true,
       "website": "http://08-produccions.cat/pieratv/",
       "priority": 5
     },
     {
       "name": "Pirineus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.pirineustv.cat/",
       "priority": 5
     },
@@ -3441,173 +3441,173 @@
     },
     {
       "name": "Punt 3",
-      "isFree": null,
+      "isFree": true,
       "keywords": "punt 3 -vall -uixo",
       "website": "https://www.punt3.es/",
       "priority": 5
     },
     {
       "name": "Radio Bocairent",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ondavalencia.es/en-directo/onda-valencia-tv",
       "priority": 5
     },
     {
       "name": "Radio Rutas del Peru",
-      "isFree": null,
+      "isFree": true,
       "website": "http://radiorutasdelperutv.com/",
       "priority": 5
     },
     {
       "name": "Radio Television Ceuta",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rtvce.es/seccion/television/",
       "priority": 5
     },
     {
       "name": "Radio Television Marbella",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Radio Television Mogan",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rakuten Viki",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.viki.com/",
       "priority": 5
     },
     {
       "name": "Ribera",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.elperiodicvalencia.com/",
       "priority": 5
     },
     {
       "name": "RNE para todos",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rtve.es/play/videos/directo/canales-lineales/rne-para-todos/",
       "priority": 5
     },
     {
       "name": "ROTV Valencia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://romediavalencia.com/",
       "priority": 5
     },
     {
       "name": "RTVC Cardedeu",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rtvc.cat/tele/",
       "priority": 5
     },
     {
       "name": "RTV El Vendrell",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rtvelvendrell.cat/directes/televisio/",
       "priority": 5
     },
     {
       "name": "RTV Eume",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTV Manilva",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rtvmanilva.com/",
       "priority": 5
     },
     {
       "name": "RTV Tarifa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rtvtarifa.com/",
       "priority": 5
     },
     {
       "name": "Runtime Accion",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.runtime.tv/linear/runtime-accion-0",
       "priority": 5
     },
     {
       "name": "Runtime Cine Series",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.runtime.tv/linear/runtime-4",
       "priority": 5
     },
     {
       "name": "Runtime Clasicos",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.runtime.tv/linear/runtime-clasicos",
       "priority": 5
     },
     {
       "name": "Runtime Comedia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.runtime.tv/linear/runtime-comedia-1",
       "priority": 5
     },
     {
       "name": "Runtime Crimen",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.runtime.tv/linear/runtime-crimen",
       "priority": 5
     },
     {
       "name": "Runtime Romance",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.runtime.tv/linear/runtime-romance",
       "priority": 5
     },
     {
       "name": "Runtime Series",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.runtime.tv/linear/runtime-series",
       "priority": 5
     },
     {
       "name": "Runtime Thriller",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.runtime.tv/linear/runtime-thriller",
       "priority": 5
     },
     {
       "name": "Selekt",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tuamc.tv/selekt/",
       "priority": 5
     },
     {
       "name": "Star Channel Spain",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.starchannel.es/",
       "priority": 5
     },
     {
       "name": "Syfy",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.syfy.es/",
       "priority": 5
     },
     {
       "name": "Tele 7",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tele7.tv/",
       "priority": 5
     },
     {
       "name": "TeleBilbao",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.telebilbao.es/",
       "priority": 5
     },
     {
       "name": "Telecija",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ecijadigital.es/",
       "priority": 5
     },
@@ -3619,186 +3619,186 @@
     },
     {
       "name": "Tele Elx",
-      "isFree": null,
+      "isFree": true,
       "website": "https://teleelx.es/",
       "priority": 5
     },
     {
       "name": "Teleganes",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.teleganes.com/en-directo/",
       "priority": 5
     },
     {
       "name": "Telemino",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.teleminho.com/",
       "priority": 5
     },
     {
       "name": "Telemotril",
-      "isFree": null,
+      "isFree": true,
       "website": "https://telemotril.com/",
       "priority": 5
     },
     {
       "name": "Telequivir",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vegadigital.es/telequivir/",
       "priority": 5
     },
     {
       "name": "Televisio Castello",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvcs.tv/",
       "priority": 5
     },
     {
       "name": "Television Aranda",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.telearanda.es/",
       "priority": 5
     },
     {
       "name": "Television Canaria",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rtvc.es",
       "priority": 5
     },
     {
       "name": "Television de Galicia",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.crtvg.es/en-directo",
       "priority": 5
     },
     {
       "name": "Television de San Vicente",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.televisiondesanvicente.es/",
       "priority": 5
     },
     {
       "name": "Television Extremena",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.xn--televisionextremea-30b.com/",
       "priority": 5
     },
     {
       "name": "Television Melilla",
-      "isFree": null,
+      "isFree": true,
       "website": "https://playmelilla.es/",
       "priority": 5
     },
     {
       "name": "Television Murciana",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.televisionmurciana.es/",
       "priority": 5
     },
     {
       "name": "Tenerife Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tenerifeplus.tv/",
       "priority": 5
     },
     {
       "name": "TG 7",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.granada.org/inet/tg7.nsf/byclave/endirecto",
       "priority": 5
     },
     {
       "name": "Thader",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Titan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://titanchannel.com/",
       "priority": 5
     },
     {
       "name": "TNT",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.canaltnt.es/",
       "priority": 5
     },
     {
       "name": "Toros",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.movistar.es/particulares/movistarplus/toros",
       "priority": 5
     },
     {
       "name": "TPA",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rtpa.es/",
       "priority": 5
     },
     {
       "name": "Travel",
-      "isFree": null,
+      "isFree": true,
       "website": "http://traveltve.com/",
       "priority": 5
     },
     {
       "name": "TV 10",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rtv10.alacarta.cat/",
       "priority": 5
     },
     {
       "name": "TV 4",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tv4 -la -vall",
       "website": "https://teve4.com/",
       "priority": 5
     },
     {
       "name": "TV Almassora",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvalmassora.com/",
       "priority": 5
     },
     {
       "name": "TV Benavente",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvbenavente.es/directo/",
       "priority": 5
     },
     {
       "name": "TV Bergueda",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvbergueda.alacarta.cat/",
       "priority": 5
     },
     {
       "name": "TV BRICS",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Carmona",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.televisioncarmona.com/",
       "priority": 5
     },
     {
       "name": "TVCentro Andalucia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvcentroandalucia.com/",
       "priority": 5
     },
     {
       "name": "TV Costa Brava",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvcostabrava.com/canals-online/televisio-costa-brava-online",
       "priority": 5
     },
     {
       "name": "TVCS",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvcs.tv/",
       "priority": 5
     },
@@ -3822,7 +3822,7 @@
     },
     {
       "name": "TV Ferrol",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvferrol.es/es/contenido.php?c=4",
       "priority": 5
     },
@@ -3852,72 +3852,72 @@
     },
     {
       "name": "TV Hellin",
-      "isFree": null,
+      "isFree": true,
       "website": "https://televisionhellin.com/tv-en-directo/",
       "priority": 5
     },
     {
       "name": "TV L'Hospitalet",
-      "isFree": null,
+      "isFree": true,
       "website": "https://lhdigital.cat/web/digital-h/en-directe",
       "priority": 5
     },
     {
       "name": "TVO Jesus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TVR",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvr.es/",
       "priority": 5
     },
     {
       "name": "TVReus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://radiotelevisionmxm.com/",
       "priority": 5
     },
     {
       "name": "TV Ripolles",
-      "isFree": null,
+      "isFree": true,
       "website": "https://televisiodelripolles.alacarta.cat/",
       "priority": 5
     },
     {
       "name": "TV Sabadell Valles",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvsabadell-valles.cat/",
       "priority": 5
     },
     {
       "name": "TV Sant Cugat",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvsantcugat.cat/",
       "priority": 5
     },
     {
       "name": "Ubeat",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ubeat.tv/",
       "priority": 5
     },
     {
       "name": "Univers",
-      "isFree": null,
+      "isFree": true,
       "website": "https://universvalencia.es/",
       "priority": 5
     },
     {
       "name": "Valles Visio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.vallesvisio.cat/directe/",
       "priority": 5
     },
     {
       "name": "Viajar",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.canalviajar.com/",
       "priority": 5
     },
@@ -3928,43 +3928,43 @@
     },
     {
       "name": "Vivamovil",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vivamovil.tv/en-directo/",
       "priority": 5
     },
     {
       "name": "Viva",
-      "isFree": false,
+      "isFree": true,
       "website": "https://viva-rtv.es/viva-tv.html",
       "priority": 5
     },
     {
       "name": "VOTV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://votv.alacarta.cat/votv-en-directe",
       "priority": 5
     },
     {
       "name": "Warner",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.warnertv.es/",
       "priority": 5
     },
     {
       "name": "Xaloa Telebista",
-      "isFree": null,
+      "isFree": true,
       "website": "https://xaloatelebista.eus/",
       "priority": 5
     },
     {
       "name": "XPTV 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://xptv.live/",
       "priority": 5
     },
     {
       "name": "ZFtv",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.radiotvzafra.es/",
       "priority": 5
     }
@@ -4031,14 +4031,14 @@
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": true,
       "keywords": "national geographic -wild",
       "website": "http://natgeotv.nationalgeographic.es/es",
       "priority": 7
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.natgeowild.co.uk/",
       "priority": 7
     },
@@ -4086,27 +4086,23 @@
   "Sports": [
     {
       "name": "Love Nature Español",
-      "isFree": false,
       "priority": 5
     },
     {
       "name": "Real Madrid",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "TV Sevilla FC",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Trace Sport Stars",
-      "isFree": null,
       "priority": 10
     },
     {
       "name": "Barca",
-      "isFree": null,
+      "isFree": true,
       "keywords": "barca tv -plus",
       "website": "http://barcatv.fcbarcelona.cat/",
       "priority": 5
@@ -4119,61 +4115,61 @@
     },
     {
       "name": "Betis",
-      "isFree": null,
+      "isFree": true,
       "website": "https://en.realbetisbalompie.es/rtvbetis/live-tv/",
       "priority": 5
     },
     {
       "name": "Deportes 1 por Movistar+",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.movistar.es/particulares/movistarplus/deportes",
       "priority": 5
     },
     {
       "name": "Deportes 2 por Movistar+",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.movistar.es/particulares/movistarplus/deportes",
       "priority": 5
     },
     {
       "name": "Deportes 3 por Movistar+",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.movistar.es/particulares/movistarplus/deportes",
       "priority": 5
     },
     {
       "name": "Deportes 4 por Movistar+",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.movistar.es/particulares/movistarplus/deportes",
       "priority": 5
     },
     {
       "name": "Deportes 5 por Movistar+",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.movistar.es/particulares/movistarplus/deportes",
       "priority": 5
     },
     {
       "name": "Deportes 6 por Movistar+",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.movistar.es/particulares/movistarplus/deportes",
       "priority": 5
     },
     {
       "name": "Deportes 7 por Movistar+",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.movistar.es/particulares/movistarplus/deportes",
       "priority": 5
     },
     {
       "name": "Deportes 8 por Movistar+",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.movistar.es/particulares/movistarplus/deportes",
       "priority": 5
     },
     {
       "name": "Deportes por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.movistar.es/particulares/movistarplus/deportes",
       "priority": 5
     },
@@ -4185,121 +4181,121 @@
     },
     {
       "name": "Futbol Replay",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Gol",
-      "isFree": null,
+      "isFree": true,
       "keywords": "gol -classics",
       "website": "http://www.goltelevision.com/",
       "priority": 5
     },
     {
       "name": "Gol Classics",
-      "isFree": null,
+      "isFree": true,
       "website": "https://golstadium.com/",
       "priority": 5
     },
     {
       "name": "Golf 2 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.movistar.es/particulares/movistarplus/deportes",
       "priority": 5
     },
     {
       "name": "Golf por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.movistar.es/particulares/movistarplus/deportes",
       "priority": 5
     },
     {
       "name": "LaLiga 10 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "LaLiga 1 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "LaLiga 8 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "LaLiga 9 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "LaLiga Hypermotion",
-      "isFree": null,
+      "isFree": true,
       "keywords": "laliga hypermotion -2 -3",
       "priority": 5
     },
     {
       "name": "LaLiga Hypermotion 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "LaLiga Hypermotion 3",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "LaLiga Inside",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.laligaplus.laliga.com/",
       "priority": 5
     },
     {
       "name": "LaLiga",
-      "isFree": null,
+      "isFree": true,
       "keywords": "laliga tv -bar -1 -2 -3 -4",
       "website": "http://www.laliga.es/laligatv",
       "priority": 5
     },
     {
       "name": "LaLigaTV 2 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "LaLigaTV 3 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "LaLigaTV 4 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "LaLigaTV 5 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "LaLigaTV 6 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "LaLigaTV 7 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
@@ -4330,162 +4326,162 @@
     },
     {
       "name": "LaLigaTV por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "LaLigaTV UHD por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Liga de Campeones 10 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Liga de Campeones 11 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Liga de Campeones 12 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Liga de Campeones 13 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Liga de Campeones 14 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Liga de Campeones 15 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Liga de Campeones 16 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Liga de Campeones 17 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Liga de Campeones 1 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Liga de Campeones 2 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Liga de Campeones 2 UHD por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Liga de Campeones 3 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Liga de Campeones 4 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Liga de Campeones 5 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Liga de Campeones 6 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Liga de Campeones 7 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Liga de Campeones 8 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Liga de Campeones 9 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Liga de Campeones por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Liga de Campeones UHD por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Movistar Futbol",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Movistar LaLiga 1 UHD",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/futbol",
       "priority": 5
     },
     {
       "name": "Multideporte",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.plus.es/canal/multideporte/cpev",
       "priority": 5
     },
     {
       "name": "Mundo Nautica",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mundonautica.tv/",
       "priority": 5
     },
     {
       "name": "Olympic",
-      "isFree": null,
+      "isFree": true,
       "website": "https://olympics.com/",
       "priority": 5
     },
@@ -4497,19 +4493,19 @@
     },
     {
       "name": "UDTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://playud.udlaspalmas.es/es/udtv-en-directo",
       "priority": 5
     },
     {
       "name": "Vamos Bar por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistarplus.es/canal/m-plus-vamos-bar?id=VAMHOR",
       "priority": 5
     },
     {
       "name": "Vamos por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.movistarplus.es/vamos",
       "priority": 5
     }
@@ -4517,46 +4513,46 @@
   "News": [
     {
       "name": "101TV Malaga",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "7 Noticias",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "7 TV Andalucía",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Congreso de los Diputados",
-      "isFree": null,
+      "isFree": true,
       "shortName": "CDLD",
       "priority": 5
     },
     {
       "name": "Congreso de los Diputados 2",
-      "isFree": null,
+      "isFree": true,
       "shortName": "CDLD 2",
       "priority": 5
     },
     {
       "name": "Congreso de los Diputados 3",
-      "isFree": null,
+      "isFree": true,
       "shortName": "CDLD 3",
       "priority": 5
     },
     {
       "name": "Congreso de los Diputados 4",
-      "isFree": null,
+      "isFree": true,
       "shortName": "CDLD 4",
       "priority": 5
     },
     {
       "name": "Congreso de los Diputados 5",
-      "isFree": null,
+      "isFree": true,
       "shortName": "CDLD 5",
       "priority": 5
     },
@@ -4602,43 +4598,43 @@
     },
     {
       "name": "3Cat Cameres del temps",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.3cat.cat/3cat/directes/beauties/",
       "priority": 5
     },
     {
       "name": "3Cat Exclusiu",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.3cat.cat/3cat/directes/oca1/",
       "priority": 5
     },
     {
       "name": "3Cat Exclusiu 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.3cat.cat/3cat/directes/oca2/",
       "priority": 5
     },
     {
       "name": "3Cat Exclusiu 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.3cat.cat/3cat/directes/oca3/",
       "priority": 5
     },
     {
       "name": "3CatInfo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.3cat.cat/3catinfo/",
       "priority": 5
     },
     {
       "name": "7NN",
-      "isFree": null,
+      "isFree": true,
       "website": "https://7nn.tv/",
       "priority": 5
     },
     {
       "name": "Actualidad 360",
-      "isFree": null,
+      "isFree": true,
       "website": "https://lovetvchannels.com/en/our-channels/#actualidad",
       "priority": 5
     },
@@ -4650,19 +4646,19 @@
     },
     {
       "name": "Atlantico Television",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.atlanticotelevision.com/",
       "priority": 5
     },
     {
       "name": "BDN",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bdncom.cat/",
       "priority": 5
     },
     {
       "name": "Canal Red",
-      "isFree": null,
+      "isFree": true,
       "website": "https://canalred.tv/",
       "priority": 5
     },
@@ -4673,55 +4669,55 @@
     },
     {
       "name": "Cordoba",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cordoba-tv.com/",
       "priority": 5
     },
     {
       "name": "EDA",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.edatv.news/",
       "priority": 5
     },
     {
       "name": "El Confidencial",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.elconfidencial.com/television/",
       "priority": 5
     },
     {
       "name": "El Pais",
-      "isFree": null,
+      "isFree": true,
       "website": "https://elpais.com/",
       "priority": 5
     },
     {
       "name": "FaroTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://farotv.es/",
       "priority": 5
     },
     {
       "name": "Hermes TV Vigo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hermesvigo.com/",
       "priority": 5
     },
     {
       "name": "Krolus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.krolus.com/",
       "priority": 5
     },
     {
       "name": "Libertad Digital",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv.libertaddigital.com/directo.html",
       "priority": 5
     },
     {
       "name": "M95 Television Marbella",
-      "isFree": null,
+      "isFree": true,
       "website": "http://m95tv.es/",
       "priority": 5
     },
@@ -4733,7 +4729,7 @@
     },
     {
       "name": "Mirame",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.mirametv.com/",
       "priority": 5
     }
@@ -4807,7 +4803,7 @@
   "Kids": [
     {
       "name": "Animes TV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -4817,19 +4813,19 @@
     },
     {
       "name": "Animax",
-      "isFree": false,
+      "isFree": true,
       "website": "https://web.archive.org/web/20131231102033/http://www.animax.es/",
       "priority": 5
     },
     {
       "name": "Anime Vision",
-      "isFree": null,
+      "isFree": true,
       "keywords": "anime vision -classics",
       "priority": 5
     },
     {
       "name": "Anime Vision Classics",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -4840,13 +4836,13 @@
     },
     {
       "name": "Canal Panda",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tuamc.tv/canal-panda/",
       "priority": 5
     },
     {
       "name": "Cartoon Network",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cartoonnetwork.es",
       "priority": 5
     },
@@ -4858,19 +4854,19 @@
     },
     {
       "name": "Disney",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.disney.es/",
       "priority": 5
     },
     {
       "name": "Disney Junior",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tv.disney.es/",
       "priority": 5
     },
     {
       "name": "DreamWorks",
-      "isFree": null,
+      "isFree": true,
       "website": "http://dreamworkstv.com/",
       "priority": 5
     },
@@ -4882,25 +4878,25 @@
     },
     {
       "name": "KinoKazka",
-      "isFree": null,
+      "isFree": true,
       "website": "http://kinokazka.tv/",
       "priority": 5
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nickelodeon.es/",
       "priority": 5
     },
     {
       "name": "Nick Jr",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.nickjr.es/",
       "priority": 5
     },
     {
       "name": "SX 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.3cat.cat/tv3/sx3/directe/",
       "priority": 5
     },
@@ -4926,13 +4922,13 @@
   "Music Videos": [
     {
       "name": "101 Tele Antequera",
-      "isFree": null,
+      "isFree": true,
       "shortName": "1TA",
       "priority": 5
     },
     {
       "name": "Activa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -4942,127 +4938,127 @@
     },
     {
       "name": "All Flamenco",
-      "isFree": null,
+      "isFree": true,
       "website": "https://allflamenco.net/",
       "priority": 5
     },
     {
       "name": "Eurolatina",
-      "isFree": null,
+      "isFree": true,
       "website": "https://eurolatinatelevision.com/",
       "priority": 5
     },
     {
       "name": "HIT",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.hittv.es/",
       "priority": 5
     },
     {
       "name": "HQM Arabic",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hqm.es/",
       "priority": 5
     },
     {
       "name": "HQM Baladas",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hqm.es/",
       "priority": 5
     },
     {
       "name": "HQM Blues",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hqm.es/",
       "priority": 5
     },
     {
       "name": "HQM Chill Out",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hqm.es/",
       "priority": 5
     },
     {
       "name": "HQM Classic",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hqm.es/",
       "priority": 5
     },
     {
       "name": "HQM Dance",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hqm.es/",
       "priority": 5
     },
     {
       "name": "HQM Folk",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hqm.es/",
       "priority": 5
     },
     {
       "name": "HQM Gym",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hqm.es/",
       "priority": 5
     },
     {
       "name": "HQM Hip Hop",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hqm.es/",
       "priority": 5
     },
     {
       "name": "HQM Hits",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hqm.es/",
       "priority": 5
     },
     {
       "name": "HQM Jazz",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hqm.es/",
       "priority": 5
     },
     {
       "name": "HQM Kids",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hqm.es/",
       "priority": 5
     },
     {
       "name": "HQM Latin",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hqm.es/",
       "priority": 5
     },
     {
       "name": "HQM Pop",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hqm.es/",
       "priority": 5
     },
     {
       "name": "HQM Relax",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hqm.es/",
       "priority": 5
     },
     {
       "name": "HQM Remember",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hqm.es/",
       "priority": 5
     },
     {
       "name": "HQM Rock",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hqm.es/",
       "priority": 5
     },
     {
       "name": "HQM Spanish",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hqm.es/",
       "priority": 5
     },
@@ -5074,340 +5070,336 @@
     },
     {
       "name": "La Urban Radio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.urbanrevolution.es/la-urban-radio-en-directo/",
       "priority": 5
     },
     {
       "name": "LiraTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://liratv.es/",
       "priority": 5
     },
     {
       "name": "LokuraFm",
-      "isFree": null,
+      "isFree": true,
       "website": "https://lokurafm.online/tv/",
       "priority": 5
     },
     {
       "name": "Molahits",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.molatv.cat/",
       "priority": 5
     },
     {
       "name": "Music TV Granada",
-      "isFree": null,
+      "isFree": true,
       "website": "https://musictvgranada.com/",
       "priority": 5
     },
     {
       "name": "Onda 15",
-      "isFree": null,
+      "isFree": true,
       "website": "https://onda15.es/radio/onlinetv",
       "priority": 5
     },
     {
       "name": "POP World",
-      "isFree": null,
+      "isFree": true,
       "website": "https://xptv.live/",
       "priority": 5
     },
     {
       "name": "Radio Carnaval",
-      "isFree": null,
+      "isFree": true,
       "website": "https://multicarnaval.com/",
       "priority": 5
     },
     {
       "name": "Sol Musica",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tuamc.tv/sol-musica",
       "priority": 5
     },
     {
       "name": "SpektraTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://spektratv.com/",
       "priority": 5
     },
     {
       "name": "STZ Telebista",
-      "isFree": null,
+      "isFree": true,
       "website": "https://stztelebista.com/",
       "priority": 5
     },
     {
       "name": "TVOMIX",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvomix.com",
       "priority": 5
     },
     {
       "name": "Verbena",
-      "isFree": null,
+      "isFree": true,
       "website": "https://verbenafm.com/",
       "priority": 5
     },
     {
       "name": "Viva Murcia",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.vivamurcia.com/",
       "priority": 5
     },
     {
       "name": "XPTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://xptv.live/",
       "priority": 5
     },
     {
       "name": "Xtra",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Movies & Series": [
     {
       "name": "Action Movies",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Comedy Movies",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Family Movies",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Rakuten Drama",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "3Cat Plats bruts",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.3cat.cat/3cat/directes/fc1/",
       "priority": 5
     },
     {
       "name": "Accion por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/estrenos-cine",
       "priority": 5
     },
     {
       "name": "Alquiler",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.movistarplus.es/canal/alquiler-1?id=TQ1",
       "priority": 5
     },
     {
       "name": "AMC Crime",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tuamc.tv/amc-crime",
       "priority": 5
     },
     {
       "name": "Aqui No Hay Quien Viva",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.antena3.com/series/anhqv/",
       "priority": 5
     },
     {
       "name": "Atrescine",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.atrescine.com/",
       "priority": 5
     },
     {
       "name": "Atreseries",
-      "isFree": null,
+      "isFree": true,
       "keywords": "atreseries -internacional",
       "website": "http://atreseries.atresmedia.com/",
       "priority": 5
     },
     {
       "name": "Atreseries Internacional",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.atresseries.com/",
       "priority": 5
     },
     {
       "name": "Atresplayer Clasicos",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Atresplayer Multicine",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "AXN",
-      "isFree": false,
+      "isFree": true,
       "keywords": "axn -cee -movies",
       "website": "https://www.axn.es/",
       "priority": 5
     },
     {
       "name": "AXN CEE",
-      "isFree": false,
+      "isFree": true,
       "website": "https://antenna-group.com/",
       "priority": 5
     },
     {
       "name": "AXN Movies",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.axn.es/axnmovies",
       "priority": 5
     },
     {
       "name": "Bom Cine",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bomcine.com/",
       "priority": 5
     },
     {
       "name": "Canal Hollywood",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tuamc.tv/canal-hollywood/",
       "priority": 5
     },
     {
       "name": "Cine Espanol por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/estrenos-cine",
       "priority": 5
     },
     {
       "name": "Cine Friki",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cinefriki.es/",
       "priority": 5
     },
     {
       "name": "Cine por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/estrenos-cine",
       "priority": 5
     },
     {
       "name": "Cine Western",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cinewestern.es/",
       "priority": 5
     },
     {
       "name": "Clasicos por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/estrenos-cine",
       "priority": 5
     },
     {
       "name": "Comedia por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/estrenos-cine",
       "priority": 5
     },
     {
       "name": "Dark",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tuamc.tv/dark/",
       "priority": 5
     },
     {
       "name": "Documentales por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/",
       "priority": 5
     },
     {
       "name": "Drama por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/estrenos-cine",
       "priority": 5
     },
     {
       "name": "Estrenos 2 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/estrenos-cine",
       "priority": 5
     },
     {
       "name": "Film&Co",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.filmyco.es/",
       "priority": 5
     },
     {
       "name": "Fisica o Quimica",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.antena3.com/series/fisica-o-quimica/",
       "priority": 5
     },
     {
       "name": "FOX Life",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxtv.es/",
       "priority": 5
     },
     {
       "name": "FOX Spain",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.foxtv.es/",
       "priority": 5
     },
     {
       "name": "Indie por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/",
       "priority": 5
     },
     {
       "name": "La Resistencia",
-      "isFree": null,
+      "isFree": true,
       "keywords": "la resistencia -por -movistar -plusplus",
       "priority": 5
     },
     {
       "name": "La Resistencia por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/",
       "priority": 5
     },
     {
       "name": "Musica por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/estrenos-cine/",
       "priority": 5
     },
     {
       "name": "MyTime Movie Network",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mytimemovienetwork.com/",
       "priority": 5
     },
     {
       "name": "Originales por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/",
       "priority": 5
     },
     {
       "name": "Paramount Network",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.paramountchannel.es/",
       "priority": 5
     },
     {
       "name": "Planeta de Cine",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -5452,19 +5444,19 @@
     },
     {
       "name": "Series 2 por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/series",
       "priority": 5
     },
     {
       "name": "Series por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/series",
       "priority": 5
     },
     {
       "name": "Somos",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.canalsomos.tv/",
       "priority": 5
     },
@@ -5476,31 +5468,31 @@
     },
     {
       "name": "Sundance",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sundancechannel.es/",
       "priority": 5
     },
     {
       "name": "Suspense por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/",
       "priority": 5
     },
     {
       "name": "TCM",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.canaltcm.com/",
       "priority": 5
     },
     {
       "name": "Terror por Movistar Plus+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistar.es/particulares/movistarplus/",
       "priority": 5
     },
     {
       "name": "Todo Novelas",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.todonovelas.es/",
       "priority": 5
     },
@@ -5512,24 +5504,24 @@
     },
     {
       "name": "Veo 7",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.veo7.com/",
       "priority": 5
     },
     {
       "name": "VinTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "XPTV US",
-      "isFree": null,
+      "isFree": true,
       "website": "https://xptv.live/",
       "priority": 5
     },
     {
       "name": "XTRM",
-      "isFree": null,
+      "isFree": true,
       "website": "https://amcselekt.es/xtrm/",
       "priority": 5
     }

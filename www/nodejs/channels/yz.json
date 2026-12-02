@@ -167,7 +167,7 @@
     },
     {
       "name": "DSTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -396,17 +396,17 @@
     },
     {
       "name": "MTV Germany",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MTV Music 24",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MTV Norway",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -610,7 +610,7 @@
     },
     {
       "name": "SKY FOLK",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {

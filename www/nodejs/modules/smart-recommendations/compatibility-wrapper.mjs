@@ -20,6 +20,9 @@ import { stripFalseFriends } from '../profiles/content-profile.js'
  */
 const LIVE_RELEVANCE_WEIGHT = 1.25
 
+const canonicalChannelName = name => global.channels?.channelList?.canonicalChannelName?.(name) || name
+const channelKey = name => String(canonicalChannelName(name) || '').trim().toLowerCase()
+
 /**
  * Scores a channel by its name against the interest tags (profile seeds +
  * learned taste). Before the EPG is parsed the channel name is the only signal
@@ -87,7 +90,7 @@ class SmartRecommendationsCompatibility extends EventEmitter {
         this.cacheMaxAge = this.cacheTTLSeconds * 1000  // same in ms for isCacheValid
         // Bump whenever the scoring changes: a cache written by an older scoring
         // would otherwise be served for up to 7 days.
-        this.cacheVersion = 9 // channel identity now carries its sibling exclusions, older caches may hold misattributed programmes
+        this.cacheVersion = 10 // older caches may include programmes selected from affiliate schedules
 
         // Update queue system using p-queue (prevents simultaneous updates)
         this.updateQueue = new PQueue({
@@ -661,22 +664,19 @@ class SmartRecommendationsCompatibility extends EventEmitter {
     async getChannels(amount = 5, excludes = [], userTags = null) {
 
         // getChannels can run before full init: only needs channelList (used for featuredEntries fallback when UI renders early)
-        if (!global.channels?.channelList?.categories) {
-            await global.channels.ready()
-        }
-        if (!global.channels?.channelList?.categories || !global.channels?.toMetaEntry) {
-            return []
-        }
+        const appChannels = global.channels
+        if (!appChannels?.toMetaEntry) return []
+        if (!appChannels.channelList) await appChannels.ready()
+        const channelList = appChannels.channelList
+        if (!channelList) return []
+        await channelList.ready()
+        if (channelList !== appChannels.channelList) return []
 
-        // Ensure channelsIndex is ready before processing
-        global.channels.channelList.updateChannelsIndex(false)
-
-        const channels = Object.values(
-            await global.channels.channelList.get()
-        ).flat()
+        const channels = Object.values(channelList.getCategories(true)).flat()
 
         // Transform to recommendation format using channels.toMetaEntry
         const transformedChannels = []
+        const seen = new Set(excludes.map(channelKey))
         for (const channel of channels) {
             try {
                 // Skip invalid channels
@@ -684,12 +684,18 @@ class SmartRecommendationsCompatibility extends EventEmitter {
                     continue
                 }
 
-                const { name: channelName, terms: channelTerms } = global.channels.channelList.expandName(channel)
+                const expanded = channelList.expandName(channel)
+                const channelName = canonicalChannelName(expanded.name)
 
                 // Skip if channelName is invalid
                 if (!channelName || typeof channelName !== 'string' || !channelName.trim()) {
                     continue
                 }
+                const key = channelKey(channelName)
+                if (seen.has(key)) continue
+                const channelTerms = channelName === expanded.name
+                    ? expanded.terms
+                    : appChannels.isChannel?.(channelName)?.terms || terms(channelName)
 
                 // Prepare channel object for toMetaEntry
                 const channelObj = {
@@ -702,7 +708,7 @@ class SmartRecommendationsCompatibility extends EventEmitter {
                 }
 
                 // Use channels.toMetaEntry (already checked above)
-                const entry = global.channels.toMetaEntry(channelObj)
+                const entry = appChannels.toMetaEntry(channelObj)
 
                 // Skip if entry is invalid
                 if (!entry || typeof entry !== 'object' || !entry.name) {
@@ -721,6 +727,7 @@ class SmartRecommendationsCompatibility extends EventEmitter {
                     entry.score = 0 // Default score if no tags provided
                 }
 
+                seen.add(key)
                 transformedChannels.push(entry)
             } catch (error) {
                 ErrorHandler.warn('Failed to process channel in getChannels:', error.message)
@@ -736,11 +743,11 @@ class SmartRecommendationsCompatibility extends EventEmitter {
             // app doesn't reset the home to the first channels of the user's list.
             const rank = new Map()
             this.lastCachedChannelNames.forEach((name, i) => {
-                const key = name.toLowerCase()
+                const key = channelKey(name)
                 if (!rank.has(key)) rank.set(key, i)
             })
             const rankOf = entry => {
-                const key = (entry.originalName || entry.name || '').toLowerCase()
+                const key = channelKey(entry.originalName || entry.name)
                 return rank.has(key) ? rank.get(key) : Infinity
             }
             transformedChannels.sort((a, b) => rankOf(a) - rankOf(b))
@@ -789,7 +796,9 @@ class SmartRecommendationsCompatibility extends EventEmitter {
             .filter(term => /^[a-z]{3,}$/.test(term))
             .sort((a, b) => (generic.has(a) ? 1 : 0) - (generic.has(b) ? 1 : 0))
 
-        const seen = new Set(excludes.map(name => String(name).toLowerCase()))
+        const channelList = global.channels?.channelList
+        await channelList?.getAffiliatesIndex?.()
+        const seen = new Set(excludes.map(channelKey))
         const candidates = []
         for (const term of terms.slice(0, 6)) {
             if (candidates.length >= amount * 3) {
@@ -802,11 +811,12 @@ class SmartRecommendationsCompatibility extends EventEmitter {
                 return []
             })
             for (const item of (found || [])) {
-                const name = String(item?.name || '').trim()
-                if (!name || (item.mediaType && item.mediaType != 'live')) {
+                const sourceName = String(item?.name || '').trim()
+                if (!sourceName || channelList?.isAffiliate?.(sourceName) || (item.mediaType && item.mediaType != 'live')) {
                     continue
                 }
-                const key = name.toLowerCase()
+                const name = canonicalChannelName(sourceName)
+                const key = channelKey(name)
                 if (seen.has(key)) {
                     continue
                 }
@@ -942,6 +952,10 @@ class SmartRecommendationsCompatibility extends EventEmitter {
 
             if (!Array.isArray(entries) || entries.length === 0) {
                 return []
+            }
+
+            if (type !== 'vod') {
+                entries = entries.map(entry => ({ ...entry, recommendation: true }))
             }
 
             // Add special entries
@@ -1277,21 +1291,6 @@ class SmartRecommendationsCompatibility extends EventEmitter {
                 }
             }
 
-            // Different EPG sources can describe the same broadcast twice (same
-            // channel, same start): keep only the first, best ranked occurrence.
-            if (entries.length) {
-                const seenProgrammes = new Set()
-                entries = entries.filter(entry => {
-                    const channel = entry?.programme?.channel
-                    const start = entry?.programme?.start
-                    if (!channel || typeof start !== 'number') return true
-                    const key = `${channel.toLowerCase()}@${start}`
-                    if (seenProgrammes.has(key)) return false
-                    seenProgrammes.add(key)
-                    return true
-                })
-            }
-
             // Before the EPG is parsed the engine can only tell channels apart by
             // name, and generic/kids names end up outranking the profile-aligned
             // ones. Re-rank the programme-less fallback by the profile tags so the
@@ -1358,14 +1357,14 @@ class SmartRecommendationsCompatibility extends EventEmitter {
         
         const topEntries = []
         const currentEntry = global.streamer.active?.data || global.streamer.lastActiveData || global.channels.history?.get(0)
-        const currentEntryAtts = global.streamer.streamInfo.data?.[currentEntry.url]?.atts
-        const currentEntryLive = mega.isMega(currentEntry.url) || StreamClassifier.clearlyLive(currentEntry);
+        const currentEntryAtts = global.streamer.streamInfo.data?.[currentEntry?.url]?.atts
+        const currentEntryLive = mega.isMega(currentEntry?.url) || StreamClassifier.clearlyLive(currentEntry);
         if (currentEntryAtts && currentEntryAtts.duration && currentEntryAtts.position && currentEntryAtts.position > 10 && (currentEntryAtts.position < (currentEntryAtts.duration - 30))) {
             currentEntryPosition = currentEntryAtts.position
         }
 
         const nextEntry = await global.streamer?.getNext(0, currentEntry)
-        const nextEntryAtts = global.streamer.streamInfo.data?.[nextEntry.url]?.atts
+        const nextEntryAtts = global.streamer.streamInfo.data?.[nextEntry?.url]?.atts
         if (nextEntryAtts && nextEntryAtts.duration && nextEntryAtts.position && nextEntryAtts.position > 10 && (nextEntryAtts.position < (nextEntryAtts.duration - 30))) {
             nextEntryPosition = nextEntryAtts.position
         }
@@ -1387,7 +1386,7 @@ class SmartRecommendationsCompatibility extends EventEmitter {
             (this.listsLoaded && (configuredType === 'vod' || this.epgLoaded))) {
 
             const fromLatest = this.orderByRelevance(this.latestEntries)
-            return this.dedupeFeaturedEntries(fromLatest.slice(0, amount), topEntries)
+            return this.dedupeFeaturedEntries(fromLatest, topEntries).slice(0, amount)
         }
 
         // SPECIAL CASE: For VOD, if no cache but lists are loaded, force generation once
@@ -1399,7 +1398,7 @@ class SmartRecommendationsCompatibility extends EventEmitter {
                 if (Array.isArray(vodResults) && vodResults.length > 0) {
                     // Cache the results for future calls
                     await this.setCache(vodResults)
-                    return this.dedupeFeaturedEntries(vodResults.slice(0, amount - topEntries.length), topEntries)
+                    return this.dedupeFeaturedEntries(vodResults, topEntries).slice(0, amount)
                 }
             } catch (error) {
                 ErrorHandler.warn('featuredEntries: failed to force VOD generation:', error.message)
@@ -1411,7 +1410,7 @@ class SmartRecommendationsCompatibility extends EventEmitter {
             try {
                 const channelsFallback = await this.getChannels(amount, [])
                 if (Array.isArray(channelsFallback) && channelsFallback.length > 0) {
-                    return this.dedupeFeaturedEntries(channelsFallback, topEntries)
+                    return this.dedupeFeaturedEntries(channelsFallback, topEntries).slice(0, amount)
                 }
             } catch (error) {
                 ErrorHandler.warn('Failed to get channels fallback:', error.message)
@@ -1439,10 +1438,7 @@ class SmartRecommendationsCompatibility extends EventEmitter {
         if (this.shouldMixVODInHome()) {
             ranked = await this.mixVODInEntries(ranked, amount - topEntries.length)
         }
-        return this.dedupeFeaturedEntries(
-            ranked.slice(0, amount - topEntries.length),
-            topEntries
-        )
+        return this.dedupeFeaturedEntries(ranked, topEntries).slice(0, amount)
     }
 
     /**
@@ -1591,27 +1587,48 @@ class SmartRecommendationsCompatibility extends EventEmitter {
         return kept.length >= Math.min(8, Math.ceil(entries.length * 0.4)) ? kept : entries
     }
 
-    dedupeFeaturedEntries(entries, topEntries=null) { // originalName, name, programme.channel
-        // if topEntries is an array
-        // check if each entry is in the topEntries array
-        // if it is, merge the entries to keep the 'programme' object and remove it from the entries array
-        if (Array.isArray(topEntries) && topEntries.length > 0) {
-            for (let entry of topEntries.reverse()) {
-                entries.some(e => {
-                    if ((e.originalName && e.originalName === entry.originalName) || (e.name && e.name === entry.name) || (e.programme?.channel && e.programme?.channel === entry.programme?.channel)) {
-                        entries.splice(entries.indexOf(e), 1)
-                        entry = Object.assign({}, entry, e)
-                        return true
-                    }
-                    return false
-                })
-                if (entries.indexOf(entry) === -1) {
-                    entries.unshift(Object.assign({}, entry))
-                }
-            }
+    dedupeFeaturedEntries(entries, topEntries = []) {
+        const seenChannels = new Set()
+        const ranked = entries.filter(entry => {
+            const key = channelKey(this.featuredChannelName(entry))
+            if (!key) return true
+            if (seenChannels.has(key)) return false
+            seenChannels.add(key)
+            return true
+        })
+        const top = []
+        const seenTop = new Set()
+        for (const entry of topEntries) {
+            const name = this.featuredChannelName(entry)
+            const canonical = canonicalChannelName(name)
+            const key = channelKey(name)
+            const topKey = key ? `live:${key}` : `other:${entry.originalName || entry.name}`
+            if (seenTop.has(topKey)) continue
+            if (name && canonical !== name && global.channels.isChannel?.(canonical)?.available === false) continue
+            seenTop.add(topKey)
+            const featured = name && canonical !== name
+                ? global.channels.toMetaEntry({ name: canonical, users: entry.users })
+                : entry
+            const match = ranked.findIndex(candidate => {
+                const candidateKey = channelKey(this.featuredChannelName(candidate))
+                if (key || candidateKey) return key === candidateKey
+                return (entry.originalName && entry.originalName === candidate.originalName) || entry.name === candidate.name
+            })
+            top.push(match === -1 ? featured : { ...featured, ...ranked.splice(match, 1)[0] })
         }
-        return entries
-    }   
+        return [...top, ...ranked]
+    }
+
+    featuredChannelName(entry) {
+        if (entry.programme?.channel) return entry.programme.channel
+        const url = mega.parse(entry.originalUrl || entry.url)
+        if ((url && url.mediaType !== 'live') || StreamClassifier.seemsVOD(entry)) return ''
+        const channelList = global.channels?.channelList
+        if (channelList?.isAffiliate?.(entry.name)) return entry.name
+        const name = entry.originalName || url?.name || entry.name
+        if (url || StreamClassifier.seemsLive(entry) || canonicalChannelName(name) !== name) return name
+        return ''
+    }
 
     /**
      * Hook for menu integration
@@ -1680,6 +1697,7 @@ class SmartRecommendationsCompatibility extends EventEmitter {
                     })
                     recommendations = recommendations.map(e => {
                         e.hookId = hookId
+                        if (configuredType !== 'vod') e.recommendation = true
                         return e
                     })
                     entries = [...recommendations, ...entries]
@@ -2246,7 +2264,9 @@ class SmartRecommendationsCompatibility extends EventEmitter {
      * @returns {Array} Transformed recommendations
      */
     transformRecommendations(recommendations) {
-        const entries = recommendations.map((rec, index) => {
+        const seenChannels = new Set()
+        const channelList = global.channels?.channelList
+        const entries = recommendations.map(rec => {
             // VOD entries: return directly without toMetaEntry transformation
             if (rec.type === 'vod' && rec.entry) {
                 // Return the original entry directly, just add metadata
@@ -2298,34 +2318,27 @@ class SmartRecommendationsCompatibility extends EventEmitter {
                 return null;
             }
 
-            // Handle different channel data formats
-            let channelName, channelObj
-            if (typeof rec.channel === 'string') {
-                channelName = rec.channel
-                channelObj = global.channels?.isChannel?.(rec.channel) || { name: rec.channel }
-                if (channelObj.available === false) {
-                    return null; // paid channel, absent from a public-lists setup
-                }
-            } else if (rec.channel?.name) {
-                channelName = rec.channel.name
-                channelObj = rec.channel
-            } else {
-                channelName = 'Unknown Channel'
-                channelObj = { name: channelName }
-            }
+            const sourceName = typeof rec.channel === 'string' ? rec.channel : rec.channel?.name
+            if (!sourceName || channelList?.isAffiliate?.(sourceName) || channelList?.isAffiliate?.(rec.och)) return null
 
-            // Create entry using global.channels.toMetaEntry
-            const entry = global.channels.toMetaEntry(channelObj)
+            const name = canonicalChannelName(sourceName)
+            const channelObj = global.channels.isChannel?.(name) || (typeof rec.channel === 'object' ? { ...rec.channel, name } : { name })
+            if (channelObj.available === false) return null
+            const channelName = channelObj.name
+            const key = channelKey(channelName)
+            if (seenChannels.has(key)) return null
+            seenChannels.add(key)
 
-            // Add programme information
-            if (rec.programme) {
-                entry.programme = rec.programme
-                // Use programme title (title) if available, otherwise fall back to channel name
-                entry.name = rec.programme.title || rec.title || entry.name
-            } else if (rec.title) {
-                // If no programme object but we have title directly (EPG data structure)
-                entry.name = rec.title
-                entry.programme = rec // Store the full programme data
+            const startTime = rec.start || rec.programme?.start
+            const programme = rec.programme || (rec.title || startTime ? rec : null)
+            const entry = global.channels.toMetaEntry({
+                ...channelObj,
+                ...(programme && {
+                    programme: { ...programme, start: startTime, channel: channelName, title: programme.title || rec.title || channelName }
+                })
+            })
+            if (programme) {
+                entry.name = programme.title || rec.title || entry.name
             }
 
             // Set channel information
@@ -2344,22 +2357,10 @@ class SmartRecommendationsCompatibility extends EventEmitter {
             }
 
             // Set timing and details
-            const startTime = rec.start || rec.programme?.start
-            if (startTime && startTime < Date.now() / 1000) {
-                // Live programmes: keep type='select' for direct playback
+            if (startTime && startTime <= Date.now() / 1000) {
                 entry.details += '<i class="fas fa-play-circle"></i> ' + (global.lang.LIVE || 'Live')
             } else if (startTime) {
-                // Future programmes: use type='action' for scheduling
                 entry.details += '<i class="fas fa-clock"></i> ' + this.ts2clock(startTime)
-                entry.type = 'action'
-
-                // Capture values for the action function to avoid closure issues
-                const programmeData = rec.programme || rec || {}
-                const tms = channelObj?.terms
-
-                entry.action = () => {
-                    global.channels?.epgProgramAction?.(startTime, channelName, programmeData, tms)
-                }
             }
 
             // Add channel name to details
@@ -2770,6 +2771,7 @@ class SmartRecommendationsCompatibility extends EventEmitter {
         try {
             const chs = {}, now = Date.now() / 1000
             for (const ch in data) {
+                if (global.channels?.channelList?.isAffiliate?.(ch)) continue
                 let channel = global.channels?.isChannel(ch)
                 if (channel && channel.available === false) {
                     continue; // paid channel, absent from a public-lists setup

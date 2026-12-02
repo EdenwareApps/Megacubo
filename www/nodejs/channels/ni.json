@@ -388,7 +388,7 @@
     },
     {
       "name": "MTV Chontales",
-      "isFree": false,
+      "isFree": true,
       "website": "https://mtvchontales.com/",
       "priority": 5
     },
@@ -546,7 +546,7 @@
     },
     {
       "name": "Viva",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],

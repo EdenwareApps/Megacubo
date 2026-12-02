@@ -6,7 +6,7 @@ import { getChannels, generate } from '@edenware/tv-channels-by-country'
 import Limiter from '../limiter/limiter.js'
 import renderer from '../bridge/bridge.js'
 import ready from '../ready/ready.js'
-import { translateCategoryName } from '../utils/utils.js'
+import { affiliateNameKeys, normalizeChannelName, translateCategoryName } from '../utils/utils.js'
 
 export class ChannelsList extends EventEmitter {
     constructor(countries, options = {}) {
@@ -22,10 +22,14 @@ export class ChannelsList extends EventEmitter {
         this.channelsIndexAll = {}
         this.referenceBase = null
         this.affiliatesIndex = null
-        this.affiliatesParents = {}
+        this.affiliateChannelKeys = new Set()
+        this.networkChannelNames = new Map()
         this.categories = {}
-        this.userMods = { additions: {}, removals: {}, renames: {}, termChanges: {} }
+        this.savedCategories = {}
+        this.userMods = {}
         this.baseCache = null
+        this.editRevision = 0
+        this.pendingWrite = Promise.resolve()
         this.limiter = new Limiter(async () => {
             await this.load().catch(err => console.error(err))
         }, { intervalMs: 3000, async: true })
@@ -40,56 +44,43 @@ export class ChannelsList extends EventEmitter {
     }
     setupListeners() {
         renderer.ready(() => {
-            this.limiter.call()
+            if (!this.destroyed && !this.loaded) this.limiter.call()
         })
     }
     async load(refresh) {
+        const revision = this.editRevision
+        await this.pendingWrite.catch(() => {})
+        if (this.destroyed || revision !== this.editRevision) return false
         let changed = false
-        let err
-        const base = await this.get().catch(e => err = e)
-        if (err) {
-            console.error('channel.load error: ' + err)
-            this.scheduleRetry(15)
-            this.categories = {}
-        } else {
-            const mods = await storage.get(this.userModsKey).catch(err => console.error(err)) || { additions: {}, removals: {}, renames: {}, termChanges: {} }
-            this.userMods = mods
+        try {
+            await this.getAffiliatesIndex()
+            const base = await this.get()
+            const mods = await storage.get(this.userModsKey) || {}
             // Paid channels are hidden from the list in public mode, but identification
             // still needs them: 'Globo News' is a different channel from 'Globo', and its
             // terms ('news') are what keeps the two from being confused.
-            this.referenceBase = this.onlyFree ? await this.get(false).catch(err => {
+            const referenceBase = this.onlyFree ? await this.get(false).catch(err => {
                 console.error('channelsList.load: failed to build the reference list: ' + err)
                 return base
             }) : base
-            this.categories = this.applyMods(base, mods)
-            // Sort categories and channels like in save()
-            let ordering = {};
-            Object.keys(this.categories).sort().forEach(k => {
-                if (!Array.isArray(this.categories[k])) return;
-                ordering[k] = this.categories[k].map(String).sort((a, b) => {
-                    let aa = a.indexOf(',');
-                    let bb = b.indexOf(',');
-                    aa = aa == -1 ? a : a.substr(0, aa);
-                    bb = bb == -1 ? b : b.substr(0, bb);
-                    return aa > bb ? 1 : -1;
-                });
-            });
-            this.categories = ordering;
+            if (this.destroyed || revision !== this.editRevision) return false
+            this.userMods = mods
+            this.referenceBase = referenceBase
+            this.savedCategories = this.orderCategories(this.collapseAffiliates(this.applyMods(base, mods)))
+            this.categories = this.copyCategories(this.savedCategories)
             this.baseCache = base
-            this.channelsIndex = null
-            this.channelsIndexAll = null
-            this.isChannelCache = {}
-            if (refresh) {
-                changed = true
-            }
-        }
-        this.updateChannelsIndex(false)
-        if (!this.categories || typeof (this.categories) != 'object') {
-            this.categories = {}
+            this.updateChannelsIndex(true)
+            clearTimeout(this.retryTimer)
+            changed = !!refresh
+        } catch (err) {
+            if (this.destroyed || revision !== this.editRevision) return false
+            console.error('channel.load error: ' + err)
+            this.scheduleRetry(15)
         }
         this.loaded = true
         this.emit('loaded', changed)
         this.ready.done()
+        return changed
     }
     scheduleRetry(secs) {
         this.retryTimer && clearTimeout(this.retryTimer)
@@ -98,10 +89,13 @@ export class ChannelsList extends EventEmitter {
         }, (secs || 15) * 1000)
     }
     async reset() {
-        delete this.categories
-        await storage.delete(this.key).catch(err => console.error(err))
-        await storage.delete(this.userModsKey).catch(err => console.error(err))
-        await this.load(true)
+        ++this.editRevision
+        await this.queueWrite(async () => {
+            await storage.delete(this.key)
+            await storage.delete(this.userModsKey)
+            this.userMods = {}
+        })
+        if (await this.load(true)) this.emit('changed')
     }
     /** Convert package format (category -> [{ name }]) to category -> [name strings] */
     channelsByCategoryToNames(data) {
@@ -117,7 +111,16 @@ export class ChannelsList extends EventEmitter {
     // displayed list (public mode) so they can still be told apart.
     referenceCategories() {
         if (!this.onlyFree) return this.categories
-        return this.applyMods(this.referenceBase || this.categories, this.userMods)
+        const names = data => Object.values(data || {}).flat().map(channel => this.channelName(channel))
+        const excluded = new Set([...names(this.categories), ...names(this.baseCache)])
+        const result = { ...this.categories }
+        for (const [category, channels] of Object.entries(this.referenceBase || {})) {
+            const referenceOnly = channels.filter(channel => !excluded.has(this.channelName(channel)))
+            if (referenceOnly.length) {
+                result[category] = Object.hasOwn(result, category) ? result[category].concat(referenceOnly) : referenceOnly
+            }
+        }
+        return result
     }
     async getKeywords(size = 64) {
         // generated without the free-only filter so the keywords of paid siblings
@@ -140,7 +143,7 @@ export class ChannelsList extends EventEmitter {
             mainCountryFull: true,
             freeOnly: this.onlyFree === true,
             retransmits: 'parents',
-            limit: 1024,
+            limit: 1536,
             minPerCategory: 24,
             ...additionalOpts
         };
@@ -153,13 +156,17 @@ export class ChannelsList extends EventEmitter {
             return this.generatedCache.get(cacheKey);
         }
 
-        // Generate channels with error optas handling
+        // Generate channels with error handling
         let generated;
         try {
             generated = await generate(opts);
             if (!Array.isArray(generated)) {
                 console.warn('generate() did not return an array:', generated);
                 generated = [];
+            }
+            if (opts.retransmits === 'parents') {
+                await this.getAffiliatesIndex()
+                generated = generated.filter(ch => this.canonicalChannelName(ch.name) === ch.name)
             }
         } catch (err) {
             console.error('Error generating channels:', err);
@@ -222,13 +229,13 @@ export class ChannelsList extends EventEmitter {
         const list = await this.generate({
             freeOnly: onlyFree === true
         }).catch(e => console.error(e)) || []
-        const ret = {}
+        const categories = new Map()
         for (const ch of list) {
             if (!ch?.category || !ch?.name) continue
-            if (!ret[ch.category]) ret[ch.category] = []
-            ret[ch.category].push(ch.name)
+            if (!categories.has(ch.category)) categories.set(ch.category, new Set())
+            categories.get(ch.category).add(ch.name)
         }
-        return ret
+        return Object.fromEntries(Array.from(categories, ([category, names]) => [category, [...names]]))
     }
     updateChannelsIndex(refresh) {
         if (refresh === true || !this.channelsIndex || !Object.keys(this.channelsIndex).length || !this.channelsIndexAll || !Object.keys(this.channelsIndexAll).length) {
@@ -288,8 +295,8 @@ export class ChannelsList extends EventEmitter {
     // mode paid channels are filtered out of it: they stay identifiable (so they
     // can be told apart) but must not be offered back to the user.
     isDisplayed(name) {
-        if (!this.channelsIndex || !Object.keys(this.channelsIndex).length) return true
-        return !!this.channelsIndex[name]
+        if (!this.loaded && !this.baseCache) return true
+        return Object.hasOwn(this.channelsIndex, name)
     }
     buildChannelsIndex(data) {
         const index = {};
@@ -304,9 +311,6 @@ export class ChannelsList extends EventEmitter {
         keys.forEach(k => ret[k] = index[k]);
         return ret;
     }
-    normalizeChannelName(name) {
-        return String(name || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim()
-    }
     compareChannelNames(a, b) {
         a = String(a || '')
         b = String(b || '')
@@ -316,14 +320,21 @@ export class ChannelsList extends EventEmitter {
             return a.localeCompare(b)
         }
     }
-    // Affiliates (regional stations that retransmit a network) only exist in the
-    // package data, as the channels index is generated without them ('parents')
     async getAffiliatesIndex() {
         if (this.affiliatesIndex) return this.affiliatesIndex
         if (this.affiliatesPromise) return this.affiliatesPromise
         this.affiliatesPromise = (async () => {
-            const index = {}   // normalized network name -> [affiliate names]
-            const parents = {} // normalized affiliate name -> normalized network name
+            const labels = new Map()
+            const parents = new Map()
+            const aliases = new Map()
+            const register = (name, parent) => {
+                const key = normalizeChannelName(name)
+                if (!labels.has(key)) labels.set(key, name)
+                if (!parent) return
+                const parentKey = normalizeChannelName(parent)
+                if (!labels.has(parentKey)) labels.set(parentKey, parent)
+                if (key !== parentKey && !parents.has(key)) parents.set(key, parentKey)
+            }
             for (const code of this.countries) {
                 const data = await getChannels(code).catch(err => {
                     console.error('getChannels(' + code + ') error: ' + err)
@@ -333,69 +344,118 @@ export class ChannelsList extends EventEmitter {
                 for (const list of Object.values(data)) {
                     if (!Array.isArray(list)) continue
                     for (const ch of list) {
-                        if (!ch || !ch.name || !ch.retransmits) continue
-                        const name = String(ch.name).trim()
-                        const parent = this.normalizeChannelName(ch.retransmits)
-                        if (!name || !parent) continue
-                        if (!index[parent]) index[parent] = []
-                        if (!index[parent].includes(name)) index[parent].push(name)
-                        parents[this.normalizeChannelName(name)] = parent
+                        if (!ch?.name) continue
+                        register(ch.name, ch.retransmits)
+                        const target = normalizeChannelName(ch.name)
+                        for (const alias of ch.aliases || []) {
+                            const key = normalizeChannelName(alias)
+                            if (key && key !== target) aliases.set(key, target)
+                        }
                     }
                 }
+                // The Indonesian catalog still lists these as separate channels.
+                if (code === 'id') aliases.set('tvri', 'tvri nasional')
             }
-            // networks may point to sub-networks which point to their own stations
-            // ("Globo" <- "Rede Amazonica" <- "TV Acre"), so resolve the whole chain
-            const resolved = {}
-            for (const root of Object.keys(index)) {
-                const out = []
-                const seen = new Set([root])
-                const queue = [root]
-                while (queue.length) {
-                    for (const affiliate of (index[queue.shift()] || [])) {
-                        const key = this.normalizeChannelName(affiliate)
-                        if (!key || seen.has(key)) continue
-                        seen.add(key)
-                        out.push(affiliate)
-                        queue.push(key)
-                    }
+            const rootOf = key => {
+                const seen = new Set()
+                while (parents.has(key) || aliases.has(key)) {
+                    if (seen.has(key)) return
+                    seen.add(key)
+                    key = parents.get(key) || aliases.get(key)
                 }
-                resolved[root] = out
+                return key
             }
-            this.affiliatesParents = parents
-            this.affiliatesIndex = resolved
-            return resolved
+            const index = Object.create(null)
+            const names = new Map()
+            const affiliateKeys = new Set()
+            for (const [station] of parents) {
+                const root = rootOf(station)
+                if (!root) continue
+                if (!index[root]) index[root] = []
+                index[root].push(labels.get(station))
+                names.set(root, labels.get(root))
+                names.set(station, labels.get(root))
+                affiliateKeys.add(station)
+            }
+            for (const [name, target] of aliases) {
+                const root = rootOf(name)
+                if (!root || !labels.has(root)) continue
+                names.set(name, labels.get(root))
+                if (parents.has(target)) affiliateKeys.add(name)
+            }
+            for (const [key, name] of names) {
+                const joined = key.replaceAll(' ', '')
+                if (!names.has(joined) && !labels.has(joined)) {
+                    names.set(joined, name)
+                    if (affiliateKeys.has(key)) affiliateKeys.add(joined)
+                }
+            }
+            this.networkChannelNames = names
+            this.affiliateChannelKeys = affiliateKeys
+            this.affiliatesIndex = index
+            return index
         })().finally(() => {
             this.affiliatesPromise = null
         })
         return this.affiliatesPromise
     }
-    async getAffiliates(name, limit = 250) {
+    canonicalChannelName(name) {
+        for (const key of affiliateNameKeys(name)) {
+            if (this.networkChannelNames.has(key)) return this.networkChannelNames.get(key)
+        }
+        return name
+    }
+    isAffiliate(name) {
+        return affiliateNameKeys(name).some(key => this.affiliateChannelKeys.has(key))
+    }
+    collapseAffiliates(categories) {
+        const entries = Object.entries(categories)
+        const represented = new Set()
+        const replacements = new Map()
+        // Prefer the network entry already in the list, retaining its category
+        // and terms. An affiliate-only import can still name its network.
+        for (const [, channels] of entries) {
+            for (const channel of channels) {
+                const head = channel.split(',')[0].trim()
+                const canonical = this.canonicalChannelName(channel)
+                const network = canonical === channel ? this.canonicalChannelName(head) : canonical
+                if (network === head) represented.add(network)
+                else replacements.set(channel, network)
+            }
+        }
+        return Object.fromEntries(entries.map(([category, channels]) => {
+            const visible = []
+            for (const channel of channels) {
+                if (!replacements.has(channel)) {
+                    visible.push(channel)
+                    continue
+                }
+                const network = replacements.get(channel)
+                if (represented.has(network)) continue
+                represented.add(network)
+                visible.push(network)
+            }
+            return [category, visible]
+        }))
+    }
+    async getAffiliates(name, limit = Infinity) {
         if (!name || typeof (name) != 'string') return []
         const index = await this.getAffiliatesIndex().catch(err => {
             console.error('getAffiliatesIndex error: ' + err)
             return null
         })
         if (!index) return []
-        let key = this.normalizeChannelName(name)
-        if (!key) return []
-        const lookup = k => index[k] ? k : (this.affiliatesParents || {})[k]
-        // a network lists its own affiliates, while an affiliate lists its siblings
-        let parent = lookup(key)
-        if (!parent && String(name).includes(',')) {
-            // entries may carry a compact name ("SBT, SBT Rio"): retry with its head
-            key = this.normalizeChannelName(String(name).split(',')[0])
-            parent = key ? lookup(key) : null
-        }
-        const names = (parent ? (index[parent] || []) : []).filter(affiliate => {
-            return this.normalizeChannelName(affiliate) != key
+        const canonical = this.canonicalChannelName(name)
+        const head = canonical === name ? this.canonicalChannelName(name.split(',')[0]) : canonical
+        const names = (index[normalizeChannelName(head)] || []).filter(affiliate => {
+            return normalizeChannelName(affiliate) !== normalizeChannelName(name)
         })
         names.sort((a, b) => this.compareChannelNames(a, b))
         const ret = []
         for (const affiliate of names) {
             if (ret.length >= limit) break
-            const expanded = this.expandName(affiliate)
-            if (!expanded.name || !expanded.terms || !expanded.terms.length) continue
-            ret.push({ name: expanded.name, terms: expanded.terms, type: 'option' })
+            const terms = global.lists.tools.terms(affiliate)
+            ret.push({ name: affiliate, terms, type: 'option' })
         }
         return ret
     }
@@ -406,19 +466,40 @@ export class ChannelsList extends EventEmitter {
         return compact ? this.categories : this.expand(this.categories);
     }
     async setCategories(data, silent) {
-        this.categories = data;
-        this.channelsIndex = null;
-        await this.save();
-        console.log('Categories file imported');
+        if (!data || typeof data !== 'object' || Array.isArray(data) || Object.entries(data).some(([category, channels]) => {
+            return !this.validCategoryName(category) || !Array.isArray(channels) || channels.some(channel => {
+                return typeof channel !== 'string' || !this.channelName(channel)
+            })
+        })) {
+            throw new Error('Invalid channel list. Expected an object with an array of channel names for each category.')
+        }
+        await this.getAffiliatesIndex()
+        await this.save(data, true)
         if (silent !== true) {
             osd.show(lang.IMPORTED_FILE, 'fas fa-check-circle', 'options', 'normal');
         }
     }
+    validCategoryName(name) {
+        return typeof name === 'string' && !!name.trim() && !['__proto__', 'constructor', 'prototype'].includes(name)
+    }
+    channelName(compactName) {
+        return compactName.split(',')[0].trim()
+    }
+    orderCategories(categories) {
+        return Object.fromEntries(Object.keys(categories).sort().map(category => {
+            const channels = [...categories[category]].sort((a, b) => {
+                const left = this.channelName(a), right = this.channelName(b)
+                return left === right ? 0 : (left < right ? -1 : 1)
+            })
+            return [category, channels]
+        }))
+    }
+    copyCategories(categories) {
+        return Object.fromEntries(Object.entries(categories).map(([category, channels]) => [category, channels.slice()]))
+    }
     compactName(name, terms) {
-        if (terms && terms.length > 1 && terms != name) {
-            name += ', ' + (typeof(terms) == 'string' ? terms : terms.join(' '));
-        }
-        return name;
+        const value = Array.isArray(terms) ? terms.join(' ') : terms
+        return value && value !== name ? name + ', ' + value : name
     }
     expandName(name) {
         if (!name || typeof name !== 'string') {
@@ -467,65 +548,42 @@ export class ChannelsList extends EventEmitter {
         })
     }
     computeMods(base, current) {
-        const mods = { additions: {}, removals: {}, renames: {}, termChanges: {} }
-        // Validate inputs to prevent crashes on non-object values
-        if (!base || typeof base !== 'object' || !current || typeof current !== 'object') {
-            console.warn('computeMods: invalid base or current', typeof base, typeof current);
-            return mods;
+        const mods = {
+            additions: {},
+            removals: {},
+            addedCategories: Object.keys(current).filter(category => !Object.hasOwn(base, category)),
+            removedCategories: Object.keys(base).filter(category => !Object.hasOwn(current, category))
         }
-        // For each category in base and current
-        const allCats = new Set([...Object.keys(base), ...Object.keys(current)])
-        for (const cat of allCats) {
-            // Guard against non-array category values (caused "(o[r] || []).map is not a function")
-            const baseArr = Array.isArray(base[cat]) ? base[cat] : []
-            const currentArr = Array.isArray(current[cat]) ? current[cat] : []
-            const baseChannels = new Set(baseArr)
-            const currentChannels = new Set(currentArr)
-            // Additions: in current but not in base
-            const additions = [...currentChannels].filter(ch => !baseChannels.has(ch))
+        for (const [cat, channels] of Object.entries(current)) {
+            const baseChannels = new Set(Object.hasOwn(base, cat) ? base[cat] : [])
+            const currentChannels = new Set(channels)
+            const additions = channels.filter(ch => !baseChannels.has(ch))
             if (additions.length) {
                 mods.additions[cat] = additions
             }
-            // Removals: in base but not in current
             const removals = [...baseChannels].filter(ch => !currentChannels.has(ch))
             if (removals.length) {
                 mods.removals[cat] = removals
             }
         }
-        // For renames and term changes, compare expanded names
-        for (const cat of allCats) {
-            const baseChannels = (Array.isArray(base[cat]) ? base[cat] : []).map(ch => this.expandName(ch))
-            const currentChannels = (Array.isArray(current[cat]) ? current[cat] : []).map(ch => this.expandName(ch))
-            // Create maps for quick lookup
-            const baseMap = new Map(baseChannels.map(({ name, terms }) => [name, terms.join(' ')]))
-            const currentMap = new Map(currentChannels.map(({ name, terms }) => [name, terms.join(' ')]))
-            // Renames: same terms but different name? Wait, renames are when name changes
-            // Actually, since we're comparing full strings, renames would be if the compact string changed but name is same? No.
-            // Renames are explicit user actions, but in computeMods, we need to detect if a channel was renamed.
-            // But since names are keys, if name changed, it's a new addition and removal.
-            // For simplicity, assume no renames detected here; renames are handled separately in editing.
-            // For term changes: if name same but terms different
-            for (const [name, currentTerms] of currentMap) {
-                const baseTerms = baseMap.get(name)
-                if (baseTerms !== undefined && baseTerms !== currentTerms) {
-                    if (!mods.termChanges[cat]) mods.termChanges[cat] = {}
-                    mods.termChanges[cat][name] = currentTerms
-                }
-            }
-        }
         return mods
     }
     applyMods(base, mods) {
-        const result = JSON.parse(JSON.stringify(base)) // deep copy
+        if (Object.hasOwn(mods, 'replacement')) return mods.replacement
+        const result = this.copyCategories(base)
+        for (const category of (mods.addedCategories || [])) {
+            if (this.validCategoryName(category) && !Object.hasOwn(result, category)) result[category] = []
+        }
         // Apply removals
         for (const [cat, channels] of Object.entries(mods.removals || {})) {
-            if (result[cat]) {
+            if (Object.hasOwn(result, cat)) {
                 result[cat] = result[cat].filter(ch => !channels.includes(ch))
             }
         }
         // Apply additions
         for (const [cat, channels] of Object.entries(mods.additions || {})) {
-            if (!result[cat]) result[cat] = []
+            if (!this.validCategoryName(cat)) continue
+            if (!Object.hasOwn(result, cat)) result[cat] = []
             for (const ch of channels) {
                 if (!result[cat].includes(ch)) {
                     result[cat].push(ch)
@@ -534,10 +592,10 @@ export class ChannelsList extends EventEmitter {
         }
         // Apply renames (if any, but currently not used in computeMods)
         for (const [cat, renames] of Object.entries(mods.renames || {})) {
-            if (result[cat]) {
+            if (Object.hasOwn(result, cat)) {
                 result[cat] = result[cat].map(ch => {
                     const expanded = this.expandName(ch)
-                    const newName = renames[expanded.name]
+                    const newName = Object.hasOwn(renames, expanded.name) && renames[expanded.name]
                     if (newName) {
                         return this.compactName(newName, expanded.terms.join(' '))
                     }
@@ -547,56 +605,53 @@ export class ChannelsList extends EventEmitter {
         }
         // Apply term changes
         for (const [cat, changes] of Object.entries(mods.termChanges || {})) {
-            if (result[cat]) {
+            if (Object.hasOwn(result, cat)) {
                 result[cat] = result[cat].map(ch => {
                     const expanded = this.expandName(ch)
-                    const newTerms = changes[expanded.name]
-                    if (newTerms !== undefined) {
-                        return this.compactName(expanded.name, newTerms)
+                    if (Object.hasOwn(changes, expanded.name)) {
+                        return this.compactName(expanded.name, changes[expanded.name])
                     }
                     return ch
                 })
             }
         }
+        for (const category of (mods.removedCategories || [])) {
+            delete result[category]
+        }
         return result
-    }    
-    async save() {
-        if (!this.baseCache || typeof this.baseCache !== 'object') {
-            // Fallback: fetch base if not cached or invalid
-            this.baseCache = await this.get().catch(err => {
-                console.error('Failed to fetch base for save:', err)
-                return {}
-            })
-        }
-        // Ensure categories is a valid object before computing mods
-        if (!this.categories || typeof this.categories !== 'object') {
-            console.warn('save: invalid categories, resetting');
-            this.categories = {};
-        }
-        const mods = this.computeMods(this.baseCache, this.categories)
-        this.userMods = mods
-        let ordering = {};
-        Object.keys(this.categories).sort().forEach(k => {
-            if (!Array.isArray(this.categories[k]))
-                return;
-            ordering[k] = this.categories[k].map(String).sort((a, b) => {
-                let aa = a.indexOf(',');
-                let bb = b.indexOf(',');
-                aa = aa == -1 ? a : a.substr(0, aa);
-                bb = bb == -1 ? b : b.substr(0, bb);
-                return aa > bb ? 1 : -1;
-            });
-        });
-        this.categories = ordering;
-        this.updateChannelsIndex(true);
-        await storage.set(this.userModsKey, mods, {
-            permanent: true,
-            expiration: true
-        });
+    }
+    queueWrite(operation) {
+        this.pendingWrite = this.pendingWrite.catch(() => {}).then(operation)
+        return this.pendingWrite
+    }
+    save(data = this.categories, replace = false) {
+        const revision = ++this.editRevision
+        const categories = this.orderCategories(this.collapseAffiliates(data))
+        this.categories = this.copyCategories(categories)
+        return this.queueWrite(async () => {
+            try {
+                const mods = replace || Object.hasOwn(this.userMods, 'replacement')
+                    ? { replacement: categories }
+                    : this.computeMods(this.baseCache || await this.get(), categories)
+                await storage.set(this.userModsKey, mods, { permanent: true, expiration: true })
+                const saved = await storage.get(this.userModsKey)
+                if (JSON.stringify(saved) !== JSON.stringify(mods)) throw new Error('Unable to save the channel list')
+                this.userMods = mods
+                this.savedCategories = categories
+            } catch (err) {
+                if (revision === this.editRevision) this.categories = this.copyCategories(this.savedCategories)
+                throw err
+            }
+            if (!this.destroyed && revision === this.editRevision) {
+                this.updateChannelsIndex(true)
+                this.emit('changed')
+            }
+        })
     }
     destroy() {
         this.destroyed = true
         this.loaded = true
+        this.limiter.destroy()
         this.retryTimer && clearTimeout(this.retryTimer)
         this.emit('loaded')
         this.ready.done()

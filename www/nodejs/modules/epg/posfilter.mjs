@@ -2,6 +2,19 @@ import mega from '../mega/mega.js'
 
 const inflightByPath = new Map()
 
+function dedupeRecommendedProgrammes(entries) {
+    const seen = new Set()
+    return entries.filter(entry => {
+        const title = entry?.programme?.title
+        if (!entry?.recommendation || typeof title !== 'string') return true
+        const key = title.normalize('NFC').trim().replace(/\s+/g, ' ').toLowerCase()
+        if (!key) return true
+        if (seen.has(key)) return false
+        seen.add(key)
+        return true
+    })
+}
+
 const hasMetaStreamClass = entry => {
     if (!entry || typeof entry !== 'object') {
         return false
@@ -36,12 +49,12 @@ export default async function channelEpgPosFilter(entries, path) {
 
     const channelsApi = global?.channels
     if (!channelsApi || typeof channelsApi.epgChannelsAddLiveNow !== 'function') {
-        return entries
+        return dedupeRecommendedProgrammes(entries)
     }
 
     const metaEntries = entries.filter(isMetaChannelEntry)
     if (!metaEntries.length) {
-        return entries
+        return dedupeRecommendedProgrammes(entries)
     }
 
     const key = typeof path === 'string' ? path : ''
@@ -74,5 +87,5 @@ export default async function channelEpgPosFilter(entries, path) {
         console.error('Menu pos filter (EPG) trending update failed:', err)
     }
 
-    return entries
+    return dedupeRecommendedProgrammes(entries)
 }

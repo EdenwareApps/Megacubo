@@ -2,12 +2,12 @@
   "Entertainment": [
     {
       "name": "One",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Smash",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -17,66 +17,66 @@
     },
     {
       "name": "F Living",
-      "isFree": null,
+      "isFree": true,
       "website": "https://fliving.tv/",
       "priority": 5
     },
     {
       "name": "Melita More",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.melita.com/",
       "priority": 5
     },
     {
       "name": "NET",
-      "isFree": null,
+      "isFree": true,
       "website": "https://netondemand.mt/",
       "priority": 5
     },
     {
       "name": "Parliament of Malta",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.parlament.mt/",
       "priority": 5
     },
     {
       "name": "TSN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TSN 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TSN 3",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TSN 4",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TSN 5",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TSN 6",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TSN 7",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TSN 8",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -178,7 +178,7 @@
     },
     {
       "name": "BabyTV",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -188,27 +188,27 @@
     },
     {
       "name": "BBC News",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Boomerang",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Cartoon Network",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Club MTV",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "CNBC Europe",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -218,38 +218,38 @@
     },
     {
       "name": "CBS Reality",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Discovery Channel Europe",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Disney",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "E!",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Euronews",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Eurosport",
-      "isFree": false,
+      "isFree": null,
       "keywords": "eurosport -2",
       "priority": 10
     },
     {
       "name": "Eurosport 2",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
@@ -259,17 +259,17 @@
     },
     {
       "name": "Food Network",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "FX",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "FX Life",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -289,7 +289,7 @@
     },
     {
       "name": "HGTV",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -314,42 +314,42 @@
     },
     {
       "name": "MTV 00s",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV Global",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Nickelodeon Global",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sky News",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Travel Channel International",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "VH1 Classic",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -374,42 +374,42 @@
     },
     {
       "name": "Rai 2",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Rai 3",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Rai 4",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Rai 5",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Rai YoYo",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Rai Gulp",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Rai News 24",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Rai Premium",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -419,12 +419,12 @@
     },
     {
       "name": "Rete 4",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canale 5",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -434,7 +434,7 @@
     },
     {
       "name": "Boing",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -465,14 +465,14 @@
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "priority": 7
     }
   ],
   "Movies & Series": [
     {
       "name": "Tokis",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.go.com.mt/tv/tokis/",
       "priority": 5
     }
@@ -480,7 +480,7 @@
   "News": [
     {
       "name": "TVMnews+",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvmi.mt/live/3",
       "priority": 5
     }
@@ -497,7 +497,7 @@
   "Music Videos": [
     {
       "name": "Xejk",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.xejkmalta.com/",
       "priority": 5
     }

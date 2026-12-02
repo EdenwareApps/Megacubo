@@ -2,7 +2,7 @@
   "Auto": [
     {
       "name": "100% Auto Moto",
-      "isFree": null,
+      "isFree": true,
       "shortName": "1AMT",
       "priority": 5
     }
@@ -15,7 +15,7 @@
     },
     {
       "name": "BBG News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bbgnews.bg/",
       "priority": 5
     },
@@ -27,7 +27,7 @@
     },
     {
       "name": "Bulgaria 24",
-      "isFree": null,
+      "isFree": true,
       "website": "http://bulgaria24.tv/",
       "priority": 5
     },
@@ -39,24 +39,24 @@
     },
     {
       "name": "newsONE",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nova News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nova.bg/novanews",
       "priority": 5
     },
     {
       "name": "PIK",
-      "isFree": null,
+      "isFree": true,
       "website": "https://pik.bg/",
       "priority": 5
     },
     {
       "name": "TVN-Bulgaria",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tvn.bg/",
       "priority": 5
     }
@@ -64,93 +64,92 @@
   "Sports": [
     {
       "name": "Sportal.bg",
-      "isFree": null,
       "priority": 10
     },
     {
       "name": "b1b.box",
-      "isFree": null,
+      "isFree": true,
       "website": "https://b1b.tv/",
       "priority": 5
     },
     {
       "name": "B1B Sport",
-      "isFree": null,
+      "isFree": true,
       "website": "https://b1bsport.bg/",
       "priority": 10
     },
     {
       "name": "Diema Sport",
-      "isFree": null,
+      "isFree": true,
       "keywords": "diema sport -2 -4k -3",
       "website": "https://diemaxtra.nova.bg/diemasport",
       "priority": 10
     },
     {
       "name": "Diema Sport 2",
-      "isFree": null,
+      "isFree": true,
       "keywords": "diema sport 2 -4k",
       "website": "https://diemaxtra.nova.bg/diemasport2",
       "priority": 10
     },
     {
       "name": "Diema Sport 2 4K",
-      "isFree": null,
+      "isFree": true,
       "website": "https://diemaxtra.nova.bg/diemasport2",
       "priority": 10
     },
     {
       "name": "Diema Sport 3",
-      "isFree": null,
+      "isFree": true,
       "keywords": "diema sport 3 -4k",
       "website": "https://diemaxtra.nova.bg/diemasport3",
       "priority": 10
     },
     {
       "name": "Diema Sport 3 4K",
-      "isFree": null,
+      "isFree": true,
       "website": "https://diemaxtra.nova.bg/diemasport3",
       "priority": 10
     },
     {
       "name": "Max Sport",
-      "isFree": null,
+      "isFree": true,
       "website": "https://maxsport.live/",
       "priority": 10
     },
     {
       "name": "Max Sport 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://maxsport.live/",
       "priority": 10
     },
     {
       "name": "Max Sport 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://maxsport.live/",
       "priority": 10
     },
     {
       "name": "Max Sport 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://maxsport.live/",
       "priority": 10
     },
     {
       "name": "Nova Sport",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sport.novatv.bg/",
       "priority": 10
     },
     {
       "name": "Sportal",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sportal.bg/",
       "priority": 10
     },
     {
       "name": "Sport+",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tvplus.bg/",
       "priority": 10
     }
@@ -158,82 +157,82 @@
   "Entertainment": [
     {
       "name": "BTK",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "City",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DSTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Evrokom",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Light",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MM",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "This is Bulgaria",
-      "isFree": null,
+      "isFree": true,
       "website": "http://hd.traveltv.bg/",
       "priority": 5
     },
     {
       "name": "Travel",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vibee",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Wness",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Agro",
-      "isFree": null,
+      "isFree": true,
       "website": "https://agrotv.bg/",
       "priority": 5
     },
     {
       "name": "Alfa",
-      "isFree": null,
+      "isFree": true,
       "website": "http://alfatv.online/",
       "priority": 5
     },
     {
       "name": "BG-Dnes",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bg-dnes.tv/",
       "priority": 5
     },
     {
       "name": "BG+",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bgplus.bg/",
       "priority": 5
     },
     {
       "name": "BNT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bnt1.bnt.bg/",
       "priority": 5
     },
@@ -257,7 +256,7 @@
     },
     {
       "name": "BSTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bstv.bg/",
       "priority": 5
     },
@@ -276,53 +275,53 @@
     },
     {
       "name": "Bulsat Info",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bulsatcom.bg/televiziya/televizionni-kanali/",
       "priority": 5
     },
     {
       "name": "Code Fashion",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv.codefashion.bg/",
       "priority": 5
     },
     {
       "name": "Code Health",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.codehealth.bg/",
       "priority": 5
     },
     {
       "name": "comedy.box",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.bulsatcom.bg/",
       "priority": 5
     },
     {
       "name": "Comedy+",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Diana Kabel",
-      "isFree": null,
+      "isFree": true,
       "website": "https://dtv.bg/",
       "priority": 5
     },
     {
       "name": "Diema Family",
-      "isFree": null,
+      "isFree": true,
       "website": "https://diemafamily.nova.bg/",
       "priority": 5
     },
     {
       "name": "Discovery",
-      "isFree": false,
+      "isFree": true,
       "priority": 7
     },
     {
       "name": "Dr. Fit",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.intheboxtv.eu/",
       "priority": 5
     },
@@ -334,53 +333,53 @@
     },
     {
       "name": "Eurocom",
-      "isFree": null,
+      "isFree": true,
       "website": "https://eurocom.bg/",
       "priority": 5
     },
     {
       "name": "EuroFolk",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv.eurofolk.com/en",
       "priority": 5
     },
     {
       "name": "Fantazzy",
-      "isFree": null,
+      "isFree": true,
       "website": "https://fantazzy.tv/",
       "priority": 5
     },
     {
       "name": "Hobby Lov",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Hobby",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.hobbytv.bg/",
       "priority": 5
     },
     {
       "name": "Home One",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kanal",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rn-tv.com/%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB-0/",
       "priority": 5
     },
     {
       "name": "Kanal 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kanal3.bg/",
       "priority": 5
     },
     {
       "name": "Kanal 6",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kanal6.tv/",
       "priority": 5
     },
@@ -392,243 +391,243 @@
     },
     {
       "name": "MU-Vi.tv",
-      "isFree": null,
+      "isFree": true,
       "website": "http://mu-vi.tv/",
       "priority": 5
     },
     {
       "name": "Nova",
-      "isFree": null,
+      "isFree": true,
       "keywords": "nova -news -sport",
       "website": "https://nova.bg/",
       "priority": 5
     },
     {
       "name": "Planet Earth",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "POTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RMTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SKAT",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.skat.bg/",
       "priority": 5
     },
     {
       "name": "Soul & Pepper",
-      "isFree": null,
+      "isFree": true,
       "website": "https://soulandpepper.tv/",
       "priority": 5
     },
     {
       "name": "Telemedia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv1.bg/",
       "priority": 5
     },
     {
       "name": "TVart",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvart.info/",
       "priority": 5
     },
     {
       "name": "TV Darts",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bbgnews.bg/",
       "priority": 5
     },
     {
       "name": "TV Dobrudzha",
-      "isFree": null,
+      "isFree": true,
       "website": "https://dobrudjatv.net/",
       "priority": 5
     },
     {
       "name": "TV Evropa",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvevropa.com/",
       "priority": 5
     },
     {
       "name": "TV Shumen",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvshumen.tv/",
       "priority": 5
     },
     {
       "name": "TV Stara Zagora",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvstz.com/",
       "priority": 5
     },
     {
       "name": "TV Stoychev",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvstoichev.com/",
       "priority": 5
     },
     {
       "name": "TVT",
-      "isFree": null,
+      "isFree": true,
       "website": "http://see.bg/",
       "priority": 5
     },
     {
       "name": "TV Vraca",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Zagora",
-      "isFree": null,
+      "isFree": true,
       "website": "https://zagoranews.bg/category/%D1%82%D0%B2-%D0%B7%D0%B0%D0%B3%D0%BE%D1%80%D0%B0/",
       "priority": 5
     },
     {
       "name": "Vivacom Arena",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.vivacom.bg/bg/tv/ceni-i-oferti/vivacom-arena",
       "priority": 5
     },
     {
       "name": "VTK",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.armymedia.bg/",
       "priority": 5
     },
     {
       "name": "Woman",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Music Videos": [
     {
       "name": "359TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://359hiphop.com/live/",
       "priority": 5
     },
     {
       "name": "Balkanika",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.balkanika.tv/",
       "priority": 5
     },
     {
       "name": "BG Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bgmusic.tv/",
       "priority": 5
     },
     {
       "name": "BOX",
-      "isFree": null,
+      "isFree": true,
       "website": "https://box-tv.bg/",
       "priority": 5
     },
     {
       "name": "Fen Folk",
-      "isFree": null,
+      "isFree": true,
       "website": "https://fenfolktv.bg/",
       "priority": 5
     },
     {
       "name": "Fen",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.fentv.bg/",
       "priority": 5
     },
     {
       "name": "Folklor",
-      "isFree": null,
+      "isFree": true,
       "website": "http://folklor.tv/",
       "priority": 5
     },
     {
       "name": "Hit Mix Music",
-      "isFree": null,
+      "isFree": true,
       "website": "http://hitmixmusic.bg/",
       "priority": 5
     },
     {
       "name": "Magic",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.magic.bg/",
       "priority": 5
     },
     {
       "name": "Planeta 4K",
-      "isFree": null,
+      "isFree": true,
       "website": "http://planeta.tv/",
       "priority": 5
     },
     {
       "name": "Planeta Folk",
-      "isFree": null,
+      "isFree": true,
       "website": "http://planeta.tv/bg/planeta-folk/",
       "priority": 5
     },
     {
       "name": "Planeta",
-      "isFree": null,
+      "isFree": true,
       "website": "http://planeta.tv/",
       "priority": 5
     },
     {
       "name": "Roma",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.romatv.bg/",
       "priority": 5
     },
     {
       "name": "The Voice",
-      "isFree": null,
+      "isFree": true,
       "website": "https://thevoice.bg/",
       "priority": 5
     },
     {
       "name": "Tiankov Folk",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tiankov.com/watch-online/",
       "priority": 5
     },
     {
       "name": "Tiankov Orient Folk",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tiankov.com/watch-online/",
       "priority": 5
     },
     {
       "name": "TV Rodina",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvrodina.com/",
       "priority": 5
     },
     {
       "name": "V2Beat",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.vibee.tv/webpage-player/",
       "priority": 5
     }
@@ -636,13 +635,13 @@
   "Movies & Series": [
     {
       "name": "action.box",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.bulsatcom.bg/",
       "priority": 5
     },
     {
       "name": "Action+",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tvplus.bg/",
       "priority": 5
     },
@@ -666,55 +665,55 @@
     },
     {
       "name": "cine.box",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bulsatcom.bg/",
       "priority": 5
     },
     {
       "name": "Cinema+",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tvplus.bg/",
       "priority": 5
     },
     {
       "name": "Diema",
-      "isFree": null,
+      "isFree": true,
       "keywords": "diema -family -sport -2 -4k -3",
       "website": "https://diema.nova.bg/",
       "priority": 5
     },
     {
       "name": "Kino Nova",
-      "isFree": null,
+      "isFree": true,
       "website": "http://kinonova.bg/",
       "priority": 5
     },
     {
       "name": "Movie Star",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nostalgia",
-      "isFree": null,
+      "isFree": true,
       "website": "http://nostalgia.bg/",
       "priority": 5
     },
     {
       "name": "Star",
-      "isFree": null,
+      "isFree": true,
       "website": "http://starchannel-bg.com/",
       "priority": 5
     },
     {
       "name": "Star Crime",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.starchannel-bg.com/",
       "priority": 5
     },
     {
       "name": "Star Life",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.starchannel-bg.com/",
       "priority": 5
     }
@@ -754,7 +753,7 @@
   "Education & Culture": [
     {
       "name": "Crime + Investigation",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.historytv.eu/bg/crime-investigation-bg",
       "priority": 5
     },
@@ -766,7 +765,7 @@
     },
     {
       "name": "History",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.historytv.eu/bg/history-bg",
       "priority": 7
     },
@@ -784,14 +783,14 @@
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": true,
       "keywords": "national geographic -wild",
       "website": "http://www.natgeotv.com/bg",
       "priority": 7
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "website": "http://natgeotv.com/bg/wild",
       "priority": 7
     },
@@ -803,19 +802,19 @@
     },
     {
       "name": "Viasat Explore",
-      "isFree": false,
+      "isFree": true,
       "website": "https://viasatexplore.bg/",
       "priority": 5
     },
     {
       "name": "Viasat History",
-      "isFree": false,
+      "isFree": true,
       "website": "https://viasathistory.bg/",
       "priority": 7
     },
     {
       "name": "Viasat Nature",
-      "isFree": false,
+      "isFree": true,
       "website": "https://viasatnature.bg/",
       "priority": 5
     }
@@ -823,49 +822,49 @@
   "Kids": [
     {
       "name": "Disney",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tv.disney.bg/",
       "priority": 5
     },
     {
       "name": "Disney Junior",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tv.disney.bg/whats-on/disney-junior",
       "priority": 5
     },
     {
       "name": "EKids",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.ekids.bg/",
       "priority": 5
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nick.bg/",
       "priority": 5
     },
     {
       "name": "Nick Jr.",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nickjr.com/",
       "priority": 5
     },
     {
       "name": "Nicktoons",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nicktoons.bg/",
       "priority": 5
     },
     {
       "name": "RING",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.btv.bg/ring/",
       "priority": 5
     },
     {
       "name": "Super Toons",
-      "isFree": null,
+      "isFree": true,
       "website": "https://supertoons.bg/",
       "priority": 5
     }

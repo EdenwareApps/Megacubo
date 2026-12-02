@@ -2,36 +2,36 @@
   "Music Videos": [
     {
       "name": "Sky Folk",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Balkan Music",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.balkanika.tv/",
       "priority": 5
     },
     {
       "name": "Folk",
-      "isFree": null,
+      "isFree": true,
       "website": "https://stream.nasatv.com.mk/folktv/",
       "priority": 5
     },
     {
       "name": "Hi Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.himusic.tv",
       "priority": 5
     },
     {
       "name": "Jazz",
-      "isFree": null,
+      "isFree": true,
       "website": "https://stream.nasatv.com.mk/jazztv/",
       "priority": 5
     },
     {
       "name": "Love",
-      "isFree": null,
+      "isFree": true,
       "website": "https://stream.nasatv.com.mk/lovetv/",
       "priority": 5
     },
@@ -43,25 +43,25 @@
     },
     {
       "name": "Rock",
-      "isFree": null,
+      "isFree": true,
       "website": "https://stream.nasatv.com.mk/rocktv/",
       "priority": 5
     },
     {
       "name": "Star Folk",
-      "isFree": null,
+      "isFree": true,
       "website": "https://starfolk.net/",
       "priority": 5
     },
     {
       "name": "Star Plus Televizija",
-      "isFree": false,
+      "isFree": true,
       "website": "https://starplustv.com/",
       "priority": 5
     },
     {
       "name": "TopEstrada",
-      "isFree": null,
+      "isFree": true,
       "website": "https://topestrada.tv/",
       "priority": 5
     }
@@ -69,7 +69,7 @@
   "Entertainment": [
     {
       "name": "Alfa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://alfa.mk/",
       "priority": 5
     },
@@ -81,31 +81,31 @@
     },
     {
       "name": "Cool",
-      "isFree": null,
+      "isFree": true,
       "website": "https://stream.nasatv.com.mk/cooltv/",
       "priority": 5
     },
     {
       "name": "Kanal 5",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kanal5.com.mk/",
       "priority": 5
     },
     {
       "name": "Kanal 8",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.kanal8.mk/",
       "priority": 5
     },
     {
       "name": "Klan Macedonia",
-      "isFree": null,
+      "isFree": true,
       "website": "http://klanmacedonia.mk/",
       "priority": 5
     },
     {
       "name": "Koha",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvkoha.tv/",
       "priority": 5
     },
@@ -117,19 +117,19 @@
     },
     {
       "name": "Makedonsko Sonce",
-      "isFree": null,
+      "isFree": true,
       "website": "http://makedonskosonce.com/",
       "priority": 5
     },
     {
       "name": "M-Net",
-      "isFree": false,
+      "isFree": true,
       "website": "https://mnet.mk/",
       "priority": 5
     },
     {
       "name": "MRT",
-      "isFree": null,
+      "isFree": true,
       "keywords": "mrt 1 -sat",
       "website": "https://www.mrt.com.mk/",
       "priority": 5
@@ -154,13 +154,13 @@
     },
     {
       "name": "MTM",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mtm.mk/",
       "priority": 5
     },
     {
       "name": "Nasa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nasatv.com.mk/",
       "priority": 5
     },
@@ -172,46 +172,46 @@
     },
     {
       "name": "Sitel",
-      "isFree": null,
+      "isFree": true,
       "website": "https://sitel.com.mk/",
       "priority": 5
     },
     {
       "name": "Spektra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://spektra.com.mk/",
       "priority": 5
     },
     {
       "name": "Sutel",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Televizija Kobra",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Televizija Protel",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Televizija Star",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvstar.com.mk/",
       "priority": 5
     },
     {
       "name": "Telma",
-      "isFree": null,
+      "isFree": true,
       "website": "https://telma.com.mk/",
       "priority": 5
     },
     {
       "name": "Tera",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -222,7 +222,7 @@
     },
     {
       "name": "TV 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.24.mk/",
       "priority": 5
     },
@@ -234,50 +234,50 @@
     },
     {
       "name": "TV Edo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV ERA",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Festa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvfesta.mk/",
       "priority": 5
     },
     {
       "name": "TV Globi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://globi.mk/",
       "priority": 5
     },
     {
       "name": "TV Gurra",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Iris",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Kaltrina",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Kanal VIS",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kanalvis.com/",
       "priority": 5
     },
     {
       "name": "TV KISS & Menada",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -288,65 +288,65 @@
     },
     {
       "name": "TV NOVA 12",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvnova12.mk/",
       "priority": 5
     },
     {
       "name": "TV Orbis",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvorbis.com.mk/",
       "priority": 5
     },
     {
       "name": "TVPlus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Pollogu",
-      "isFree": null,
+      "isFree": true,
       "website": "https://pollogu.mk",
       "priority": 5
     },
     {
       "name": "TV Shenja",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Sonce",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tv-sonce.com/tv-sonce.com",
       "priority": 5
     },
     {
       "name": "TV Svet",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Uskana",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.uskana.mk/",
       "priority": 5
     },
     {
       "name": "TV Zdravkin",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "News": [
     {
       "name": "M-Net Info",
-      "isFree": false,
+      "isFree": true,
       "website": "https://info.mnet.mk/",
       "priority": 5
     },
     {
       "name": "News33.tv",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.news33.tv/",
       "priority": 5
     }
@@ -354,7 +354,7 @@
   "Kids": [
     {
       "name": "M-Net Kids",
-      "isFree": false,
+      "isFree": true,
       "website": "https://kids.mnet.mk/",
       "priority": 5
     }
@@ -362,7 +362,7 @@
   "Sports": [
     {
       "name": "M-Net Sport",
-      "isFree": false,
+      "isFree": true,
       "website": "http://sport.mnet.mk/",
       "priority": 10
     },

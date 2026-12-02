@@ -153,6 +153,7 @@ function makeNodeBundle({ input, output, babelOpts, extraPlugins = [], externals
     }),
     commonjs({ 
       sourcemap: isMainProcess ? false : true, // Disable sourcemap for main process
+      dynamicRequireRoot: fs.realpathSync.native('.'),
       dynamicRequireTargets: [
         'node_modules/node-ssdp/lib/server.js',
         'node_modules/*/lib/server.js',

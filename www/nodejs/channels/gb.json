@@ -1,56 +1,6 @@
 {
   "Religious": [
     {
-      "name": "Ahlulbayt",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Akaal",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "British Muslim",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Eman",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Fadak",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "God TV UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Iqra Bangla",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Iqra",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Islam",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Loveworld",
-      "isFree": true,
-      "priority": 4
-    },
-    {
       "name": "ACTS",
       "isFree": true,
       "website": "https://www.ariseuk.org/about-us",
@@ -84,13 +34,6 @@
       "name": "Faith World",
       "isFree": true,
       "website": "https://www.faithworldtv.com/",
-      "priority": 4
-    },
-    {
-      "name": "GOD",
-      "isFree": true,
-      "keywords": "god tv -asia",
-      "website": "https://www.god.tv/",
       "priority": 4
     },
     {
@@ -136,17 +79,6 @@
       "priority": 4
     },
     {
-      "name": "Islam Channel Urdu",
-      "isFree": true,
-      "website": "https://www.islamchannelurdu.tv/",
-      "priority": 4
-    },
-    {
-      "name": "JKM Church",
-      "isFree": true,
-      "priority": 4
-    },
-    {
       "name": "Kalemeh",
       "isFree": true,
       "website": "https://kalemeh.tv/",
@@ -174,12 +106,6 @@
       "name": "Miracle",
       "isFree": true,
       "website": "https://www.miracletv.co/",
-      "priority": 4
-    },
-    {
-      "name": "MTA1 World",
-      "isFree": true,
-      "website": "https://www.mta.tv/",
       "priority": 4
     },
     {
@@ -279,597 +205,122 @@
       "priority": 4
     },
     {
-      "name": "International BBC television channels",
+      "name": "Sikh Channel",
       "isFree": true,
+      "website": "https://sikhchannel.tv/",
       "priority": 4
     },
     {
-      "name": "Regional",
+      "name": "Takbeer",
       "isFree": true,
+      "website": "http://takbeer.tv/",
       "priority": 4
     },
     {
-      "name": "BBC Scotland",
+      "name": "TBN UK",
       "isFree": true,
+      "website": "https://www.tbnuk.org/",
       "priority": 4
     },
     {
-      "name": "BBC News",
+      "name": "Islam Channel Urdu",
       "isFree": true,
+      "website": "https://www.islamchannelurdu.tv/",
       "priority": 4
     },
     {
-      "name": "In Scottish Gaelic",
+      "name": "MTA1 World",
       "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "STV",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "UTV",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "E 4",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "MTV",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Nickelodeon",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Nick Jr",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Nicktoons",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Comedy Central",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "True Crime",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Legend",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Legend Xtra",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Colors",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Challenge",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Sky Kids",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky History",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky History 2",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Crime & Investigation",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Blaze",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Sky Cinema Premiere",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Cinema Select",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Cinema Hits",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Cinema Greats",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Cinema Animation",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Cinema Family",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Cinema Action",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Cinema Comedy",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Cinema Drama",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Cinema Thriller",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Cinema Sci Fi Horror",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports Box Office",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports Main Event",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports Premier League",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports Football",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports Cricket",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports Golf",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports Tennis",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports Action",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports +",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports Mix",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Discovery",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Animal Planet",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "TLC",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Investigation Discovery",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Discovery Science",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "DMAX",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Food Network",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Quest",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Really",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Boomerang",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Cartoon Network",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Cartoonito",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "TNT Sports",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "TNT Sports 3",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Disney Jr",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "GREAT! Movies",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "GREAT! Action",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "GREAT! Romance",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "GREAT!",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Welsh",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Irish",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "National Geographic",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Nat Geo Wild",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "This is a simulcast of the local That's TV service with the local news taken out",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "All Perspectives Ltd",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Talk",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Premier Sports",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Racing UK Ltd",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "MUTV",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "GINX eSports",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Extreme",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "QVC",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Free to air",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Ideal Extra",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Best Direct International",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Sunshine Cruise Holidays Ltd",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "GGC Ltd",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Hobby Maker",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Must Have Ideas Ltd",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "TJC",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Canis 107 Ltd",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Txt Me TV Ltd",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Bloomberg",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Channelbox carries Euronews English - Euronews Russian and Africanews",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "NDTV World",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "India Today",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Ahlebait TV Network Ltd",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Ahlulbayt TV Ltd",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Akaal Channel Ltd",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Al Arabiya News Channel FZ LLC",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "ARY Group",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Channel S Plus Ltd",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Vision TV Network",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Channel i Ltd",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Channel S Global Ltd",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Enterr10 Television Network",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Eman Channel Ltd",
-      "isFree": true,
-      "priority": 4
+      "website": "https://www.mta.tv/",
+      "priority": 4,
+      "keywords": "mta 1 -english -original -urdu"
     },
     {
-      "name": "Hellenic Television Ltd",
+      "name": "British Muslim",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "Mohammed Ali Harrath",
+      "name": "Fadak",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "Kanshi TV Ltd",
+      "name": "God TV UK",
       "isFree": true,
-      "priority": 4
+      "priority": 4,
+      "website": "https://www.god.tv/",
+      "keywords": "god tv -asia"
     },
     {
-      "name": "Dawat e Islami",
+      "name": "Iqra Bangla",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "Middlesex Broadcasting Corporation Ltd",
+      "name": "Loveworld",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "Ahmadiyya Muslim Association",
+      "name": "JKM Church",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "Al Ehya Digital Television Ltd",
+      "name": "Iqraa",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "NTV",
+      "name": "MTA 1 English",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "Phoenix Television",
+      "name": "MTA 1 Original",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "Paul E Commerce Private Ltd",
+      "name": "MTA 1 Urdu",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "PTC Network",
+      "name": "MTA 2",
       "isFree": true,
+      "keywords": "mta 2 -urdu",
       "priority": 4
     },
     {
-      "name": "Jaag Broadcasting Systems Ltd",
+      "name": "MTA 2 Urdu",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "Sangat TV Ltd",
+      "name": "MTA 3",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "TV Legal Ltd",
+      "name": "MTA Africa",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "Venus TV Ltd",
+      "name": "Sangat Television",
       "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Sony Entertainment Television Asia",
-      "isFree": false,
-      "priority": 4
+      "priority": 4,
+      "website": "http://sangattelevision.org/"
     },
     {
-      "name": "Takbeer TV Ltd",
+      "name": "Ahlulbayt",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "Light Upon Light Media Ltd",
+      "name": "Akaal",
       "isFree": true,
       "priority": 4
     },
@@ -884,452 +335,7 @@
       "priority": 4
     },
     {
-      "name": "TBN",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Entertainment Hub UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Comedy Hub UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "The Jamie Oliver Channel UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Tiny Pop UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "That's TV UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Ketchup TV UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Ketchup Too UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "BBC Scotland UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "FightBox UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Stingray iConcerts",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "BBC Red Button 1 UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Notts TV UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "TNT Sports 5 UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "TNT Sports 6 UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "TNT Sports 7 UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "TNT Sports 8 UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "TNT Sports 9 UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "TNT Sports 10 UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Inspiration TV UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Trace Sport Stars UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "MTV 00's UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "MTV 80s UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Al Jazeera English UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "MTV 90's UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Club MTV Europe UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Nautical Channel UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Smithsonian Channel UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Planet Rock UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Epic Drama UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Viasat Nature UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Viasat History UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Viasat Explore UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports Main Event UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sci Fi UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Investigation Discovery UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "ITV 1 UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "ITV2 UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "ITV3 UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "ITV4 UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "ITV Quiz UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "More4 UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Nat Geo Wild UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "National Geographic UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Nick Jr UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Pop UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Premier Sports 1 UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Premier Sports 2 UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Quest UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Racing UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Sky Crime UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Really UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Sky Arts UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Witness UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sci Fi & Horror UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Cinema Thriller UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky News UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports F1 UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports Football UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports Cricket UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports Golf UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Talking Pictures UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "TLC UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "U&W UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "U&Yesterday UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports Mix UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "PBS America UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "5Select UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Star Bharat UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Colors Rishtey UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Red Bull TV UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Sky Cinema Hits UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Cinema Greats UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Action UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Family UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Cinema Premiere UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Local TV Tyne & Wear UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "ITV Wales UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "B4U Music UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "TNT Sport Box Office 1 UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "TNT Sport Box Office 2 UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "STV UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
       "name": "EWTN UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Kix UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Liverpool FC TV UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "London Live UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Movies 24 UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Nicktoons UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Mix UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Great! Action UK",
       "isFree": true,
       "priority": 4
     },
@@ -1339,17 +345,7 @@
       "priority": 4
     },
     {
-      "name": "Islam Channel Urdu UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
       "name": "Madani Channel UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Takbeer TV UK",
       "isFree": true,
       "priority": 4
     },
@@ -1359,637 +355,244 @@
       "priority": 4
     },
     {
-      "name": "Brit Asia TV UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Quest Red UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "QVC UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Sky Atlantic UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Cinema Select UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports Premiere League UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports Racing UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Great! Movies UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Sony Entertainment UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Rishtey Cineplex UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Great! Classic UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Great! TV UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Crime & Investigation UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Now 80s UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Clubland TV UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Channel AKA UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Heart TV UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "My5 UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Blaze UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "BBC One Scotland UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "BBC One Northern Ireland UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "BBC One Wales UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "PCNE UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Now 70s UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Food XP UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
       "name": "Iqra TV UK",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "Geo TV UK",
+      "name": "Inspiration TV UK",
+      "isFree": true,
+      "priority": 4
+    }
+  ],
+  "News": [
+    {
+      "name": "92 News UK",
+      "isFree": true,
+      "priority": 5
+    },
+    {
+      "name": "Arise News",
+      "isFree": true,
+      "priority": 5
+    },
+    {
+      "name": "Bloomberg EU",
+      "isFree": true,
+      "keywords": "bloomberg eu -event",
+      "priority": 5
+    },
+    {
+      "name": "Bloomberg EU Event",
+      "isFree": true,
+      "priority": 5
+    },
+    {
+      "name": "Bloomberg+ 4K",
+      "isFree": true,
+      "priority": 5
+    },
+    {
+      "name": "CNN International",
+      "isFree": true,
+      "priority": 5
+    },
+    {
+      "name": "Euronews",
+      "isFree": true,
+      "website": "https://www.euronews.com",
+      "priority": 5
+    },
+    {
+      "name": "GB News",
+      "isFree": true,
+      "website": "https://www.gbnews.com",
+      "priority": 5
+    },
+    {
+      "name": "Iran International",
+      "isFree": true,
+      "priority": 5
+    },
+    {
+      "name": "RT UK",
+      "isFree": true,
+      "priority": 5
+    },
+    {
+      "name": "Sky News",
+      "isFree": true,
+      "keywords": "sky news -extra",
+      "website": "https://news.sky.com",
+      "priority": 5
+    },
+    {
+      "name": "Sky News Extra",
+      "isFree": true,
+      "priority": 5
+    },
+    {
+      "name": "Afghanistan International",
+      "isFree": true,
+      "website": "https://www.afintl.com/",
+      "priority": 5
+    },
+    {
+      "name": "Almadaria",
+      "isFree": true,
+      "website": "https://en.almadariatv.com/",
+      "priority": 5
+    },
+    {
+      "name": "Almagharibia",
+      "isFree": true,
+      "website": "https://almagharibia.tv/",
+      "priority": 5
+    },
+    {
+      "name": "Al Mustakillah",
+      "isFree": true,
+      "website": "http://www.almustakillah.com/",
+      "priority": 5
+    },
+    {
+      "name": "BBC Arabic",
+      "isFree": true,
+      "website": "https://www.bbc.com/arabic",
+      "priority": 5
+    },
+    {
+      "name": "BBC Persian",
+      "isFree": true,
+      "website": "https://www.bbc.com/persian",
+      "priority": 5
+    },
+    {
+      "name": "CGTN Europe",
+      "isFree": true,
+      "website": "https://www.cgtn.com/tv",
+      "priority": 5
+    },
+    {
+      "name": "CNBC Europe",
+      "isFree": true,
+      "website": "https://www.cnbc.com/europe-television/",
+      "priority": 5
+    },
+    {
+      "name": "CNBC UK",
+      "isFree": true,
+      "website": "http://www.cnbc.com/europe-television/",
+      "priority": 5
+    },
+    {
+      "name": "DM News",
+      "isFree": true,
+      "website": "https://dmnews.co.uk/",
+      "priority": 5
+    },
+    {
+      "name": "Dunya News UK",
+      "isFree": true,
+      "website": "https://dunyanews.tv/",
+      "priority": 5
+    },
+    {
+      "name": "Euro Genc",
+      "isFree": true,
+      "website": "https://www.eurogenctv.com/",
+      "priority": 5
+    },
+    {
+      "name": "IraneFarda",
+      "isFree": true,
+      "website": "http://iranefardalive.com/",
+      "priority": 5
+    },
+    {
+      "name": "LuaLua",
+      "isFree": true,
+      "website": "https://lualuatv.net/",
+      "priority": 5
+    },
+    {
+      "name": "Ocean News Network",
+      "isFree": true,
+      "website": "https://onntv.tv/live/",
+      "priority": 5
+    },
+    {
+      "name": "Shabelle",
+      "isFree": true,
+      "website": "https://shabellemedia.com/",
+      "priority": 5
+    },
+    {
+      "name": "Siraj",
+      "isFree": true,
+      "website": "https://sabeelfoundation.org/",
+      "priority": 5
+    },
+    {
+      "name": "Sky News International",
+      "isFree": true,
+      "website": "http://www.skynewsinternational.com/",
+      "priority": 5
+    },
+    {
+      "name": "Sky News Weather",
+      "isFree": true,
+      "website": "https://news.sky.com/weather",
+      "priority": 5
+    },
+    {
+      "name": "SMS Somali",
+      "isFree": true,
+      "website": "https://somalisms.com/",
+      "priority": 5
+    },
+    {
+      "name": "SomNews",
+      "isFree": true,
+      "priority": 5
+    },
+    {
+      "name": "The Guardian",
+      "isFree": true,
+      "priority": 5
+    },
+    {
+      "name": "TRT World",
+      "isFree": true,
+      "priority": 5
+    },
+    {
+      "name": "BBC News",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "Sony Max 2 UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "A1 TV UK",
+      "name": "Talk",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "S4C UK",
+      "name": "Bloomberg",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "Sky Cinema Comedy UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Comedy UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "5 Action UK",
+      "name": "India Today",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "ITV Granada UK",
+      "name": "NTV",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "MTA 1 World UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "ITV Westcountry UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Sky Showcase UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Max UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "CNN International UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Great! Romance UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Nickelodeon UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "DAZN UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports NFL UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Channel 5 UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "NDTV 24x7 UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports+ UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports Action UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports Box Office UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports News UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "At the races UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Baby TV UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "BBC News UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "U & Eden UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "EuroNews UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "MTV UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "MTV Base UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "MTV Hits UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "MTV Music UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "MTV Classic UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "MUTV UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Channel 4 UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "E4 Extra UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "4Seven UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "5Star UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "5USA UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "U & Alibi UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Animal Planet UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "B4U Movies UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "BBC1 UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "BBC2 UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "BBC4 UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Best Direct UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Bloomberg TV UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Boomerang UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "TNT Sports 1 UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "TNT Sports 2 UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "TNT Sports 3 UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "TNT Sports 4 UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Cartoon Network UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Cartoonito UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "CBeebies UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "CBS Justice UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "True Crime Xtra UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "True Crime UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Challenge UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Comedy Central UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Comedy Central Extra UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Community Channel UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "U&Dave UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Dave ja vu UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Discovery Channel UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Discovery History UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Discovery Home & Health UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Discovery Science UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Discovery Shed UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Discovery Turbo UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "D Max UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "U&Drama UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "E4 UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Film4 UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Food Network UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "U & GOLD UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Sky History 2 UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky History UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Home UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Legend Xtra UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Colors UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "POP Max UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Star Plus UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Star Gold UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Zee Cinema UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Now Rock UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "BBC One North West UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "BBC One Yorkshire UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "BBC One Oxford UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Sony Max UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "BBC Two Wales UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "BBC Two Northern Ireland UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "BBC One East Midland UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "BBC One West Midland UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "BBC One South East UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "QVC Style UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "QVC Beauty UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "QVC Extra UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "TV Warehouse UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Sony SAB UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "TravelXP UK",
+      "name": "Phoenix Television",
       "isFree": true,
       "priority": 4
     },
@@ -1999,168 +602,28 @@
       "priority": 4
     },
     {
-      "name": "HGTV UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "PTC Punjabi UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "HiImpact TV UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Sky Nature UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Documentaries UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Together TV UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "MyTV UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Gems TV UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "High Street 1 UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "High Street 2 UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "High Street 3 UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Jewelry Maker UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Primal Living UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "TJC UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Cruise 1st TV UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Live 360 UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "ITV Central UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
       "name": "Arirang UK",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "Sky Cinema Animation UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "SonLife UK",
+      "name": "NDTV World",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "Ahlebait TV UK",
+      "name": "Al Jazeera English UK",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "Sky Replay UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Arise News UK",
+      "name": "NDTV 24x7 UK",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "Sky Cinema Drama UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Channel S UK",
+      "name": "Bloomberg TV UK",
       "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Must See UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "CourtTV UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "GB News UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "New Vision UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Ary Digital UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "Legend UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Kids UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports Tennis UK",
-      "isFree": false,
       "priority": 4
     },
     {
@@ -2194,52 +657,24 @@
       "priority": 4
     },
     {
-      "name": "BBC Parliament UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "BBC3 UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "BBC Alba UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "BBC Three/CBBC UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "BBC Four/CBeebies UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
       "name": "Talk TV UK",
       "isFree": true,
       "priority": 4
     },
     {
-      "name": "UTV UK",
+      "name": "CourtTV UK",
       "isFree": true,
       "priority": 4
-    },
+    }
+  ],
+  "Local": [
     {
-      "name": "CBBC UK",
+      "name": "Sheffield Live",
       "isFree": true,
-      "priority": 4
+      "priority": 5
     },
     {
-      "name": "NYX TV UK",
-      "isFree": true,
-      "priority": 4
-    },
-    {
-      "name": "GINX eSportsTV UK",
+      "name": "Notts TV UK",
       "isFree": true,
       "priority": 4
     },
@@ -2249,245 +684,20 @@
       "priority": 4
     },
     {
-      "name": "JimJam UK",
-      "isFree": false,
+      "name": "That's TV UK",
+      "isFree": true,
       "priority": 4
     },
     {
-      "name": "TNT Sports Ultimate UK",
-      "isFree": false,
+      "name": "Local TV Tyne & Wear UK",
+      "isFree": true,
       "priority": 4
-    },
-    {
-      "name": "Sky Sports 1 UHD UK",
-      "isFree": false,
-      "priority": 4
-    },
-    {
-      "name": "Sky Sports 2 UHD UK",
-      "isFree": false,
-      "priority": 4
-    }
-  ],
-  "News": [
-    {
-      "name": "92 News UK",
-      "isFree": true,
-      "priority": 5
-    },
-    {
-      "name": "Arise News",
-      "isFree": null,
-      "priority": 5
-    },
-    {
-      "name": "Bloomberg EU",
-      "isFree": true,
-      "keywords": "bloomberg eu -event",
-      "priority": 5
-    },
-    {
-      "name": "Bloomberg EU Event",
-      "isFree": true,
-      "priority": 5
-    },
-    {
-      "name": "Bloomberg+ 4K",
-      "isFree": true,
-      "priority": 5
-    },
-    {
-      "name": "CNN International",
-      "isFree": null,
-      "priority": 5
-    },
-    {
-      "name": "Euronews",
-      "isFree": true,
-      "website": "https://www.euronews.com",
-      "priority": 5
-    },
-    {
-      "name": "GB News",
-      "isFree": true,
-      "website": "https://www.gbnews.com",
-      "priority": 5
-    },
-    {
-      "name": "Iran International",
-      "isFree": null,
-      "priority": 5
-    },
-    {
-      "name": "RT UK",
-      "isFree": null,
-      "priority": 5
-    },
-    {
-      "name": "Sky News",
-      "isFree": true,
-      "keywords": "sky news -extra",
-      "website": "https://news.sky.com",
-      "priority": 5
-    },
-    {
-      "name": "Sky News Extra",
-      "isFree": true,
-      "priority": 5
-    },
-    {
-      "name": "Afghanistan International",
-      "isFree": null,
-      "website": "https://www.afintl.com/",
-      "priority": 5
-    },
-    {
-      "name": "Almadaria",
-      "isFree": null,
-      "website": "https://en.almadariatv.com/",
-      "priority": 5
-    },
-    {
-      "name": "Almagharibia",
-      "isFree": null,
-      "website": "https://almagharibia.tv/",
-      "priority": 5
-    },
-    {
-      "name": "Al Mustakillah",
-      "isFree": null,
-      "website": "http://www.almustakillah.com/",
-      "priority": 5
-    },
-    {
-      "name": "BBC Arabic",
-      "isFree": true,
-      "website": "https://www.bbc.com/arabic",
-      "priority": 5
-    },
-    {
-      "name": "BBC Persian",
-      "isFree": true,
-      "website": "https://www.bbc.com/persian",
-      "priority": 5
-    },
-    {
-      "name": "CGTN Europe",
-      "isFree": true,
-      "website": "https://www.cgtn.com/tv",
-      "priority": 5
-    },
-    {
-      "name": "CNBC Europe",
-      "isFree": false,
-      "website": "https://www.cnbc.com/europe-television/",
-      "priority": 5
-    },
-    {
-      "name": "CNBC UK",
-      "isFree": false,
-      "website": "http://www.cnbc.com/europe-television/",
-      "priority": 5
-    },
-    {
-      "name": "DM News",
-      "isFree": null,
-      "website": "https://dmnews.co.uk/",
-      "priority": 5
-    },
-    {
-      "name": "Dunya News UK",
-      "isFree": true,
-      "website": "https://dunyanews.tv/",
-      "priority": 5
-    },
-    {
-      "name": "Euro Genc",
-      "isFree": null,
-      "website": "https://www.eurogenctv.com/",
-      "priority": 5
-    },
-    {
-      "name": "IraneFarda",
-      "isFree": null,
-      "website": "http://iranefardalive.com/",
-      "priority": 5
-    },
-    {
-      "name": "LuaLua",
-      "isFree": null,
-      "website": "https://lualuatv.net/",
-      "priority": 5
-    },
-    {
-      "name": "New Vision",
-      "isFree": null,
-      "website": "https://www.skymedia.co.uk/channels/new-vision/",
-      "priority": 5
-    },
-    {
-      "name": "Ocean News Network",
-      "isFree": null,
-      "website": "https://onntv.tv/live/",
-      "priority": 5
-    },
-    {
-      "name": "Shabelle",
-      "isFree": null,
-      "website": "https://shabellemedia.com/",
-      "priority": 5
-    },
-    {
-      "name": "Siraj",
-      "isFree": null,
-      "website": "https://sabeelfoundation.org/",
-      "priority": 5
-    },
-    {
-      "name": "Sky News International",
-      "isFree": true,
-      "website": "http://www.skynewsinternational.com/",
-      "priority": 5
-    },
-    {
-      "name": "Sky News Weather",
-      "isFree": true,
-      "website": "https://news.sky.com/weather",
-      "priority": 5
-    },
-    {
-      "name": "SMS Somali",
-      "isFree": null,
-      "website": "https://somalisms.com/",
-      "priority": 5
-    },
-    {
-      "name": "SomNews",
-      "isFree": null,
-      "priority": 5
-    },
-    {
-      "name": "The Guardian",
-      "isFree": null,
-      "priority": 5
-    },
-    {
-      "name": "TRT World",
-      "isFree": true,
-      "priority": 5
-    }
-  ],
-  "Local": [
-    {
-      "name": "Sheffield Live",
-      "isFree": true,
-      "priority": 5
     }
   ],
   "Comedy": [
     {
       "name": "Comedy",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
@@ -2619,388 +829,607 @@
       "isFree": true,
       "website": "https://www.tjc.co.uk/",
       "priority": 4
+    },
+    {
+      "name": "QVC",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Ideal Extra",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Best Direct International",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Hobby Maker",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "TJC",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Food XP UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "HiImpact TV UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "MyTV UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Gems TV UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Primal Living UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Cruise 1st TV UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Live 360 UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Must See UK",
+      "isFree": true,
+      "priority": 4
     }
   ],
   "Sports": [
     {
       "name": "EDGESport",
-      "isFree": null,
       "priority": 10
     },
     {
       "name": "FreeSports",
-      "isFree": null,
       "priority": 10
     },
     {
       "name": "Horse & Country",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "SKI",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sports Tonight",
-      "isFree": null,
       "priority": 10
     },
     {
       "name": "Sporty Stuff",
-      "isFree": null,
       "keywords": "sporty stuff tv | sportystuff tv",
       "priority": 10
     },
     {
       "name": "BFBS Sport",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bfbs.com/",
       "priority": 10
     },
     {
       "name": "BoxNation",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.boxnation.com/",
       "priority": 5
     },
     {
       "name": "BT Sport Mosaic",
-      "isFree": false,
+      "isFree": true,
       "keywords": "bt sport mosaic -2",
       "website": "https://sport.bt.com/",
       "priority": 10
     },
     {
       "name": "BT Sport Mosaic 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://sport.bt.com/",
       "priority": 10
     },
     {
       "name": "DAZN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DAZN 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.elevensports.pt/",
       "priority": 5
     },
     {
       "name": "DAZN 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.elevensports.pt/",
       "priority": 5
     },
     {
       "name": "DAZN 4",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.elevensports.pt/",
       "priority": 5
     },
     {
       "name": "DAZN 5",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.elevensports.pt/",
       "priority": 5
     },
     {
       "name": "DAZN 6",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.elevensports.pt/",
       "priority": 5
     },
     {
       "name": "DAZN Combat",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.dazn.com/",
       "priority": 5
     },
     {
       "name": "DAZN F",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.dazn.com/es-ES/l/sports/",
       "priority": 5
     },
     {
       "name": "DAZN LaLiga",
-      "isFree": false,
+      "isFree": true,
       "keywords": "dazn laliga -2 -3 -4 -5",
       "website": "https://www.dazn.com/es-ES/l/sports/",
       "priority": 5
     },
     {
       "name": "DAZN LaLiga 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.dazn.com/es-ES/l/sports/",
       "priority": 5
     },
     {
       "name": "DAZN LaLiga 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.dazn.com/es-ES/l/sports/",
       "priority": 5
     },
     {
       "name": "DAZN LaLiga 4",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.dazn.com/es-ES/l/sports/",
       "priority": 5
     },
     {
       "name": "DAZN LaLiga 5",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.dazn.com/es-ES/l/sports/",
       "priority": 5
     },
     {
       "name": "DAZN Pro League",
-      "isFree": false,
+      "isFree": true,
       "website": "https://elevensports.be/",
       "priority": 5
     },
     {
       "name": "DAZN Pro League 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://elevensports.be/",
       "priority": 5
     },
     {
       "name": "DAZN Pro League 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://elevensports.be/",
       "priority": 5
     },
     {
       "name": "ESPN Classic Europe",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.espnclassic.com/",
       "priority": 10
     },
     {
       "name": "FIFA+",
-      "isFree": null,
+      "isFree": true,
       "keywords": "fifaplus -women",
       "website": "https://www.plus.fifa.com/",
       "priority": 5
     },
     {
       "name": "FIFA+ Women",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.plus.fifa.com/",
       "priority": 5
     },
     {
       "name": "Fight Factor",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "GINX",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ginx.tv/en/",
       "priority": 5
     },
     {
       "name": "Intense",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "LA Muscle",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.lamuscle.com/lamuscletv/",
       "priority": 5
     },
     {
       "name": "LFCTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.liverpoolfc.com/lfctv/",
       "priority": 5
     },
     {
       "name": "Racing",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.racingtv.com/",
       "priority": 5
     },
     {
       "name": "Sky Sports Arena",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.skysports.com/",
       "priority": 10
     },
     {
       "name": "Sky Sports F",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.skysports.com/f1",
       "priority": 10
     },
     {
       "name": "Sky Sports News",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.skysports.com/",
       "priority": 10
     },
     {
       "name": "Sky Sports NFL",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.skysports.com/",
       "priority": 10
     },
     {
       "name": "Sky Sports Premier League ROI",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.skysports.com/",
       "priority": 10
     },
     {
       "name": "Sky Sports Racing",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.skysports.com/racing",
       "priority": 10
     },
     {
       "name": "Speed Factor",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Sport 24",
-      "isFree": null,
+      "isFree": true,
       "keywords": "sport 24 -extra",
       "website": "https://sport24live.com/",
       "priority": 10
     },
     {
       "name": "Sport 24 Extra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://sport24live.com/",
       "priority": 10
     },
     {
       "name": "Sportyfy",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 10
     },
     {
       "name": "talkSPORT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://talksport.com/",
       "priority": 10
     },
     {
       "name": "TNT Sports 10",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tntsports.co.uk/",
       "priority": 10
     },
     {
       "name": "TNT Sports 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tntsports.co.uk/",
       "priority": 10
     },
     {
       "name": "TNT Sports 4",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tntsports.co.uk/",
       "priority": 10
     },
     {
       "name": "TNT Sports 5",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tntsports.co.uk/",
       "priority": 10
     },
     {
       "name": "TNT Sports 6",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tntsports.co.uk/",
       "priority": 10
     },
     {
       "name": "TNT Sports 7",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tntsports.co.uk/",
       "priority": 10
     },
     {
       "name": "TNT Sports 8",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tntsports.co.uk/",
       "priority": 10
     },
     {
       "name": "TNT Sports 9",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tntsports.co.uk/",
       "priority": 10
     },
     {
       "name": "TNT Sports Box Office",
-      "isFree": false,
+      "isFree": true,
       "keywords": "tnt sports box office -2",
       "website": "https://sport.bt.com/",
       "priority": 10
     },
     {
       "name": "TNT Sports Box Office 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://sport.bt.com/",
       "priority": 10
     },
     {
       "name": "TNT Sports Ultimate",
-      "isFree": false,
+      "isFree": true,
       "website": "https://sport.bt.com/",
       "priority": 10
     },
     {
       "name": "Viaplay Xtra",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.premiersports.com/",
       "priority": 5
     },
     {
       "name": "Wow",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
+    },
+    {
+      "name": "Sky Sports Box Office",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Sports Main Event",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Sports Premier League",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Sports Football",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Sports Cricket",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Sports Golf",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Sports Tennis",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Sports Action",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Sports +",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Sports Mix",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "TNT Sports",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "TNT Sports 3",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Premier Sports",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "MUTV",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "GINX eSports",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Extreme",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "FightBox UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Trace Sport Stars UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Nautical Channel UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Premier Sports 1 UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Premier Sports 2 UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Sports F1 UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Red Bull TV UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "TNT Sport Box Office 1 UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "TNT Sport Box Office 2 UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Liverpool FC TV UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Sports Premiere League UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "At the races UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "TNT Sports 1 UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "GINX eSportsTV UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Sports 1 UHD UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Sports 2 UHD UK",
+      "isFree": true,
+      "priority": 4
     }
   ],
   "Kids": [
     {
       "name": "IGN",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Moonbug Kids",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nick Jr Too UK",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "A+ Kids",
-      "isFree": null,
+      "isFree": true,
       "website": "https://apluskidstv.com/",
       "priority": 5
     },
     {
       "name": "BabyTV",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.babytv.com/",
       "priority": 5
     },
@@ -3018,58 +1447,58 @@
     },
     {
       "name": "Boomerang Nordic",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cartoonnetwork.se/boomerang",
       "priority": 5
     },
     {
       "name": "Carlton Kids",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cartoonito CEE",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.boomerangtv.co.uk/",
       "priority": 5
     },
     {
       "name": "Cartoonito MENA",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cartoonitomena.com/",
       "priority": 5
     },
     {
       "name": "Cartoonito Nordic",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cartoonito Western Europe",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.boomeranghq.net/",
       "priority": 5
     },
     {
       "name": "Cartoon Network Africa",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cartoonnetworkhq.com/",
       "priority": 5
     },
     {
       "name": "Cartoon Network CEE",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cartoon Network MENA",
-      "isFree": false,
+      "isFree": true,
       "website": "https://cartoonnetworkmena.com/",
       "priority": 5
     },
     {
       "name": "Cartoon Network Western Europe",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -3098,19 +1527,19 @@
     },
     {
       "name": "Cinemachi Family",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Cinemachi Junior",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Cinemachi Kids",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
@@ -3122,97 +1551,162 @@
     },
     {
       "name": "Discovery Kids",
-      "isFree": false,
+      "isFree": true,
       "priority": 7
     },
     {
       "name": "Disney Channel EMEA",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.disneyme.com/",
       "priority": 5
     },
     {
       "name": "Disney Channel Scandinavia",
-      "isFree": false,
+      "isFree": true,
       "website": "https://disney.se/",
       "priority": 5
     },
     {
       "name": "Disney Junior MENA",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.disneyme.com/",
       "priority": 5
     },
     {
       "name": "Disney Junior Scandinavia",
-      "isFree": false,
+      "isFree": true,
       "website": "http://disneyinternational.com/disney-junior/",
       "priority": 5
     },
     {
       "name": "Hala London TV Cartoon",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hunalondon.net/ar/live-tv?live-channel=23464",
       "priority": 5
     },
     {
       "name": "JimJam Europe",
-      "isFree": false,
+      "isFree": true,
       "website": "https://pe.jimjam.tv/",
       "priority": 5
     },
     {
       "name": "JimJam MEA",
-      "isFree": false,
+      "isFree": true,
       "website": "https://me.jimjam.tv/",
       "priority": 5
     },
     {
       "name": "Kids Series",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Lolly Kids",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Mr Bean Animated",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nickelodeon Global",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.nick.com/global",
       "priority": 5
     },
     {
       "name": "Pop Up",
-      "isFree": null,
+      "isFree": true,
       "website": "https://pop.co.uk/",
       "priority": 5
     },
     {
       "name": "Shaun the Sheep & Friends",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.aardman.com/film-tv-games/shaun-the-sheep/",
       "priority": 5
     },
     {
       "name": "Tiny Pop",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tinypop.com/",
       "priority": 5
     },
     {
       "name": "YAAAS!",
-      "isFree": null,
+      "isFree": true,
       "website": "https://yaaas.tv",
       "priority": 5
+    },
+    {
+      "name": "Nickelodeon",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Nick Jr",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Nicktoons",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Kids",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Boomerang",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Cartoon Network",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Cartoonito",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Disney Jr",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Ketchup TV UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Ketchup Too UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Kix UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Baby TV UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "JimJam UK",
+      "isFree": true,
+      "priority": 4
     }
   ],
   "Entertainment": [
@@ -3223,22 +1717,22 @@
     },
     {
       "name": "Ahwazna",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "All Drama",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Anand",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Awraas",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -3249,7 +1743,6 @@
     },
     {
       "name": "BBC Earth",
-      "isFree": false,
       "website": "https://www.bbcearth.com",
       "priority": 5
     },
@@ -3367,7 +1860,7 @@
       "priority": 8
     },
     {
-      "name": "BBC One Yorks",
+      "name": "BBC One Yorkshire",
       "isFree": true,
       "retransmits": "BBC One",
       "priority": 8
@@ -3521,12 +2014,6 @@
       "priority": 8
     },
     {
-      "name": "BBC Two Northen Ireland",
-      "isFree": true,
-      "retransmits": "BBC Two",
-      "priority": 8
-    },
-    {
       "name": "BBC Two Northern Ireland",
       "isFree": true,
       "retransmits": "BBC Two",
@@ -3565,27 +2052,27 @@
     },
     {
       "name": "BT Sport",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "BT Sport 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Beano",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Big Names",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Brit Asia Live",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -3608,112 +2095,107 @@
     },
     {
       "name": "Channel S",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Chelsea",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Clubbing",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Crime",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Discover",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Diy Daily",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Drama",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Dust",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
-      "name": "Edge Sport",
-      "isFree": null,
-      "priority": 10
-    },
-    {
       "name": "FTF For the fans",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Failarmy",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Fashion",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Filmon 360",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Filmstream",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Filmzie",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Garshom",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Go USA",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GustoTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Hala London",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Horse and Country",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Humanity",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ITV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.itv.com",
       "priority": 5
     },
@@ -3734,32 +2216,22 @@
     },
     {
       "name": "Insight",
-      "isFree": null,
-      "priority": 5
-    },
-    {
-      "name": "Inspiration",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Introuble",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Inwild",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Inwonder",
-      "isFree": null,
-      "priority": 5
-    },
-    {
-      "name": "Iqraa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -3769,120 +2241,73 @@
     },
     {
       "name": "Kanshi",
-      "isFree": null,
-      "priority": 5
-    },
-    {
-      "name": "Kerrang",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kid Gamer",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kidoodle",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kiss",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.boxplus.com/",
       "priority": 5
     },
     {
       "name": "Latest",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Luxe",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MMA",
-      "isFree": null,
-      "priority": 5
-    },
-    {
-      "name": "MTA",
-      "isFree": null,
-      "keywords": "mta 1 -english -original -urdu",
-      "priority": 5
-    },
-    {
-      "name": "MTA 1 English",
-      "isFree": null,
-      "priority": 5
-    },
-    {
-      "name": "MTA 1 Original",
-      "isFree": null,
-      "priority": 5
-    },
-    {
-      "name": "MTA 1 Urdu",
-      "isFree": null,
-      "priority": 5
-    },
-    {
-      "name": "MTA 2",
-      "isFree": null,
-      "keywords": "mta 2 -urdu",
-      "priority": 5
-    },
-    {
-      "name": "MTA 2 Urdu",
-      "isFree": null,
-      "priority": 5
-    },
-    {
-      "name": "MTA 3",
-      "isFree": null,
-      "priority": 5
-    },
-    {
-      "name": "MTA Africa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Magic",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Manoto",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Masters of Food",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Mav",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "My5 Documentaries",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "My5 GP's",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Noor",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -3892,88 +2317,73 @@
     },
     {
       "name": "People are Awesome",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Planet Knowledge",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Players",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Pocket watch",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Press",
-      "isFree": null,
-      "priority": 5
-    },
-    {
-      "name": "QUEST TV Classical",
-      "isFree": true,
-      "priority": 5
-    },
-    {
-      "name": "QUEST TV Jazz and Beyond",
-      "isFree": true,
-      "priority": 5
-    },
-    {
-      "name": "QUEST TV MIX",
       "isFree": true,
       "priority": 5
     },
     {
       "name": "Real Stories",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Red Bull",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Reel Truth",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Relevation",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Reuters",
-      "isFree": null,
+      "isFree": true,
       "keywords": "reuters -now",
       "priority": 5
     },
     {
       "name": "Reuters Now",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rugby Men's Sevens",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rugby Women's Sevens",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rugby World",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -3982,140 +2392,129 @@
       "priority": 5
     },
     {
-      "name": "Sangat Television",
-      "isFree": null,
-      "priority": 5
-    },
-    {
       "name": "Screamfest",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sky 1 Racing",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sky 2 Racing",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sofy",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Spark",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Spike",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sports Channel Network",
-      "isFree": null,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Spotlight",
-      "isFree": null,
+      "isFree": true,
       "keywords": "spotlight",
       "priority": 5
     },
     {
       "name": "Sterling Drama",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Karaoke",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sunburn",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Supertoons",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Classical",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV MIX",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tastemade",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Teletubbies",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tennis",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "The Boat Show",
-      "isFree": null,
-      "priority": 5
-    },
-    {
-      "name": "The Box",
-      "isFree": null,
-      "keywords": "the box -uk",
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "The Tennis",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Time Line",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Toongoggles",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Travel XP",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Truly",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Unbeaten",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "V2Beat",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -4132,64 +2531,64 @@
     },
     {
       "name": "Wonder",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "iON",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "n",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "4seven",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.channel4.com/",
       "priority": 5
     },
     {
       "name": "5Action",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.channel5.com/channels/5action",
       "priority": 5
     },
     {
       "name": "5SELECT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.channel5.com/channels/5select",
       "priority": 5
     },
     {
       "name": "5STAR",
-      "isFree": null,
+      "isFree": true,
       "website": "http://channel5.com/5star",
       "priority": 5
     },
     {
       "name": "5USA",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.channel5.com/channels/5usa",
       "priority": 5
     },
     {
       "name": "Aathavan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://athavantv.com/",
       "priority": 5
     },
     {
       "name": "Alb UK",
-      "isFree": null,
+      "isFree": true,
       "website": "https://albuk.tv/",
       "priority": 5
     },
     {
       "name": "Al Shoub",
-      "isFree": null,
+      "isFree": true,
       "website": "https://alshoub.tv/",
       "priority": 5
     },
@@ -4207,7 +2606,7 @@
     },
     {
       "name": "ARISEPlay",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ariseplay.com/live",
       "priority": 5
     },
@@ -4219,7 +2618,7 @@
     },
     {
       "name": "Ayozat",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ayozat.com/live-tv/ayozat-tv",
       "priority": 5
     },
@@ -4231,7 +2630,7 @@
     },
     {
       "name": "Balag",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -4254,7 +2653,7 @@
     },
     {
       "name": "BBC",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.bbchd.com/",
       "priority": 5
     },
@@ -4286,7 +2685,7 @@
     },
     {
       "name": "BBC Pie",
-      "isFree": true,
+      "isFree": null,
       "website": "https://bbcpie.com/",
       "priority": 5
     },
@@ -4336,72 +2735,72 @@
     },
     {
       "name": "BEN Television",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bentelevision.com/",
       "priority": 5
     },
     {
       "name": "Best Direct",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.bestdirect.co.uk/",
       "priority": 5
     },
     {
       "name": "BFBS Extra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bfbs.com/",
       "priority": 5
     },
     {
       "name": "BITE",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bitetv.uk/",
       "priority": 5
     },
     {
       "name": "Brit Asia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://britasia.tv/",
       "priority": 5
     },
     {
       "name": "Canaf 54",
-      "isFree": null,
+      "isFree": true,
       "website": "https://canaf54.tv/",
       "priority": 5
     },
     {
       "name": "Carlton Food Network",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Carlton Select",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cars & Stars",
-      "isFree": null,
+      "isFree": true,
       "website": "https://carsandstars.tv/",
       "priority": 5
     },
     {
       "name": "CBS Reality",
-      "isFree": false,
+      "isFree": true,
       "keywords": "cbs reality -africa -emea",
       "website": "https://www.cbsreality.tv/uk/",
       "priority": 5
     },
     {
       "name": "CBS Reality Africa",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cbsreality.tv/eu_2/",
       "priority": 5
     },
     {
       "name": "CBS Reality EMEA",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cbsreality.tv/eu/",
       "priority": 5
     },
@@ -4425,13 +2824,13 @@
     },
     {
       "name": "Chl Line up",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sky.com/",
       "priority": 5
     },
     {
       "name": "Cinemachi Comedy",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
@@ -4443,26 +2842,19 @@
     },
     {
       "name": "Comedy Central Extra",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.comedycentral.co.uk/",
       "priority": 5
     },
     {
-      "name": "Crime + Investigation",
-      "isFree": false,
-      "keywords": "crime plus investigation -benelux -cee",
-      "website": "https://www.crimeandinvestigation.co.uk/",
-      "priority": 5
-    },
-    {
       "name": "Crime + Investigation Benelux",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.crimeandinvestigation.nl/",
       "priority": 5
     },
     {
       "name": "Crime + Investigation CEE",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.crimeandinvestigation.nl/",
       "priority": 5
     },
@@ -4474,12 +2866,12 @@
     },
     {
       "name": "DAZN Women's Football",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Deen",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.deentv.uk/",
       "priority": 5
     },
@@ -4490,24 +2882,24 @@
     },
     {
       "name": "Discovery Channel Europe",
-      "isFree": false,
+      "isFree": true,
       "priority": 7
     },
     {
       "name": "Discovery Science Europe",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.discoveryuk.com/",
       "priority": 7
     },
     {
       "name": "Discovery Science Middle East",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sciencechannel.com/",
       "priority": 7
     },
     {
       "name": "Discovery Turbo",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.discoveryuk.com/",
       "priority": 7
     },
@@ -4519,36 +2911,36 @@
     },
     {
       "name": "E!",
-      "isFree": false,
+      "isFree": true,
       "website": "http://uk.eonline.com/",
       "priority": 5
     },
     {
       "name": "E4 Extra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.channel4.com/",
       "priority": 5
     },
     {
       "name": "ENT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.40mediagroup.com",
       "priority": 5
     },
     {
       "name": "ENT Family",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.40mediagroup.com",
       "priority": 5
     },
     {
       "name": "Eryal",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Eurochannel",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.eurochannel.com/",
       "priority": 5
     },
@@ -4560,86 +2952,86 @@
     },
     {
       "name": "Fashion One",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.fashionone.com/",
       "priority": 5
     },
     {
       "name": "Fashion Television",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.fashion.tv/",
       "priority": 5
     },
     {
       "name": "Foodies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Foodxp",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.foodxp.com/",
       "priority": 5
     },
     {
       "name": "Glazy",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Hasti",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hastitv.com/",
       "priority": 5
     },
     {
       "name": "Health & Wellness",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Hellenic",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hellenictv.net/",
       "priority": 5
     },
     {
       "name": "HGTV",
-      "isFree": false,
+      "isFree": true,
       "website": "https://hgtv.co.uk/",
       "priority": 5
     },
     {
       "name": "Homey's",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "IBC Comedy",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvibctamil.com/",
       "priority": 5
     },
     {
       "name": "IBC Tamil",
-      "isFree": null,
+      "isFree": true,
       "keywords": "ibc tamil -canada -sri -lanka",
       "website": "https://tvibctamil.com/",
       "priority": 5
     },
     {
       "name": "IBC Tamil Canada",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvibctamil.com/",
       "priority": 5
     },
     {
       "name": "IBC Tamil Sri Lanka",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvibctamil.com/",
       "priority": 5
     },
@@ -4656,19 +3048,19 @@
     },
     {
       "name": "JSTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.jstv.co.uk/",
       "priority": 5
     },
     {
       "name": "JSTV 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.jstv.co.uk/",
       "priority": 5
     },
     {
       "name": "Kanal Jadid",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kanaljadid.com/",
       "priority": 5
     },
@@ -4686,138 +3078,138 @@
     },
     {
       "name": "London Live",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.londonlive.co.uk/",
       "priority": 5
     },
     {
       "name": "Luxe & Life",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Magnavision",
-      "isFree": null,
+      "isFree": true,
       "website": "https://magnavision.tv/",
       "priority": 5
     },
     {
       "name": "Manchester",
-      "isFree": null,
+      "isFree": true,
       "website": "https://uklocal.tv/manchester-tv/",
       "priority": 5
     },
     {
       "name": "MBC",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mybingechannel.co.uk/",
       "priority": 5
     },
     {
       "name": "MM Somali",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mmsomalitv.com/",
       "priority": 5
     },
     {
       "name": "More 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.channel4.com/",
       "priority": 5
     },
     {
       "name": "Mr Bean Live Action",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MTV Global",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.mtv.com/",
       "priority": 5
     },
     {
       "name": "Mutembei",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mutembeitv.com/",
       "priority": 5
     },
     {
       "name": "Nepali",
-      "isFree": null,
+      "isFree": true,
       "website": "http://nepalitv.com/",
       "priority": 5
     },
     {
       "name": "Nicely",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Nicktoonsters",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "North Africa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nafrica.tv/",
       "priority": 5
     },
     {
       "name": "Notts",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.nottstv.com/",
       "priority": 5
     },
     {
       "name": "NVTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nvtv.co.uk/",
       "priority": 5
     },
     {
       "name": "Pet & Pal",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Pick",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sky.com/watch/channel/pick",
       "priority": 5
     },
     {
       "name": "Planet Eat",
-      "isFree": null,
+      "isFree": true,
       "website": "https://terms.planeteat.com/",
       "priority": 5
     },
     {
       "name": "Planet Fun",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Politics Punjab",
-      "isFree": null,
+      "isFree": true,
       "website": "https://politicspunjab.com",
       "priority": 5
     },
     {
       "name": "Pop",
-      "isFree": null,
+      "isFree": true,
       "keywords": "pop -max -up",
       "website": "https://www.popfun.co.uk/",
       "priority": 5
     },
     {
       "name": "Pop Max",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.popmax.co.uk/",
       "priority": 5
     },
@@ -4829,49 +3221,43 @@
     },
     {
       "name": "RAW",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ROK",
-      "isFree": null,
+      "isFree": true,
       "keywords": "rok -2 -gh -uk",
       "website": "http://www.rokchannels.tv/rok/",
       "priority": 5
     },
     {
       "name": "ROK 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rokchannels.tv/rok2/",
       "priority": 5
     },
     {
       "name": "ROK GH",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rokchannels.tv/rokgh/",
       "priority": 5
     },
     {
-      "name": "ROK UK",
-      "isFree": null,
-      "website": "http://www.rokchannels.tv/rokuk/",
-      "priority": 5
-    },
-    {
       "name": "RTN Somali",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rtnsomalitv.net/",
       "priority": 5
     },
     {
       "name": "RTV Diamant",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rtvdiamant.live/",
       "priority": 5
     },
     {
       "name": "RugbyPass",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -4881,32 +3267,20 @@
       "priority": 5
     },
     {
-      "name": "Sangat",
-      "isFree": null,
-      "website": "http://sangattelevision.org/",
-      "priority": 5
-    },
-    {
       "name": "Sawt Alitra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://sawtalitra.tv/",
       "priority": 5
     },
     {
       "name": "Shots!",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.shotstv.com",
       "priority": 5
     },
     {
-      "name": "Sikh",
-      "isFree": null,
-      "website": "https://sikhchannel.tv/",
-      "priority": 5
-    },
-    {
       "name": "Simaye Azadi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://iranntv.com/",
       "priority": 5
     },
@@ -4918,25 +3292,25 @@
     },
     {
       "name": "Sky Arts",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.com/watch/channel/sky-arts",
       "priority": 5
     },
     {
       "name": "Sky Atlantic",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com/watch/channel/sky-atlantic",
       "priority": 5
     },
     {
       "name": "Sky Comedy",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.com/",
       "priority": 5
     },
     {
       "name": "Sky Max",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.skymedia.co.uk/channels/sky-max/",
       "priority": 5
     },
@@ -4948,60 +3322,60 @@
     },
     {
       "name": "Sky One",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.com/watch/channel/sky-one",
       "priority": 5
     },
     {
       "name": "Sky Pal",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Sky Replay",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.com/watch/channel/sky-one",
       "priority": 5
     },
     {
       "name": "Sky Sci Fi",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.com/",
       "priority": 5
     },
     {
       "name": "Sky Showcase",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.com/watch/channel/sky-showcase",
       "priority": 5
     },
     {
       "name": "Sky Witness",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.com/watch/channel/sky-witness",
       "priority": 5
     },
     {
       "name": "Smilie",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Smithsonian",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.smithsonianchannel.com/",
       "priority": 5
     },
     {
       "name": "Somali Cable",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sony Max",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sonymax.tv/en_uk/",
       "priority": 5
     },
@@ -5018,96 +3392,84 @@
       "priority": 5
     },
     {
-      "name": "Takbeer",
-      "isFree": null,
-      "website": "http://takbeer.tv/",
-      "priority": 5
-    },
-    {
       "name": "TalkBirmingham",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.birminghamlocal.tv/",
       "priority": 5
     },
     {
       "name": "TalkBristol",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bristollocal.tv/",
       "priority": 5
     },
     {
       "name": "TalkCardiff",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cardifflocal.tv/",
       "priority": 5
     },
     {
       "name": "Talking Pictures",
-      "isFree": null,
+      "isFree": true,
       "website": "https://talkingpicturestv.co.uk/",
       "priority": 5
     },
     {
       "name": "TalkLeeds",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.leedslocal.tv/",
       "priority": 5
     },
     {
       "name": "TalkLiverpool",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.liverpoollocal.tv/",
       "priority": 5
     },
     {
       "name": "TalkNorthWales",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.northwaleslocal.tv/",
       "priority": 5
     },
     {
       "name": "TalkTeesside",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TalkTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://talk.tv/",
       "priority": 5
     },
     {
       "name": "TalkTyne&Wear",
-      "isFree": null,
-      "priority": 5
-    },
-    {
-      "name": "TBN UK",
       "isFree": true,
-      "website": "https://www.tbnuk.org/",
       "priority": 5
     },
     {
       "name": "Thane Direct",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.thanedirect.co.uk/",
       "priority": 5
     },
     {
       "name": "That's",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.thats.tv/",
       "priority": 5
     },
     {
       "name": "The Craft Store",
-      "isFree": null,
+      "isFree": true,
       "website": "https://thecraftstore.com/",
       "priority": 5
     },
     {
       "name": "The Graham Norton Show",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -5118,25 +3480,25 @@
     },
     {
       "name": "TNT Africa",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tnt.africa/",
       "priority": 5
     },
     {
       "name": "Together",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.togethertv.com/",
       "priority": 5
     },
     {
       "name": "Top Gear",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.topgear.com/",
       "priority": 5
     },
     {
       "name": "Travel Channel EMEA",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.travelchanneltv.eu/",
       "priority": 5
     },
@@ -5148,103 +3510,103 @@
     },
     {
       "name": "TV One",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvoneuk.tv/",
       "priority": 5
     },
     {
       "name": "TV Warehouse",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvwarehouse.com/",
       "priority": 5
     },
     {
       "name": "Tyne & Wear",
-      "isFree": null,
+      "isFree": true,
       "website": "https://uklocal.tv/tyne-and-wear-tv/",
       "priority": 5
     },
     {
       "name": "U&Dave",
-      "isFree": null,
+      "isFree": true,
       "website": "https://dave.uktv.co.uk/",
       "priority": 5
     },
     {
       "name": "U&DaveJaVu",
-      "isFree": null,
+      "isFree": true,
       "website": "https://dave.uktv.co.uk/",
       "priority": 5
     },
     {
       "name": "U&Drama",
-      "isFree": null,
+      "isFree": true,
       "website": "https://u.co.uk/channel/drama",
       "priority": 5
     },
     {
       "name": "U&Eden",
-      "isFree": null,
+      "isFree": true,
       "website": "https://u.co.uk/",
       "priority": 5
     },
     {
       "name": "U&Gold",
-      "isFree": null,
+      "isFree": true,
       "website": "https://u.co.uk/",
       "priority": 5
     },
     {
       "name": "UK 44",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.uk44.tv/",
       "priority": 5
     },
     {
       "name": "Universal Somali",
-      "isFree": null,
+      "isFree": true,
       "website": "https://universaltvsomali.net/",
       "priority": 5
     },
     {
       "name": "Utsav Bharat",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hotstar.com/",
       "priority": 5
     },
     {
       "name": "Utsav Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hotstar.com/",
       "priority": 5
     },
     {
       "name": "U&W",
-      "isFree": null,
+      "isFree": true,
       "website": "https://u.co.uk/channel/w",
       "priority": 5
     },
     {
       "name": "U&Yesterday",
-      "isFree": null,
+      "isFree": true,
       "website": "https://u.co.uk/channel/yesterday",
       "priority": 5
     },
     {
       "name": "VoxAfrica",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.voxafrica.com/",
       "priority": 5
     },
     {
       "name": "WildEarth",
-      "isFree": null,
+      "isFree": true,
       "website": "https://wildearth.tv/",
       "priority": 5
     },
     {
       "name": "Wisal Hausa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://wisalhausa.tv",
       "priority": 5
     },
@@ -5274,377 +3636,558 @@
     },
     {
       "name": "Yanga!",
-      "isFree": null,
+      "isFree": true,
       "website": "https://yangatv.com/",
       "priority": 5
     },
     {
       "name": "Zee One",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee TV UK",
-      "isFree": false,
+      "isFree": true,
       "website": "http://zeetv.zeeuk.com/",
       "priority": 5
     },
     {
       "name": "Zing!",
-      "isFree": null,
+      "isFree": true,
       "website": "https://zingtv.co.uk",
       "priority": 5
     },
     {
       "name": "alibi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Eden",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HUM Masala",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Utsav Gold",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Pitaara",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Viaplay Sports 1",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Viaplay Sports 2",
-      "isFree": false,
+      "isFree": true,
+      "priority": 5
+    },
+    {
+      "name": "BBC Scotland",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "STV",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "UTV",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "E 4",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Colors",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sony Entertainment Television Asia",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Star Bharat UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Colors Rishtey UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "ITV Wales UK",
+      "isFree": true,
+      "priority": 8,
+      "retransmits": "ITV"
+    },
+    {
+      "name": "Sony Entertainment UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Rishtey Cineplex UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "My5 UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "PCNE UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Geo TV UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sony Max 2 UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "ITV Granada UK",
+      "isFree": true,
+      "priority": 8,
+      "retransmits": "ITV"
+    },
+    {
+      "name": "ITV Westcountry UK",
+      "isFree": true,
+      "priority": 8,
+      "retransmits": "ITV"
+    },
+    {
+      "name": "B4U Movies UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Star Plus UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Star Gold UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Zee Cinema UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sony SAB UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "ITV Central UK",
+      "isFree": true,
+      "priority": 8,
+      "retransmits": "ITV"
+    },
+    {
+      "name": "Ary Digital UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Entertainment Hub UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Comedy Hub UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "The Jamie Oliver Channel UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Brit Asia TV UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "A1 TV UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Community Channel UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Dave ja vu UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "TravelXP UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "PTC Punjabi UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "NYX TV UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "New Vision",
+      "isFree": true,
+      "website": "https://www.skymedia.co.uk/channels/new-vision/",
+      "priority": 5
+    },
+    {
+      "name": "U&Alibi",
+      "isFree": true,
+      "website": "https://u.co.uk/",
       "priority": 5
     }
   ],
   "Music Videos": [
     {
       "name": "Box Hits",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Qello Concerts by Stingray",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Qwest TV Classical",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Qwest TV Jazz & Beyond",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Qwest TV Mix",
-      "isFree": false,
-      "priority": 5
-    },
-    {
-      "name": "The Box UK",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "4Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.boxplus.com/",
       "priority": 5
     },
     {
       "name": "Africayo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Afrobeat TV Entertainment",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Bangers",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Black Diamondz",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Capital",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Chillayo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Classical Harmony",
-      "isFree": null,
+      "isFree": true,
       "website": "https://english-club.tv/channels/classical-harmony/",
       "priority": 5
     },
     {
       "name": "Clubland",
-      "isFree": null,
+      "isFree": true,
       "website": "http://aatw.com/",
       "priority": 5
     },
     {
       "name": "Club MTV Europe",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.mtv.co.uk/club-mtv",
       "priority": 5
     },
     {
       "name": "Cubayo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Flame",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "FMTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.frecuenciamusicaltv.com/",
       "priority": 5
     },
     {
       "name": "Heart",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.heart.co.uk/tv",
       "priority": 5
     },
     {
       "name": "IBC Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvibctamil.com/",
       "priority": 5
     },
     {
       "name": "Kerrang!",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.boxplus.com/?channel=kerrang",
       "priority": 5
     },
     {
       "name": "Kick",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Kurd Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kurdmusic.com/",
       "priority": 5
     },
     {
       "name": "Melodia RU",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "MTV 00s",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.mtv.tv/",
       "priority": 5
     },
     {
       "name": "MTV 80s",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MTV 90s",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MTV Base",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.mtv.co.uk/mtv-base",
       "priority": 5
     },
     {
       "name": "MTV Classic",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.mtv.co.uk/mtv-classic",
       "priority": 5
     },
     {
       "name": "MTV Hits",
-      "isFree": false,
+      "isFree": true,
       "keywords": "mtv hits -europe",
       "website": "http://www.mtv.co.uk/channels/mtv-hits",
       "priority": 5
     },
     {
       "name": "MTV Hits Europe",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.mtv.co.uk/channels/mtv-hits",
       "priority": 5
     },
     {
       "name": "MTV Live",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.mtv.ru/mtv-live-hd",
       "priority": 5
     },
     {
       "name": "MTV Music",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.mtv.co.uk/mtv-music",
       "priority": 5
     },
     {
       "name": "MTV Rocks Europe",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.mtv.com/",
       "priority": 5
     },
     {
       "name": "Music & Memories",
-      "isFree": null,
+      "isFree": true,
       "website": "https://musicandmemories.uk/",
       "priority": 5
     },
     {
       "name": "Now 70s",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nowmusic.com/",
       "priority": 5
     },
     {
       "name": "Now 80s",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nowmusic.com/",
       "priority": 5
     },
     {
       "name": "Now 90s00s",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nowmusic.com/",
       "priority": 5
     },
     {
       "name": "NOW Rock",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nowmusic.com/",
       "priority": 5
     },
     {
       "name": "Party's",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Songbird",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "That's 60s",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.thats.tv/",
       "priority": 5
     },
     {
       "name": "That's 70s",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.thats.tv/",
       "priority": 5
     },
     {
       "name": "That's 80s",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.thats.tv/",
       "priority": 5
     },
     {
       "name": "That's 90s",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.thats.tv/",
       "priority": 5
     },
     {
       "name": "That's Melody",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.thats.tv/",
       "priority": 5
     },
     {
       "name": "That's Oldies",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.thats.tv/",
       "priority": 5
     },
     {
       "name": "Totalmusic",
-      "isFree": null,
+      "isFree": true,
       "keywords": "totalmusic -2000s -80s -concerts -dance",
       "website": "https://www.40mediagroup.com",
       "priority": 5
     },
     {
       "name": "Totalmusic 2000s",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.40mediagroup.com",
       "priority": 5
     },
     {
       "name": "Totalmusic 80s",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.40mediagroup.com",
       "priority": 5
     },
     {
       "name": "Totalmusic Concerts",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.40mediagroup.com",
       "priority": 5
     },
     {
       "name": "Totalmusic Dance",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.40mediagroup.com",
       "priority": 5
     },
     {
       "name": "Trace Hits",
-      "isFree": null,
+      "isFree": true,
       "website": "https://trace.tv/uk/",
       "priority": 5
     },
@@ -5656,81 +4199,117 @@
     },
     {
       "name": "Trace Vault",
-      "isFree": null,
+      "isFree": true,
       "website": "https://trace.tv/uk/",
       "priority": 5
     },
     {
       "name": "Trace Xmas",
-      "isFree": null,
+      "isFree": true,
       "website": "https://trace.tv/uk/",
       "priority": 5
     },
     {
       "name": "VH",
-      "isFree": null,
+      "isFree": true,
       "keywords": "vh1 -adria -classic -europe",
       "website": "http://vh1e.com/",
       "priority": 5
     },
     {
       "name": "VH1 Adria",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "VH1 Classic Europe",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NOW 90s",
-      "isFree": null,
+      "isFree": true,
+      "priority": 5
+    },
+    {
+      "name": "MTV",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Stingray iConcerts",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Planet Rock UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "B4U Music UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Clubland TV UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Channel AKA UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Heart TV UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "The Box",
+      "isFree": true,
+      "keywords": "the box -uk",
       "priority": 5
     }
   ],
   "Movies & Series": [
     {
       "name": "Action Movies",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Comedy Movies",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Dark Matter",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Family Movies",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Movies Central",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "African Movie",
-      "isFree": null,
+      "isFree": true,
       "keywords": "african movie channel -series",
       "website": "https://www.africanmoviechannel.tv/",
       "priority": 5
     },
     {
       "name": "African Movie Channel Series",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.africanmoviechannel.tv/",
       "priority": 5
     },
     {
       "name": "AMC Europe",
-      "isFree": false,
+      "isFree": true,
       "website": "https://uk.amc.com/",
       "priority": 5
     },
@@ -5742,104 +4321,104 @@
     },
     {
       "name": "Carlton Cinema",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CBS Justice",
-      "isFree": null,
+      "isFree": true,
       "keywords": "cbs justice -africa",
       "website": "http://www.cbsjustice.tv/uk/",
       "priority": 5
     },
     {
       "name": "CBS Justice Africa",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cbsjustice.tv/",
       "priority": 5
     },
     {
       "name": "Cinemachi",
-      "isFree": null,
+      "isFree": true,
       "keywords": "cinemachi -action -comedy -crime -docu -drama -family -fantasy -junior -kids -max -romance -scream -series -urban -xtra",
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Cinemachi Action",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Cinemachi Crime",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Cinemachi Drama",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Cinemachi Fantasy",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Cinemachi Max",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Cinemachi Romance",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Cinemachi Scream",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Cinemachi Series",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Cinemachi Urban",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Cinemachi Xtra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Discover Film",
-      "isFree": null,
+      "isFree": true,
       "website": "https://discover.film/",
       "priority": 5
     },
     {
       "name": "Epic Drama",
-      "isFree": null,
+      "isFree": true,
       "website": "https://epicdrama.eu/",
       "priority": 5
     },
     {
       "name": "Film 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.channel4.com/collection/film4",
       "priority": 5
     },
@@ -5851,66 +4430,66 @@
     },
     {
       "name": "Hala London TV Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://halalondon.com/",
       "priority": 5
     },
     {
       "name": "Hala London TV Series",
-      "isFree": null,
+      "isFree": true,
       "website": "https://halalondon.com/",
       "priority": 5
     },
     {
       "name": "HorrorXtra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.horrorxtra.co.uk/",
       "priority": 5
     },
     {
       "name": "Lady Series",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Men Series",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 5
     },
     {
       "name": "Morphle",
-      "isFree": null,
+      "isFree": true,
       "website": "https://pluto.tv/en/live-tv/morphle-gb",
       "priority": 5
     },
     {
       "name": "Movie Mix",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Movies 24",
-      "isFree": null,
+      "isFree": true,
       "keywords": "movies 24 -plus",
       "website": "https://www.tvmovies24.com/",
       "priority": 5
     },
     {
       "name": "Nolly Africa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.africanmoviechannel.tv/products-and-services",
       "priority": 5
     },
     {
       "name": "Paramount Network",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RealityXtra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.realityxtra.co.uk/",
       "priority": 5
     },
@@ -5922,31 +4501,31 @@
     },
     {
       "name": "ShortsTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://shorts.tv/",
       "priority": 5
     },
     {
       "name": "Sky Cinema Sci Fi",
-      "isFree": false,
+      "isFree": true,
       "keywords": "sky cinema sci-fi-horror",
       "website": "https://www.sky.com/tv/cinema",
       "priority": 5
     },
     {
       "name": "Sky Crime",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.com/tv/cinema",
       "priority": 5
     },
     {
       "name": "Sky Movies Classics",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TCM Movies",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tcmuk.tv/",
       "priority": 5
     },
@@ -5957,29 +4536,290 @@
       "priority": 5
     },
     {
-      "name": "U&Alibi",
-      "isFree": null,
-      "website": "https://u.co.uk/",
-      "priority": 5
-    },
-    {
       "name": "Universal",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.universaltv.co.uk/",
       "priority": 5
     },
     {
       "name": "Viasat Kino World",
-      "isFree": false,
+      "isFree": true,
+      "priority": 5
+    },
+    {
+      "name": "Comedy Central",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "True Crime",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Legend",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Legend Xtra",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Challenge",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky History",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky History 2",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Blaze",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Cinema Premiere",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Cinema Select",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Cinema Hits",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Cinema Greats",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Cinema Animation",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Cinema Family",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Cinema Action",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Cinema Comedy",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Cinema Drama",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Cinema Thriller",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Cinema Sci Fi Horror",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Discovery",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Animal Planet",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "TLC",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Investigation Discovery",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Discovery Science",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "DMAX",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Food Network",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Quest",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Really",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "GREAT! Movies",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "GREAT! Action",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "GREAT! Romance",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "GREAT!",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Smithsonian Channel UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Viasat Nature UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Viasat History UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Viasat Explore UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "More4 UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Sci Fi & Horror UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Action UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Sky Family UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Great! Classic UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Great! TV UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "5 Action UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Discovery Channel UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Discovery Home & Health UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Discovery Shed UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "D Max UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "E4 UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Film4 UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Home UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Together TV UK",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "National Geographic",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Nat Geo Wild",
+      "isFree": true,
+      "priority": 4
+    },
+    {
+      "name": "Crime + Investigation",
+      "isFree": true,
+      "keywords": "crime plus investigation -benelux -cee",
+      "website": "https://www.crimeandinvestigation.co.uk/",
       "priority": 5
     }
   ],
   "Education & Culture": [
-    {
-      "name": "Jewelery Maker",
-      "isFree": true,
-      "priority": 5
-    },
     {
       "name": "Al Hiwar",
       "isFree": true,
@@ -5988,12 +4828,12 @@
     },
     {
       "name": "Animal Planet Europe",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Animal Planet Nordic",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -6044,13 +4884,13 @@
     },
     {
       "name": "Discovery History",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.yourdiscovery.com/web/discovery-history/",
       "priority": 7
     },
     {
       "name": "Discovery Wings",
-      "isFree": false,
+      "isFree": true,
       "priority": 7
     },
     {
@@ -6061,7 +4901,7 @@
     },
     {
       "name": "Docu History",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.mimyuni.com/",
       "priority": 7
     },
@@ -6132,20 +4972,20 @@
     },
     {
       "name": "National Geographic Middle East",
-      "isFree": false,
+      "isFree": true,
       "website": "http://natgeotv.com/me",
       "priority": 7
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "keywords": "national geographic wild -middle -east",
       "website": "http://www.natgeowild.co.uk/",
       "priority": 7
     },
     {
       "name": "National Geographic Wild Middle East",
-      "isFree": false,
+      "isFree": true,
       "website": "http://natgeotv.com/me",
       "priority": 7
     },
@@ -6163,13 +5003,13 @@
     },
     {
       "name": "Sky Documentaries",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.com/watch/sky-documentaries",
       "priority": 5
     },
     {
       "name": "Sky Nature",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.com/watch/sky-nature",
       "priority": 5
     },

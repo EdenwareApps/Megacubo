@@ -2,54 +2,54 @@
   "News": [
     {
       "name": "Oireachtas",
-      "isFree": null,
+      "isFree": true,
       "keywords": "oireachtas tv -committee -room -1 -2 -3 -4 -dail -eireann -seanad",
       "priority": 5
     },
     {
       "name": "Oireachtas TV Committee Room",
-      "isFree": null,
+      "isFree": true,
       "shortName": "OTCR",
       "priority": 5
     },
     {
       "name": "Oireachtas TV Committee Room 2",
-      "isFree": null,
+      "isFree": true,
       "shortName": "OTCR 2",
       "priority": 5
     },
     {
       "name": "Oireachtas TV Committee Room 3",
-      "isFree": null,
+      "isFree": true,
       "shortName": "OTCR 3",
       "priority": 5
     },
     {
       "name": "Oireachtas TV Committee Room 4",
-      "isFree": null,
+      "isFree": true,
       "shortName": "OTCR 4",
       "priority": 5
     },
     {
       "name": "Oireachtas TV Dáil Éireann",
-      "isFree": null,
+      "isFree": true,
       "shortName": "OTDÉ",
       "priority": 5
     },
     {
       "name": "Oireachtas TV Seanad Éireann",
-      "isFree": null,
+      "isFree": true,
       "shortName": "OTSÉ",
       "priority": 5
     },
     {
       "name": "RTE News Now",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTÉ News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "https://www.rte.ie/news/",
       "keywords": "rte news -now"
@@ -63,117 +63,117 @@
   "Entertainment": [
     {
       "name": "Blaze",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Challenge",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Comedy Central",
-      "isFree": false,
+      "isFree": true,
       "keywords": "comedy central -extra",
       "priority": 5
     },
     {
       "name": "Comedy Central Extra",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cork Community",
-      "isFree": null,
+      "isFree": true,
       "website": "http://corkcommunitytv.ie/",
       "priority": 5
     },
     {
       "name": "Crime + Investigation",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Dave",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Drama",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Dublin Community Television",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dctv.ie/",
       "priority": 5
     },
     {
       "name": "E 4",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Food Network",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GOLD",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GREAT!",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HGTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "More 4",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MTV",
-      "isFree": false,
+      "isFree": true,
       "website": "http://mtv.ie/",
       "priority": 5
     },
     {
       "name": "Near",
-      "isFree": null,
+      "isFree": true,
       "website": "https://neartv.ie/",
       "priority": 5
     },
     {
       "name": "Oireachtas TV Dail Eireann",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Oireachtas TV Seanad Eireann",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Quest Red",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Really",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTE 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rte.ie/tv/",
       "priority": 5
     },
@@ -191,22 +191,22 @@
     },
     {
       "name": "Sky Arts",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sky Atlantic",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sky Comedy",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sky Max",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -216,40 +216,40 @@
     },
     {
       "name": "Sky Replay",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sky Showcase",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sky Witness",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TG 4",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tg4 -ie",
       "website": "http://www.tg4.ie/",
       "priority": 5
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Virgin Media Four",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.virginmediatelevision.ie/",
       "priority": 5
     },
     {
       "name": "Virgin Media More",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.virginmedia.ie/more",
       "priority": 5
     },
@@ -261,7 +261,7 @@
     },
     {
       "name": "Virgin Media Three",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.virginmediatelevision.ie/",
       "priority": 5
     },
@@ -273,7 +273,7 @@
     },
     {
       "name": "W Ireland",
-      "isFree": null,
+      "isFree": true,
       "website": "https://w.uktv.co.uk/",
       "priority": 5
     }
@@ -281,17 +281,17 @@
   "Movies & Series": [
     {
       "name": "alibi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Film 4",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sky Crime",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
@@ -308,173 +308,173 @@
     },
     {
       "name": "Cula 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cula4.com/",
       "priority": 5
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nick Jr.",
-      "isFree": false,
+      "isFree": true,
       "keywords": "nick jr -too",
       "priority": 5
     },
     {
       "name": "Nick Jr. Too",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nicktoons",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Sports": [
     {
       "name": "F",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.c15.studio/channels/formula-1-channel/",
       "priority": 5
     },
     {
       "name": "Premier Sports",
-      "isFree": false,
+      "isFree": true,
       "keywords": "premier sports 1 -asia",
       "website": "https://www.nowtv.com/ie/watch-sports-extra",
       "priority": 10
     },
     {
       "name": "Premier Sports 1 Asia",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.premiersportsasia.com/",
       "priority": 10
     },
     {
       "name": "Premier Sports 2",
-      "isFree": false,
+      "isFree": true,
       "keywords": "premier sports 2 -asia",
       "website": "https://www.nowtv.com/ie/watch-sports-extra",
       "priority": 10
     },
     {
       "name": "Premier Sports 2 Asia",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.premiersportsasia.com/",
       "priority": 10
     },
     {
       "name": "Premier Sports 3 Asia",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.premiersportsasia.com/",
       "priority": 10
     },
     {
       "name": "Setanta Sports 1 Eurasia",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.setantaeurasia.com/",
       "priority": 10
     },
     {
       "name": "Setanta Sports 2 Eurasia",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.setantaeurasia.com/",
       "priority": 10
     },
     {
       "name": "Sky Sports Arena",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Sky Sports Cricket",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Sky Sports F",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Sky Sports Football",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Sky Sports Golf",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Sky Sports Main Event",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Sky Sports News",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Sky Sports NFL",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Sky Sports Premier League",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Sky Sports Tennis",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Virgin Media Extra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.virginmediatelevision.ie/",
       "priority": 5
     },
     {
       "name": "Virgin Media Extra 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.virginmediatelevision.ie/",
       "priority": 5
     },
     {
       "name": "Virgin Media Sport",
-      "isFree": null,
+      "isFree": true,
       "keywords": "virgin media sport -extra -3 -4 -5 -6",
       "website": "https://www.virginmediatelevision.ie",
       "priority": 10
     },
     {
       "name": "Virgin Media Sport Extra 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.virginmediatelevision.ie/",
       "priority": 10
     },
     {
       "name": "Virgin Media Sport Extra 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.virginmediatelevision.ie/",
       "priority": 10
     },
     {
       "name": "Virgin Media Sport Extra 5",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.virginmediatelevision.ie/",
       "priority": 10
     },
     {
       "name": "Virgin Media Sport Extra 6",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.virginmediatelevision.ie/",
       "priority": 10
     }
@@ -496,29 +496,27 @@
   "Education & Culture": [
     {
       "name": "Sky Documentaries",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sky History",
-      "isFree": false,
+      "isFree": true,
       "priority": 7
     },
     {
       "name": "Sky Nature",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Added": [
     {
       "name": "RTÉ One",
-      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTÉ 2",
-      "isFree": null,
       "priority": 5
     }
   ]

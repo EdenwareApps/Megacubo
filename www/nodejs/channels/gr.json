@@ -34,7 +34,7 @@
   "News": [
     {
       "name": "BCI 24 News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -44,30 +44,30 @@
     },
     {
       "name": "Alter",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Astra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.astratv.gr/live-streaming/",
       "priority": 5
     },
     {
       "name": "Corfu",
-      "isFree": null,
+      "isFree": true,
       "website": "https://corfuchannel.com/",
       "priority": 5
     },
     {
       "name": "Diktyo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.diktyo1.com/",
       "priority": 5
     },
     {
       "name": "Egnatia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.egnatia.tv/",
       "priority": 5
     },
@@ -79,43 +79,43 @@
     },
     {
       "name": "Euro",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.eurotv.gr/",
       "priority": 5
     },
     {
       "name": "Extra ProNews",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.extra3.tv/",
       "priority": 5
     },
     {
       "name": "FORMedia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://formediatv.gr/",
       "priority": 5
     },
     {
       "name": "Mega News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.megatv.com/meganews/",
       "priority": 5
     },
     {
       "name": "Naftemporiki",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.naftemporiki.gr/ntv/",
       "priority": 5
     },
     {
       "name": "Prime News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://primenewstv.gr/",
       "priority": 6
     },
     {
       "name": "Pronews",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.pronews.gr/",
       "priority": 5
     },
@@ -127,25 +127,25 @@
     },
     {
       "name": "TRT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://trttv.gr/",
       "priority": 5
     },
     {
       "name": "Vergina",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.verginanews.gr/",
       "priority": 5
     },
     {
       "name": "Vima",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.vimanews.gr/",
       "priority": 5
     },
     {
       "name": "Alert",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.alerttv.com.gr/epikoinonia/",
       "priority": 5
     }
@@ -153,211 +153,198 @@
   "Sports": [
     {
       "name": "ERT Sports",
-      "isFree": true,
       "keywords": "ert sports -2 -3",
       "priority": 10
     },
     {
       "name": "ERT Sports 2",
-      "isFree": true,
       "priority": 10
     },
     {
       "name": "ERT Sports 3",
-      "isFree": true,
       "priority": 10
     },
     {
       "name": "Cosmote Sport Highlights",
-      "isFree": false,
       "priority": 10
     },
     {
       "name": "Cosmote Sport",
-      "isFree": false,
       "priority": 10
     },
     {
       "name": "Cosmote Sport 2",
-      "isFree": false,
       "priority": 10
     },
     {
       "name": "Cosmote Sport 3",
-      "isFree": false,
       "priority": 10
     },
     {
       "name": "Cosmote Sport 4",
-      "isFree": false,
       "priority": 10
     },
     {
       "name": "Cosmote Sport 5",
-      "isFree": false,
       "priority": 10
     },
     {
       "name": "Cosmote Sport 6",
-      "isFree": false,
       "priority": 10
     },
     {
       "name": "Cosmote Sport 7",
-      "isFree": false,
       "priority": 10
     },
     {
       "name": "Cosmote Sport 8",
-      "isFree": false,
       "priority": 10
     },
     {
       "name": "Cosmote Sport 9",
-      "isFree": false,
       "priority": 10
     },
     {
       "name": "AEK Super League Pass",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cosmote.gr/eshop/global/gadgets/configurator.jsp?productId=prod1640027_prod3",
       "priority": 5
     },
     {
       "name": "Lucky Picks",
-      "isFree": null,
+      "isFree": true,
       "website": "https://zeusplay.com/services/lucky-picks/",
       "priority": 5
     },
     {
       "name": "Novasports",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.novasports.gr/",
       "priority": 10
     },
     {
       "name": "Novasports 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.novasports.gr/",
       "priority": 10
     },
     {
       "name": "Novasports 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.novasports.gr/",
       "priority": 10
     },
     {
       "name": "Novasports 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.novasports.gr/",
       "priority": 10
     },
     {
       "name": "Novasports 5",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.novasports.gr/",
       "priority": 10
     },
     {
       "name": "Novasports 6",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.novasports.gr/",
       "priority": 10
     },
     {
       "name": "Novasports Extra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.novasports.gr/",
       "priority": 10
     },
     {
       "name": "Novasports Extra 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.novasports.gr/",
       "priority": 10
     },
     {
       "name": "Novasports Extra 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.novasports.gr/",
       "priority": 10
     },
     {
       "name": "Novasports Extra 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.novasports.gr/",
       "priority": 10
     },
     {
       "name": "Novasports News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.novasports.gr/",
       "priority": 10
     },
     {
       "name": "Novasports Premier League",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.novasports.gr/",
       "priority": 10
     },
     {
       "name": "Novasports Prime",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.novasports.gr/",
       "priority": 10
     },
     {
       "name": "Novasports Start",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.novasports.gr/",
       "priority": 10
     },
     {
       "name": "Olympiakos Super League Pass",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cosmote.gr/eshop/global/gadgets/configurator.jsp?productId=prod1640027_prod3",
       "priority": 5
     },
     {
       "name": "Opap Powerspin",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.opap.gr/meet-powerspin",
       "priority": 5
     },
     {
       "name": "Pame Stoixima Lepto Pros Lepto",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.pamestoixima.gr/",
       "priority": 5
     },
     {
       "name": "Pame Stoixima Racing",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.pamestoixima.gr/",
       "priority": 5
     },
     {
       "name": "Pame Stoixima Virtual Sports",
-      "isFree": null,
+      "isFree": true,
       "website": "https://virtualsports.opap.gr/",
       "priority": 10
     },
     {
       "name": "Pame Stoixima Virtual Sports 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://virtualsports.opap.gr/",
       "priority": 10
     },
     {
       "name": "Panathinaikos Super League Pass",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cosmote.gr/eshop/global/gadgets/configurator.jsp?productId=prod1640027_prod3",
       "priority": 5
     },
     {
       "name": "SportPlus",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.thesportplus.com/",
       "priority": 10
     }
@@ -365,28 +352,28 @@
   "Kids": [
     {
       "name": "Kids",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Da Vinci",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Disney Junior",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.disney.gr/disney-junior/",
       "priority": 5
     },
     {
       "name": "Disney XD",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -396,121 +383,121 @@
     },
     {
       "name": "Junior's",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Keedoo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://keedoo.gr/",
       "priority": 5
     },
     {
       "name": "Nickelodeon Plus",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nickelodeon.gr/",
       "priority": 5
     },
     {
       "name": "Smile Plus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Entertainment": [
     {
       "name": "4E",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ANT",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "APT",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Acheloos",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Aigaio",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Akritas",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Alpha",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Attica",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Axeloos",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Baraza TV Classic Hits",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Baraza TV Greek Music Hits",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Best",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CANNALI",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canali",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Choice",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Creta",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Diavata",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Dipso",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "EPT",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -520,7 +507,7 @@
     },
     {
       "name": "ERT",
-      "isFree": null,
+      "isFree": true,
       "keywords": "ert 1 | ert1",
       "priority": 5
     },
@@ -543,22 +530,22 @@
     },
     {
       "name": "Ellas",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Faros",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Faros TV 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "FOX Greece",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -568,38 +555,38 @@
     },
     {
       "name": "Galaxy",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Greek TV London",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Groovy",
-      "isFree": null,
+      "isFree": true,
       "keywords": "groovy",
       "priority": 5
     },
     {
       "name": "Hellenic",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "High",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Horse Races",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Ionian",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -609,239 +596,239 @@
     },
     {
       "name": "Kontra",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Krete",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MGR",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Magic TV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Maroussiotika",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Mesogeios",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Messinia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NETMAX",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NRG 91",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NRG",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NS",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nea",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Notioi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Open",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "PANIK",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Pella",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Pik Sat",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Reload Play",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Samiaki",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sigma",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Skai",
-      "isFree": null,
+      "isFree": true,
       "keywords": "skai",
       "priority": 5
     },
     {
       "name": "Smile",
-      "isFree": null,
+      "isFree": true,
       "keywords": "smile",
       "priority": 5
     },
     {
       "name": "Super B",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TILEMOUSIKI",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Filopoli",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Notos",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Rodopi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vouli Tileorasi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "WZra Kids",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Xplore",
-      "isFree": null,
+      "isFree": true,
       "keywords": "xplore",
       "priority": 5
     },
     {
       "name": "ZOUGLA",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zerouno",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ΡΙΚ Sat",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "10",
-      "isFree": null,
+      "isFree": true,
       "website": "https://10channel.gr/",
       "priority": 5
     },
     {
       "name": "Aeolos",
-      "isFree": null,
+      "isFree": true,
       "website": "https://aeolos.tv/",
       "priority": 5
     },
     {
       "name": "Aliteia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Alpha Sat",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.alphatvsat.com/",
       "priority": 5
     },
     {
       "name": "ANT1 Europe",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.antennaeurope.gr/",
       "priority": 5
     },
     {
       "name": "ANT1 Pacific",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.antennapacific.gr/",
       "priority": 5
     },
     {
       "name": "ANT1 Satellite",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.antennasatellite.gr/",
       "priority": 5
     },
     {
       "name": "Atlas",
-      "isFree": null,
+      "isFree": true,
       "website": "https://atlastv.gr/",
       "priority": 5
     },
     {
       "name": "Banana",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Blue Sky",
-      "isFree": false,
+      "isFree": true,
       "website": "https://blueskytv.gr/",
       "priority": 5
     },
     {
       "name": "Body in Balance",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.bodyinbalance.gr/",
       "priority": 5
     },
     {
       "name": "Center",
-      "isFree": null,
+      "isFree": true,
       "website": "https://centertv.gr/",
       "priority": 5
     },
@@ -852,153 +839,153 @@
     },
     {
       "name": "Cosmote TV Promo",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cosmote.gr/cosmotetv",
       "priority": 5
     },
     {
       "name": "Crete",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cretetv.gr/",
       "priority": 5
     },
     {
       "name": "DELTA",
-      "isFree": null,
+      "isFree": true,
       "website": "https://deltatv.gr/",
       "priority": 5
     },
     {
       "name": "Dion",
-      "isFree": null,
+      "isFree": true,
       "website": "https://diontv.gr/",
       "priority": 5
     },
     {
       "name": "Ecclesia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ecclesiatv.gr/",
       "priority": 5
     },
     {
       "name": "Ellada",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.elladatv.gr/",
       "priority": 5
     },
     {
       "name": "Epiloges",
-      "isFree": null,
+      "isFree": true,
       "website": "https://epiloges.tv/",
       "priority": 5
     },
     {
       "name": "Epsilon",
-      "isFree": null,
+      "isFree": true,
       "website": "https://epsilon-tv.com/",
       "priority": 5
     },
     {
       "name": "Europe",
-      "isFree": null,
+      "isFree": true,
       "website": "https://europe1.gr/",
       "priority": 5
     },
     {
       "name": "Extacy",
-      "isFree": null,
+      "isFree": true,
       "website": "https://extacytv.gr/",
       "priority": 5
     },
     {
       "name": "Flash",
-      "isFree": null,
+      "isFree": true,
       "website": "https://flash-tv.gr/live/",
       "priority": 5
     },
     {
       "name": "FOX",
-      "isFree": null,
+      "isFree": true,
       "keywords": "fox -greece -life",
       "website": "https://www.fox-greece.gr/",
       "priority": 5
     },
     {
       "name": "FX",
-      "isFree": false,
+      "isFree": true,
       "keywords": "fx -life",
       "website": "https://www.fxchannel.gr/",
       "priority": 5
     },
     {
       "name": "Gnomi",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.gnomi.eu/",
       "priority": 5
     },
     {
       "name": "Hellenic Parliament",
-      "isFree": null,
+      "isFree": true,
       "keywords": "hellenic parliament tv -2 -3",
       "website": "https://www.hellenicparliament.gr/en/",
       "priority": 5
     },
     {
       "name": "Hellenic Parliament TV 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hellenicparliament.gr/en/",
       "priority": 5
     },
     {
       "name": "Hellenic Parliament TV 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hellenicparliament.gr/en/",
       "priority": 5
     },
     {
       "name": "Hlektra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hlektra.gr/",
       "priority": 5
     },
     {
       "name": "Ioannina",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ioanninatv.gr/",
       "priority": 5
     },
     {
       "name": "Kos",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kostv.gr/",
       "priority": 5
     },
     {
       "name": "Kriti",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cretetv.gr/contact-us/",
       "priority": 5
     },
     {
       "name": "Lepanto",
-      "isFree": null,
+      "isFree": true,
       "website": "https://lepantortv.gr/",
       "priority": 5
     },
     {
       "name": "Live",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Makedonia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.maktv.gr/",
       "priority": 5
     },
     {
       "name": "Mega",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.megatv.com/",
       "priority": 5
     },
@@ -1009,54 +996,54 @@
     },
     {
       "name": "Next",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nexttvthrace-makedonia.blogspot.com/",
       "priority": 5
     },
     {
       "name": "Notos",
-      "isFree": null,
+      "isFree": true,
       "website": "https://notostv.gr/",
       "priority": 5
     },
     {
       "name": "Novalife",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.nova.gr/",
       "priority": 5
     },
     {
       "name": "One",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.onetv.gr/",
       "priority": 5
     },
     {
       "name": "ORT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.patrisnews.com/",
       "priority": 5
     },
     {
       "name": "Patra",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Patrida",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvpatrida.gr/",
       "priority": 5
     },
     {
       "name": "RISE",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rise.gr/",
       "priority": 5
     },
     {
       "name": "Seven",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1067,84 +1054,84 @@
     },
     {
       "name": "Star",
-      "isFree": null,
+      "isFree": true,
       "keywords": "star channel -international",
       "website": "https://www.star.gr/tv/",
       "priority": 5
     },
     {
       "name": "Star Channel International",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.star.gr/tv/",
       "priority": 5
     },
     {
       "name": "Star Kentrikis Elladas",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvstar.gr/",
       "priority": 5
     },
     {
       "name": "Syros TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://syrostv1.gr/live-tv/",
       "priority": 5
     },
     {
       "name": "Telekriti",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.telekriti.com/",
       "priority": 5
     },
     {
       "name": "Tempo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Thessalia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.thessaliatv.gr/",
       "priority": 5
     },
     {
       "name": "Thraki Net",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.thrakinet.tv/",
       "priority": 5
     },
     {
       "name": "TileFOS",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Top",
-      "isFree": null,
+      "isFree": true,
       "website": "https://top-channel.gr/",
       "priority": 5
     },
     {
       "name": "TV Kosmos",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvkosmos.gr/livetv",
       "priority": 5
     },
     {
       "name": "Volcano",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.neasantorinis.gr/",
       "priority": 5
     },
     {
       "name": "West",
-      "isFree": null,
+      "isFree": true,
       "website": "https://west-tv.gr/",
       "priority": 5
     },
     {
       "name": "ART",
-      "isFree": null,
+      "isFree": true,
       "keywords": "art",
       "website": "http://www.arttv.info/",
       "priority": 5
@@ -1153,45 +1140,40 @@
   "Movies & Series": [
     {
       "name": "Alfa Dramas",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Cosmote Cinema",
-      "isFree": false,
       "priority": 5
     },
     {
       "name": "Cosmote Cinema 2",
-      "isFree": false,
       "priority": 5
     },
     {
       "name": "Cosmote Cinema 3",
-      "isFree": false,
       "priority": 5
     },
     {
       "name": "Wixlar",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Action 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://action24.gr/",
       "priority": 5
     },
     {
       "name": "Cosmote Series",
-      "isFree": false,
+      "isFree": true,
       "keywords": "cosmote series -marathon",
       "website": "https://www.cosmote.gr/cosmotetv",
       "priority": 5
     },
     {
       "name": "Cosmote Series Marathon",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cosmote.gr/portal/cosmote-series-marathon",
       "priority": 5
     },
@@ -1202,59 +1184,59 @@
     },
     {
       "name": "FOX Life",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.fox-greece.gr/",
       "priority": 5
     },
     {
       "name": "FX Life",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.fxchannel.gr/",
       "priority": 5
     },
     {
       "name": "Greek Cinema",
-      "isFree": null,
+      "isFree": true,
       "website": "http://greekcinematv.com/",
       "priority": 5
     },
     {
       "name": "Novacinema",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.nova.gr/",
       "priority": 5
     },
     {
       "name": "Novacinema 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.nova.gr/",
       "priority": 5
     },
     {
       "name": "Novacinema 3",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.nova.gr/",
       "priority": 5
     },
     {
       "name": "Novacinema 4",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.nova.gr/",
       "priority": 5
     },
     {
       "name": "TV Plus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Universal",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Village Cinemas",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.villagecinemas.gr/",
       "priority": 5
     }
@@ -1262,52 +1244,52 @@
   "Music Videos": [
     {
       "name": "Baraza",
-      "isFree": null,
+      "isFree": true,
       "keywords": "baraza tv -classic -hits -greek -music",
       "priority": 5
     },
     {
       "name": "Magic",
-      "isFree": null,
+      "isFree": true,
       "keywords": "magic tv -gr",
       "priority": 5
     },
     {
       "name": "NG",
-      "isFree": null,
+      "isFree": true,
       "keywords": "ng -radio",
       "priority": 5
     },
     {
       "name": "Play",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Xalastra",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Athina",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Baraza TV Deep House",
-      "isFree": null,
+      "isFree": true,
       "website": "https://barazaradio.com/",
       "priority": 5
     },
     {
       "name": "Baraza TV Relaxing",
-      "isFree": null,
+      "isFree": true,
       "website": "https://barazaradio.com/",
       "priority": 5
     },
     {
       "name": "Ellinikos FM",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ellinikosfm.com/",
       "priority": 5
     },
@@ -1323,49 +1305,49 @@
     },
     {
       "name": "Mad Greekz",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mad.gr/mad-greekz/",
       "priority": 5
     },
     {
       "name": "Mad",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mad.tv/",
       "priority": 5
     },
     {
       "name": "Mad Viral",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mad.gr/mad-viral/",
       "priority": 5
     },
     {
       "name": "Mad World",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mad.gr/mad-world/",
       "priority": 5
     },
     {
       "name": "Messatida",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.messatidatv.gr/",
       "priority": 5
     },
     {
       "name": "My Radio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://myradionet.gr/contacts/",
       "priority": 5
     },
     {
       "name": "Real Music",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.realmusic.gr/",
       "priority": 5
     },
     {
       "name": "RedMusic",
-      "isFree": null,
+      "isFree": true,
       "website": "https://redmusic.live/",
       "priority": 5
     }
@@ -1385,36 +1367,36 @@
   "Education & Culture": [
     {
       "name": "Cosmote History",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cosmote.gr/cosmotetv",
       "priority": 7
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": true,
       "keywords": "national geographic -wild",
       "website": "https://www.natgeotv.com/gr",
       "priority": 7
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "website": "http://natgeotv.com/gr/wild",
       "priority": 7
     },
     {
       "name": "Viasat Explore",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Viasat History",
-      "isFree": false,
+      "isFree": true,
       "priority": 7
     },
     {
       "name": "Viasat Nature",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],

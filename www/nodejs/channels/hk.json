@@ -7,49 +7,49 @@
     },
     {
       "name": "HKIBC",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.hkibchannel.com.hk/",
       "priority": 5
     },
     {
       "name": "i-CABLE Finance Info",
-      "isFree": null,
+      "isFree": true,
       "website": "http://epg.i-cable.com/ci/channel/epg/151/",
       "priority": 5
     },
     {
       "name": "i-CABLE Live News",
-      "isFree": null,
+      "isFree": true,
       "website": "http://cablenews.i-cable.com/",
       "priority": 5
     },
     {
       "name": "i-CABLE News",
-      "isFree": null,
+      "isFree": true,
       "website": "http://cablenews.i-cable.com/",
       "priority": 5
     },
     {
       "name": "Mainland News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://promo.mytvsuper.com/en/epg-channel/CMN1",
       "priority": 5
     },
     {
       "name": "now Business News",
-      "isFree": null,
+      "isFree": true,
       "website": "http://finance.now.com/",
       "priority": 5
     },
     {
       "name": "now Direct",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/331/1",
       "priority": 5
     },
     {
       "name": "now News",
-      "isFree": null,
+      "isFree": true,
       "website": "http://news.now.com/",
       "priority": 5
     },
@@ -61,13 +61,13 @@
     },
     {
       "name": "TVB Finance Sports & Information",
-      "isFree": null,
+      "isFree": true,
       "website": "https://promo.mytvsuper.com/en/epg-channel/A",
       "priority": 10
     },
     {
       "name": "TVB News",
-      "isFree": null,
+      "isFree": true,
       "website": "http://programme.tvb.com/tvbnewschannel",
       "priority": 5
     },
@@ -134,7 +134,7 @@
     },
     {
       "name": "TVB Jade",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -144,7 +144,7 @@
     },
     {
       "name": "TVB Pearl",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "name": "CCTV- 4",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -179,7 +179,7 @@
     },
     {
       "name": "CCTV-",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -220,89 +220,88 @@
   "Movies & Series": [
     {
       "name": "Celestial Movies",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Asian Action",
-      "isFree": null,
+      "isFree": true,
       "website": "http://b.tvb.com/tvbi/2017/04/25/malaysia-jadepack/",
       "priority": 5
     },
     {
       "name": "CCM",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cmclassic.tv/index.php?location/HK",
       "priority": 5
     },
     {
       "name": "Celestial Movies Pinoy",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cmpinoy.com.ph/",
       "priority": 5
     },
     {
       "name": "Classic Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://promo.mytvsuper.com/en/epg-channel/CCLM",
       "priority": 5
     },
     {
       "name": "FOX Action Movies MENA",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "FOX Action Movies Southeast Asia",
-      "isFree": false,
+      "isFree": true,
       "website": "https://foxactionmovies.foxmoviesasia.com/",
       "priority": 5
     },
     {
       "name": "i-CABLE Cable Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "http://epg.i-cable.com/ci/channel/epg/251/",
       "priority": 5
     },
     {
       "name": "i-CABLE Cine p.",
-      "isFree": null,
+      "isFree": true,
       "website": "http://epg.i-cable.com/ci/channel/epg/253/",
       "priority": 5
     },
     {
       "name": "Mei Ah Drama",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.matv.com.hk/drama.aspx",
       "priority": 5
     },
     {
       "name": "Mei Ah Movie",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.matv.com.hk/film.aspx",
       "priority": 5
     },
     {
       "name": "Movie Movie",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/116/1",
       "priority": 5
     },
     {
       "name": "now Baogu Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/133/1",
       "priority": 5
     },
     {
       "name": "now Baogu Superstars",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/138/1",
       "priority": 5
     },
     {
       "name": "now Video Express",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/106/1",
       "priority": 5
     },
@@ -314,44 +313,44 @@
     },
     {
       "name": "Star Chinese Movies",
-      "isFree": null,
+      "isFree": true,
       "keywords": "star chinese movies -legend",
       "website": "https://www.dngtw.tw/scm/",
       "priority": 5
     },
     {
       "name": "Star Chinese Movies Legend",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Star Entertainment",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dngtw.tw/sec/",
       "priority": 5
     },
     {
       "name": "Thrill",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.thrill-tv.com/",
       "priority": 5
     },
     {
       "name": "TVB Classic",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tvb classic -movies",
       "website": "https://programme.tvb.com/tvbclassic",
       "priority": 5
     },
     {
       "name": "TVB Classic Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "http://programme.tvb.com/tvbclassicmovies/",
       "priority": 5
     },
     {
       "name": "tvN Movies Asia",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tvnmovies.net/",
       "priority": 5
     }
@@ -359,12 +358,12 @@
   "Entertainment": [
     {
       "name": "Creation",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HKSTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -379,7 +378,7 @@
     },
     {
       "name": "TVB J",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -389,35 +388,35 @@
     },
     {
       "name": "iMode",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "香港开电视 / HKSTV-HKS",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Asian Drama",
-      "isFree": null,
+      "isFree": true,
       "website": "https://promo.mytvsuper.com/en/epg-channel/CTVS",
       "priority": 5
     },
     {
       "name": "Asian Variety",
-      "isFree": null,
+      "isFree": true,
       "website": "https://promo.mytvsuper.com/en/epg-channel/CWIN",
       "priority": 5
     },
     {
       "name": "Asia Travel Satellite",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.ctstvnet.com/",
       "priority": 5
     },
     {
       "name": "ATV Home",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.hkatv.com/",
       "priority": 5
     },
@@ -435,7 +434,7 @@
     },
     {
       "name": "Chinese Drama",
-      "isFree": null,
+      "isFree": true,
       "website": "https://promo.mytvsuper.com/en/epg-channel/CDR3",
       "priority": 5
     },
@@ -447,43 +446,43 @@
     },
     {
       "name": "Entertainment News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://promo.mytvsuper.com/en/epg-channel/CTVE",
       "priority": 5
     },
     {
       "name": "Golden Jade",
-      "isFree": null,
+      "isFree": true,
       "website": "https://promo.mytvsuper.com/en/epg-channel/TVG",
       "priority": 5
     },
     {
       "name": "HKI",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.hongkongitv.com/pc_news/news_list/cid-2",
       "priority": 5
     },
     {
       "name": "HOY Infotainment",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hoy.tv/live?channel_no=78",
       "priority": 5
     },
     {
       "name": "HOY",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hoy.tv/",
       "priority": 5
     },
     {
       "name": "i-CABLE Family Entertainment",
-      "isFree": null,
+      "isFree": true,
       "website": "http://epg.i-cable.com/ci/channel/epg/371/",
       "priority": 5
     },
     {
       "name": "i-CABLE No.",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -494,13 +493,13 @@
     },
     {
       "name": "J 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://programme.tvb.com/j2",
       "priority": 5
     },
     {
       "name": "Jade",
-      "isFree": null,
+      "isFree": true,
       "website": "http://programme.tvb.com/jade/",
       "priority": 5
     },
@@ -512,49 +511,49 @@
     },
     {
       "name": "Macau Cultural",
-      "isFree": null,
+      "isFree": true,
       "website": "https://programme.tvb.com/asianselect",
       "priority": 5
     },
     {
       "name": "MIHK",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.mihk.tv/",
       "priority": 5
     },
     {
       "name": "now Chinese Drama",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/105/1",
       "priority": 5
     },
     {
       "name": "now Data",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/336/1",
       "priority": 5
     },
     {
       "name": "now Jelli",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/108/1",
       "priority": 5
     },
     {
       "name": "OneTV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.one-tv.com/",
       "priority": 5
     },
     {
       "name": "Pearl",
-      "isFree": null,
+      "isFree": true,
       "website": "https://programme.tvb.com/pearl/",
       "priority": 5
     },
     {
       "name": "Pet Club",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.lightninginternational.net/channels",
       "priority": 5
     },
@@ -602,78 +601,78 @@
     },
     {
       "name": "Star Chinese",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dngtw.tw/scc/",
       "priority": 5
     },
     {
       "name": "Star Xing Kong",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.xingkong.com.cn/",
       "priority": 5
     },
     {
       "name": "Sun",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.isuntv.com/zh/index",
       "priority": 5
     },
     {
       "name": "TVB Asian Select",
-      "isFree": null,
+      "isFree": true,
       "website": "https://programme.tvb.com/asianselect",
       "priority": 5
     },
     {
       "name": "TVB Chinese Drama",
-      "isFree": null,
+      "isFree": true,
       "website": "https://programme.tvb.com/tvbchinesedrama",
       "priority": 5
     },
     {
       "name": "TVB Chinese Opera",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mytvsuper.com/en/epg/98/Chinese%20Opera%20Channel/",
       "priority": 5
     },
     {
       "name": "TVB Food",
-      "isFree": null,
+      "isFree": true,
       "website": "http://programme.tvb.com/tvbfood",
       "priority": 5
     },
     {
       "name": "TVB Japanese Drama",
-      "isFree": null,
+      "isFree": true,
       "website": "http://programme.tvb.com/tvbjapanesedrama/",
       "priority": 5
     },
     {
       "name": "TVB Xing He",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvb.com/xinghe/",
       "priority": 5
     },
     {
       "name": "tvN Asia",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvnasia.net/",
       "priority": 5
     },
     {
       "name": "Universal Television",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Viu",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/102/1",
       "priority": 5
     },
     {
       "name": "ViuTVsix",
-      "isFree": null,
+      "isFree": true,
       "website": "http://viu.tv/",
       "priority": 5
     }
@@ -681,19 +680,19 @@
   "Kids": [
     {
       "name": "Ani-One",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.medialink.com.hk/en/Anione.aspx",
       "priority": 5
     },
     {
       "name": "Hands Up",
-      "isFree": null,
+      "isFree": true,
       "website": "https://promo.mytvsuper.com/en/epg-channel/KID",
       "priority": 5
     },
     {
       "name": "Miao Mi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.miaomi-tv.com/",
       "priority": 5
     }
@@ -701,13 +700,13 @@
   "Music Videos": [
     {
       "name": "Channel V",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.vchinese.com/",
       "priority": 5
     },
     {
       "name": "Chinese Opera",
-      "isFree": null,
+      "isFree": true,
       "website": "https://promo.mytvsuper.com/en/epg-channel/CCOC",
       "priority": 5
     }
@@ -715,248 +714,248 @@
   "Sports": [
     {
       "name": "i-CABLE Channel 18",
-      "isFree": null,
+      "isFree": true,
       "website": "http://epg.i-cable.com/new/ch_content.php?ch=618",
       "priority": 5
     },
     {
       "name": "i-CABLE HD 603",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cabletv.com.hk/ct/cabletv.php?id=5&cid=86",
       "priority": 5
     },
     {
       "name": "i-CABLE Horse Racing",
-      "isFree": null,
+      "isFree": true,
       "website": "http://epg.i-cable.com/ci/channel/epg/668/",
       "priority": 5
     },
     {
       "name": "i-CABLE Horse Racing 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://epg.i-cable.com/ci/channel/epg/669/",
       "priority": 5
     },
     {
       "name": "i-CABLE Sports",
-      "isFree": null,
+      "isFree": true,
       "website": "http://sports.i-cable.com/",
       "priority": 10
     },
     {
       "name": "i-CABLE Sports Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "http://epg.i-cable.com/ci/channel/epg/662/",
       "priority": 10
     },
     {
       "name": "i-CABLE Sports Plus 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://epg.i-cable.com/ci/channel/epg/664/",
       "priority": 10
     },
     {
       "name": "i-CABLE Sports Plus 3",
-      "isFree": null,
+      "isFree": true,
       "website": "http://epg.i-cable.com/ci/channel/epg/665/",
       "priority": 10
     },
     {
       "name": "myTV SUPER 18",
-      "isFree": null,
+      "isFree": true,
       "website": "https://promo.mytvsuper.com/en/epg-channel/C18",
       "priority": 5
     },
     {
       "name": "myTV SUPER Live Soccer",
-      "isFree": null,
+      "isFree": true,
       "website": "https://promo.mytvsuper.com/en/epg-channel/EVT1",
       "priority": 5
     },
     {
       "name": "myTV SUPER Live Soccer 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://promo.mytvsuper.com/en/epg-channel/EVT2",
       "priority": 5
     },
     {
       "name": "myTV SUPER Live Soccer 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://promo.mytvsuper.com/en/epg-channel/EVT3",
       "priority": 5
     },
     {
       "name": "myTV SUPER Live Soccer 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://promo.mytvsuper.com/en/epg-channel/EVT4",
       "priority": 5
     },
     {
       "name": "myTV SUPER Live Soccer 5",
-      "isFree": null,
+      "isFree": true,
       "website": "https://promo.mytvsuper.com/en/epg-channel/EVT5",
       "priority": 5
     },
     {
       "name": "now 668",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/668/1",
       "priority": 5
     },
     {
       "name": "now Golf 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/683/1",
       "priority": 5
     },
     {
       "name": "now Golf 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/684/1",
       "priority": 5
     },
     {
       "name": "now Sports",
-      "isFree": false,
+      "isFree": true,
       "keywords": "now sports -1 -2 -3 -4 -4k -616 -617 -5 -6 -618 -619 -650 -651 -681 -7 -plus -premier -league -tv -prime",
       "website": "https://nowplayer.now.com/tvguide/channeldetail/600/1",
       "priority": 10
     },
     {
       "name": "now Sports 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/632/1",
       "priority": 10
     },
     {
       "name": "now Sports 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/633/1",
       "priority": 10
     },
     {
       "name": "now Sports 4",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/634/1",
       "priority": 10
     },
     {
       "name": "now Sports 4K",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/611/1",
       "priority": 10
     },
     {
       "name": "now Sports 4K 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/612/1",
       "priority": 10
     },
     {
       "name": "now Sports 4K 616",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/616/1",
       "priority": 10
     },
     {
       "name": "now Sports 4K 617",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/617/1",
       "priority": 10
     },
     {
       "name": "now Sports 5",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/635/1",
       "priority": 10
     },
     {
       "name": "now Sports 6",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/636/1",
       "priority": 10
     },
     {
       "name": "now Sports 618",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/618/1",
       "priority": 10
     },
     {
       "name": "now Sports 619",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/619/1",
       "priority": 10
     },
     {
       "name": "now Sports 650",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/650/1",
       "priority": 10
     },
     {
       "name": "now Sports 651",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/651/1",
       "priority": 10
     },
     {
       "name": "now Sports 681",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/681/1",
       "priority": 10
     },
     {
       "name": "now Sports 7",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/637/1",
       "priority": 10
     },
     {
       "name": "now Sports Plus",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/680/1",
       "priority": 10
     },
     {
       "name": "now Sports Premier League",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/621/1",
       "priority": 10
     },
     {
       "name": "now Sports Premier League 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/622/1",
       "priority": 10
     },
     {
       "name": "now Sports Premier League 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/623/1",
       "priority": 10
     },
     {
       "name": "now Sports Premier League 4",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/624/1",
       "priority": 10
     },
     {
       "name": "now Sports Premier League 5",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/625/1",
       "priority": 10
     },
     {
       "name": "now Sports Premier League 6",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/626/1",
       "priority": 10
     },
     {
       "name": "now Sports Prime",
-      "isFree": false,
+      "isFree": true,
       "website": "https://nowplayer.now.com/tvguide/channeldetail/630/1",
       "priority": 10
     }
@@ -964,14 +963,14 @@
   "Education & Culture": [
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": true,
       "keywords": "national geographic -wild",
       "website": "http://natgeotv.com/hk",
       "priority": 7
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "website": "http://natgeotv.com/asia",
       "priority": 7
     },

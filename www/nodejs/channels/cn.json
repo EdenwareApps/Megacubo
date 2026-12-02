@@ -2485,7 +2485,7 @@
     },
     {
       "name": "Animax",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2730,62 +2730,62 @@
     },
     {
       "name": "AXN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "tvN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BBC Earth",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cartoon Network",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "History",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Discovery Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Food Network",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HGTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lifetime",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Crime & Investigation",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Comedy Central",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2896,7 +2896,7 @@
     },
     {
       "name": "Star Sports",
-      "isFree": false,
+      "isFree": true,
       "website": "https://global.espn.com/",
       "priority": 10
     },
@@ -2950,12 +2950,12 @@
     },
     {
       "name": "beIN Sports",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SPOTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
@@ -3722,7 +3722,7 @@
     },
     {
       "name": "CNBC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -3924,19 +3924,18 @@
     },
     {
       "name": "Baby TV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Disney Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Movies & Series": [
     {
       "name": "Sichuan Movie",
-      "isFree": true,
       "priority": 5
     },
     {
@@ -4323,7 +4322,7 @@
     },
     {
       "name": "CND Film Discovery",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cndfilm.com/",
       "priority": 7
     },

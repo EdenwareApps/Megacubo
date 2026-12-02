@@ -7,41 +7,41 @@
     },
     {
       "name": "N1 HRVATSKA",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ICT Business",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ictbusiness.info/ictbusiness-tv",
       "priority": 5
     },
     {
       "name": "Mini",
-      "isFree": null,
+      "isFree": true,
       "website": "https://novatv.dnevnik.hr/",
       "priority": 5
     },
     {
       "name": "N",
-      "isFree": null,
+      "isFree": true,
       "keywords": "n1 -hrvatska",
       "website": "https://hr.n1info.com/",
       "priority": 5
     },
     {
       "name": "NewsBar",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Media of Croatia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nova",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -56,22 +56,22 @@
     },
     {
       "name": "CMC",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "D",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "D 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "D 3",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -81,182 +81,182 @@
     },
     {
       "name": "BlueTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Z1 Televizija",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "D 5",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Nova Pula",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "D 7",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "D 8",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "D 9",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "L ZA",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GP",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kanal 5",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Mini Nova",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTL Crime",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTL Passion",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTL Living",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Večernji",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cartoon Network",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cartoonito",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Banovina",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sport Klub HD",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Sport Klub 1",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Sport Klub 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Sport Klub 3",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Sport Klub 4",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Sport Klub 5",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "SK 6",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SK 7",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SK 8",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SK 9",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SK 10",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SK 4K",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SK Golf",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SK Fight",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SK Esports",
-      "isFree": null,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Doma Tv",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -276,47 +276,47 @@
     },
     {
       "name": "Nova Tv",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Mini Tv",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Z1",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Mrežazg",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Viasat History",
-      "isFree": false,
+      "isFree": true,
       "priority": 7
     },
     {
       "name": "Viasat Explore",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Viasat Tv1000",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Star Crime",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Star Movies",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -326,37 +326,37 @@
     },
     {
       "name": "Balkanika Music Tv",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HBO",
-      "isFree": false,
+      "isFree": true,
       "priority": 6
     },
     {
       "name": "HBO 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 6
     },
     {
       "name": "HBO 3",
-      "isFree": false,
+      "isFree": true,
       "priority": 6
     },
     {
       "name": "Woman",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "AMC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cinestar Tv Premiere 1",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -401,7 +401,7 @@
     },
     {
       "name": "CNBC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -423,7 +423,7 @@
   "Entertainment": [
     {
       "name": "HRT",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -443,59 +443,59 @@
     },
     {
       "name": "MAXtv Promo Kanal",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Jadran",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Nova",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Aurora",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvaurora.tv/en/",
       "priority": 5
     },
     {
       "name": "CineStar TV Comedy",
-      "isFree": false,
+      "isFree": true,
       "website": "https://cinestartvchannels.hr/kanal/cinestar-tv-comedy-family/",
       "priority": 5
     },
     {
       "name": "Diadora",
-      "isFree": null,
+      "isFree": true,
       "website": "https://diadora.tv/",
       "priority": 5
     },
     {
       "name": "Doma",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.domatv.hr/",
       "priority": 5
     },
     {
       "name": "DUTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://dutv.hr/",
       "priority": 5
     },
     {
       "name": "FOX",
-      "isFree": null,
+      "isFree": true,
       "keywords": "fox -crime -life -movies",
       "website": "https://www.foxtv.hr/serije/fox",
       "priority": 5
     },
     {
       "name": "HNTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hntv.hr/",
       "priority": 5
     },
@@ -507,61 +507,61 @@
     },
     {
       "name": "Kanal Ri",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kanal-ri.hr/",
       "priority": 5
     },
     {
       "name": "Kreator",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kreator.tv/",
       "priority": 5
     },
     {
       "name": "Libertas",
-      "isFree": null,
+      "isFree": true,
       "website": "https://libertas.tv/",
       "priority": 5
     },
     {
       "name": "Mreza",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mreza.tv/",
       "priority": 5
     },
     {
       "name": "Narodni",
-      "isFree": null,
+      "isFree": true,
       "website": "https://pinkmediagroup.net/",
       "priority": 5
     },
     {
       "name": "Nova World",
-      "isFree": null,
+      "isFree": true,
       "website": "https://novatv.dnevnik.hr/novaworld/",
       "priority": 5
     },
     {
       "name": "Osjecke televizije",
-      "isFree": null,
+      "isFree": true,
       "website": "https://osjecka.com/",
       "priority": 5
     },
     {
       "name": "Pickbox",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.pickbox.hr/tv/",
       "priority": 5
     },
     {
       "name": "Plava Vinkovacka",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vktv.tv/",
       "priority": 5
     },
     {
       "name": "Poljoprivredna",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -584,54 +584,54 @@
     },
     {
       "name": "Saborska",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sabor.hr/",
       "priority": 5
     },
     {
       "name": "SBTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sbtv.hr/",
       "priority": 10
     },
     {
       "name": "Shift",
-      "isFree": null,
+      "isFree": true,
       "website": "https://shift.tv/",
       "priority": 5
     },
     {
       "name": "STV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://stv.hr/",
       "priority": 5
     },
     {
       "name": "Televizija Dalmacija",
-      "isFree": null,
+      "isFree": true,
       "website": "https://dalmacija.tv/",
       "priority": 5
     },
     {
       "name": "Televizija Zelina",
-      "isFree": null,
+      "isFree": true,
       "website": "https://prigorskatv.hr/",
       "priority": 5
     },
     {
       "name": "Trend",
-      "isFree": null,
+      "isFree": true,
       "website": "https://trend.com.hr/",
       "priority": 5
     },
     {
       "name": "TV Nasice",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Zapad",
-      "isFree": null,
+      "isFree": true,
       "website": "https://zapad.tv/",
       "priority": 5
     },
@@ -643,13 +643,13 @@
     },
     {
       "name": "Z",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.z1tv.hr/",
       "priority": 5
     },
     {
       "name": "Zdrava TV 7",
-      "isFree": null,
+      "isFree": true,
       "website": "https://zdravatv.com/hr",
       "priority": 5
     },
@@ -665,67 +665,67 @@
     },
     {
       "name": "AXN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "tvN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BBC Earth",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "History",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Discovery Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Food Network",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HGTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lifetime",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Crime & Investigation",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Comedy Central",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Toon Kids",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HTV4",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
@@ -739,97 +739,97 @@
   "Sports": [
     {
       "name": "Arena Sport",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tvarenasport.hr/",
       "priority": 10
     },
     {
       "name": "Arena Sport 10",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tvarenasport.hr/",
       "priority": 10
     },
     {
       "name": "Arena Sport 2",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tvarenasport.hr/",
       "priority": 10
     },
     {
       "name": "Arena Sport 3",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tvarenasport.hr/",
       "priority": 10
     },
     {
       "name": "Arena Sport 4",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tvarenasport.hr/",
       "priority": 10
     },
     {
       "name": "Arena Sport 5",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tvarenasport.hr/",
       "priority": 10
     },
     {
       "name": "Arena Sport 6",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tvarenasport.hr/",
       "priority": 10
     },
     {
       "name": "Arena Sport 7",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tvarenasport.hr/",
       "priority": 10
     },
     {
       "name": "Arena Sport 8",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tvarenasport.hr/",
       "priority": 10
     },
     {
       "name": "Arena Sport 9",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tvarenasport.hr/",
       "priority": 10
     },
     {
       "name": "Sportska",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sptv.hr/",
       "priority": 10
     },
     {
       "name": "beIN Sports",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SPOTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Kids": [
     {
       "name": "Bravo! Kids",
-      "isFree": false,
+      "isFree": true,
       "website": "https://bravo.hr/bravo-kidstv/",
       "priority": 5
     },
     {
       "name": "Nick Jr",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nick.tv/",
       "priority": 5
     },
     {
       "name": "Nicktoons Adria",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nick.tv/",
       "priority": 5
     },
@@ -840,19 +840,19 @@
     },
     {
       "name": "Baby TV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Disney Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Music Videos": [
     {
       "name": "Bravo!",
-      "isFree": false,
+      "isFree": true,
       "website": "https://bravo.hr/bravotv/",
       "priority": 5
     },
@@ -864,19 +864,19 @@
     },
     {
       "name": "Extra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://extrafm.hr/extra-tv/",
       "priority": 5
     },
     {
       "name": "Klape i Tambure",
-      "isFree": null,
+      "isFree": true,
       "website": "http://cmc.com.hr/klape-tambure-tv-info/",
       "priority": 5
     },
     {
       "name": "Samobor",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.samobor.tv/",
       "priority": 5
     }
@@ -884,85 +884,85 @@
   "Movies & Series": [
     {
       "name": "CineStar TV",
-      "isFree": false,
+      "isFree": true,
       "website": "https://cinestartvchannels.hr/kanal/cinestartv-1/",
       "priority": 5
     },
     {
       "name": "CineStar TV 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://cinestartvchannels.hr/kanal/cinestartv-2/",
       "priority": 5
     },
     {
       "name": "CineStar TV Action",
-      "isFree": false,
+      "isFree": true,
       "website": "https://cinestartvchannels.hr/kanal/cinestartv-action/",
       "priority": 5
     },
     {
       "name": "CineStar TV Fantasy",
-      "isFree": false,
+      "isFree": true,
       "website": "https://cinestartvchannels.hr/kanal/cinestartv-fantasy/",
       "priority": 5
     },
     {
       "name": "CineStar TV Premiere",
-      "isFree": false,
+      "isFree": true,
       "website": "https://cinestartvchannels.hr/kanal/cinestartv-premiere-1/",
       "priority": 5
     },
     {
       "name": "CineStar TV Premiere 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://cinestartvchannels.hr/kanal/cinestartv-premiere-2/",
       "priority": 5
     },
     {
       "name": "Doku",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.discoveryfilm.hr",
       "priority": 5
     },
     {
       "name": "FOX Crime",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.foxtv.hr/serije/foxcrime",
       "priority": 5
     },
     {
       "name": "FOX Life",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxtv.hr/serije/foxlife",
       "priority": 5
     },
     {
       "name": "FOX Movies",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.foxchannels.hr/",
       "priority": 5
     },
     {
       "name": "Kino",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.kinotv.hr/",
       "priority": 5
     },
     {
       "name": "Klasik",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.klasiktv.com/",
       "priority": 5
     },
     {
       "name": "M1 Film",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.m1film.hr/",
       "priority": 5
     },
     {
       "name": "M1 Gold",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.m1film.hr/gold/",
       "priority": 5
     }
@@ -976,14 +976,14 @@
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": true,
       "keywords": "national geographic -wild",
       "website": "http://www.natgeotv.com/hr",
       "priority": 7
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "website": "http://croatia.ngceurope.com/",
       "priority": 7
     },

@@ -297,10 +297,10 @@ const setupCompleted = () => {
     const l = config.get('lists')
     const hasLists = Boolean(l && l.length)
     const hasCommunity = Boolean(config.get('community-mode-lists-amount'))
-    const publicLoaded = lists.loaded ? Boolean(lists.loaded(true)) : false
+    const hasPublicMode = config.get('public-lists') === 'only'
     const current = config.get('setup-completed')
-    const fine = Boolean(hasLists || hasCommunity || (current && publicLoaded))
-    console.log('setupCompleted', { fine, current, hasLists, hasCommunity, publicLoaded })
+    const fine = Boolean(hasLists || hasCommunity || (current && hasPublicMode))
+    console.log('setupCompleted', { fine, current, hasLists, hasCommunity, hasPublicMode })
     if (fine !== current) {
         config.set('setup-completed', fine)
     }
@@ -997,6 +997,21 @@ const init = async (locale, timezone, systemRegion) => {
     if(Premium) {
         const p = typeof(Premium.default) == 'function' ? Premium.default : Premium
         global.premium = new p()
+    }
+    if (!paths.android) {
+        renderer.ready(() => {
+            const updateExitPage = () => {
+                const url = options.prm()
+                    ? null
+                    : cloud.server + '/out.php?ver=' + paths.manifest.version + '&inf='
+                renderer.ui.emit('exit-page', url)
+            }
+            renderer.ui.on('premium-state', updateExitPage)
+            config.on('change', keys => {
+                if (keys.includes('premium-license') || keys.includes('premium-disable')) updateExitPage()
+            })
+            updateExitPage()
+        })
     }
 
     streamer.state.on('state', (url, state, source) => {

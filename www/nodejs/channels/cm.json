@@ -474,7 +474,7 @@
     },
     {
       "name": "Excel Discovery",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {

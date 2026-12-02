@@ -2,93 +2,93 @@
   "Entertainment": [
     {
       "name": "Addis",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Abbay TV Entertainment",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abbaytv.com/",
       "priority": 5
     },
     {
       "name": "Addis Media Network",
-      "isFree": null,
+      "isFree": true,
       "keywords": "addis media network -plus",
       "website": "https://www.amn.gov.et/",
       "priority": 5
     },
     {
       "name": "Addis Media Network Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.amn.gov.et/",
       "priority": 5
     },
     {
       "name": "Afri Health",
-      "isFree": null,
+      "isFree": true,
       "website": "https://afrihealth.net/",
       "priority": 5
     },
     {
       "name": "Amhara",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.amharaweb.com/",
       "priority": 5
     },
     {
       "name": "A Plus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Balageru",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.balagerutv.com/",
       "priority": 5
     },
     {
       "name": "BGM",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Bisrat",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bisrattv.com/",
       "priority": 5
     },
     {
       "name": "BST",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal+ Gebeta",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.canalplus-ethiopia.com/",
       "priority": 5
     },
     {
       "name": "Channel 29",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Debub",
-      "isFree": null,
+      "isFree": true,
       "website": "https://srta.gov.et/",
       "priority": 5
     },
     {
       "name": "Dimtsi Weyane",
-      "isFree": null,
+      "isFree": true,
       "website": "https://dimtsiweyane.co/",
       "priority": 5
     },
     {
       "name": "Dire",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -111,165 +111,165 @@
     },
     {
       "name": "Fana",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.fanabc.com/%e1%8d%8b%e1%8a%93-%e1%89%b2%e1%89%aa/",
       "priority": 5
     },
     {
       "name": "FIB",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GAMO",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Hadiya.TV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Harari",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hararimassmedia.gov.et/",
       "priority": 5
     },
     {
       "name": "Kaffa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kaffatelevision.com/",
       "priority": 5
     },
     {
       "name": "Kana",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kanatelevision.com/",
       "priority": 5
     },
     {
       "name": "Kegeberew",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kegeberew.com/",
       "priority": 5
     },
     {
       "name": "Kembata",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Menelik Television",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MO'AA",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nahoo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.thenahootv.com/",
       "priority": 5
     },
     {
       "name": "NBC Ethiopia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nbcethiopia.com/",
       "priority": 5
     },
     {
       "name": "Oromia Broadcasting Service",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Prime Media",
-      "isFree": null,
+      "isFree": true,
       "priority": 6
     },
     {
       "name": "Qubee",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "River",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sidaama Media Network",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sidamamedianetwork.org/",
       "priority": 5
     },
     {
       "name": "Somali Region",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TBS",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tvtbs.com/",
       "priority": 5
     },
     {
       "name": "Tigrai",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tigraitv.com/en/home/",
       "priority": 5
     },
     {
       "name": "TV 9 Ethio",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Ifa Fayyinaa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvifa.org/",
       "priority": 5
     },
     {
       "name": "Vision",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Waliif",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Winners Way",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Wolaita",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "YA",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.yaet.tv/",
       "priority": 5
     },
     {
       "name": "Ye Ethiopia Lijoch",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.yeethiopialijoch.com/",
       "priority": 5
     },
     {
       "name": "Yegna",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
@@ -484,19 +484,19 @@
   "News": [
     {
       "name": "Abbay TV News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abbaytv.com/",
       "priority": 5
     },
     {
       "name": "Afar",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.afmma.gov.et/",
       "priority": 5
     },
     {
       "name": "Asham",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.ashamtv.com/",
       "priority": 5
     },
@@ -514,44 +514,44 @@
     },
     {
       "name": "Hagerie",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hagerie.tv/",
       "priority": 5
     },
     {
       "name": "Jeilu",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.jeilumedia.com/",
       "priority": 5
     },
     {
       "name": "Mereja",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mereja.com/main/",
       "priority": 5
     },
     {
       "name": "Nabad",
-      "isFree": null,
+      "isFree": true,
       "website": "http://nabadnews.com/",
       "priority": 5
     },
     {
       "name": "OBN",
-      "isFree": null,
+      "isFree": true,
       "keywords": "obn -gaammee -horn -of -africa",
       "website": "https://obn.com.et/",
       "priority": 5
     },
     {
       "name": "OBN Horn of Africa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://obn.com.et/",
       "priority": 5
     },
     {
       "name": "Walta",
-      "isFree": null,
+      "isFree": true,
       "website": "https://waltainfo.com/",
       "priority": 5
     }
@@ -559,7 +559,7 @@
   "Music Videos": [
     {
       "name": "Ahadu",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ahaduradio.com/%e1%8a%a0%e1%88%90%e1%8b%b1-%e1%89%b2%e1%89%aa/",
       "priority": 5
     }
@@ -573,7 +573,7 @@
     },
     {
       "name": "Canal+ Discover",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.canalplus-ethiopia.com/",
       "priority": 5
     },
@@ -593,31 +593,31 @@
   "Movies & Series": [
     {
       "name": "Canal+ Action",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.canalplus-ethiopia.com/",
       "priority": 5
     },
     {
       "name": "Canal+ Cinema",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.canalplus-ethiopia.com/",
       "priority": 5
     },
     {
       "name": "Canal+ Cinema 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.canalplus-ethiopia.com/",
       "priority": 5
     },
     {
       "name": "Canal+ Novela",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.canalplus-ethiopia.com/",
       "priority": 5
     },
     {
       "name": "Canal+ Novela 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.canalplus-ethiopia.com/",
       "priority": 5
     }
@@ -625,13 +625,13 @@
   "Kids": [
     {
       "name": "Canal+ Dik Dik",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.canalplus-ethiopia.com/",
       "priority": 5
     },
     {
       "name": "Canal+ Jumbo",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.canalplus-ethiopia.com/",
       "priority": 5
     },
@@ -643,7 +643,7 @@
     },
     {
       "name": "OBN Gaammee",
-      "isFree": null,
+      "isFree": true,
       "website": "https://obn.com.et/",
       "priority": 5
     }
@@ -651,7 +651,7 @@
   "Sports": [
     {
       "name": "Canal+ Sport",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.canalplus-ethiopia.com/",
       "priority": 10
     }

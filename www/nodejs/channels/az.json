@@ -175,7 +175,7 @@
     },
     {
       "name": "Space",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -256,7 +256,6 @@
   "Movies & Series": [
     {
       "name": "FTV",
-      "isFree": true,
       "priority": 5
     }
   ],

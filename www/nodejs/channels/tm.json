@@ -2,7 +2,6 @@
   "Sports": [
     {
       "name": "Türkmenistan Sport",
-      "isFree": true,
       "priority": 10,
       "website": "http://turkmentv.gov.tm/"
     }

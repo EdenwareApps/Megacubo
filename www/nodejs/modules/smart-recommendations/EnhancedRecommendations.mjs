@@ -218,6 +218,16 @@ export class EnhancedRecommendations extends EventEmitter {
 
         filtered.sort((a, b) => (b.finalScore ?? 0) - (a.finalScore ?? 0))
 
+        const seenChannels = new Set()
+        filtered = filtered.filter(rec => {
+            const name = typeof rec.channel === 'string' ? rec.channel : rec.channel?.name
+            if (rec.type === 'vod' || !name) return true
+            const key = name.toLowerCase()
+            if (seenChannels.has(key)) return false
+            seenChannels.add(key)
+            return true
+        })
+
         if (targetAmount && filtered.length > targetAmount) {
             filtered = filtered.slice(0, targetAmount)
         }
@@ -291,13 +301,26 @@ export class EnhancedRecommendations extends EventEmitter {
         })
     }
 
+    async getEPGRecommendations(categories, until, limit) {
+        const channelList = global.channels?.channelList
+        await channelList?.getAffiliatesIndex?.()
+        const programmes = await global.lists.epg.getRecommendations(categories, until, limit, {
+            excludedChannelKeys: [...(channelList?.affiliateChannelKeys || [])],
+            networkChannelNames: [...(channelList?.networkChannelNames || [])]
+        })
+        return programmes.filter(programme => !channelList?.isAffiliate?.(programme.channel)).map(programme => ({
+            ...programme,
+            channel: channelList?.canonicalChannelName?.(programme.channel) || programme.channel
+        }))
+    }
+
     /**
      * Get semantic EPG data
      * @param {Object} expandedTags - Expanded tags
      * @param {Object} userContext - User context
      * @returns {Promise<Array>} EPG data
      */
-    async getSemanticEPGData(expandedTags, userContext) {        
+    async getSemanticEPGData(expandedTags, userContext) {
         if (this.debug) {
             console.log('getSemanticEPGData called with expandedTags:', expandedTags, 'userContext.tags:', userContext.tags);
         }
@@ -331,14 +354,7 @@ export class EnhancedRecommendations extends EventEmitter {
                 })
             }
 
-            // Get recommendations from EPG system
-            const channelTermsArrays = global.channels?.channelList?.channelsIndex ? Object.values(global.channels.channelList.channelsIndex) : []
-            if (this.debug) {
-                console.log(`Calling getRecommendations with ${Object.keys(categories).length} categories and ${channelTermsArrays.length} channel term arrays`);
-            }
-            
-            // Pass null for chList to disable channel filtering and get all programmes
-            const epgRecommendations = await global.lists.epg.getRecommendations(
+            const epgRecommendations = await this.getEPGRecommendations(
                 categories,
                 null, // until - use default (6 hours from now)
                 400  // limit - the scoring inside uses limit * 10 candidates, we rescore them below
@@ -346,11 +362,7 @@ export class EnhancedRecommendations extends EventEmitter {
 
             // The EPG index scores every metadata field alike, so rescore by where the
             // tags were actually found before ranking (see rescoreEPGProgrammes).
-            const programmes = this.rescoreEPGProgrammes(epgRecommendations.map(programme => ({
-                ...programme,
-                channel: programme.channel,
-                start: programme.start
-            })), categories)
+            const programmes = this.rescoreEPGProgrammes(epgRecommendations, categories)
 
             if (this.debug) {
                 console.log(`Found ${programmes.length} programmes from EPG system using ${Object.keys(categories).length} categories`);
@@ -630,11 +642,10 @@ export class EnhancedRecommendations extends EventEmitter {
                 categories['sports'] = 0.3
             }
 
-            const epgRecommendations = await global.lists.epg.getRecommendations(
+            const epgRecommendations = await this.getEPGRecommendations(
                 categories,
                 until,
-                200, // Get fewer programmes but more relevant ones
-                Object.values(global.channels.channelList.channelsIndex)
+                200 // Get fewer programmes but more relevant ones
             )
 
             // Transform EPG recommendations to our format
@@ -673,10 +684,10 @@ export class EnhancedRecommendations extends EventEmitter {
 
             // Use traditional EPG recommendations as fallback
             const categories = userContext.tags || {}
-            const epgRecommendations = await global.lists.epg.getRecommendations(
+            const epgRecommendations = await this.getEPGRecommendations(
                 categories,
                 null, // until - use default
-                25   // limit
+                400  // leave room to choose distinct channels after ranking
             )
 
             // Transform to our format

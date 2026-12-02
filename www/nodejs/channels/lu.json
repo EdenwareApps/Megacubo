@@ -64,7 +64,7 @@
     },
     {
       "name": "Jasmin",
-      "isFree": true,
+      "isFree": null,
       "website": "http://www.jasmin.tv/",
       "priority": 5
     },
@@ -124,7 +124,7 @@
     },
     {
       "name": "Satisfaction",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {

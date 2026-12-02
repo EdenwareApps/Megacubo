@@ -35,13 +35,13 @@
     },
     {
       "name": "Canal de l'Assemblée nationale",
-      "isFree": null,
+      "isFree": true,
       "website": "https://assnat.qc.ca",
       "priority": 5
     },
     {
       "name": "Cheknews",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -127,25 +127,25 @@
     },
     {
       "name": "Ici RDI",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ici.radio-canada.ca/rdi",
       "priority": 5
     },
     {
       "name": "Ontario Parliamentary Network",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ola.org",
       "priority": 5
     },
     {
       "name": "The Weather Network",
-      "isFree": null,
+      "isFree": true,
       "keywords": "the weather network -event",
       "priority": 5
     },
     {
       "name": "The Weather Network Event",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -169,7 +169,7 @@
     },
     {
       "name": "ATN News 18",
-      "isFree": false,
+      "isFree": true,
       "website": "http://asiantelevision.com/channel/atn-news-18",
       "priority": 5
     },
@@ -193,7 +193,7 @@
     },
     {
       "name": "Channel Y",
-      "isFree": null,
+      "isFree": true,
       "website": "http://southasiandaily.com/",
       "priority": 5
     },
@@ -205,31 +205,31 @@
     },
     {
       "name": "CityNews Calgary",
-      "isFree": null,
+      "isFree": true,
       "website": "https://calgary.citynews.ca/video/",
       "priority": 5
     },
     {
       "name": "CityNews Edmonton",
-      "isFree": null,
+      "isFree": true,
       "website": "https://edmonton.citynews.ca/video/",
       "priority": 5
     },
     {
       "name": "CityNews Toronto",
-      "isFree": null,
+      "isFree": true,
       "website": "https://toronto.citynews.ca/video/",
       "priority": 5
     },
     {
       "name": "CityNews Vancouver",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vancouver.citynews.ca/video/",
       "priority": 5
     },
     {
       "name": "CityNews Winnipeg",
-      "isFree": null,
+      "isFree": true,
       "website": "https://winnipeg.citynews.ca/video/",
       "priority": 5
     },
@@ -258,42 +258,42 @@
     },
     {
       "name": "Hamdard",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hamdardtv.com/",
       "priority": 5
     },
     {
       "name": "LCN",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvanouvelles.ca/",
       "priority": 5
     },
     {
       "name": "MeteoMedia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.meteomedia.com/",
       "priority": 5
     },
     {
       "name": "Probashi TV News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://probashinews24.tv/",
       "priority": 5
     },
     {
       "name": "The News Forum",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Punjab",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvpunjab.com/",
       "priority": 5
     },
     {
       "name": "WeatherSpy",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.weatherspy.tv/",
       "priority": 5
     },
@@ -364,7 +364,7 @@
     },
     {
       "name": "CNBC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -386,7 +386,7 @@
     },
     {
       "name": "Bible Discovery",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -397,9 +397,8 @@
     {
       "name": "EWTN Canada",
       "isFree": true,
-      "retransmits": "EWTN",
       "website": "https://ewtn.com",
-      "priority": 8
+      "priority": 4
     },
     {
       "name": "GurSikh Sabha",
@@ -562,7 +561,7 @@
     },
     {
       "name": "Animal Planet",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.animalplanet.ca/",
       "priority": 5
     },
@@ -789,19 +788,19 @@
     },
     {
       "name": "Historia",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.historiatv.com/",
       "priority": 5
     },
     {
       "name": "History",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.history.ca/",
       "priority": 7
     },
     {
       "name": "History 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.history.ca/",
       "priority": 7
     },
@@ -830,7 +829,7 @@
     },
     {
       "name": "Investigation Discovery",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.ctv.ca/investigation-discovery",
       "priority": 7
     },
@@ -854,14 +853,14 @@
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": true,
       "keywords": "national geographic -wild",
       "website": "http://natgeotv.com/ca",
       "priority": 7
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.natgeotv.com/ca/wild",
       "priority": 7
     },
@@ -989,7 +988,6 @@
   "Sports": [
     {
       "name": "Fight Network",
-      "isFree": null,
       "priority": 5
     },
     {
@@ -1006,229 +1004,229 @@
     },
     {
       "name": "CBN",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.asiantelevision.com/channel/cbn",
       "priority": 5
     },
     {
       "name": "CBS Sports Network Canada",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cbssportsnetwork.com/",
       "priority": 10
     },
     {
       "name": "ESPN Classic",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tsn.ca/classic/",
       "priority": 10
     },
     {
       "name": "Game+",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.gameplusnetwork.com/",
       "priority": 5
     },
     {
       "name": "GINX Esports TV Canada",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.superchannel.ca/Ginx",
       "priority": 10
     },
     {
       "name": "GolTV Canada",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.goltv.ca/",
       "priority": 5
     },
     {
       "name": "HPItv",
-      "isFree": null,
+      "isFree": true,
       "keywords": "hpitv -international -west",
       "website": "https://www.hpibet.com/",
       "priority": 5
     },
     {
       "name": "HPItv International",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hpibet.com/",
       "priority": 5
     },
     {
       "name": "HPItv West",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hpibet.com/",
       "priority": 5
     },
     {
       "name": "Leafs Nation Network",
-      "isFree": null,
+      "isFree": true,
       "website": "https://leafsnation.mapleleafs.com/",
       "priority": 5
     },
     {
       "name": "Ligue Nationale de Hockey",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Ligue Nationale de Hockey 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NBA TV Canada",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.nba.com/raptors/nbatvcanada/schedule",
       "priority": 5
     },
     {
       "name": "NHL Centre Ice",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.nhl.com/",
       "priority": 5
     },
     {
       "name": "NHL Centre Ice 10",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.nhl.com/",
       "priority": 5
     },
     {
       "name": "NHL Centre Ice 11",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.nhl.com/",
       "priority": 5
     },
     {
       "name": "NHL Centre Ice 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.nhl.com/",
       "priority": 5
     },
     {
       "name": "NHL Centre Ice 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.nhl.com/",
       "priority": 5
     },
     {
       "name": "NHL Centre Ice 4",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.nhl.com/",
       "priority": 5
     },
     {
       "name": "NHL Centre Ice 5",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.nhl.com/",
       "priority": 5
     },
     {
       "name": "NHL Centre Ice 6",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.nhl.com/",
       "priority": 5
     },
     {
       "name": "NHL Centre Ice 7",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.nhl.com/",
       "priority": 5
     },
     {
       "name": "NHL Centre Ice 8",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.nhl.com/",
       "priority": 5
     },
     {
       "name": "NHL Centre Ice 9",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.nhl.com/",
       "priority": 5
     },
     {
       "name": "NHL Centre Ice Extra Info",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.nhl.com/",
       "priority": 5
     },
     {
       "name": "Ontario Hockey League",
-      "isFree": null,
+      "isFree": true,
       "website": "http://ontariohockeyleague.com/",
       "priority": 5
     },
     {
       "name": "Sportsman Channel Canada",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sportsmancanada.ca/",
       "priority": 10
     },
     {
       "name": "Sportsnet",
-      "isFree": false,
+      "isFree": true,
       "keywords": "sportsnet -360 -one -world",
       "website": "http://www.sportsnet.ca/",
       "priority": 10
     },
     {
       "name": "Sportsnet 360",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sportsnet.ca/sportsnet-360",
       "priority": 10
     },
     {
       "name": "Sportsnet One",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sportsnet.ca/one",
       "priority": 10
     },
     {
       "name": "Sportsnet World",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sportsnet.ca/world",
       "priority": 10
     },
     {
       "name": "TSN",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tsn.ca/",
       "priority": 5
     },
     {
       "name": "TSN 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tsn.ca/",
       "priority": 5
     },
     {
       "name": "TSN 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tsn.ca/",
       "priority": 5
     },
     {
       "name": "TSN 4",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tsn.ca/",
       "priority": 5
     },
     {
       "name": "TSN 4K",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tsn.ca/",
       "priority": 5
     },
     {
       "name": "TSN 5",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tsn.ca/",
       "priority": 5
     },
     {
       "name": "TSN The Ocho",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.samsung.com/ca/tvs/tvplus/",
       "priority": 5
     },
@@ -1253,120 +1251,120 @@
     },
     {
       "name": "WWE Network",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.wwe.com/watch-wwe-network-in-canada",
       "priority": 5
     },
     {
       "name": "beIN Sports",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SPOTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sportsman Channel",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Kids": [
     {
       "name": "Knowledge",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TVO Kids",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Ameba",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.amebatv.com/",
       "priority": 5
     },
     {
       "name": "Cartoon Network",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cartoonnetwork.ca/",
       "priority": 5
     },
     {
       "name": "Discovery Kids",
-      "isFree": false,
+      "isFree": true,
       "priority": 7
     },
     {
       "name": "Disney",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.disneychannel.ca/",
       "priority": 5
     },
     {
       "name": "Disney Junior",
-      "isFree": false,
+      "isFree": true,
       "website": "http://disneyjunior.ca/",
       "priority": 5
     },
     {
       "name": "Disney XD",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.disneyxd.ca/",
       "priority": 5
     },
     {
       "name": "Halla Bol! Kids",
-      "isFree": null,
+      "isFree": true,
       "website": "http://hallabol.ca/",
       "priority": 5
     },
     {
       "name": "Interrobang LLC",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kidoodle.TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kidoodle.tv/",
       "priority": 5
     },
     {
       "name": "La Chaine Disney",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.disneylachaine.ca/",
       "priority": 5
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": true,
       "website": "http://nickcanada.com/",
       "priority": 5
     },
     {
       "name": "Nicktoons",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Kids Stuff",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Teletoon French",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.teletoon.com/fr",
       "priority": 5
     },
     {
       "name": "ToonAVision",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.toonavision.ca/",
       "priority": 5
     },
@@ -1377,44 +1375,44 @@
     },
     {
       "name": "Baby TV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Disney Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Teletoon Francais",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Entertainment": [
     {
       "name": "5AAB",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Adventure Sports Network",
-      "isFree": null,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "All time",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Asylum",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BBC Toronto Gaunda Punjab",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1429,7 +1427,7 @@
     },
     {
       "name": "CP 24",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1443,232 +1441,236 @@
       "name": "CTV Toronto",
       "isFree": true,
       "keywords": "ctv toronto -cfto -dt",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "CTV"
     },
     {
       "name": "CTV Toronto CFTO-DT",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "CTV"
     },
     {
       "name": "CTV2 Barrie CKVR-DT",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CanBangla",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canada One",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canadian Arab",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CityTV Toronto",
       "isFree": true,
       "keywords": "citytv toronto -cfto -dt",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "Citytv"
     },
     {
       "name": "CityTV Toronto CFTO-DT",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "Citytv"
     },
     {
       "name": "Deal or no Deal",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DesheBideshe",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Doyel",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DryBar Comedy",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Dukh Nivaran",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Dust",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "EET",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Eawaz",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "FTF",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Filmrise True Crime",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Football daily",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Francophonie 24",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Fuel",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM 24B",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM AZ",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM Academy",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM Arabia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM Bollywood",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM Classic",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM Drama",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM Film",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM Fit",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM Food",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM Junior",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM Kids",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM Latido",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM Life",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM MAX",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM Mifa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM Modern Economy",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM Nature",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM Onyx",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM Property",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM River",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM Rubix",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM Series",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GEM Travel",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1690,179 +1692,179 @@
     },
     {
       "name": "Hard Knocks",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HollyWire",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ICI Montreal",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ICI Tele",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Insight",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Inwonder",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kidoodle",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Legislative Assembly of Ontario",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MHZ",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Mav",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Motorvision",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NACTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NRB",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NTV",
-      "isFree": null,
+      "isFree": true,
       "keywords": "ntv -newfoundland",
       "website": "https://ntvplus.ca/",
       "priority": 5
     },
     {
       "name": "NTV Newfoundland",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Noovo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Now This",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ONNtv Ontario",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Outside",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Pardesi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Parnian",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "People are Awesome",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Players",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Plymouth Rock",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "PowerNation",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Prime Asia",
-      "isFree": null,
+      "isFree": true,
       "priority": 6
     },
     {
       "name": "Prime Canada",
-      "isFree": null,
+      "isFree": true,
       "priority": 6
     },
     {
       "name": "QVTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Ramgarhi ABC",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sanjha Punjab",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sardari",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sikh Spiritual Centre Rexdale",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Djazz",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TAG",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TMZ",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1872,101 +1874,101 @@
     },
     {
       "name": "TVO",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tvo -kids",
       "priority": 5
     },
     {
       "name": "Tamil Vision International",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tamil Vision",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tastemade",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tele Quebec",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tele-V",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "The Channel",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "The Design Network",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Télé Culturelle Médias",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Télé-Mag Québec",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "VBS",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "WCGtv Brandon",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Waypoint",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "World Poker Tour",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "eScapes",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ABC Spark",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.abcspark.ca/",
       "priority": 5
     },
     {
       "name": "addikTV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.addik.tv/",
       "priority": 5
     },
     {
       "name": "Adult Swim",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.adultswim.ca/",
       "priority": 5
     },
     {
       "name": "Afghan Nobel",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.afghannobel.com",
       "priority": 5
     },
@@ -1978,7 +1980,7 @@
     },
     {
       "name": "AMG",
-      "isFree": null,
+      "isFree": true,
       "website": "https://amgtv.ca/",
       "priority": 5
     },
@@ -1990,7 +1992,7 @@
     },
     {
       "name": "Apna Punjab",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.apnapunjab.tv/",
       "priority": 5
     },
@@ -2009,17 +2011,17 @@
     },
     {
       "name": "Aquarium Channel English",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Aquarium Channel French",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Assemblee nationale du Quebec",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.assnat.qc.ca/fr/abc-assemblee/assemblee-nationale/index.html",
       "priority": 5
     },
@@ -2185,14 +2187,14 @@
     },
     {
       "name": "ATN Sony",
-      "isFree": false,
+      "isFree": true,
       "keywords": "atn sony -aath",
       "website": "http://www.asiantelevision.com/channel/atn-sony",
       "priority": 5
     },
     {
       "name": "ATN Sony Aath",
-      "isFree": false,
+      "isFree": true,
       "website": "http://asiantelevision.com/channel/atn-sony-aath",
       "priority": 5
     },
@@ -2204,7 +2206,7 @@
     },
     {
       "name": "ATN Times Now",
-      "isFree": false,
+      "isFree": true,
       "website": "http://asiantelevision.com/channel/atn-times-now",
       "priority": 5
     },
@@ -2222,108 +2224,108 @@
     },
     {
       "name": "Ava",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.avatelevision.ca/home",
       "priority": 5
     },
     {
       "name": "Az Star",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.azstartv.com/",
       "priority": 5
     },
     {
       "name": "BET",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.bet.com/",
       "priority": 5
     },
     {
       "name": "Cable 14 Hamilton",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Camoes",
-      "isFree": null,
+      "isFree": true,
       "website": "https://camoestv.com/",
       "priority": 5
     },
     {
       "name": "Canada Star",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal D",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.canald.com/",
       "priority": 5
     },
     {
       "name": "Canal de l'Assemblee",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.assnat.qc.ca/",
       "priority": 5
     },
     {
       "name": "Canal Indigo",
-      "isFree": null,
+      "isFree": true,
       "keywords": "canal indigo -2 -3 -4 -5 -6",
       "website": "https://www.canalindigo.com/",
       "priority": 5
     },
     {
       "name": "Canal Indigo 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.canalindigo.com/",
       "priority": 5
     },
     {
       "name": "Canal Indigo 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.canalindigo.com/",
       "priority": 5
     },
     {
       "name": "Canal Indigo 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.canalindigo.com/",
       "priority": 5
     },
     {
       "name": "Canal Indigo 5",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.canalindigo.com/",
       "priority": 5
     },
     {
       "name": "Canal Indigo 6",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.canalindigo.com/",
       "priority": 5
     },
     {
       "name": "Canal M",
-      "isFree": null,
+      "isFree": true,
       "website": "https://canalm.vuesetvoix.com/",
       "priority": 5
     },
     {
       "name": "Canal Vie",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.canalvie.com/",
       "priority": 5
     },
     {
       "name": "Casa",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.casatv.ca/",
       "priority": 5
     },
     {
       "name": "CBAFT-DT",
-      "isFree": null,
+      "isFree": true,
       "website": "http://ici.radio-canada.ca/acadie/",
       "priority": 5
     },
@@ -2359,7 +2361,7 @@
     },
     {
       "name": "CBKFT-DT",
-      "isFree": null,
+      "isFree": true,
       "website": "http://ici.radio-canada.ca/saskatchewan/",
       "priority": 5
     },
@@ -2371,7 +2373,7 @@
     },
     {
       "name": "CBLFT-DT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ici.radio-canada.ca/ontario/toronto",
       "priority": 5
     },
@@ -2400,7 +2402,7 @@
     },
     {
       "name": "CBOFT-DT",
-      "isFree": null,
+      "isFree": true,
       "website": "http://ici.radio-canada.ca/ottawa-gatineau/",
       "priority": 5
     },
@@ -2418,7 +2420,7 @@
     },
     {
       "name": "CBUFT-DT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ici.radio-canada.ca/colombie-britannique-et-yukon/",
       "priority": 5
     },
@@ -2436,7 +2438,7 @@
     },
     {
       "name": "CBWFT-DT",
-      "isFree": null,
+      "isFree": true,
       "website": "http://ici.radio-canada.ca/manitoba/",
       "priority": 5
     },
@@ -2448,7 +2450,7 @@
     },
     {
       "name": "CBXFT-DT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ici.radio-canada.ca/alberta/",
       "priority": 5
     },
@@ -2490,7 +2492,7 @@
     },
     {
       "name": "CFCN-TV-",
-      "isFree": null,
+      "isFree": true,
       "website": "https://calgary.ctvnews.ca/",
       "priority": 5
     },
@@ -2597,12 +2599,12 @@
     },
     {
       "name": "CFER-TV- 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CFFL-TV-",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2723,13 +2725,13 @@
     },
     {
       "name": "CFQC-TV-",
-      "isFree": null,
+      "isFree": true,
       "website": "https://saskatoon.ctvnews.ca/",
       "priority": 5
     },
     {
       "name": "CFQC-TV- 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://saskatoon.ctvnews.ca/",
       "priority": 5
     },
@@ -2741,7 +2743,7 @@
     },
     {
       "name": "CFRE-TV- 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://globalnews.ca/regina/",
       "priority": 5
     },
@@ -2753,7 +2755,7 @@
     },
     {
       "name": "CFRN-TV-",
-      "isFree": null,
+      "isFree": true,
       "website": "https://edmonton.ctvnews.ca/",
       "priority": 5
     },
@@ -3152,13 +3154,13 @@
     },
     {
       "name": "CHEX-TV-",
-      "isFree": null,
+      "isFree": true,
       "website": "https://globalnews.ca/peterborough/",
       "priority": 5
     },
     {
       "name": "CHEX-TV- 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://globalnews.ca/durham/",
       "priority": 5
     },
@@ -3242,7 +3244,7 @@
     },
     {
       "name": "CHRO-DT- 43",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ottawa.ctvnews.ca/ctv-morning-live",
       "priority": 5
     },
@@ -3284,13 +3286,13 @@
     },
     {
       "name": "CICT-TV-",
-      "isFree": null,
+      "isFree": true,
       "website": "https://globalnews.ca/calgary/",
       "priority": 5
     },
     {
       "name": "CICT-TV- 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://globalnews.ca/calgary/",
       "priority": 5
     },
@@ -3434,7 +3436,7 @@
     },
     {
       "name": "CIII-TV- 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://globalnews.ca/toronto/",
       "priority": 5
     },
@@ -3500,31 +3502,31 @@
     },
     {
       "name": "CISA-TV-",
-      "isFree": null,
+      "isFree": true,
       "website": "https://globalnews.ca/lethbridge/",
       "priority": 5
     },
     {
       "name": "CISA-TV- 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://globalnews.ca/lethbridge/",
       "priority": 5
     },
     {
       "name": "CISA-TV- 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://globalnews.ca/lethbridge/",
       "priority": 5
     },
     {
       "name": "CISA-TV- 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://globalnews.ca/lethbridge/",
       "priority": 5
     },
     {
       "name": "CISA-TV- 5",
-      "isFree": null,
+      "isFree": true,
       "website": "https://globalnews.ca/lethbridge/",
       "priority": 5
     },
@@ -3566,13 +3568,13 @@
     },
     {
       "name": "CITS-DT-",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.yestv.com/",
       "priority": 5
     },
     {
       "name": "CITS-DT- 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.yestv.com/",
       "priority": 5
     },
@@ -3721,17 +3723,17 @@
     },
     {
       "name": "CJDG-TV- 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CJDG-TV- 3",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CJDG-TV- 4",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -3777,7 +3779,7 @@
     },
     {
       "name": "CJPM-TV-",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvanouvelles.ca/regional/tva-saguenay-lac-st-jean",
       "priority": 5
     },
@@ -3789,22 +3791,22 @@
     },
     {
       "name": "CKAM-TV-",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CKAM-TV- 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CKAM-TV- 3",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CKAM-TV- 4",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -3820,19 +3822,19 @@
     },
     {
       "name": "CKCK-TV-",
-      "isFree": null,
+      "isFree": true,
       "website": "https://regina.ctvnews.ca/",
       "priority": 5
     },
     {
       "name": "CKCK-TV- 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://regina.ctvnews.ca/",
       "priority": 5
     },
     {
       "name": "CKCK-TV- 7",
-      "isFree": null,
+      "isFree": true,
       "website": "https://regina.ctvnews.ca/",
       "priority": 5
     },
@@ -3844,7 +3846,7 @@
     },
     {
       "name": "CKCO-TV- 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kitchener.ctvnews.ca/",
       "priority": 5
     },
@@ -3856,7 +3858,7 @@
     },
     {
       "name": "CKCW-TV- 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://atlantic.ctvnews.ca/",
       "priority": 5
     },
@@ -3868,7 +3870,7 @@
     },
     {
       "name": "CKEM-TV-",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.citytv.com/edmonton",
       "priority": 5
     },
@@ -3890,19 +3892,19 @@
     },
     {
       "name": "CKLT-TV-",
-      "isFree": null,
+      "isFree": true,
       "website": "https://atlantic.ctvnews.ca/",
       "priority": 5
     },
     {
       "name": "CKLT-TV- 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://atlantic.ctvnews.ca/",
       "priority": 5
     },
     {
       "name": "CKMC-TV-",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -3971,7 +3973,7 @@
     },
     {
       "name": "CKRN-TV- 3",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -4018,7 +4020,7 @@
     },
     {
       "name": "CKSA-TV- 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cksatv.ca/",
       "priority": 5
     },
@@ -4030,25 +4032,25 @@
     },
     {
       "name": "CKTN-DT- 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://globalnews.ca/bc/",
       "priority": 5
     },
     {
       "name": "CKTN-TV-",
-      "isFree": null,
+      "isFree": true,
       "website": "https://globalnews.ca/bc/",
       "priority": 5
     },
     {
       "name": "CKTN-TV- 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://globalnews.ca/bc/",
       "priority": 5
     },
     {
       "name": "CKTN-TV- 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://globalnews.ca/bc/",
       "priority": 5
     },
@@ -4071,7 +4073,7 @@
     },
     {
       "name": "CKVR-TV-",
-      "isFree": null,
+      "isFree": true,
       "website": "https://barrie.ctvnews.ca/",
       "priority": 5
     },
@@ -4083,7 +4085,7 @@
     },
     {
       "name": "CKVU-TV-",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.citytv.com/vancouver",
       "priority": 5
     },
@@ -4095,13 +4097,13 @@
     },
     {
       "name": "CKWS-TV- 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://globalnews.ca/kingston/",
       "priority": 5
     },
     {
       "name": "CKWS-TV- 3",
-      "isFree": null,
+      "isFree": true,
       "website": "http://globalnews.ca/kingston/",
       "priority": 5
     },
@@ -4119,7 +4121,7 @@
     },
     {
       "name": "CKY-DT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://winnipeg.ctvnews.ca/",
       "priority": 5
     },
@@ -4143,13 +4145,13 @@
     },
     {
       "name": "Cooking",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cookingchannel.ca/",
       "priority": 5
     },
     {
       "name": "Cottage Life",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv.cottagelife.com/",
       "priority": 5
     },
@@ -4162,13 +4164,13 @@
     },
     {
       "name": "Crime + Investigation",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.crimeandinvestigation.ca/",
       "priority": 5
     },
     {
       "name": "CTB",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ctbtv.ca/",
       "priority": 5
     },
@@ -4210,13 +4212,13 @@
     },
     {
       "name": "DejaView",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dejaviewtv.ca/",
       "priority": 5
     },
     {
       "name": "Deshi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.deshitv.com/",
       "priority": 5
     },
@@ -4234,161 +4236,161 @@
     },
     {
       "name": "Discovery",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.ctv.ca/discovery",
       "priority": 7
     },
     {
       "name": "Discovery Science",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.ctv.ca/discovery-science",
       "priority": 7
     },
     {
       "name": "Discovery Velocity",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.ctv.ca/discovery-velocity",
       "priority": 7
     },
     {
       "name": "Dream 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DTour",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.dtourtv.com/",
       "priority": 5
     },
     {
       "name": "Elle Fictions",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ellefictions.ca/",
       "priority": 5
     },
     {
       "name": "Evasion",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.evasion.tv/",
       "priority": 5
     },
     {
       "name": "Family",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.family.ca/",
       "priority": 5
     },
     {
       "name": "Family Jr",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.familyjr.ca/",
       "priority": 5
     },
     {
       "name": "FEVA",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.fevatv.com/",
       "priority": 5
     },
     {
       "name": "Food Network",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.foodnetwork.ca/",
       "priority": 5
     },
     {
       "name": "Frissons",
-      "isFree": null,
+      "isFree": true,
       "website": "http://frissonstv.com/",
       "priority": 5
     },
     {
       "name": "FX",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.fxnowcanada.ca/",
       "priority": 5
     },
     {
       "name": "FXX",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.fxnowcanada.ca/",
       "priority": 5
     },
     {
       "name": "Game",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.igametv.com/",
       "priority": 5
     },
     {
       "name": "Gaunda Punjab",
-      "isFree": null,
+      "isFree": true,
       "website": "https://gaundapunjablive.com/",
       "priority": 5
     },
     {
       "name": "GH Canada",
-      "isFree": null,
+      "isFree": true,
       "website": "http://ghcanada.tv/",
       "priority": 5
     },
     {
       "name": "GTN Canada",
-      "isFree": null,
+      "isFree": true,
       "website": "https://guyanatvnetwork.com/",
       "priority": 5
     },
     {
       "name": "Gusto",
-      "isFree": null,
+      "isFree": true,
       "website": "https://gustotv.com/",
       "priority": 5
     },
     {
       "name": "Hay River",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HGTV",
-      "isFree": false,
+      "isFree": true,
       "website": "https://citytvplus.ca/brands/hgtv",
       "priority": 5
     },
     {
       "name": "House Assembly of Newfoundland and Labrador",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.assembly.nl.ca/HouseBusiness/Webcast/live_video_audio.aspxnewfoundland",
       "priority": 5
     },
     {
       "name": "HPTV Persian",
-      "isFree": null,
+      "isFree": true,
       "website": "http://draliakbari.com/",
       "priority": 5
     },
     {
       "name": "Investigation",
-      "isFree": null,
+      "isFree": true,
       "keywords": "investigation -discovery",
       "website": "http://www.investigationtele.com/",
       "priority": 5
     },
     {
       "name": "ITC",
-      "isFree": null,
+      "isFree": true,
       "website": "https://itctv.ca/",
       "priority": 5
     },
     {
       "name": "Jhanjar Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Joy",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.joytv.ca/",
       "priority": 5
     },
@@ -4400,176 +4402,178 @@
     },
     {
       "name": "Legislative Assembly of British Columbia",
-      "isFree": null,
+      "isFree": true,
       "keywords": "legislative assembly of british columbia -committee -a",
       "website": "https://www.leg.bc.ca/",
       "priority": 5
     },
     {
       "name": "Legislative Assembly of British Columbia Committee A",
-      "isFree": null,
+      "isFree": true,
       "website": "https://video.leg.bc.ca/live/play.aspx?Video=dougfir&Title=Committee%20A&Description=Legislative%20Assembly%20of%20British%20Columbia&Mode=live&Popout=Yes&Mute=False",
       "priority": 5
     },
     {
       "name": "Legislative Assembly of the Northwest Territories",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.assembly.gov.nt.ca/documents-proceedings/broadcasting",
       "priority": 5
     },
     {
       "name": "Legislative Assembly TV Nunavut",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.assembly.nu.ca/",
       "priority": 5
     },
     {
       "name": "Lifetime",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.mylifetimetv.ca/",
       "priority": 5
     },
     {
       "name": "Love Nature",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tv.lovenature.com/",
       "priority": 5
     },
     {
       "name": "LTT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://linusmediagroup.com/contact",
       "priority": 5
     },
     {
       "name": "Magnolia Network",
-      "isFree": null,
+      "isFree": true,
       "website": "http://magnolianetwork.ca/",
       "priority": 5
     },
     {
       "name": "Makeful",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv.bemakeful.com/",
       "priority": 5
     },
     {
       "name": "MAtv",
-      "isFree": null,
+      "isFree": true,
       "website": "http://matv.ca/",
       "priority": 5
     },
     {
       "name": "Max",
-      "isFree": null,
+      "isFree": true,
       "website": "https://maxtele.ca/",
       "priority": 5
     },
     {
       "name": "Moi et Cie",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tv.moietcie.ca/",
       "priority": 5
     },
     {
       "name": "MTV",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.mtv.ca/",
       "priority": 5
     },
     {
       "name": "MTV 2",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.mtv.ca/mtv2/",
       "priority": 5
     },
     {
       "name": "Nandan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nandan.tv/",
       "priority": 5
     },
     {
       "name": "Neepawa Access",
-      "isFree": null,
+      "isFree": true,
       "website": "http://nactv.tv/",
       "priority": 5
     },
     {
       "name": "Newfoundland",
-      "isFree": null,
+      "isFree": true,
       "website": "http://ntv.ca/",
       "priority": 5
     },
     {
       "name": "Noovo Estrie",
-      "isFree": null,
+      "isFree": true,
       "website": "https://noovo.ca/",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "Noovo"
     },
     {
       "name": "Noovo Quebec",
-      "isFree": null,
+      "isFree": true,
       "website": "https://noovo.ca/",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "Noovo"
     },
     {
       "name": "NousTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://yourtv.tv/community-selection",
       "priority": 5
     },
     {
       "name": "Nova Scotia Legislative",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nslegislature.ca/",
       "priority": 5
     },
     {
       "name": "OLN",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.oln.ca/",
       "priority": 5
     },
     {
       "name": "One",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.onetv.ca/",
       "priority": 5
     },
     {
       "name": "ONNtv",
-      "isFree": null,
+      "isFree": true,
       "keywords": "onntv -ontario",
       "priority": 5
     },
     {
       "name": "OUTtv",
-      "isFree": null,
+      "isFree": true,
       "website": "https://outtv.ca/",
       "priority": 5
     },
     {
       "name": "OWN",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.owntv.ca/",
       "priority": 5
     },
     {
       "name": "Planete+ Canada",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.planetepluscanada.ca/",
       "priority": 5
     },
     {
       "name": "Prise 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.prise2.tv/",
       "priority": 5
     },
     {
       "name": "PTC Punjabi Canada",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.ptcnetwork.ca/",
       "priority": 5
     },
@@ -4581,31 +4585,31 @@
     },
     {
       "name": "Rawal",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RDS",
-      "isFree": false,
+      "isFree": true,
       "keywords": "rds -2 -info",
       "website": "https://www.rds.ca/",
       "priority": 5
     },
     {
       "name": "RDS 2",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.rds2.ca/",
       "priority": 5
     },
     {
       "name": "RDS Info",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.rdsinfo.ca/",
       "priority": 5
     },
     {
       "name": "REV TV Canada",
-      "isFree": null,
+      "isFree": true,
       "website": "http://revtv.ca/",
       "priority": 5
     },
@@ -4616,329 +4620,329 @@
     },
     {
       "name": "RFD-TV Canada",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rfdtvcanada.ca/",
       "priority": 5
     },
     {
       "name": "Saisons Canada",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Saskatchewan Legislative Network",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.legassembly.sk.ca/",
       "priority": 5
     },
     {
       "name": "Shaw Pay Per View",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.shaw.ca/television/channels/pay-per-view/",
       "priority": 5
     },
     {
       "name": "Shaw Pay Per View 11",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.shaw.ca/television/channels/pay-per-view/",
       "priority": 5
     },
     {
       "name": "Shaw Pay Per View 13",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.shaw.ca/television/channels/pay-per-view/",
       "priority": 5
     },
     {
       "name": "Shaw Pay Per View 14",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.shaw.ca/television/channels/pay-per-view/",
       "priority": 5
     },
     {
       "name": "Shaw Pay Per View 15",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.shaw.ca/television/channels/pay-per-view/",
       "priority": 5
     },
     {
       "name": "Shaw Pay Per View 16",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.shaw.ca/television/channels/pay-per-view/",
       "priority": 5
     },
     {
       "name": "Shaw Pay Per View 17",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.shaw.ca/television/channels/pay-per-view/",
       "priority": 5
     },
     {
       "name": "Shaw Pay Per View 18",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.shaw.ca/television/channels/pay-per-view/",
       "priority": 5
     },
     {
       "name": "Shaw Pay Per View 19",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.shaw.ca/television/channels/pay-per-view/",
       "priority": 5
     },
     {
       "name": "Shaw Pay Per View 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.shaw.ca/television/channels/pay-per-view/",
       "priority": 5
     },
     {
       "name": "Shaw Pay Per View 20",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.shaw.ca/television/channels/pay-per-view/",
       "priority": 5
     },
     {
       "name": "Shaw Pay Per View 22",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.shaw.ca/television/channels/pay-per-view/",
       "priority": 5
     },
     {
       "name": "Shaw Pay Per View 23",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.shaw.ca/television/channels/pay-per-view/",
       "priority": 5
     },
     {
       "name": "Shaw Pay Per View 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.shaw.ca/television/channels/pay-per-view/",
       "priority": 5
     },
     {
       "name": "Shaw Pay Per View 4",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.shaw.ca/television/channels/pay-per-view/",
       "priority": 5
     },
     {
       "name": "Shaw Pay Per View 5",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.shaw.ca/television/channels/pay-per-view/",
       "priority": 5
     },
     {
       "name": "Shaw Pay Per View 6",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.shaw.ca/television/channels/pay-per-view/",
       "priority": 5
     },
     {
       "name": "Shaw Pay Per View 7",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.shaw.ca/television/channels/pay-per-view/",
       "priority": 5
     },
     {
       "name": "Shaw Pay Per View 8",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.shaw.ca/television/channels/pay-per-view/",
       "priority": 5
     },
     {
       "name": "Showcase",
-      "isFree": null,
+      "isFree": true,
       "website": "http://showcase.ca/",
       "priority": 5
     },
     {
       "name": "Slice",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.slice.ca/",
       "priority": 5
     },
     {
       "name": "Smithsonian",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.smithsonianchannellatam.com/",
       "priority": 5
     },
     {
       "name": "Sohail",
-      "isFree": null,
+      "isFree": true,
       "website": "https://sohailtv.com/",
       "priority": 5
     },
     {
       "name": "Sooriyan",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sooriyantv.ca/",
       "priority": 5
     },
     {
       "name": "Starz",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.starz.ca/",
       "priority": 5
     },
     {
       "name": "Starz 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.starz.ca/",
       "priority": 5
     },
     {
       "name": "Super Ecran",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.crave.ca/fr/super-ecran",
       "priority": 5
     },
     {
       "name": "Super Ecran 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.crave.ca/fr/super-ecran",
       "priority": 5
     },
     {
       "name": "Super Ecran 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.crave.ca/fr/super-ecran",
       "priority": 5
     },
     {
       "name": "Super Ecran 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.crave.ca/fr/super-ecran",
       "priority": 5
     },
     {
       "name": "Talentvision",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.talentvisiontv.com/",
       "priority": 5
     },
     {
       "name": "Tamazgha Monde",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tamazghamonde.tv/",
       "priority": 5
     },
     {
       "name": "TamilVision-TV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TCFTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tcftv.ca/",
       "priority": 5
     },
     {
       "name": "Tele a la carte",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.shawdirect.ca/francais/a-lhoraire/tele-a-la-carte/",
       "priority": 5
     },
     {
       "name": "Tele a la carte 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.shawdirect.ca/francais/a-lhoraire/tele-a-la-carte/",
       "priority": 5
     },
     {
       "name": "Tele a la carte 3",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.shawdirect.ca/francais/a-lhoraire/tele-a-la-carte/",
       "priority": 5
     },
     {
       "name": "Tele a la carte 4",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.shawdirect.ca/francais/a-lhoraire/tele-a-la-carte/",
       "priority": 5
     },
     {
       "name": "Tele a la carte 5",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.shawdirect.ca/francais/a-lhoraire/tele-a-la-carte/",
       "priority": 5
     },
     {
       "name": "Tele a la carte 6",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.shawdirect.ca/francais/a-lhoraire/tele-a-la-carte/",
       "priority": 5
     },
     {
       "name": "Telebimbi",
-      "isFree": null,
+      "isFree": true,
       "website": "http://telebimbi.ca",
       "priority": 5
     },
     {
       "name": "Telemagino",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.telemagino.ca/",
       "priority": 5
     },
     {
       "name": "TeleNinos",
-      "isFree": null,
+      "isFree": true,
       "website": "http://teleninos.ca/",
       "priority": 5
     },
     {
       "name": "Telile",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.telile.tv/",
       "priority": 5
     },
     {
       "name": "TFO",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tfo.org/",
       "priority": 5
     },
     {
       "name": "The Cowboy Channel Canada",
-      "isFree": null,
+      "isFree": true,
       "website": "https://thecowboychannelcanada.ca/",
       "priority": 5
     },
     {
       "name": "The Rural",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.theruralchannel.com/",
       "priority": 5
     },
     {
       "name": "The Scenic City",
-      "isFree": null,
+      "isFree": true,
       "website": "https://cable14now.com/live-streams/video/?videoId=592",
       "priority": 5
     },
     {
       "name": "TLN",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tln -en -espanol",
       "website": "http://www.tln.ca/",
       "priority": 5
     },
     {
       "name": "TLN en Espanol",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "T+E",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tandetv.com/",
       "priority": 5
     },
     {
       "name": "TQ 5",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tq5tv.com/",
       "priority": 5
     },
@@ -4950,7 +4954,7 @@
     },
     {
       "name": "Treehouse",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.treehousetv.com/",
       "priority": 5
     },
@@ -4962,7 +4966,7 @@
     },
     {
       "name": "TV5 Quebec Canada",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tv5unis.ca/",
       "priority": 5
     },
@@ -4970,28 +4974,32 @@
       "name": "TVA Abitibi-Temiscamingue",
       "isFree": true,
       "website": "http://www.tvaabitibi.ca/",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "TVA"
     },
     {
       "name": "TVA Est-du-Quebec",
       "isFree": true,
       "website": "https://www.qub.ca/tvaplus/tva",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "TVA"
     },
     {
       "name": "TVA Montreal + 3",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "TVA"
     },
     {
       "name": "TVA West",
       "isFree": true,
       "website": "https://www.qub.ca/tvaplus/tva",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "TVA"
     },
     {
       "name": "tvcTK",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvctk.com/",
       "priority": 5
     },
@@ -5003,13 +5011,13 @@
     },
     {
       "name": "TV Temis",
-      "isFree": null,
+      "isFree": true,
       "website": "https://temis.tv/",
       "priority": 5
     },
     {
       "name": "Unis",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tv5unis.ca/",
       "priority": 5
     },
@@ -5021,61 +5029,61 @@
     },
     {
       "name": "Urdu TV Toronto",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Valemount Community",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.vctv.ca/aboutus.php",
       "priority": 5
     },
     {
       "name": "VisionTV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.visiontv.ca/",
       "priority": 5
     },
     {
       "name": "Vrak",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.vrak.tv/",
       "priority": 5
     },
     {
       "name": "Watan-e-Maa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.watanemaatv.com/",
       "priority": 5
     },
     {
       "name": "Water Television Network",
-      "isFree": null,
+      "isFree": true,
       "website": "https://thewaterchannel.ca/",
       "priority": 5
     },
     {
       "name": "WCGtv",
-      "isFree": null,
+      "isFree": true,
       "keywords": "wcgtv -brandon",
       "website": "https://www.wcgtv.ca/",
       "priority": 5
     },
     {
       "name": "WildBrainTV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://wildbraintv.com/",
       "priority": 5
     },
     {
       "name": "Wild",
-      "isFree": null,
+      "isFree": true,
       "website": "https://wildtv.ca/",
       "priority": 5
     },
     {
       "name": "W Network",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.wnetwork.com/",
       "priority": 5
     },
@@ -5093,115 +5101,115 @@
     },
     {
       "name": "Yoopa",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.yoopa.ca/",
       "priority": 5
     },
     {
       "name": "YourTV Belleville",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "YourTV Brockville",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "YourTV Burlington",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "YourTV Chatham-Kent",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "YourTV Cornwall",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "YourTV Fergus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "YourTV Halton",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "YourTV Hawkesbury",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "YourTV Huntsville",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "YourTV Kingston",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "YourTV Milton",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "YourTV Niagara Falls",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "YourTV North Bay",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "YourTV Pembroke",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "YourTV Peterborough",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "YourTV Sarnia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "YourTV Smiths Falls",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "YourTV Windsor",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "YTV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.ytv.com/",
       "priority": 5
     },
     {
       "name": "Zee TV Canada",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.zeetvcanada.ca/",
       "priority": 5
     },
     {
       "name": "Zeste",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.zeste.tv/",
       "priority": 5
     },
@@ -5217,32 +5225,32 @@
     },
     {
       "name": "AXN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "tvN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BBC Earth",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Discovery Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Comedy Central",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -5252,12 +5260,12 @@
     },
     {
       "name": "YesTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Telelatino",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -5272,138 +5280,138 @@
     },
     {
       "name": "Inuit TV Network",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Accessible Media Inc.",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Super Channel Quest",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Music Videos": [
     {
       "name": "404 Stingray Greatest Hits",
-      "isFree": null,
+      "isFree": true,
       "shortName": "4SGH",
       "priority": 5
     },
     {
       "name": "405 Stingray Hit List",
-      "isFree": null,
+      "isFree": true,
       "shortName": "4SHL",
       "priority": 5
     },
     {
       "name": "406 Stingray Classic Rock",
-      "isFree": null,
+      "isFree": true,
       "shortName": "4SCR",
       "priority": 5
     },
     {
       "name": "407 Stingray Rock Alternative",
-      "isFree": null,
+      "isFree": true,
       "shortName": "4SRA",
       "priority": 5
     },
     {
       "name": "409 Stingray Urban Beat",
-      "isFree": null,
+      "isFree": true,
       "shortName": "4SUB",
       "priority": 5
     },
     {
       "name": "410 Stingray Hot Country",
-      "isFree": null,
+      "isFree": true,
       "shortName": "4SHC",
       "priority": 5
     },
     {
       "name": "413 Stingray Today's Latin Pop",
-      "isFree": null,
+      "isFree": true,
       "shortName": "4STLP",
       "priority": 5
     },
     {
       "name": "Azstar",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Ambience",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Classic Rock",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Classica",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Greatest Hits",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Hit List",
-      "isFree": null,
+      "isFree": true,
       "keywords": "stingray hit list | stingray hitlist",
       "priority": 5
     },
     {
       "name": "Stingray Holiday Hits",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Hot Country",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Karaoke",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Karoke",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Naturescape",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Qello",
-      "isFree": null,
+      "isFree": true,
       "keywords": "stingray qello -concerts",
       "priority": 5
     },
     {
       "name": "Stingray Qello Concerts",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Soul Storm",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "A.Side",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv.ontheaside.com/",
       "priority": 5
     },
@@ -5421,121 +5429,121 @@
     },
     {
       "name": "Belmedia",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.belmediatv.com/",
       "priority": 5
     },
     {
       "name": "CKNO-FM",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.1023nowradio.com/now-tv/",
       "priority": 5
     },
     {
       "name": "Classical FM",
-      "isFree": null,
+      "isFree": true,
       "website": "https://classicalfm.ca/",
       "priority": 5
     },
     {
       "name": "CMT",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cmt.ca/",
       "priority": 5
     },
     {
       "name": "iTV Afrobeats Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.iradios.ca/itv",
       "priority": 5
     },
     {
       "name": "iTV Arabic Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.iradios.ca/itv",
       "priority": 5
     },
     {
       "name": "iTV Indian Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.iradios.ca/itv",
       "priority": 5
     },
     {
       "name": "iTV Latin Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.iradios.ca/itv",
       "priority": 5
     },
     {
       "name": "iTV Turkish Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.iradios.ca/itv",
       "priority": 5
     },
     {
       "name": "iTV Urban Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.iradios.ca/itv",
       "priority": 5
     },
     {
       "name": "Melody Hits",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.melody.net/",
       "priority": 5
     },
     {
       "name": "Much",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.ctv.ca/much",
       "priority": 5
     },
     {
       "name": "PalmaresADISQ par Stingray",
-      "isFree": null,
+      "isFree": true,
       "website": "https://palmaresadisq.stingray.com/",
       "priority": 5
     },
     {
       "name": "Qello Concerts by Stingray",
-      "isFree": null,
+      "isFree": true,
       "website": "https://qello.com/en/",
       "priority": 5
     },
     {
       "name": "Stingray All Day Party!",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Alt Country Americana",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Alternative",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Alt Rock Classics",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Around the World",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Baroque",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Beautiful Instrumentals",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -5545,443 +5553,443 @@
     },
     {
       "name": "Stingray Bluegrass",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Broadway",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Celtic",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Chamber Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Chill Lounge",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Christian Pop & Rock",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Classic Masters / Grands classiques",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Classic R&B",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray CMT",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray CMusic",
-      "isFree": null,
+      "isFree": true,
       "website": "https://cmusic.stingray.com/",
       "priority": 5
     },
     {
       "name": "Stingray Country",
-      "isFree": null,
+      "isFree": true,
       "keywords": "stingray country -classics",
       "website": "https://country.stingray.com/",
       "priority": 5
     },
     {
       "name": "Stingray Country Classics",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Dance Clubbin'",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Easy Listening",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Eclectic Electronic",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray En Marge",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Euro Hits",
-      "isFree": null,
+      "isFree": true,
       "website": "https://music.stingray.com/en/US/channels/214/euro-hits",
       "priority": 5
     },
     {
       "name": "Stingray Everything '80s",
-      "isFree": null,
+      "isFree": true,
       "website": "https://music.stingray.com/en/BS/channels/128/everything-80s",
       "priority": 5
     },
     {
       "name": "Stingray Exitos del Momento",
-      "isFree": null,
+      "isFree": true,
       "website": "https://music.stingray.com/es/US/channels/190/exitos-del-momento",
       "priority": 5
     },
     {
       "name": "Stingray Festival 4K",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Flashback 70's",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Folk Roots",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Franco Country",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Franco Energie",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Franco Fetes",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Franco Pop",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Franco Relax",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Franco Retro",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Gospel",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Groove Disco & Funk",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Heavy Metal",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Hip Hop",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Hip-Hop/R&B",
-      "isFree": null,
+      "isFree": true,
       "website": "https://music.stingray.com/en/US/channels/033/hip-hop-rnb",
       "priority": 5
     },
     {
       "name": "Stingray Hits",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hits.stingray.com/",
       "priority": 5
     },
     {
       "name": "Stingray Holiday Favourites",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray iConcerts",
-      "isFree": null,
+      "isFree": true,
       "website": "https://iconcerts.stingray.com/",
       "priority": 5
     },
     {
       "name": "Stingray Jammin'",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Jazz Cafe",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Jazz Masters / Geants du Jazz",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Jazz Now / Jazz d'aujourd'hui",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Juicebox",
-      "isFree": null,
+      "isFree": true,
       "website": "http://juicebox.stingray.com/",
       "priority": 5
     },
     {
       "name": "Stingray Jukebox Oldies",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Latino Tropical",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Latino Urbana",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Le Palmares",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Lite",
-      "isFree": null,
+      "isFree": true,
       "website": "http://litetv.stingray.com/nl",
       "priority": 5
     },
     {
       "name": "Stingray Loud",
-      "isFree": null,
+      "isFree": true,
       "website": "http://loud.stingray.com/",
       "priority": 5
     },
     {
       "name": "Stingray Masterworks",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Maximum Party",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Memories",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Mousses musique",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Musique Boutchoux",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Nature",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray No Fences",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Nostalgie",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Nothin' But 90s",
-      "isFree": null,
+      "isFree": true,
       "website": "https://music.stingray.com/en/channels/042/nothin-but-90s",
       "priority": 5
     },
     {
       "name": "Stingray Now 4K",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Opera Plus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Osheaga",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Popular Classical / Classique populaire",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Power Hits",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Remember the 80s",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Retro",
-      "isFree": null,
+      "isFree": true,
       "keywords": "stingray retro -latino",
       "website": "http://retro.stingray.com/",
       "priority": 5
     },
     {
       "name": "Stingray Retro Latino",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Riddim",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Rock",
-      "isFree": null,
+      "isFree": true,
       "keywords": "stingray rock -alternative -en -espanol",
       "priority": 5
     },
     {
       "name": "Stingray Rock Alternative",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Rock en Espanol",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Romance Latino",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Smooth Jazz",
-      "isFree": null,
+      "isFree": true,
       "keywords": "stingray smooth jazz -christmas",
       "website": "https://music.stingray.com/en/channels/040/smooth-jazz",
       "priority": 5
     },
     {
       "name": "Stingray Smooth Jazz Christmas",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Souln R&B",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Souvenirs",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Swingin' Standards",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray The Beat",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray The Blues",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray The Edge",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray The Spa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://music.stingray.com/en/channels/022/the-spa",
       "priority": 5
     },
     {
       "name": "Stingray Today's K-Pop",
-      "isFree": null,
+      "isFree": true,
       "website": "https://music.stingray.com/en/channels/317/todays-k-pop",
       "priority": 5
     },
     {
       "name": "Stingray Today's Latin Pop",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Treehouse",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Urban Beat",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stingray Vibe",
-      "isFree": null,
+      "isFree": true,
       "website": "http://vibe.stingray.com/",
       "priority": 5
     },
     {
       "name": "Stingray Y2K",
-      "isFree": null,
+      "isFree": true,
       "website": "https://music.stingray.com/en/channels/232/y2k",
       "priority": 5
     }
@@ -5989,17 +5997,15 @@
   "Movies & Series": [
     {
       "name": "Filmrise free movies",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "NETV Toronto",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Afghan Nobel Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.afghannobel.com/",
       "priority": 5
     },
@@ -6017,137 +6023,137 @@
     },
     {
       "name": "AXN Movies",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cinepop",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cinepop.ca/",
       "priority": 5
     },
     {
       "name": "Classique",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Crave",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.crave.ca/",
       "priority": 5
     },
     {
       "name": "Crave 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.crave.ca/",
       "priority": 5
     },
     {
       "name": "Crave 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.crave.ca/",
       "priority": 5
     },
     {
       "name": "Crave 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.crave.ca/",
       "priority": 5
     },
     {
       "name": "HBO",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.crave.ca/hbo",
       "priority": 6
     },
     {
       "name": "HBO 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.crave.ca/hbo",
       "priority": 6
     },
     {
       "name": "Hollywood Suite 00s Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hollywoodsuite.ca/",
       "priority": 5
     },
     {
       "name": "Hollywood Suite 70s Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hollywoodsuite.ca/",
       "priority": 5
     },
     {
       "name": "Hollywood Suite 80s Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hollywoodsuite.ca/",
       "priority": 5
     },
     {
       "name": "Hollywood Suite 90s Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hollywoodsuite.ca/",
       "priority": 5
     },
     {
       "name": "LS Times",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.lstimes.ca/",
       "priority": 5
     },
     {
       "name": "Melody Aflam",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.melody.net/",
       "priority": 5
     },
     {
       "name": "Melody Drama",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.melody.net/",
       "priority": 5
     },
     {
       "name": "MovieTime",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.movietimetv.ca/",
       "priority": 5
     },
     {
       "name": "Series Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.seriesplus.com/",
       "priority": 5
     },
     {
       "name": "Silver Screen Classics",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.silverscreenclassics.com/",
       "priority": 5
     },
     {
       "name": "Super Channel Fuse",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.superchannel.ca/Fuse",
       "priority": 5
     },
     {
       "name": "Super Channel Heart & Home",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.superchannel.ca/HeartandHome",
       "priority": 5
     },
     {
       "name": "Super Channel Vault",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.superchannel.ca/Vault",
       "priority": 5
     },
     {
       "name": "TCM",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tcm.com/",
       "priority": 5
     }

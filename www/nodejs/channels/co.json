@@ -77,7 +77,7 @@
     },
     {
       "name": "TVN Global",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1708,7 +1708,7 @@
     },
     {
       "name": "Telenet Television",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2592,19 +2592,16 @@
   "Movies & Series": [
     {
       "name": "Chavo",
-      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cinema +",
-      "isFree": true,
       "keywords": "cinema plus | cinemaplus",
       "shortName": "Cinema +",
       "priority": 5
     },
     {
       "name": "MovieFe",
-      "isFree": true,
       "priority": 5
     },
     {

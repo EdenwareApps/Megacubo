@@ -1044,7 +1044,8 @@ class Streamer extends StreamerGoNext {
             try {
                 entries = await this.read(e.url, {
                     entryData: {
-                        programme: e.programme
+                        programme: e.programme,
+                        ...(e.affiliate && { affiliate: true })
                     }
                 });
             } catch (err) {

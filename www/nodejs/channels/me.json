@@ -2,46 +2,46 @@
   "Entertainment": [
     {
       "name": "TVCG",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TVCG 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TVCG Sat",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Adria",
-      "isFree": null,
+      "isFree": true,
       "website": "https://adria.tv/",
       "priority": 5
     },
     {
       "name": "A Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://aplusme.me/",
       "priority": 5
     },
     {
       "name": "Gradska Televizija",
-      "isFree": null,
+      "isFree": true,
       "website": "https://gradski.me/",
       "priority": 5
     },
     {
       "name": "LH",
-      "isFree": null,
+      "isFree": true,
       "website": "https://lifeandholiday.com/",
       "priority": 5
     },
     {
       "name": "Nova",
-      "isFree": null,
+      "isFree": true,
       "website": "https://novam.tv/",
       "priority": 5
     },
@@ -58,72 +58,72 @@
     },
     {
       "name": "Radio televizija Rozaje",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.radiorozaje.me/",
       "priority": 5
     },
     {
       "name": "RTV Budva",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rtvbudva.me/",
       "priority": 5
     },
     {
       "name": "Srpska",
-      "isFree": null,
+      "isFree": true,
       "website": "https://srpskartv.com/",
       "priority": 5
     },
     {
       "name": "Televizija E",
-      "isFree": null,
+      "isFree": true,
       "website": "https://etv.me/",
       "priority": 5
     },
     {
       "name": "Televizija TV 7",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TVCG 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rtcg.me/tv/gledaj-tvcg3.html",
       "priority": 5
     },
     {
       "name": "TVCG MNE",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtcg.me/",
       "priority": 5
     },
     {
       "name": "TV Herceg Novi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rthn.co.me/",
       "priority": 5
     },
     {
       "name": "TV Niksic",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rtnk.me/",
       "priority": 5
     },
     {
       "name": "TV Pljevlja",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvpljevlja.me/",
       "priority": 5
     },
     {
       "name": "TV Teuta",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tvteuta.com/",
       "priority": 5
     },
     {
       "name": "TV Vijesti",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.vijesti.me/tv",
       "priority": 5
     },
@@ -137,55 +137,55 @@
   "Sports": [
     {
       "name": "Arena Sport",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/me",
       "priority": 10
     },
     {
       "name": "Arena Sport 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/me",
       "priority": 10
     },
     {
       "name": "Arena Sport 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/me",
       "priority": 10
     },
     {
       "name": "Arena Sport 4",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/me",
       "priority": 10
     },
     {
       "name": "Arena Sport 5",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/me",
       "priority": 10
     },
     {
       "name": "MNE sport",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mnesport.tv/",
       "priority": 10
     },
     {
       "name": "MNE sport 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mnesport.tv/",
       "priority": 10
     },
     {
       "name": "MNE sport 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mnesport.tv/",
       "priority": 10
     },
     {
       "name": "TV Boin",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvboin.com/",
       "priority": 5
     }

@@ -407,7 +407,6 @@
   "Sports": [
     {
       "name": "Iraqia Sport",
-      "isFree": true,
       "priority": 10
     },
     {
@@ -544,7 +543,7 @@
     },
     {
       "name": "7 Sky",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {

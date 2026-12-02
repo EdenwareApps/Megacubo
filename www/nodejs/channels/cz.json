@@ -2,64 +2,64 @@
   "Entertainment": [
     {
       "name": "CroTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Elektrika",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nova",
-      "isFree": null,
+      "isFree": true,
       "keywords": "nova -2 -action -cinema -gold",
       "priority": 5
     },
     {
       "name": "Nova 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nova Action",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nova Gold",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Ocko",
-      "isFree": null,
+      "isFree": true,
       "keywords": "ocko -expres -gold -star",
       "priority": 5
     },
     {
       "name": "Ocko Expres",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Ocko Gold",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Ocko STAR",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Polar",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Praha",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -80,23 +80,23 @@
     },
     {
       "name": "Slagr",
-      "isFree": null,
+      "isFree": true,
       "keywords": "slagr",
       "priority": 5
     },
     {
       "name": "TV Natura",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vychodoceska",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Šlágr 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -107,42 +107,42 @@
     },
     {
       "name": "C 8",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CMS",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cmstv.cz/",
       "priority": 5
     },
     {
       "name": "CS Mystery",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kinosvet.tv/",
       "priority": 5
     },
     {
       "name": "CT",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.ceskatelevize.cz/vysilani/",
       "priority": 5
     },
     {
       "name": "CT 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ceskatelevize.cz/porady/ct3/",
       "priority": 5
     },
     {
       "name": "DATEL",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dacice.cz/aplikace-media/dacicka-televize/",
       "priority": 5
     },
     {
       "name": "DTX",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -165,42 +165,42 @@
     },
     {
       "name": "Hobby",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvhobby.cz/",
       "priority": 5
     },
     {
       "name": "JC",
-      "isFree": null,
+      "isFree": true,
       "website": "https://jc1.cz/",
       "priority": 5
     },
     {
       "name": "JHTV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.jhtv.cz",
       "priority": 5
     },
     {
       "name": "Jihoceska televize",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.jihoceskatelevize.cz/",
       "priority": 5
     },
     {
       "name": "KLADNo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Krusna",
-      "isFree": null,
+      "isFree": true,
       "website": "https://krusna.tv/",
       "priority": 5
     },
     {
       "name": "Kuryr",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kuryr.tv/",
       "priority": 5
     },
@@ -219,72 +219,72 @@
     },
     {
       "name": "LTV Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ltv-plus.cz/",
       "priority": 5
     },
     {
       "name": "Mnam",
-      "isFree": null,
+      "isFree": true,
       "website": "https://imnam.cz/",
       "priority": 5
     },
     {
       "name": "Mnau",
-      "isFree": null,
+      "isFree": true,
       "website": "https://imnau.cz/",
       "priority": 5
     },
     {
       "name": "Nova Fun",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv.nova.cz/",
       "priority": 5
     },
     {
       "name": "Nova International",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tv.nova.cz/",
       "priority": 5
     },
     {
       "name": "Nova Lady",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nova Sport 5",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mujtvprogram.cz/",
       "priority": 10
     },
     {
       "name": "Nova Sport 6",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mujtvprogram.cz/",
       "priority": 10
     },
     {
       "name": "OIK",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.oiktv.cz/",
       "priority": 5
     },
     {
       "name": "OK",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.oktv.cz/",
       "priority": 5
     },
     {
       "name": "Plzen",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv.plzen.cz/",
       "priority": 5
     },
     {
       "name": "Polar 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://polar.cz/polar2",
       "priority": 5
     },
@@ -333,19 +333,19 @@
     },
     {
       "name": "Rebel",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvrebel.cz/",
       "priority": 5
     },
     {
       "name": "regionalnitelevize",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.regionalnitelevize.cz/",
       "priority": 5
     },
     {
       "name": "Relax",
-      "isFree": null,
+      "isFree": true,
       "website": "https://televizerelax.cz/",
       "priority": 5
     },
@@ -357,25 +357,25 @@
     },
     {
       "name": "Televize FILMpro",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.filmpro.cz/",
       "priority": 5
     },
     {
       "name": "Televize Prerov",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvprerov.cz/",
       "priority": 5
     },
     {
       "name": "Televize Seznam",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.televizeseznam.cz/",
       "priority": 5
     },
     {
       "name": "TIK Bohumin",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tik.tvmarko.cz/",
       "priority": 5
     },
@@ -387,91 +387,91 @@
     },
     {
       "name": "TV Beskyd",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvbeskyd.cz/",
       "priority": 5
     },
     {
       "name": "TV Brno",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvbrno1.cz/",
       "priority": 5
     },
     {
       "name": "TV DAKR",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dakr-tv.cz/",
       "priority": 5
     },
     {
       "name": "TVMohelnice",
-      "isFree": null,
+      "isFree": true,
       "website": "http://mohelnickatelevize.cz/",
       "priority": 5
     },
     {
       "name": "TV Morava",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvmorava.cz/",
       "priority": 5
     },
     {
       "name": "TV Noe+",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvnoe.cz/live-noeplus",
       "priority": 5
     },
     {
       "name": "TV Nova",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tv.nova.cz/",
       "priority": 5
     },
     {
       "name": "TV Paprika",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvpaprika.cz/",
       "priority": 5
     },
     {
       "name": "TVS",
-      "isFree": null,
+      "isFree": true,
       "website": "https://itvs24.cz/",
       "priority": 5
     },
     {
       "name": "Up Network",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.up.network/",
       "priority": 5
     },
     {
       "name": "UTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.televizeutv.cz/",
       "priority": 5
     },
     {
       "name": "V",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.televizev1.cz/",
       "priority": 5
     },
     {
       "name": "V24tv",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.v24tv.cz/",
       "priority": 5
     },
     {
       "name": "Yachting",
-      "isFree": null,
+      "isFree": true,
       "website": "https://yachtingtv.tv/",
       "priority": 5
     },
     {
       "name": "ZAK",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.zaktv.cz/",
       "priority": 5
     }
@@ -484,7 +484,7 @@
     },
     {
       "name": "CS History",
-      "isFree": false,
+      "isFree": true,
       "website": "https://wartv.cz/",
       "priority": 7
     },
@@ -502,20 +502,20 @@
     },
     {
       "name": "History",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.history.com/",
       "priority": 7
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": true,
       "keywords": "national geographic -wild",
       "website": "http://www.natgeotv.com/cz",
       "priority": 7
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "website": "http://natgeotv.com/cz/",
       "priority": 7
     },
@@ -528,19 +528,19 @@
     },
     {
       "name": "Viasat Explore",
-      "isFree": false,
+      "isFree": true,
       "website": "https://viasatexplore.cz/",
       "priority": 5
     },
     {
       "name": "Viasat History",
-      "isFree": false,
+      "isFree": true,
       "website": "https://viasathistory.cz/",
       "priority": 7
     },
     {
       "name": "Viasat Nature",
-      "isFree": false,
+      "isFree": true,
       "website": "https://viasatnature.cz/",
       "priority": 5
     }
@@ -548,57 +548,57 @@
   "Music Videos": [
     {
       "name": "Retro Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Retro Music Television",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Óčko",
-      "isFree": null,
+      "isFree": true,
       "keywords": "ocko -expres -gold",
       "priority": 5
     },
     {
       "name": "Óčko Expres",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Óčko Gold",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lounge",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.loungetv.cz/",
       "priority": 5
     },
     {
       "name": "Ocko Black",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ocko.tv/",
       "priority": 5
     },
     {
       "name": "Slager Muzika",
-      "isFree": null,
+      "isFree": true,
       "website": "https://slagrtv.cz/",
       "priority": 5
     },
     {
       "name": "Slager Original",
-      "isFree": null,
+      "isFree": true,
       "website": "https://slagrtv.cz/",
       "priority": 5
     },
     {
       "name": "Slager Premium",
-      "isFree": null,
+      "isFree": true,
       "website": "https://slagrtv.cz/",
       "priority": 5
     }
@@ -606,31 +606,30 @@
   "Movies & Series": [
     {
       "name": "Nova Cinema",
-      "isFree": false,
       "priority": 5
     },
     {
       "name": "CS Film",
-      "isFree": null,
+      "isFree": true,
       "website": "https://csfilm.joj.cz/",
       "priority": 5
     },
     {
       "name": "CS Horror",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hororfilm.tv/",
       "priority": 5
     },
     {
       "name": "Film Europe",
-      "isFree": null,
+      "isFree": true,
       "keywords": "film europe -plus",
       "website": "https://filmeurope.cz/cs/tv",
       "priority": 5
     },
     {
       "name": "Film+",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.filmplustv.cz/",
       "priority": 5
     },
@@ -642,7 +641,7 @@
     },
     {
       "name": "Paramount Network",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.paramountnetwork.cz/",
       "priority": 5
     }
@@ -664,13 +663,13 @@
   "Sports": [
     {
       "name": "Canal+ Sport",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.canalplussport.cz/",
       "priority": 10
     },
     {
       "name": "Canal+ Sport 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.canalplussport.cz/",
       "priority": 10
     },
@@ -682,110 +681,110 @@
     },
     {
       "name": "Golf",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.golfchannel.cz/",
       "priority": 5
     },
     {
       "name": "Nova Sport",
-      "isFree": null,
+      "isFree": true,
       "website": "https://sport.tn.nova.cz/",
       "priority": 10
     },
     {
       "name": "Nova Sport 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://sport.tn.nova.cz/",
       "priority": 10
     },
     {
       "name": "Nova Sport 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://sport.tn.nova.cz/",
       "priority": 10
     },
     {
       "name": "Nova Sport 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://sport.tn.nova.cz/",
       "priority": 10
     },
     {
       "name": "O2 TV Fotbal",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.o2tv.cz/tv/kanaly/O2%20Sport%20HD/",
       "priority": 5
     },
     {
       "name": "O2 TV Sport",
-      "isFree": false,
+      "isFree": true,
       "keywords": "o2 tv sport -2 -3 -4 -5 -6",
       "website": "https://www.o2tv.cz/tv/kanaly/O2%20Sport%20HD/",
       "priority": 10
     },
     {
       "name": "O2 TV Sport 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.o2tv.cz/tv/kanaly/O2%20Sport%20HD/",
       "priority": 10
     },
     {
       "name": "O2 TV Sport 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.o2tv.cz/tv/kanaly/O2%20Sport%20HD/",
       "priority": 10
     },
     {
       "name": "O2 TV Sport 4",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.o2tv.cz/tv/kanaly/O2%20Sport%20HD/",
       "priority": 10
     },
     {
       "name": "O2 TV Sport 5",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.o2tv.cz/tv/kanaly/O2%20Sport%20HD/",
       "priority": 10
     },
     {
       "name": "O2 TV Sport 6",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.o2tv.cz/tv/kanaly/O2%20Sport%20HD/",
       "priority": 10
     },
     {
       "name": "O2 TV Tenis",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.o2tv.cz/tv/kanaly/O2%20Sport%20HD/",
       "priority": 5
     },
     {
       "name": "Sport",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sport1tv.cz/",
       "priority": 10
     },
     {
       "name": "Sport 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sport1tv.cz/",
       "priority": 10
     },
     {
       "name": "Sport 3",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sport1tv.cz/",
       "priority": 10
     },
     {
       "name": "Sport 5",
-      "isFree": null,
+      "isFree": true,
       "website": "https://sport5.cz/",
       "priority": 10
     },
     {
       "name": "Sporty",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sportytv.cz/",
       "priority": 10
     }
@@ -805,25 +804,25 @@
     },
     {
       "name": "Current Time",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.currenttime.tv/",
       "priority": 5
     },
     {
       "name": "Info TV Brno a Jizni Morava",
-      "isFree": null,
+      "isFree": true,
       "website": "https://infotvbrno.cz/",
       "priority": 5
     },
     {
       "name": "TN Live",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tn.nova.cz/tnlive",
       "priority": 5
     },
     {
       "name": "V.O.X",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.voxtv.cz/",
       "priority": 5
     }
@@ -831,49 +830,49 @@
   "Kids": [
     {
       "name": "CT Decko",
-      "isFree": null,
+      "isFree": true,
       "website": "http://decko.cz/",
       "priority": 5
     },
     {
       "name": "Disney",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.disney.cz/DisneyChannel",
       "priority": 5
     },
     {
       "name": "Disney Junior",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.disney.cz/disney-junior",
       "priority": 5
     },
     {
       "name": "Minimax CEE",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.minimaxcz.tv/",
       "priority": 5
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nickelodeon.cz/",
       "priority": 5
     },
     {
       "name": "Nick Jr",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nickelodeon.cz/",
       "priority": 5
     },
     {
       "name": "Nicktoons",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.nicktoons.cz/",
       "priority": 5
     },
     {
       "name": "TeenNick",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.nickelodeon.cz/",
       "priority": 5
     }

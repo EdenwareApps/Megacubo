@@ -915,7 +915,7 @@
     },
     {
       "name": "TVN Canal",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tvncanalhd.com.ec/",
       "priority": 5
     },
@@ -1201,7 +1201,7 @@
   "Sports": [
     {
       "name": "El Canal del Futbol",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.elcanaldelfutbol.com/",
       "priority": 5
     },

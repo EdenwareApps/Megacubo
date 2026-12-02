@@ -2,137 +2,136 @@
   "Entertainment": [
     {
       "name": "3 Tamil",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "5aab",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ACV",
-      "isFree": null,
+      "isFree": true,
       "keywords": "acv -news -utsav -plus",
       "priority": 5
     },
     {
       "name": "ACV Utsav",
-      "isFree": null,
+      "isFree": true,
       "keywords": "acv utsav -plus",
       "priority": 5
     },
     {
       "name": "ACV Utsav Plus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "AVT KHYBER",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Aaj Tak",
-      "isFree": null,
+      "isFree": true,
       "shortName": "Aaj Tak",
       "website": "https://www.aajtak.in",
       "priority": 5
     },
     {
       "name": "Aathavan",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Akaal",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Amrita",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Anjan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.anjan.tv/",
       "priority": 5
     },
     {
       "name": "Apna Punjab",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Ashrafi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Asianet Middle East",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Assam Talks",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Boogle Bollywood",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CNBC TV 18",
-      "isFree": false,
       "website": "https://www.cnbctv18.com",
       "priority": 5
     },
     {
       "name": "Channel Divya",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Channel T",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Channel Win",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Channel Y",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Channel-S Live",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Colors",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.colors.in",
       "priority": 5
     },
     {
       "name": "DD Bangla",
       "isFree": true,
-      "retransmits": "Doordarshan",
+      "retransmits": "DD National",
       "website": "https://www.ddindia.gov.in",
       "priority": 8
     },
     {
       "name": "DD Malayalam",
       "isFree": true,
-      "retransmits": "Doordarshan",
+      "retransmits": "DD National",
       "website": "https://www.ddindia.gov.in",
       "priority": 8
     },
@@ -144,144 +143,144 @@
     },
     {
       "name": "Dabangg",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Desi Beats",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Desi Plus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Disha",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Dishum",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.dishumtv.com/",
       "priority": 5
     },
     {
       "name": "Divya",
-      "isFree": null,
+      "isFree": true,
       "keywords": "divya",
       "priority": 5
     },
     {
       "name": "DocuBay",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Dream",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Dreamz",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Dum TV Kannada",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "EET",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Eawaz",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Enter10 Bangla",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Enter10 Rangeela",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Epic",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Eye 95 America",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Fakt Marathi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "FastWay",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Filmeraa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Flowers",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Food Food",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GDNS Ludhiana",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GSTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Gabruu",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Gaunda Punjab",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Geo Kahani",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Gurbani Healing",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Hi Dosti",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -291,38 +290,38 @@
     },
     {
       "name": "Hulchul",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Imayam",
-      "isFree": null,
+      "isFree": true,
       "website": "https://imayamtv.com/contact-us/",
       "priority": 5
     },
     {
       "name": "India",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Jaihind",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Janataa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Janta",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Jeevan",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -338,161 +337,161 @@
     },
     {
       "name": "Kairali Arabia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kairali",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kairali We",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kalaignar",
-      "isFree": null,
+      "isFree": true,
       "keywords": "kalaignar -murasu -seithikal -sirippoli",
       "website": "https://www.kalaignartv.co.in/",
       "priority": 5
     },
     {
       "name": "Kalinga",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kannur One",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kannur Vision",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kasthuri",
-      "isFree": null,
+      "isFree": true,
       "keywords": "kasthuri",
       "priority": 5
     },
     {
       "name": "Kaumudy",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kerala Vision",
-      "isFree": null,
+      "isFree": true,
       "keywords": "kerala vision -news",
       "priority": 5
     },
     {
       "name": "Khabrain Abhi Tak",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Krishna Vani",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Life Punjabi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Life",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lok Sabha",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MH1 Prim",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MH1 Prime",
-      "isFree": null,
+      "isFree": true,
       "keywords": "mh 1 prime | mh1 prime",
       "priority": 6,
       "website": "https://www.mhone.in/"
     },
     {
       "name": "MK Six",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MK",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MK Tunes",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Makkal",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Marutam",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Mazhavil Manorama",
-      "isFree": null,
+      "isFree": true,
       "keywords": "mazhavil manorama",
       "priority": 5
     },
     {
       "name": "Mirror Now",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Msign Media",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NDTV 24x 7",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NDTV India",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ndtv.com",
       "priority": 5
     },
     {
       "name": "Naaptol",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Namdhari",
-      "isFree": null,
+      "isFree": true,
       "website": "https://namdhari.tv/",
       "priority": 5
     },
     {
       "name": "Nandighosha",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -502,186 +501,186 @@
     },
     {
       "name": "Odisha",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "One",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Peace TV Bangla",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Polimer",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Prime Canada",
-      "isFree": null,
+      "isFree": true,
       "priority": 6
     },
     {
       "name": "Prive",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Public",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Pulari",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Punjabi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Punjabi Zindabad",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv.punjabizindabad.com/",
       "priority": 5
     },
     {
       "name": "Puthuyugam",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RSTV RajyaSabha",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Republic Bharat",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Republic",
-      "isFree": null,
+      "isFree": true,
       "shortName": "Republic",
       "website": "https://www.republicworld.com",
       "priority": 5
     },
     {
       "name": "Rosebowl",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sada",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Safari",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sana",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sanskaar",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Santhora Short Flim",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Santhora",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sardari",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Satsang",
-      "isFree": null,
+      "isFree": true,
       "website": "https://app.sanskargroup.in/",
       "priority": 5
     },
     {
       "name": "Shekinah",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Shemaroo Bollywood Premier",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Shemaroo Kids",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Shemaroo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Shraddha",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sony Sab",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sony Six",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Star Family",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Star Maa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Star Plus",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Surya",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Swaraj Express",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TANGY PUNJABI",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -691,494 +690,494 @@
     },
     {
       "name": "Tamil Vision",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tamil vision -international",
       "priority": 5
     },
     {
       "name": "Tamil Vision International",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tehelka",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "UBL",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vaanavil",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Velicham",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.velichamtv.org/",
       "priority": 5
     },
     {
       "name": "Wion",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Xplore",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee 24",
-      "isFree": null,
+      "isFree": true,
       "keywords": "zee 24 -madhya -pradesh -chhattisgarh -taas",
       "priority": 5
     },
     {
       "name": "Zee 24 Madhya Pradesh Chhattisgarh",
-      "isFree": null,
+      "isFree": true,
       "shortName": "Z2MPC",
       "priority": 5
     },
     {
       "name": "Zee 24 Taas",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Bihar Jharkhand",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Bioskop",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Cafe",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Classic",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Hindustan",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Marathi USA",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Punjabi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Rajasthan",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Salaam",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Smile USA",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee TV APAC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee TV Canada",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee TV Middle East",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee TV Russia",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee TV USA",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Talkies",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Tamil",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Vajwa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee World",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee5 Originals",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee5 Romance",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zing",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Aakaash Aath",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.aakashaath.com/",
       "priority": 5
     },
     {
       "name": "Aamar Bangla",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Aapka Colors",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.aapkacolors.com/",
       "priority": 5
     },
     {
       "name": "ACV Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hotstar.com/in/channels/asianet",
       "priority": 5
     },
     {
       "name": "Adithya",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/tv-channel-details.aspx?Channelid=13&channelname=ADITHYA%20TV&LanguageID=1&Type=1",
       "priority": 5
     },
     {
       "name": "Agamvani",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.agamvani.com/",
       "priority": 5
     },
     {
       "name": "Ahsas",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Anmol",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.zee5.com/live-tv/anmol-tv/0-9-zeeanmol",
       "priority": 5
     },
     {
       "name": "Aryan TV National",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Asianet",
-      "isFree": null,
+      "isFree": true,
       "keywords": "asianet -middle -east -movies -news -bangla -kannada -tamil -plus -suvarna",
       "website": "https://www.asianet.co.in/",
       "priority": 5
     },
     {
       "name": "Asianet Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.asianet.co.in/",
       "priority": 5
     },
     {
       "name": "Ate",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Azaad",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Big Ganga Talkies",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Big Magic",
-      "isFree": null,
+      "isFree": true,
       "keywords": "big magic -punjab",
       "website": "https://bigmagic.zee5.com/",
       "priority": 5
     },
     {
       "name": "Big Magic Punjab",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bigmagic.zee5.com/",
       "priority": 5
     },
     {
       "name": "Big Thrill",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.reliancebroadcast.com/ourbusiness/bigthrill.html",
       "priority": 5
     },
     {
       "name": "Bindass Play",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.bindass.com/",
       "priority": 5
     },
     {
       "name": "Brio",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Calvary",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Captain",
-      "isFree": null,
+      "isFree": true,
       "keywords": "captain -news",
       "priority": 5
     },
     {
       "name": "Care World",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.careworldtv.com/",
       "priority": 5
     },
     {
       "name": "CCV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Colors Asia Pacific",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.colorstv.com/us/",
       "priority": 5
     },
     {
       "name": "Colors Bangla",
-      "isFree": null,
+      "isFree": true,
       "keywords": "colors bangla -cinema",
       "website": "https://www.colorstv.com/us/",
       "priority": 5
     },
     {
       "name": "Colors Gujarati",
-      "isFree": null,
+      "isFree": true,
       "keywords": "colors gujarati -cinema",
       "website": "https://www.colorstv.com/us/",
       "priority": 5
     },
     {
       "name": "Colors Gujrati",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.colorstv.com/us/",
       "priority": 5
     },
     {
       "name": "Colors Infinity",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.colorstv.com/us/",
       "priority": 5
     },
     {
       "name": "Colors Kannada",
-      "isFree": null,
+      "isFree": true,
       "keywords": "colors kannada -cinema",
       "website": "https://www.colorstv.com/us/",
       "priority": 5
     },
     {
       "name": "Colors Marathi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.colorstv.com/us/",
       "priority": 5
     },
     {
       "name": "Colors MENA",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.colorstv.com/us/",
       "priority": 5
     },
     {
       "name": "Colors Odia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.colorstv.com/us/",
       "priority": 5
     },
     {
       "name": "Colors Rishtey Americas",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.colorstv.com/us/",
       "priority": 5
     },
     {
       "name": "Colors Rishtey Asia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.colorstv.com/us/",
       "priority": 5
     },
     {
       "name": "Colors Rishtey Europe",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.colorstv.com/us/",
       "priority": 5
     },
     {
       "name": "Colors Super",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.colorstv.com/us/",
       "priority": 5
     },
     {
       "name": "Colors Tamil",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.colorstv.com/us/",
       "priority": 5
     },
     {
       "name": "Comedy Central",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.comedycentral.in/",
       "priority": 5
     },
     {
       "name": "CVR Health",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cvrinfo.com/health.html",
       "priority": 5
     },
     {
       "name": "Daijiworld",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.daijiworld.com/",
       "priority": 5
     },
     {
       "name": "Dangal 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://dangaltv.enterr10tv.com/",
       "priority": 5
     },
     {
       "name": "Dangal",
-      "isFree": null,
+      "isFree": true,
       "website": "http://dangaltv.enterr10tv.com/",
       "priority": 5
     },
     {
       "name": "Darshana",
-      "isFree": null,
+      "isFree": true,
       "keywords": "darshana tv -middle -east",
       "website": "http://www.darshanatv.in/",
       "priority": 5
     },
     {
       "name": "Darshana TV Middle East",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.darshanatv.in/",
       "priority": 5
     },
     {
       "name": "DD Arun Prabha",
-      "isFree": null,
+      "isFree": true,
       "website": "https://prasarbharati.gov.in/doordarshan/",
       "priority": 5
     },
     {
       "name": "DD Assam",
-      "isFree": null,
+      "isFree": true,
       "website": "https://prasarbharati.gov.in/doordarshan/",
       "priority": 5
     },
     {
       "name": "DD Bihar",
-      "isFree": null,
+      "isFree": true,
       "website": "https://prasarbharati.gov.in/doordarshan/",
       "priority": 5
     },
     {
       "name": "DD Chandana",
-      "isFree": null,
+      "isFree": true,
       "website": "https://prasarbharati.gov.in/doordarshan/",
       "priority": 5
     },
     {
       "name": "DD Chhattisgarh",
-      "isFree": null,
+      "isFree": true,
       "website": "http://ddraipur.gov.in/",
       "priority": 5
     },
     {
       "name": "DD Girnar",
-      "isFree": null,
+      "isFree": true,
       "website": "https://prasarbharati.gov.in/doordarshan/",
       "priority": 5
     },
     {
       "name": "DD Goa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DD Haryana",
-      "isFree": null,
+      "isFree": true,
       "website": "https://prasarbharati.gov.in/doordarshan/",
       "priority": 5
     },
     {
       "name": "DD Himachal Pradesh",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DD Hissar",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1189,86 +1188,86 @@
     },
     {
       "name": "DD Jammu",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DD Jharkhand",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.ddjharkhand.com/",
       "priority": 5
     },
     {
       "name": "DD Kashir",
-      "isFree": null,
+      "isFree": true,
       "website": "https://prasarbharati.gov.in/doordarshan/",
       "priority": 5
     },
     {
       "name": "DD Madhya Pradesh",
-      "isFree": null,
+      "isFree": true,
       "website": "https://prasarbharati.gov.in/doordarshan/",
       "priority": 5
     },
     {
       "name": "DD Manipur",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DD Meghalaya",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DD Nagaland",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DD Odia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://prasarbharati.gov.in/doordarshan/",
       "priority": 5
     },
     {
       "name": "DD Rajasthan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://prasarbharati.gov.in/doordarshan/",
       "priority": 5
     },
     {
       "name": "DD Retro",
-      "isFree": null,
+      "isFree": true,
       "website": "https://prasarbharati.gov.in/doordarshan/",
       "priority": 5
     },
     {
       "name": "DD Sahyadri",
-      "isFree": null,
+      "isFree": true,
       "website": "https://prasarbharati.gov.in/dd-sahyadri-homepage/",
       "priority": 5
     },
     {
       "name": "DD Saptagiri",
-      "isFree": null,
+      "isFree": true,
       "website": "https://prasarbharati.gov.in/doordarshan/",
       "priority": 5
     },
     {
       "name": "DD Sikkim",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DD Tamil",
-      "isFree": null,
+      "isFree": true,
       "website": "https://doordarshan.gov.in/",
       "priority": 5
     },
     {
       "name": "DD Tripura",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1279,80 +1278,80 @@
     },
     {
       "name": "DD Uttarakhand",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DD Uttar Pradesh",
-      "isFree": null,
+      "isFree": true,
       "website": "https://prasarbharati.gov.in/dd-uttar-praesh-homepage/",
       "priority": 5
     },
     {
       "name": "DD Yadagiri",
-      "isFree": null,
+      "isFree": true,
       "website": "https://prasarbharati.gov.in/doordarshan/",
       "priority": 5
     },
     {
       "name": "Dillagi",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.dillagi.tv/",
       "priority": 5
     },
     {
       "name": "Discovery",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.discoverychannel.co.in/",
       "priority": 7
     },
     {
       "name": "Discovery Science",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.discoverychannel.co.in/",
       "priority": 7
     },
     {
       "name": "Discovery Turbo",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.discoverychannel.co.in/",
       "priority": 7
     },
     {
       "name": "Dish Buzz",
-      "isFree": false,
+      "isFree": true,
       "keywords": "dish buzz -2",
       "priority": 5
     },
     {
       "name": "Dish Buzz 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Doctor Live",
-      "isFree": null,
+      "isFree": true,
       "website": "https://doctorlivemedia.in/",
       "priority": 5
     },
     {
       "name": "DTamil",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Enterr 10",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Enterr 10 Bangla",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Enterr 10 Rangeela",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1391,123 +1390,123 @@
     },
     {
       "name": "FashionTV",
-      "isFree": null,
+      "isFree": true,
       "keywords": "fashiontv -mumbai",
       "website": "http://www.fashiontvindia.in/",
       "priority": 5
     },
     {
       "name": "FashionTV Mumbai",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.fashiontv.com/",
       "priority": 5
     },
     {
       "name": "Firangi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Focus Hi Fi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.pingnetwork.in/channels/focus-hifi/",
       "priority": 5
     },
     {
       "name": "FOX",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Frontier",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "FX",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.fxtvasia.com/",
       "priority": 5
     },
     {
       "name": "Gangaur",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Gemini Comedy",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/tv-channel-details.aspx?Channelid=42&channelname=GEMINI%20COMEDY&LanguageID=2&Type=2",
       "priority": 5
     },
     {
       "name": "Gemini Life",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/",
       "priority": 5
     },
     {
       "name": "Gemini",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/tv-channel-details.aspx?Channelid=4&channelname=GEMINI%20TV&LanguageID=2&Type=2",
       "priority": 5
     },
     {
       "name": "GosreeVision",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.gosreetv.in/",
       "priority": 5
     },
     {
       "name": "HBO Defined",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.hbodefined.in/",
       "priority": 6
     },
     {
       "name": "Hi Dost!",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Ishara",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.isharachannel.com/contact-us/",
       "priority": 5
     },
     {
       "name": "Janapriyam",
-      "isFree": null,
+      "isFree": true,
       "website": "https://janapriyam.com/",
       "priority": 5
     },
     {
       "name": "Jan TV Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.jantv.in/",
       "priority": 5
     },
     {
       "name": "Jonack",
-      "isFree": null,
+      "isFree": true,
       "keywords": "jonack",
       "website": "http://www.jonack.in/",
       "priority": 5
     },
     {
       "name": "Keralabhumi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://keralabhumi.in/",
       "priority": 5
     },
     {
       "name": "Khushboo Bangla",
-      "isFree": null,
+      "isFree": true,
       "priority": 6
     },
     {
       "name": "Kiran",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/tv-channel-details.aspx?Channelid=45&channelname=KIRAN&LanguageID=4&Type=4",
       "priority": 5
     },
@@ -1519,143 +1518,143 @@
     },
     {
       "name": "LOK",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Mahaa Max",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Maha Punjabi",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.mahapunjabi.com/",
       "priority": 5
     },
     {
       "name": "Mahuaa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Maiboli",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.maiboli.tv/",
       "priority": 5
     },
     {
       "name": "Malar",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Mandra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mandratv.com/",
       "priority": 5
     },
     {
       "name": "Mango",
-      "isFree": null,
+      "isFree": true,
       "keywords": "mango -mobile -tv",
       "priority": 5
     },
     {
       "name": "Mango Mobile",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Manjari",
-      "isFree": null,
+      "isFree": true,
       "website": "https://manjaritv.in/",
       "priority": 5
     },
     {
       "name": "Manoranjan",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.manoranjantv.com/ManoranjanTv.aspx",
       "priority": 5
     },
     {
       "name": "Mayyazhi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MBC",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mbctv.co.in/",
       "priority": 5
     },
     {
       "name": "Mega 24",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.megatv.in/mega24/index.html",
       "priority": 5
     },
     {
       "name": "Mega",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.megatv.in/megatv/index.html",
       "priority": 5
     },
     {
       "name": "Metro",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.metrotvtelugu.com/",
       "priority": 5
     },
     {
       "name": "MH One Dil Se",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MON TV Bangla",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MTV",
-      "isFree": false,
+      "isFree": true,
       "keywords": "mtv -beats",
       "website": "http://www.mtvindia.com/",
       "priority": 5
     },
     {
       "name": "Nazara",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.epicon.in/live-tv/nazara-live-tv",
       "priority": 5
     },
     {
       "name": "NCV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NDTV Good Times",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mygoodtimes.in/",
       "priority": 5
     },
     {
       "name": "NDTV Prime",
-      "isFree": null,
+      "isFree": true,
       "website": "http://prime.ndtv.com/",
       "priority": 6
     },
     {
       "name": "Neo Prime",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.neosports.tv/neoprime.aspx",
       "priority": 6
     },
     {
       "name": "Nepal",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.nepal1tv.net/",
       "priority": 5
     },
@@ -1667,569 +1666,569 @@
     },
     {
       "name": "News 11",
-      "isFree": null,
+      "isFree": true,
       "website": "http://news11.live/",
       "priority": 5
     },
     {
       "name": "NT",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NTC",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Pasand",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Prarthana Bhawan",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.prarthanabhawantv.com/",
       "priority": 5
     },
     {
       "name": "Prarthana",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tarangplus.in/all-channels/prarthana-tv",
       "priority": 5
     },
     {
       "name": "Pravasi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://pravasichannel.com/",
       "priority": 5
     },
     {
       "name": "PTC Punjabi",
-      "isFree": null,
+      "isFree": true,
       "keywords": "ptc punjabi -gold",
       "website": "https://www.ptcpunjabi.co.in/",
       "priority": 5
     },
     {
       "name": "PTC Punjabi Gold",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "R 9",
-      "isFree": null,
+      "isFree": true,
       "website": "https://r9bharat.com/",
       "priority": 5
     },
     {
       "name": "Raftaar Media",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Raj Asia",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rajtvnet.in/",
       "priority": 5
     },
     {
       "name": "Raj",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rajtvnet.in/",
       "priority": 5
     },
     {
       "name": "Rajya Sabha",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rstv.nic.in/",
       "priority": 5
     },
     {
       "name": "Rakshana",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rakshanatv.com/",
       "priority": 5
     },
     {
       "name": "Ramdhenu",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ramdhenutv.com/",
       "priority": 5
     },
     {
       "name": "Rang",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rangtv.org/",
       "priority": 5
     },
     {
       "name": "Rengoni",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rengonitv.com/",
       "priority": 5
     },
     {
       "name": "Roja",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rojatv.godaddysites.com/",
       "priority": 5
     },
     {
       "name": "Rongeen",
-      "isFree": null,
+      "isFree": true,
       "website": "http://rongeentv.com/",
       "priority": 5
     },
     {
       "name": "Rose",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "R Plus",
-      "isFree": null,
+      "isFree": true,
       "keywords": "r plus -gold -news",
       "website": "https://rplus.in/",
       "priority": 5
     },
     {
       "name": "R Plus Gold",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rplus.in/",
       "priority": 5
     },
     {
       "name": "RT",
-      "isFree": null,
+      "isFree": true,
       "keywords": "rt -india",
       "priority": 5
     },
     {
       "name": "Rupasi Bangla",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ruposhibangla.in/",
       "priority": 5
     },
     {
       "name": "Saam",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.saamtv.com/",
       "priority": 5
     },
     {
       "name": "Sabha",
-      "isFree": null,
+      "isFree": true,
       "website": "https://sabhatv.com/",
       "priority": 5
     },
     {
       "name": "Sahara One",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.saharaone.in/",
       "priority": 5
     },
     {
       "name": "Sai",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sansad TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://sansadtv.nic.in/",
       "priority": 5
     },
     {
       "name": "Sansad TV 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://sansadtv.nic.in/",
       "priority": 5
     },
     {
       "name": "Santvani",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.santvani.in/",
       "priority": 5
     },
     {
       "name": "Saral Jeevan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.saraljeevan.com/",
       "priority": 5
     },
     {
       "name": "Sarv Dharam Sangam",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sarvdharamsangam.tv/",
       "priority": 5
     },
     {
       "name": "Shalini",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Shemaroo Marathi Bana",
-      "isFree": null,
+      "isFree": true,
       "website": "https://shemaroomarathibana.com/",
       "priority": 5
     },
     {
       "name": "Shemaroo Umang",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Shree Bangla",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Shree Navgrah",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Shubh",
-      "isFree": null,
+      "isFree": true,
       "website": "https://app.sanskargroup.in/",
       "priority": 5
     },
     {
       "name": "Siri Kannada",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sirikannada.tv/",
       "priority": 5
     },
     {
       "name": "Sirippoli",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sony Aath",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.aath.in/",
       "priority": 5
     },
     {
       "name": "Sony Entertainment Television",
-      "isFree": false,
+      "isFree": true,
       "keywords": "sony entertainment television -asia",
       "website": "https://www.setindia.com/",
       "priority": 5
     },
     {
       "name": "Sony Entertainment Television Asia",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.setindia.com/",
       "priority": 5
     },
     {
       "name": "Sony Marathi",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sonymarathi.com/",
       "priority": 5
     },
     {
       "name": "Sony Pal",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sonypal.in/",
       "priority": 5
     },
     {
       "name": "Sony SAB Asia",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sabtv.com/en_asia/",
       "priority": 5
     },
     {
       "name": "Star Jalsha",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hotstar.com/channels/star-jalsha",
       "priority": 5
     },
     {
       "name": "Star Kiran",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hotstar.com/channels/star-kiran",
       "priority": 5
     },
     {
       "name": "Star Maa Gold",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hotstar.com/channels/star-maa",
       "priority": 5
     },
     {
       "name": "Starnet",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Star Pravah",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hotstar.com/channels/star-pravah",
       "priority": 5
     },
     {
       "name": "Star Suvarna",
-      "isFree": null,
+      "isFree": true,
       "keywords": "star suvarna -plus",
       "website": "https://www.hotstar.com/channels/star-suvarna",
       "priority": 5
     },
     {
       "name": "Star Utsav",
-      "isFree": null,
+      "isFree": true,
       "keywords": "star utsav -movies",
       "website": "https://www.starttv.com/",
       "priority": 5
     },
     {
       "name": "Star Vijay",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hotstar.com/1260000018",
       "priority": 5
     },
     {
       "name": "Star World",
-      "isFree": null,
+      "isFree": true,
       "keywords": "star world -premiere",
       "website": "http://www.hotstar.com/channels/star-world",
       "priority": 5
     },
     {
       "name": "Studio Yuva",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Subharti",
-      "isFree": null,
+      "isFree": true,
       "website": "https://subhartimedia.com/",
       "priority": 5
     },
     {
       "name": "Subin",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.subintv.in/",
       "priority": 5
     },
     {
       "name": "Sun Bangla",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/tv-channel-details.aspx?Channelid=57&channelname=Sun%20Bangla",
       "priority": 5
     },
     {
       "name": "Sun Life",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/",
       "priority": 5
     },
     {
       "name": "Sun Marathi",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/",
       "priority": 5
     },
     {
       "name": "Sun Neo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sunnetwork.in/tv-channel-details.aspx?Channelid=75&channelname=Sun%20Neo&type=7",
       "priority": 5
     },
     {
       "name": "Sun",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sun.in/",
       "priority": 5
     },
     {
       "name": "Superhitz",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.airtel.in/",
       "priority": 5
     },
     {
       "name": "Suriya",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Surya Bhojpuri",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Surya Comedy",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/tv-channel-details.aspx?Channelid=55&channelname=Surya%20Comedy",
       "priority": 5
     },
     {
       "name": "Swantham",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Swara Sagar",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Taaza",
-      "isFree": null,
+      "isFree": true,
       "website": "http://taazatv.com/",
       "priority": 5
     },
     {
       "name": "Tamilan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tamilantelevision.com/",
       "priority": 5
     },
     {
       "name": "Tarang",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tarangplus.in/all-channels/tarang-tv",
       "priority": 5
     },
     {
       "name": "Tata Sky 4K",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tatasky.com/wps/portal/TataSky/campaigns/4k",
       "priority": 5
     },
     {
       "name": "Tata Sky Aradhana",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tatasky.com/wps/portal/TataSky/services/tata-sky-services-spiritual/tata-sky-aradhana",
       "priority": 5
     },
     {
       "name": "Tata Sky Beauty",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tatasky.com/wps/portal/TataSky/services/tata-sky-services-learn/tata-sky-beauty",
       "priority": 5
     },
     {
       "name": "Tata Sky Comedy",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tatasky.com/wps/portal/TataSky/tataskycomedy",
       "priority": 5
     },
     {
       "name": "Tata Sky Cooking",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tatasky.com/wps/portal/TataSky/services/tataskyservices/tata-sky-cooking",
       "priority": 5
     },
     {
       "name": "Tata Sky Dance Studio",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tatasky.com/wps/portal/TataSky/tata-sky-dance-studio/",
       "priority": 5
     },
     {
       "name": "Tata Sky Family Health",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tatasky.com/wps/portal/TataSky/services/tata-sky-services-learn/tata-sky-family-health/",
       "priority": 5
     },
     {
       "name": "Tata Sky Fitness",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tatasky.com/dth/services/learn/fitness",
       "priority": 5
     },
     {
       "name": "Tata Sky Ibaadat",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tatasky.com/wps/portal/TataSky/services/tata-sky-services-spiritual/tata-sky-ibaadat",
       "priority": 5
     },
     {
       "name": "Tata Sky ShortsTV",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tatasky.com/wps/portal/TataSky/services/tata-sky-services-entertainment/tata-sky-shorts-tv",
       "priority": 5
     },
     {
       "name": "Tehzeeb",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tehzeebtv.in/",
       "priority": 5
     },
     {
       "name": "Telugu One",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Thanthi One",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.thanthione.com/",
       "priority": 5
     },
     {
       "name": "Thendral",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.thendraltv.in/",
       "priority": 5
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tlcindia.co.in/",
       "priority": 5
     },
     {
       "name": "Topper",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Total TV Haryana",
-      "isFree": null,
+      "isFree": true,
       "website": "http://totaltv.in/",
       "priority": 5
     },
     {
       "name": "Travel",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.travelchanneltv.eu/",
       "priority": 5
     },
     {
       "name": "Travel Trendz",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Travelxp",
-      "isFree": null,
+      "isFree": true,
       "keywords": "travelxp -tamil",
       "website": "http://www.travelxp.tv/",
       "priority": 5
     },
     {
       "name": "Travelxp Tamil",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.travelxptamil.com/",
       "priority": 5
     },
     {
       "name": "T-Sat Nipuna",
-      "isFree": null,
+      "isFree": true,
       "website": "http://softnet.telangana.gov.in/",
       "priority": 5
     },
     {
       "name": "T-Sat Vidya",
-      "isFree": null,
+      "isFree": true,
       "website": "http://softnet.telangana.gov.in/",
       "priority": 5
     },
@@ -2241,213 +2240,213 @@
     },
     {
       "name": "TV BRICS",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Udaya Comedy",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/tv-channel-details.aspx?Channelid=30&channelname=Udaya%20Comedy&LanguageID=3&Type=3",
       "priority": 5
     },
     {
       "name": "Udaya",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/tv-channel-details.aspx?Channelid=27&channelname=UDAYA%20TV&LanguageID=3&Type=3",
       "priority": 5
     },
     {
       "name": "Unique",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vanitha",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vasanth",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vasanth.tv/",
       "priority": 5
     },
     {
       "name": "VCV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vendhar",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.vendharmedia.in/",
       "priority": 5
     },
     {
       "name": "Vijay TV Asia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hotstar.com/1260000018",
       "priority": 5
     },
     {
       "name": "Vision",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vissa",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.vissatv.in/",
       "priority": 5
     },
     {
       "name": "Vrinda",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "VTU",
-      "isFree": null,
+      "isFree": true,
       "website": "http://elearning.vtu.ac.in/",
       "priority": 5
     },
     {
       "name": "Wayanad Vision",
-      "isFree": null,
+      "isFree": true,
       "website": "https://wayanadvision.in/",
       "priority": 5
     },
     {
       "name": "We One Kerala",
-      "isFree": null,
+      "isFree": true,
       "website": "https://weonekeralaonline.com/",
       "priority": 5
     },
     {
       "name": "Win",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.wintvindia.com/",
       "priority": 5
     },
     {
       "name": "Yolo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Bangla Sonar",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.zee5.com/live-tv/zee-bangla-sonar/0-9-zeebanglacinema",
       "priority": 5
     },
     {
       "name": "Zee Comedy Nation",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Dil Se",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Dunia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Ganga",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Horror Nights",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Kannada",
-      "isFree": null,
+      "isFree": true,
       "keywords": "zee kannada -news",
       "website": "https://zeekannada.zee5.com/",
       "priority": 5
     },
     {
       "name": "Zee Keralam",
-      "isFree": null,
+      "isFree": true,
       "keywords": "zee keralam",
       "website": "https://zeekeralam.zee5.com/",
       "priority": 5
     },
     {
       "name": "Zee Marathi",
-      "isFree": null,
+      "isFree": true,
       "keywords": "zee marathi -usa",
       "website": "https://zeemarathi.zee5.com/",
       "priority": 5
     },
     {
       "name": "Zee Power",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.zee5.com/live-tv/zee-power-hd/0-9-241",
       "priority": 5
     },
     {
       "name": "Zee Sarthak",
-      "isFree": null,
+      "isFree": true,
       "website": "https://zeesarthak.zee5.com/",
       "priority": 5
     },
     {
       "name": "Zee Telugu",
-      "isFree": null,
+      "isFree": true,
       "keywords": "zee telugu -news",
       "website": "https://zeetelugu.zee5.com/",
       "priority": 5
     },
     {
       "name": "Zee",
-      "isFree": null,
+      "isFree": true,
       "keywords": "zee tv -apac -canada -middle -east -russia -usa",
       "website": "https://www.zee5.com",
       "priority": 5
     },
     {
       "name": "Zee Yuva",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Zest",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.zeezest.com/",
       "priority": 5
     },
     {
       "name": "Zindagi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.zee5.com/",
       "priority": 5
     },
     {
       "name": "Zing Home",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zodiak",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Mangalam",
-      "isFree": null,
+      "isFree": true,
       "keywords": "mangalam",
       "priority": 5
     },
     {
       "name": "Times Now",
-      "isFree": false,
+      "isFree": true,
       "keywords": "times now",
       "priority": 5
     }
@@ -2455,84 +2454,84 @@
   "News": [
     {
       "name": "A NEWSDONs TV- SWAG SADDA VAKRAA",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ABP Ananda",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ABP Asmita",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ABP Hindi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ABP Majha",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ACV News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "AKD Calcutta News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Amar Ujala",
-      "isFree": null,
+      "isFree": true,
       "keywords": "amar ujala | amarujala",
       "priority": 5
     },
     {
       "name": "Asianet News",
-      "isFree": null,
+      "isFree": true,
       "keywords": "asianet news -bangla -kannada -tamil",
       "priority": 5
     },
     {
       "name": "Asianet News Bangla",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Asianet News Kannada",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Asianet News Tamil",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CNBC Awaaz",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CNBC Bajar",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CNN NEWS",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Channel NewsAsia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2547,7 +2546,7 @@
     },
     {
       "name": "Dighvijay",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2557,7 +2556,7 @@
     },
     {
       "name": "ET Now",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2572,260 +2571,260 @@
     },
     {
       "name": "FASTWAY NEWS",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Global Punjab",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "India News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "India Today",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.indiatoday.in",
       "priority": 5
     },
     {
       "name": "Jan",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Janam",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kairali News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kalaignar Seithikal",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kanak News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kerala Vision News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Khyber News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Malabar News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Malappuram",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Manorama News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Mathrubhumi News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Media One",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NDTV Profit",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Naxtra News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nethra",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "News 18 Assam",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "News 18 Bengali",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "News 18 Chhattisgarh",
-      "isFree": false,
+      "isFree": true,
       "shortName": "N1C",
       "priority": 5
     },
     {
       "name": "News 18 Gujarati",
-      "isFree": false,
+      "isFree": true,
       "keywords": "news 18 gujarati | news18 gujarati",
       "priority": 5
     },
     {
       "name": "News 18 Hindi",
-      "isFree": false,
+      "isFree": true,
       "keywords": "news 18 hindi | news18 hindi",
       "priority": 5
     },
     {
       "name": "News 18 Jharkhand",
-      "isFree": false,
+      "isFree": true,
       "shortName": "N1J",
       "priority": 5
     },
     {
       "name": "News 18 Kannada",
-      "isFree": false,
+      "isFree": true,
       "keywords": "news 18 kannada | news18 kannada",
       "priority": 5
     },
     {
       "name": "News 18 Malayalam",
-      "isFree": false,
+      "isFree": true,
       "shortName": "N1M",
       "priority": 5
     },
     {
       "name": "News 18 Odia",
-      "isFree": false,
+      "isFree": true,
       "keywords": "news 18 odia | news18 odia",
       "priority": 5
     },
     {
       "name": "News 18 Punjab",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "News 18 Rajasthan",
-      "isFree": false,
+      "isFree": true,
       "keywords": "news 18 rajasthan | news18 rajasthan",
       "shortName": "N1R",
       "priority": 5
     },
     {
       "name": "News 18 Tamil",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "News 18 Urdu",
-      "isFree": false,
+      "isFree": true,
       "keywords": "news 18 urdu | news18 urdu",
       "priority": 5
     },
     {
       "name": "News 18 Uttarakhand",
-      "isFree": false,
+      "isFree": true,
       "shortName": "N1U",
       "priority": 5
     },
     {
       "name": "News 24",
-      "isFree": null,
+      "isFree": true,
       "keywords": "news 24 | news24",
       "priority": 5
     },
     {
       "name": "News 7 Tamil",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "News J",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "News18 Bangla",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "News18 India",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "News18 Lokmat",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Polimer News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Pramaya News 7",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Pratidin Time",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Puthiya Thalaimurai",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "R Plus News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Real News Kerala",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Reporter",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sathiyam",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sun News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Suvarna News 24 7",
-      "isFree": null,
+      "isFree": true,
       "shortName": "SN 27",
       "priority": 5
     },
@@ -2841,257 +2840,257 @@
     },
     {
       "name": "Thanthi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Time",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Time Vision News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Twenty Four News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Business",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee News",
-      "isFree": null,
+      "isFree": true,
       "keywords": "zee news -mpcg -uttar -pradesh -uttrakhand",
       "priority": 5
     },
     {
       "name": "Zee News MPCG",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee News Uttar Pradesh Uttrakhand",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "10",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.10tv.in/",
       "priority": 5
     },
     {
       "name": "1Yes News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "22Scope News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://22scope.com/",
       "priority": 5
     },
     {
       "name": "24 News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.twentyfournews.com/",
       "priority": 5
     },
     {
       "name": "4 Sight News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "4TV News",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.4tvhyd.com/",
       "priority": 5
     },
     {
       "name": "6 TV Bangla",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "6TV Telangana",
-      "isFree": null,
+      "isFree": true,
       "website": "https://6tvtelugu.com/",
       "priority": 5
     },
     {
       "name": "6 TV Telugu",
-      "isFree": null,
+      "isFree": true,
       "website": "http://6tvtelugu.com/",
       "priority": 5
     },
     {
       "name": "99TV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "A1 TV Rajasthan",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.a1live.in/",
       "priority": 5
     },
     {
       "name": "A2Z News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://a2znewslive.com/",
       "priority": 5
     },
     {
       "name": "Aalami Samay",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.saharasamay.com/",
       "priority": 5
     },
     {
       "name": "ABN Andhra Jyoti",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.andhrajyothy.com/",
       "priority": 5
     },
     {
       "name": "ABP Ganga",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.abpganga.com/",
       "priority": 5
     },
     {
       "name": "ABP News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.abplive.com/",
       "priority": 5
     },
     {
       "name": "ABP Sanjha",
-      "isFree": null,
+      "isFree": true,
       "website": "https://punjabi.abplive.com/",
       "priority": 5
     },
     {
       "name": "AJ Net News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ajnetnews.com/",
       "priority": 5
     },
     {
       "name": "AMV Network",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Anaadi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.anaaditv.com/",
       "priority": 5
     },
     {
       "name": "Ananda Barta",
-      "isFree": null,
+      "isFree": true,
       "website": "https://anandabarta.in/",
       "priority": 5
     },
     {
       "name": "ANB News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://anbnews.in/Index.aspx",
       "priority": 5
     },
     {
       "name": "ANN News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://asianewsnetwork.net/",
       "priority": 5
     },
     {
       "name": "APN",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.apnlive.com/",
       "priority": 5
     },
     {
       "name": "Argus News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://argusnews.in/",
       "priority": 5
     },
     {
       "name": "Asianet Suvarna News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kannada.asianetnews.com/",
       "priority": 5
     },
     {
       "name": "Awaaz India",
-      "isFree": null,
+      "isFree": true,
       "website": "https://awaazindiatv.com/",
       "priority": 5
     },
     {
       "name": "Bada Khabar",
-      "isFree": null,
+      "isFree": true,
       "website": "https://badakhabar.in/",
       "priority": 5
     },
     {
       "name": "Bansal News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bansalnews.com/",
       "priority": 5
     },
     {
       "name": "Bharat 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bharat24live.com/",
       "priority": 5
     },
     {
       "name": "Bharat Express",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bharatexpress.com/live-tv",
       "priority": 5
     },
     {
       "name": "Bharat Samachar",
-      "isFree": null,
+      "isFree": true,
       "keywords": "bharat samachar",
       "website": "https://www.bharatsamachartv.in/",
       "priority": 5
     },
     {
       "name": "Bharat Today",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Bhaskar News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BIG",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bigtvlive.com/",
       "priority": 5
     },
     {
       "name": "BRK News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.businesstoday.in/bt-tv",
       "priority": 5
     },
@@ -3103,56 +3102,56 @@
     },
     {
       "name": "Business 24x 7",
-      "isFree": null,
+      "isFree": true,
       "website": "https://business24x7.tv/",
       "priority": 5
     },
     {
       "name": "Captain News",
-      "isFree": null,
+      "isFree": true,
       "website": "http://captainnews.net/",
       "priority": 5
     },
     {
       "name": "CD News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Channel 100",
-      "isFree": null,
+      "isFree": true,
       "keywords": "channel 100 -gold -platinum",
       "website": "https://tv100.news/",
       "priority": 5
     },
     {
       "name": "Channel Dinraat",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.channeldinraat.com/",
       "priority": 5
     },
     {
       "name": "Chardikla Gurbaani",
-      "isFree": null,
+      "isFree": true,
       "website": "https://timetv.news/live-tv/",
       "priority": 5
     },
     {
       "name": "Chardikla Time",
-      "isFree": null,
+      "isFree": true,
       "keywords": "chardikla time tv -north -america",
       "website": "https://timetv.news/live-tv/",
       "priority": 5
     },
     {
       "name": "Chardikla Time TV North America",
-      "isFree": null,
+      "isFree": true,
       "website": "https://timetv.news/live-tv/",
       "priority": 5
     },
     {
       "name": "CNBC TV18 Prime",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cnbctv18.com/prime/",
       "priority": 6
     },
@@ -3164,7 +3163,7 @@
     },
     {
       "name": "CNN News 18",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.news18.com/",
       "priority": 5
     },
@@ -3176,24 +3175,24 @@
     },
     {
       "name": "CVR English",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cvrinfo.com/englishnews.html",
       "priority": 5
     },
     {
       "name": "CVR News",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cvrinfo.com/telugunews.html",
       "priority": 5
     },
     {
       "name": "Day & Night News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DD Mizoram",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -3204,31 +3203,31 @@
     },
     {
       "name": "Dighvijay News 24x 7",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.vijayavani.net/",
       "priority": 5
     },
     {
       "name": "DNN",
-      "isFree": null,
+      "isFree": true,
       "website": "https://newsdnntv.com/",
       "priority": 5
     },
     {
       "name": "Enlight News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://enlightnews.com/",
       "priority": 5
     },
     {
       "name": "Enrich",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.enrichtv.com/",
       "priority": 5
     },
     {
       "name": "ET Now Swadesh",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.timesnownews.com/live-tv/et-now-swadesh",
       "priority": 5
     },
@@ -3244,173 +3243,173 @@
     },
     {
       "name": "First India News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://firstindianews.com/",
       "priority": 5
     },
     {
       "name": "FM News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://fmnewsindia.com/",
       "priority": 5
     },
     {
       "name": "Goa365",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.goa365.tv",
       "priority": 5
     },
     {
       "name": "Good News Today",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.gnttv.com/livetv",
       "priority": 5
     },
     {
       "name": "GS",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.gstv.in/",
       "priority": 5
     },
     {
       "name": "Gujarat First",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.gujaratfirst.com/",
       "priority": 5
     },
     {
       "name": "Gulistan News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://gulistannewstv.com/",
       "priority": 5
     },
     {
       "name": "Har Khabar",
-      "isFree": null,
+      "isFree": true,
       "website": "https://harkhabar.news/live-tv/",
       "priority": 5
     },
     {
       "name": "Herald",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.heraldgoa.in/herald-tv.php",
       "priority": 5
     },
     {
       "name": "High News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.highnewslive.com/",
       "priority": 5
     },
     {
       "name": "Hindi Khabar",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hindikhabar.com/",
       "priority": 5
     },
     {
       "name": "HMTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hmtvlive.com/",
       "priority": 5
     },
     {
       "name": "HNN 24x 7",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hnn24x7.com/",
       "priority": 5
     },
     {
       "name": "Hornbill",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hornbilltv.com/",
       "priority": 5
     },
     {
       "name": "IBC 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ibc24.in/",
       "priority": 5
     },
     {
       "name": "Ind 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ind24.tv/",
       "priority": 5
     },
     {
       "name": "India Ahead",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "India Daily Live",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.theindiadaily.com/",
       "priority": 5
     },
     {
       "name": "India News Gujarati",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.indiatvnews.com/cms/contact-us",
       "priority": 5
     },
     {
       "name": "India News Haryana",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.indiatvnews.com/cms/contact-us",
       "priority": 5
     },
     {
       "name": "India News Joy Bangla",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.indiatvnews.com/cms/contact-us",
       "priority": 5
     },
     {
       "name": "India News Madhya Pradesh/Chhattisgarh",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.indiatvnews.com/cms/contact-us",
       "priority": 5
     },
     {
       "name": "India News Punjab/Himachal",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.indiatvnews.com/cms/contact-us",
       "priority": 5
     },
     {
       "name": "India News Rajasthan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.indiatvnews.com/cms/contact-us",
       "priority": 5
     },
     {
       "name": "India News Uttar Pradesh",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.indiatvnews.com/cms/contact-us",
       "priority": 5
     },
     {
       "name": "India Today International",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.indiatoday.in/",
       "priority": 5
     },
     {
       "name": "India TV Speed News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.indiatvspeednews.com/livetv",
       "priority": 5
     },
     {
       "name": "Indiavision",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "India Voice",
-      "isFree": null,
+      "isFree": true,
       "website": "https://indiavoice.com/contact-us/",
       "priority": 5
     },
@@ -3422,541 +3421,541 @@
     },
     {
       "name": "INH 24x 7",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.inhnews.in/livetv",
       "priority": 5
     },
     {
       "name": "Jai Maharashtra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.jaimaharashtranews.com/",
       "priority": 5
     },
     {
       "name": "Janasri News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Jano Duniya",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Jantantra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.jantantratv.com/contact/",
       "priority": 5
     },
     {
       "name": "Jia News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://jianews.in/jianews/about-us",
       "priority": 5
     },
     {
       "name": "JK 24x7 News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kalaignar Seithigal",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kalaignarseithigal.com/",
       "priority": 5
     },
     {
       "name": "Kashish News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kashishnews.com/",
       "priority": 5
     },
     {
       "name": "Kasthuri News 24",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.kasthuritv.co.in/",
       "priority": 5
     },
     {
       "name": "Ken",
-      "isFree": null,
+      "isFree": true,
       "website": "https://the-ken.com/",
       "priority": 5
     },
     {
       "name": "Khabar Fast",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.khabarfast.com/",
       "priority": 5
     },
     {
       "name": "K News India",
-      "isFree": null,
+      "isFree": true,
       "website": "https://knewsindia.in/",
       "priority": 5
     },
     {
       "name": "Kolkata",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kolkatatv.org/",
       "priority": 5
     },
     {
       "name": "Live India",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.liveindia.tv/",
       "priority": 5
     },
     {
       "name": "Living India News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.livingindianews.co.in/",
       "priority": 5
     },
     {
       "name": "Lokshahi News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.lokshahinews.com/",
       "priority": 5
     },
     {
       "name": "Lotus News",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.lotusnews.tv/",
       "priority": 5
     },
     {
       "name": "Madhimugam",
-      "isFree": null,
+      "isFree": true,
       "website": "https://madhimugam.com/",
       "priority": 5
     },
     {
       "name": "Mahaa News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mahaanews.com/",
       "priority": 5
     },
     {
       "name": "Malabar Vision",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Malai Murasu",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.malaimurasu.com/",
       "priority": 5
     },
     {
       "name": "Mantavya News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mantavyanews.com/livetv/",
       "priority": 5
     },
     {
       "name": "Mh 1 News",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.mhone.in/mhone-news/",
       "priority": 5
     },
     {
       "name": "MKN Marathi",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.mknmarathi.com/",
       "priority": 5
     },
     {
       "name": "M Nadu",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mnadu.com/",
       "priority": 5
     },
     {
       "name": "Moon",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.moontvlive.com/",
       "priority": 5
     },
     {
       "name": "M Sign Media",
-      "isFree": null,
+      "isFree": true,
       "website": "https://msignmedia.com/",
       "priority": 5
     },
     {
       "name": "Munsif",
-      "isFree": null,
+      "isFree": true,
       "website": "https://munsifdaily.com/contact-us/",
       "priority": 5
     },
     {
       "name": "Nagaland",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nation First",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Naxatra News",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.naxatranews.com/",
       "priority": 5
     },
     {
       "name": "NDTV Madhya Pradesh Chhattisgarh",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mpcg.ndtv.in/livetv-ndtvmpcg",
       "priority": 5
     },
     {
       "name": "NDTV Marathi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://marathi.ndtv.com/livetv-ndtvmarathi",
       "priority": 5
     },
     {
       "name": "NDTV Rajasthan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rajasthan.ndtv.in/livetv-ndtvrajasthan",
       "priority": 5
     },
     {
       "name": "NE News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "News18 Assam North-East",
-      "isFree": null,
+      "isFree": true,
       "website": "https://assam.news18.com/",
       "priority": 5
     },
     {
       "name": "News18 Bihar Jharkhand",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hindi.news18.com/",
       "priority": 5
     },
     {
       "name": "News18 JKLH",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "News18 Kerala",
-      "isFree": null,
+      "isFree": true,
       "website": "https://malayalam.news18.com/",
       "priority": 5
     },
     {
       "name": "News18 Madhya Pradesh/Chhattisgarh",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hindi.news18.com/madhya-pradesh/",
       "priority": 5
     },
     {
       "name": "News18 Punjab/Haryana/Himachal",
-      "isFree": null,
+      "isFree": true,
       "website": "https://punjab.news18.com/",
       "priority": 5
     },
     {
       "name": "News18 Tamil Nadu",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tamil.news18.com/",
       "priority": 5
     },
     {
       "name": "News18 Uttar Pradesh Uttarakhand",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hindi.news18.com/news/uttar-pradesh/",
       "priority": 5
     },
     {
       "name": "News 1 India",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.news1india.in/",
       "priority": 5
     },
     {
       "name": "News 1st",
-      "isFree": null,
+      "isFree": true,
       "website": "https://newsfirstlive.com/",
       "priority": 5
     },
     {
       "name": "News 24 MP & Chhattisgarh",
-      "isFree": null,
+      "isFree": true,
       "website": "https://news24online.com/",
       "priority": 5
     },
     {
       "name": "News9Live",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.news9live.com/digital-live-tv",
       "priority": 5
     },
     {
       "name": "News Bartaman 24x 7",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.newsbartaman.com/",
       "priority": 5
     },
     {
       "name": "News Daily 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.newsdaily24.in/",
       "priority": 5
     },
     {
       "name": "News India 24x 7",
-      "isFree": null,
+      "isFree": true,
       "website": "https://newsindianetwork.com/",
       "priority": 5
     },
     {
       "name": "News Live",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.newslivetv.com/",
       "priority": 5
     },
     {
       "name": "News Malayalam 24x 7",
-      "isFree": null,
+      "isFree": true,
       "website": "https://newsmalayalam.com/",
       "priority": 5
     },
     {
       "name": "News Nation",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.newsnationtv.com/",
       "priority": 5
     },
     {
       "name": "News State Maharashtra Goa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.newsnationtv.com/",
       "priority": 5
     },
     {
       "name": "News State MP & CHG",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.newsnationtv.com/",
       "priority": 5
     },
     {
       "name": "News State UP & UK",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.newsnationtv.com/",
       "priority": 5
     },
     {
       "name": "News Tamil 24x 7",
-      "isFree": null,
+      "isFree": true,
       "website": "https://newstamil.tv/",
       "priority": 5
     },
     {
       "name": "NewsTime Bangla",
-      "isFree": null,
+      "isFree": true,
       "website": "https://newstimebangla.com/",
       "priority": 5
     },
     {
       "name": "News World India",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.newsworldindia.in/",
       "priority": 5
     },
     {
       "name": "News World Odisha",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NewsX",
-      "isFree": null,
+      "isFree": true,
       "keywords": "newsx -world",
       "website": "https://www.newsx.com/",
       "priority": 5
     },
     {
       "name": "NewsX World",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.newsx.com/",
       "priority": 5
     },
     {
       "name": "NK TV 24x 7",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nktv.in/",
       "priority": 5
     },
     {
       "name": "Northeast Live",
-      "isFree": null,
+      "isFree": true,
       "website": "https://northeastlivetv.com/",
       "priority": 5
     },
     {
       "name": "NTV Telugu",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ntvtelugu.com/",
       "priority": 5
     },
     {
       "name": "Onkar Only Truth",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Patrika Rajasthan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.patrika.com/rajasthan-news/",
       "priority": 5
     },
     {
       "name": "Power",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.powertvnews.in/",
       "priority": 5
     },
     {
       "name": "Prag News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://pragnews.com/",
       "priority": 5
     },
     {
       "name": "Prajaa TV Kannada",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Prameya News 7",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.prameyanews7.com/",
       "priority": 5
     },
     {
       "name": "Prasar Bharati News Services",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Pratham Khabar 24x 7",
-      "isFree": null,
+      "isFree": true,
       "website": "https://prathamkhabartv.com/",
       "priority": 5
     },
     {
       "name": "Prime9 News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://prime9news.com/",
       "priority": 6
     },
     {
       "name": "Prime News",
-      "isFree": null,
+      "isFree": true,
       "priority": 6
     },
     {
       "name": "Prime TV Goa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.primetvgoa.in/",
       "priority": 6
     },
     {
       "name": "Prudent Media",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.prudentmedia.in/live-stream.php",
       "priority": 5
     },
     {
       "name": "PTC News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ptcnews.tv/",
       "priority": 5
     },
     {
       "name": "Public First",
-      "isFree": null,
+      "isFree": true,
       "website": "https://publicfirstnews.com/live-tv/",
       "priority": 5
     },
     {
       "name": "Pudhari News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://pudhari.news/",
       "priority": 5
     },
     {
       "name": "Raj News",
-      "isFree": null,
+      "isFree": true,
       "keywords": "raj news -24x7 -kannada -malayalam -telugu",
       "priority": 5
     },
     {
       "name": "Raj News 24x 7",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rajtvnet.in/News/NEWS.aspx",
       "priority": 5
     },
     {
       "name": "Raj News Kannada",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rajkanada.in/",
       "priority": 5
     },
     {
       "name": "Raj News Malayalam",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rajtvnet.in/",
       "priority": 5
     },
     {
       "name": "Raj News Telugu",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rajtvnet.in/",
       "priority": 5
     },
     {
       "name": "Raj Pariwar",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rajtvnet.in/",
       "priority": 5
     },
     {
       "name": "RDX Goa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rdxgoa.com/",
       "priority": 5
     },
     {
       "name": "Republic Bangla",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.republicworld.com/",
       "priority": 5
     },
     {
       "name": "Republic Kannada",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kannada.republicworld.com/livetv.html",
       "priority": 5
     },
     {
       "name": "RT India",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rt.com/",
       "priority": 5
     },
     {
       "name": "Sach Bedhadak",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sachbedhadak.com/",
       "priority": 5
     },
@@ -3986,165 +3985,165 @@
     },
     {
       "name": "Sahana News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sakshi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sakshi.com/",
       "priority": 5
     },
     {
       "name": "Salaam",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.zee5.com/channels/details/zee-salaam/0-9-zeesalaam",
       "priority": 5
     },
     {
       "name": "Samachar Plus 24x 7",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Samay Bihar/Jharkhand",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.saharasamay.com/",
       "priority": 5
     },
     {
       "name": "Samay Kolkata",
-      "isFree": null,
+      "isFree": true,
       "website": "https://samaykolkata.com/",
       "priority": 5
     },
     {
       "name": "Samay Maharashtra/Gujarat",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.saharasamay.com/",
       "priority": 5
     },
     {
       "name": "Samay MP/Chhattisgarh",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.saharasamay.com/",
       "priority": 5
     },
     {
       "name": "Samay National",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.saharasamay.com/",
       "priority": 5
     },
     {
       "name": "Samay Rajasthan",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.saharasamay.com/",
       "priority": 5
     },
     {
       "name": "Samay UP/Uttarakhand",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.saharasamay.com/",
       "priority": 5
     },
     {
       "name": "Sandesh News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://sandesh.com/",
       "priority": 5
     },
     {
       "name": "Star Bharat",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.hotstar.com/channels/star-bharat",
       "priority": 5
     },
     {
       "name": "STV Haryana News",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.stvharyananews.in/",
       "priority": 5
     },
     {
       "name": "STV Samachar",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sudarshan News",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sudarshannews.in/",
       "priority": 5
     },
     {
       "name": "Surya Samachar",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Suvarna News",
-      "isFree": null,
+      "isFree": true,
       "keywords": "suvarna news -24 -7",
       "website": "https://kannada.asianetnews.com/",
       "priority": 5
     },
     {
       "name": "Swadesh News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.swadeshnews.in/",
       "priority": 5
     },
     {
       "name": "Swaraj Express SMBC",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Swatantra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://swatantralive.com/",
       "priority": 5
     },
     {
       "name": "Tamil Janam",
-      "isFree": null,
+      "isFree": true,
       "website": "https://janamtv.com/",
       "priority": 5
     },
     {
       "name": "Times Now Navbharat",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.timesnownews.com/",
       "priority": 5
     },
     {
       "name": "Times Now World",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.timesnownews.com/",
       "priority": 5
     },
     {
       "name": "T News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tnews.media/",
       "priority": 5
     },
     {
       "name": "TOI Global",
-      "isFree": null,
+      "isFree": true,
       "website": "https://timesofindia.indiatimes.com/toi-global-live-stream-24/7/videoshow/124336087.cms",
       "priority": 5
     },
     {
       "name": "TV5 Kannada",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv5kannada.com/",
       "priority": 5
     },
     {
       "name": "TV5 News",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tv5news.in/",
       "priority": 5
     },
@@ -4179,46 +4178,46 @@
     },
     {
       "name": "Udaya News",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/tv-channel-details.aspx?Channelid=31&channelname=UDAYA%20NEWS&LanguageID=3&Type=3",
       "priority": 5
     },
     {
       "name": "V6 News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.v6velugu.com/",
       "priority": 5
     },
     {
       "name": "VBC News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vbcnewsthodupuzha.com/",
       "priority": 5
     },
     {
       "name": "Venad News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "VIP News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vismaya News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vistaar News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vistaarnews.com/",
       "priority": 5
     },
     {
       "name": "Vistara News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vistaranews.com/",
       "priority": 5
     },
@@ -4230,85 +4229,85 @@
     },
     {
       "name": "WeatherSpy",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.weatherspy.tv/",
       "priority": 5
     },
     {
       "name": "Yoganadam News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://yoganadam.com/",
       "priority": 5
     },
     {
       "name": "Zee 24 Ghanta",
-      "isFree": null,
+      "isFree": true,
       "website": "https://zeenews.india.com/bengali/",
       "priority": 5
     },
     {
       "name": "Zee 24 Kalak",
-      "isFree": null,
+      "isFree": true,
       "website": "https://zeenews.india.com/gujarati",
       "priority": 5
     },
     {
       "name": "Zee Bharat",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.zee5.com/channels/details/zee-hindustan/0-9-zeehindustan",
       "priority": 5
     },
     {
       "name": "Zee Delhi NCR Haryana",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.zee5.com/global/live-tv/zee-delhi-ncr-haryana/0-9-zeekalinganews",
       "priority": 5
     },
     {
       "name": "Zee Kannada News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://zeenews.india.com/kannada/",
       "priority": 5
     },
     {
       "name": "Zee Madhya Pradesh Chhattisgarh",
-      "isFree": null,
+      "isFree": true,
       "website": "https://zeenews.india.com/hindi/india/madhya-pradesh-chhattisgarh",
       "priority": 5
     },
     {
       "name": "Zee Malayalam News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://zeenews.india.com/malayalam/",
       "priority": 5
     },
     {
       "name": "Zee Odisha",
-      "isFree": null,
+      "isFree": true,
       "website": "https://zeenews.india.com/hindi/zeeodisha",
       "priority": 5
     },
     {
       "name": "Zee Punjab Haryana Himachal",
-      "isFree": null,
+      "isFree": true,
       "website": "https://zeenews.india.com/hindi/zeephh",
       "priority": 5
     },
     {
       "name": "Zee Telugu News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://zeenews.india.com/telugu/",
       "priority": 5
     },
     {
       "name": "Zee Uttar Pradesh/Uttarakhand",
-      "isFree": null,
+      "isFree": true,
       "website": "https://zeenews.india.com/hindi/india/up-uttarakhand",
       "priority": 5
     },
     {
       "name": "ZillarBarta News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.zillarbarta.com/",
       "priority": 5
     }
@@ -4316,88 +4315,88 @@
   "Kids": [
     {
       "name": "Akaram Kidz",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cartoon Network India",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Animax",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cartoon Network",
-      "isFree": false,
+      "isFree": true,
       "keywords": "cartoon network -hdplus -india",
       "website": "http://www.cartoonnetworkindia.com/",
       "priority": 5
     },
     {
       "name": "Cartoon Network HD+",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cartoonnetworkindia.com/",
       "priority": 5
     },
     {
       "name": "Chintu",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/tv-channel-details.aspx?Channelid=41&channelname=Chintu%20TV&type=3",
       "priority": 5
     },
     {
       "name": "Chithiram",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Chutti",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/tv-channel-details.aspx?Channelid=14&channelname=CHUTTI%20TV&type=1",
       "priority": 5
     },
     {
       "name": "D2h Kids",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.d2h.com/",
       "priority": 5
     },
     {
       "name": "Da Vinci Learning",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.davincikids.tv/",
       "priority": 5
     },
     {
       "name": "Discovery Kids",
-      "isFree": false,
+      "isFree": true,
       "website": "http://dkids.co.in/",
       "priority": 7
     },
     {
       "name": "Disney",
-      "isFree": false,
+      "isFree": true,
       "website": "http://disney.in/",
       "priority": 5
     },
     {
       "name": "Disney International",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.disneyinternationalhd.com/",
       "priority": 5
     },
     {
       "name": "Disney Junior",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.disney.in/disneyjunior/",
       "priority": 5
     },
     {
       "name": "Disney Stories",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -4463,77 +4462,77 @@
     },
     {
       "name": "Gubbare",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.in10media.com/gubbare",
       "priority": 5
     },
     {
       "name": "Hungama",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hungamatv.ga/",
       "priority": 5
     },
     {
       "name": "Kochu",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/tv-channel-details.aspx?Channelid=40&channelname=Kochu%20Tv&type=4",
       "priority": 5
     },
     {
       "name": "Kushi",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/tv-channel-details.aspx?Channelid=43&channelname=KUSHI%20TV&type=2",
       "priority": 5
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nickindia.com/",
       "priority": 5
     },
     {
       "name": "Nick HD+",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.nickindia.com/hdplus/",
       "priority": 5
     },
     {
       "name": "Nick Jr.",
-      "isFree": false,
+      "isFree": true,
       "website": "http://nickjrindia.com/",
       "priority": 5
     },
     {
       "name": "Pogo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sonic",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sonicgang.com/",
       "priority": 5
     },
     {
       "name": "Sony Yay!",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sonyyay.com/",
       "priority": 5
     },
     {
       "name": "Super Hungama",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tata Sky Kids Cinema",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tatasky.com/wps/portal/TataSky/services/tata-sky-kids-cinema",
       "priority": 5
     },
     {
       "name": "ZB Cartoon",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.zillarbarta.com/",
       "priority": 5
     }
@@ -4541,160 +4540,159 @@
   "Sports": [
     {
       "name": "DD Sports",
-      "isFree": true,
       "priority": 10
     },
     {
       "name": "1 Sports",
-      "isFree": null,
+      "isFree": true,
       "website": "https://1sport.in/",
       "priority": 10
     },
     {
       "name": "ESPN",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Eurosport",
-      "isFree": false,
+      "isFree": true,
       "website": "https://eurosport.co.in/",
       "priority": 10
     },
     {
       "name": "Neo Sports",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.neosports.tv/NeoSportsMain.aspx",
       "priority": 10
     },
     {
       "name": "Sony Sports Ten",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sonysportsnetwork.com/",
       "priority": 10
     },
     {
       "name": "Sony Sports Ten 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sonysportsnetwork.com/",
       "priority": 10
     },
     {
       "name": "Sony Sports Ten 3 Hindi",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sonysportsnetwork.com/",
       "priority": 10
     },
     {
       "name": "Sony Sports Ten 4",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sonysportsnetwork.com/",
       "priority": 10
     },
     {
       "name": "Sony Sports Ten 5",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sonysportsnetwork.com/",
       "priority": 10
     },
     {
       "name": "Star Sports",
-      "isFree": false,
+      "isFree": true,
       "keywords": "star sports 1 -bangla -hindi -kannada -marathi -tamil -telugu",
       "website": "https://www.startv.com/about-us/sports",
       "priority": 10
     },
     {
       "name": "Star Sports 1 Bangla",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.startv.com/about-us/sports",
       "priority": 10
     },
     {
       "name": "Star Sports 1 Hindi",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.startv.com/about-us/sports",
       "priority": 10
     },
     {
       "name": "Star Sports 1 Kannada",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.startv.com/about-us/sports",
       "priority": 10
     },
     {
       "name": "Star Sports 1 Marathi",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.startv.com/about-us/sports",
       "priority": 10
     },
     {
       "name": "Star Sports 1 Tamil",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.startv.com/about-us/sports",
       "priority": 10
     },
     {
       "name": "Star Sports 1 Telugu",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.startv.com/about-us/sports",
       "priority": 10
     },
     {
       "name": "Star Sports 2",
-      "isFree": false,
+      "isFree": true,
       "keywords": "star sports 2 -hindi -kannada -tamil -telugu",
       "website": "https://www.startv.com/about-us/sports",
       "priority": 10
     },
     {
       "name": "Star Sports 2 Hindi",
-      "isFree": false,
+      "isFree": true,
       "website": "https://jiohotstar.com/",
       "priority": 10
     },
     {
       "name": "Star Sports 2 Kannada",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.startv.com/about-us/sports/",
       "priority": 10
     },
     {
       "name": "Star Sports 2 Tamil",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Star Sports 2 Telugu",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Star Sports 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.startv.com/about-us/sports",
       "priority": 10
     },
     {
       "name": "Star Sports Khel",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Star Sports Select",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.startv.com/about-us/sports/",
       "priority": 10
     },
     {
       "name": "Star Sports Select 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.startv.com/about-us/sports/",
       "priority": 10
     },
     {
       "name": "Ten Cricket",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sonypicturessportsnetwork.com/",
       "priority": 5
     }
@@ -4702,7 +4700,7 @@
   "Comedy": [
     {
       "name": "Kalaignar Sirippoli",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
@@ -5241,369 +5239,336 @@
   "Movies & Series": [
     {
       "name": "&Flix",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "B4U Bhojpuri",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "B4U Hitz",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "B4U Kadak",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "B4U Plus",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "B4U movies",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Bhojpuri Cinema",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Box Cinema",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Dhinchaak",
-      "isFree": null,
       "keywords": "dhinchaak -2",
       "priority": 5
     },
     {
       "name": "Dhinchaak 2",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "KCV Movies",
-      "isFree": true,
       "priority": 5
     },
     {
       "name": "Maha Movie",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Manoranjan Grand",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Manoranjan Movies",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Nee Cinema",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Public Movies",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Star Cinema",
-      "isFree": false,
       "priority": 5
     },
     {
       "name": "Studio One Plus",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Studio One Yuva",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Uthradam Movies",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Utsav Gold",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Wow Cinema One",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Yupp Thirai",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Zee Action",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Zee Anmol Cinema",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Zee Bangla",
-      "isFree": null,
       "keywords": "zee bangla -cinema",
       "priority": 5
     },
     {
       "name": "Zee Bangla Cinema",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Zee Bollywood",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Zee Cinema",
-      "isFree": null,
       "keywords": "zee cinema -middle -east -uk -usa",
       "priority": 5
     },
     {
       "name": "Zee Cinema Middle East",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Zee Cinema UK",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Zee Cinema USA",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Zee Mundo",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Abzy Cool",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abzy.com/",
       "priority": 5
     },
     {
       "name": "Abzy Dhakad",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abzy.com/",
       "priority": 5
     },
     {
       "name": "Abzy Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abzy.com/",
       "priority": 5
     },
     {
       "name": "ADN Gold",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hotstar.com/ca",
       "priority": 5
     },
     {
       "name": "Airtel Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.airtel.in/",
       "priority": 5
     },
     {
       "name": "Airtel Movies 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.airtel.in/",
       "priority": 5
     },
     {
       "name": "Airtel Movies 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.airtel.in/",
       "priority": 5
     },
     {
       "name": "Alankar",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tarangplus.in/all-channels/alankar",
       "priority": 5
     },
     {
       "name": "All Time Movies",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Anandham",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "&pictures",
-      "isFree": null,
+      "isFree": true,
       "website": "https://andtv.zee5.com/",
       "priority": 5
     },
     {
       "name": "&prive",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "&TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://andtv.zee5.com/",
       "priority": 5
     },
     {
       "name": "&xplor",
-      "isFree": null,
+      "isFree": true,
       "website": "https://andtv.zee5.com/",
       "priority": 5
     },
     {
       "name": "Anmol Cinema",
-      "isFree": null,
+      "isFree": true,
       "keywords": "anmol cinema -2",
       "website": "https://www.zee5.com/live-tv/anmol-cinema/0-9-zeeanmolcinema",
       "priority": 5
     },
     {
       "name": "Anmol Cinema 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.zee5.com/tv-shows/zee-anmol-cinema-2/0-9-bigganga",
       "priority": 5
     },
     {
       "name": "Asianet Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.asianet.co.in/",
       "priority": 5
     },
     {
       "name": "AXN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Bangla Talkies",
-      "isFree": null,
+      "isFree": true,
       "website": "http://banglatalkies.com/",
       "priority": 5
     },
     {
       "name": "Bflix+ Movies",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cine 21",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cine21tv.in/",
       "priority": 5
     },
     {
       "name": "Cinema",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Colors Bangla Cinema",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.colorstv.com/us/",
       "priority": 5
     },
     {
       "name": "Colors Cineplex",
-      "isFree": null,
+      "isFree": true,
       "keywords": "colors cineplex -bollywood -superhits",
       "website": "https://www.colorstv.com/us/",
       "priority": 5
     },
     {
       "name": "Colors Cineplex Bollywood",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.colorstv.com/us/",
       "priority": 5
     },
     {
       "name": "Colors Cineplex Superhits",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.colorstv.com/us/",
       "priority": 5
     },
     {
       "name": "Colors Gujarati Cinema",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.colorstv.com/us/",
       "priority": 5
     },
     {
       "name": "Colors Kannada Cinema",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.colorstv.com/us/",
       "priority": 5
     },
     {
       "name": "D2h Cinema",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.d2h.com/",
       "priority": 5
     },
     {
       "name": "D2h Hollywood",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.d2h.com/",
       "priority": 5
     },
     {
       "name": "D2h Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.d2h.com/",
       "priority": 5
     },
     {
       "name": "D2h Movies 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.d2h.com/",
       "priority": 5
     },
     {
       "name": "Dhamaka Movies B4U",
-      "isFree": null,
+      "isFree": true,
       "website": "http://b4uplus.com/",
       "priority": 5
     },
     {
       "name": "Enterr 10 Movies",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -5614,61 +5579,61 @@
     },
     {
       "name": "Filamchi",
-      "isFree": null,
+      "isFree": true,
       "keywords": "filamchi -bhojpuri",
       "priority": 5
     },
     {
       "name": "Filamchi Bhojpuri",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.epicon.in/live-tv/filamchi-live-tv",
       "priority": 5
     },
     {
       "name": "Filmy",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sahara-one.com/",
       "priority": 5
     },
     {
       "name": "FOX Life",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.disneystar.com/",
       "priority": 5
     },
     {
       "name": "Gemini Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/tv-channel-details.aspx?Channelid=26&channelname=GEMINI%20MOVIES&LanguageID=2&Type=2",
       "priority": 5
     },
     {
       "name": "Goldmines",
-      "isFree": null,
+      "isFree": true,
       "keywords": "goldmines -movies",
       "priority": 5
     },
     {
       "name": "Goldmines Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://goldmines.co.in",
       "priority": 5
     },
     {
       "name": "Indradhanu",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.indradhanutv.org/",
       "priority": 5
     },
     {
       "name": "Indywood",
-      "isFree": null,
+      "isFree": true,
       "website": "https://indywood.co.in/",
       "priority": 5
     },
     {
       "name": "Jalsha Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.jalshamovies.com/",
       "priority": 5
     },
@@ -5679,13 +5644,13 @@
     },
     {
       "name": "J Movie",
-      "isFree": null,
+      "isFree": true,
       "website": "http://jayamovies.jayatvnetwork.com/",
       "priority": 5
     },
     {
       "name": "Kannada Cinema Club",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -5697,361 +5662,361 @@
     },
     {
       "name": "Malayalam Cinema Club",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MBO",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.yupptv.com/channels/mbo",
       "priority": 5
     },
     {
       "name": "MNX",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Movie on Demand",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.dishtv.in/movie-on-demand.aspx",
       "priority": 5
     },
     {
       "name": "Movie on Demand 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.dishtv.in/movie-on-demand.aspx",
       "priority": 5
     },
     {
       "name": "Movie on Demand Non Stop",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.dishtv.in/movie-on-demand.aspx",
       "priority": 5
     },
     {
       "name": "MoviePlex",
-      "isFree": null,
+      "isFree": true,
       "website": "http://indianfashion.tv/",
       "priority": 5
     },
     {
       "name": "Movies Now",
-      "isFree": null,
+      "isFree": true,
       "keywords": "movies now -plus",
       "priority": 5
     },
     {
       "name": "Movies Now +",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Pitaara",
-      "isFree": null,
+      "isFree": true,
       "keywords": "pitaara -international",
       "priority": 5
     },
     {
       "name": "Pitaara International",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Pravah Picture",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hotstar.com/channels/star-pravah",
       "priority": 5
     },
     {
       "name": "Raj Digital Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rajtvnet.in/",
       "priority": 5
     },
     {
       "name": "Rishtey Cineplex",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Roja Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rojatv.godaddysites.com",
       "priority": 5
     },
     {
       "name": "Romedy Now",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.romedynow.com/",
       "priority": 5
     },
     {
       "name": "Shemaroo Josh",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Shubh Cinema",
-      "isFree": null,
+      "isFree": true,
       "website": "https://app.sanskargroup.in/",
       "priority": 5
     },
     {
       "name": "Sony Max",
-      "isFree": false,
+      "isFree": true,
       "keywords": "sony max -2",
       "website": "https://www.sonymax.tv/",
       "priority": 5
     },
     {
       "name": "Sony Max 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sonymax2.tv/",
       "priority": 5
     },
     {
       "name": "Sony Pix",
-      "isFree": false,
+      "isFree": true,
       "keywords": "sony pix -south -asia",
       "website": "http://www.sonypix.com/",
       "priority": 5
     },
     {
       "name": "Sony Pix South Asia",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sonypix.com/",
       "priority": 5
     },
     {
       "name": "Sony Wah",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sonywah.tv/",
       "priority": 5
     },
     {
       "name": "Star Gold",
-      "isFree": false,
+      "isFree": true,
       "keywords": "star gold -2 -romance -select -thrills",
       "website": "https://hotstar.com/",
       "priority": 5
     },
     {
       "name": "Star Gold 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://hotstar.com/",
       "priority": 5
     },
     {
       "name": "Star Gold Romance",
-      "isFree": false,
+      "isFree": true,
       "website": "https://hotstar.com/",
       "priority": 5
     },
     {
       "name": "Star Gold Select",
-      "isFree": false,
+      "isFree": true,
       "website": "https://hotstar.com/",
       "priority": 5
     },
     {
       "name": "Star Gold Thrills",
-      "isFree": false,
+      "isFree": true,
       "website": "https://hotstar.com/",
       "priority": 5
     },
     {
       "name": "Star Life Africa",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.disneystar.com/",
       "priority": 5
     },
     {
       "name": "Star Maa Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hotstar.com/in/channels/maa-movies",
       "priority": 5
     },
     {
       "name": "Star Movies",
-      "isFree": false,
+      "isFree": true,
       "keywords": "star movies -action -select",
       "website": "http://www.starmovies.in/",
       "priority": 5
     },
     {
       "name": "Star Movies Action",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.starmovies.in/",
       "priority": 5
     },
     {
       "name": "Star Movies Select",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.starmovies.in/",
       "priority": 5
     },
     {
       "name": "Star Suvarna Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hotstar.com/channels/star-suvarna",
       "priority": 5
     },
     {
       "name": "Star Utsav Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.starttv.com/",
       "priority": 5
     },
     {
       "name": "Star World Premiere",
-      "isFree": false,
+      "isFree": true,
       "website": "http://premiere.starworld.in/",
       "priority": 5
     },
     {
       "name": "Suriyan",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Surya Cinema",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Surya Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/tv-channel-details.aspx?Channelid=45&channelname=Surya%20Movies&LanguageID=4&Type=4",
       "priority": 5
     },
     {
       "name": "Tamil Cinema Club",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tata Play Bollywood Premiere",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tatasky.com/wps/portal/TataSky/tata-sky-bollywood-premiere",
       "priority": 5
     },
     {
       "name": "Tata Play Theatre",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tatasky.com/dth/services/entertainment/theatre",
       "priority": 5
     },
     {
       "name": "Tata Sky Bangla Cinema",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tatasky.com/wps/portal/TataSky/services/tata-sky-bangla-cinema",
       "priority": 5
     },
     {
       "name": "Tata Sky Classic Cinema",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tatasky.com/wps/portal/TataSky/tata-sky-classic-cinema",
       "priority": 5
     },
     {
       "name": "Tata Sky Marathi Cinema",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tatasky.com/wps/portal/TataSky/services/tata-sky-services-regional/tata-sky-marathi-cinema",
       "priority": 5
     },
     {
       "name": "Telugu Cinema Club",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Thalaa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tolly",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tollywood",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Udaya Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/tv-channel-details.aspx?Channelid=28&channelname=UDAYA%20MOVIES&LanguageID=3&Type=3",
       "priority": 5
     },
     {
       "name": "Vaa Movies",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vijay Super",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hotstar.com/1260000018",
       "priority": 5
     },
     {
       "name": "ZB Cinema",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.zillarbarta.com/",
       "priority": 5
     },
     {
       "name": "Zee Biskope",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.zee5.com/channels/details/zee-biskope/0-9-216",
       "priority": 5
     },
     {
       "name": "Zee Bollymovies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.zee5.com/live-tv",
       "priority": 5
     },
     {
       "name": "Zee Chitramandir",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Cine Classic",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Cinemalu",
-      "isFree": null,
+      "isFree": true,
       "keywords": "zee cinemalu",
       "website": "http://www.zeecinemalu.com/",
       "priority": 5
     },
     {
       "name": "Zee Plex",
-      "isFree": null,
+      "isFree": true,
       "website": "https://zeeplex.in/",
       "priority": 5
     },
     {
       "name": "Zee South Flix",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Thirai",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.zee5.com/channels/zee-thirai/0-9-224",
       "priority": 5
     },
     {
       "name": "Z ETC Bollywood",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.etc.in/",
       "priority": 5
     }
@@ -6059,208 +6024,208 @@
   "Music Videos": [
     {
       "name": "7S Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "9X Jalwa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "9X Jhakaas",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "9XM",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Artist Aloud",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "B4U Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Desi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Dhamaal",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Dil Se",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "I Love",
-      "isFree": null,
+      "isFree": true,
       "keywords": "i love | ilove",
       "priority": 5
     },
     {
       "name": "Isai Aruvi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Jhanjar Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kadak Hits",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kalaignar Murasu",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MH1 Music",
-      "isFree": null,
+      "isFree": true,
       "keywords": "mh 1 music | mh1 music",
       "priority": 5,
       "website": "https://music.mhone.in/"
     },
     {
       "name": "Mastiii",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Mtunes Plus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Music India",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nazrana",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Peppers",
-      "isFree": null,
+      "isFree": true,
       "website": "http://pepperstv.com/",
       "priority": 5
     },
     {
       "name": "Pop Pataka",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Public Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Real",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Relax",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sana Plus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Show Box",
-      "isFree": null,
+      "isFree": true,
       "keywords": "show box | showbox",
       "priority": 5
     },
     {
       "name": "Steelbird Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Surya Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tunes 6",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vaanvavil",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "9X Tashan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.9xtashan.in/",
       "priority": 5
     },
     {
       "name": "Aaryaa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ACV Jukebox",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hotstar.com/in/channels/asianet",
       "priority": 5
     },
     {
       "name": "Adipoli",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hungama.com/live-tv/adipoli/90691326/",
       "priority": 5
     },
     {
       "name": "Aditya Music",
-      "isFree": null,
+      "isFree": true,
       "website": "http://adityamusic.com/",
       "priority": 5
     },
     {
       "name": "Balle Balle",
-      "isFree": null,
+      "isFree": true,
       "website": "https://balleballe.tv/",
       "priority": 5
     },
     {
       "name": "Bindass",
-      "isFree": null,
+      "isFree": true,
       "keywords": "bindass -play",
       "priority": 5
     },
     {
       "name": "Channel V",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Dhoom Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -6270,233 +6235,233 @@
     },
     {
       "name": "Gabroo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://gabroo.tv/",
       "priority": 5
     },
     {
       "name": "Gemini Music",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/tv-channel-details.aspx?Channelid=34&channelname=GEMINI%20MUSIC&LanguageID=2&Type=2",
       "priority": 5
     },
     {
       "name": "Insync",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.insyncmusic.net/",
       "priority": 5
     },
     {
       "name": "Kalika",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Marutam Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mntv.in/",
       "priority": 5
     },
     {
       "name": "Mega Musiq",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.megatv.in/megamusic/index.html",
       "priority": 5
     },
     {
       "name": "M Tunes",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MTV Beats",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.mtvbeats.in/",
       "priority": 5
     },
     {
       "name": "Mu Odia",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.muodiatv.com/",
       "priority": 5
     },
     {
       "name": "Music Fatafati",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.fatafati.tv/",
       "priority": 5
     },
     {
       "name": "Music Zone",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.szonline.in/",
       "priority": 5
     },
     {
       "name": "Nazrana Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Orange Bangla",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Pepsi MTV Indies",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "PTC Chakde",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.ptcnetwork.tv/ptc-chakde/",
       "priority": 5
     },
     {
       "name": "PTC Dhol",
-      "isFree": null,
+      "isFree": true,
       "website": "http://ptcnetwork.com/",
       "priority": 5
     },
     {
       "name": "PTC Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ptcnetwork.com/channel/",
       "priority": 5
     },
     {
       "name": "Punjabi Hits",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Raj Musix Kannada",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rajkanada.in/",
       "priority": 5
     },
     {
       "name": "Raj Musix Malayalam",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rajtvnet.in/",
       "priority": 5
     },
     {
       "name": "Raj Musix Tamil",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rajtvnet.in/",
       "priority": 5
     },
     {
       "name": "Raj Musix Telugu",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rajtvnet.in/",
       "priority": 5
     },
     {
       "name": "Sangeet Bangla",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sangeetbangla.com/",
       "priority": 5
     },
     {
       "name": "Sangeet Bhojpuri",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sangeetbhojpuri.com/",
       "priority": 5
     },
     {
       "name": "Sangeet Marathi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sangeetmarathi.com/",
       "priority": 5
     },
     {
       "name": "Songdew",
-      "isFree": null,
+      "isFree": true,
       "website": "https://songdew.com/songdew-tv",
       "priority": 5
     },
     {
       "name": "Sony Mix",
-      "isFree": false,
+      "isFree": true,
       "website": "http://sonymix.tv/index.php",
       "priority": 5
     },
     {
       "name": "Star Maa Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hotstar.com/in/channels/star-maa",
       "priority": 5
     },
     {
       "name": "Sun Music",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/tv-channel-details.aspx?Channelid=9&channelname=SUN%20MUSIC&LanguageID=1&Type=1",
       "priority": 5
     },
     {
       "name": "Tabbar Hits",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tarang Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tarangplus.in/all-channels/tarang-music",
       "priority": 5
     },
     {
       "name": "Tata Sky Music+",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tatasky.com/wps/portal/TataSky/footerpages/mediaroom/TataSkyMusicPlus/",
       "priority": 5
     },
     {
       "name": "Udaya Music",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sunnetwork.in/tv-channel-details.aspx?Channelid=29&channelname=UDAYA%20MUSIC&LanguageID=3&Type=3",
       "priority": 5
     },
     {
       "name": "Ultimate",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "VH",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.vh1.in/",
       "priority": 5
     },
     {
       "name": "Vijay Takkar",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hotstar.com/1260000018",
       "priority": 5
     },
     {
       "name": "YRF Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.yashrajfilms.com/divisions/yrf-digital/yrf-music-fast-channel",
       "priority": 5
     },
     {
       "name": "ZB Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.zillarbarta.com/",
       "priority": 5
     },
     {
       "name": "Zing!",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.zingtv.in/",
       "priority": 5
     },
     {
       "name": "Zoom",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.zoomtventertainment.com/live-tv",
       "priority": 5
     }
@@ -6525,7 +6490,7 @@
     },
     {
       "name": "Animal Planet",
-      "isFree": false,
+      "isFree": true,
       "website": "https://animalplanet.in/",
       "priority": 5
     },
@@ -6655,7 +6620,7 @@
     },
     {
       "name": "History TV 18",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.historyindia.com/",
       "priority": 7
     },
@@ -6667,7 +6632,7 @@
     },
     {
       "name": "Investigation Discovery",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.discoverychannel.co.in/",
       "priority": 7
     },
@@ -6702,14 +6667,14 @@
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": true,
       "keywords": "national geographic -wild",
       "website": "https://natgeotv.com/in",
       "priority": 7
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.natgeotv.com/in/wild",
       "priority": 7
     },
@@ -6721,7 +6686,7 @@
     },
     {
       "name": "Sony BBC Earth",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.bbcasia.com/channels/earth/",
       "priority": 5
     },
@@ -6859,25 +6824,25 @@
     },
     {
       "name": "Tata Sky Classroom",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tatasky.com/wps/portal/TataSky/tata-sky-classroom",
       "priority": 5
     },
     {
       "name": "Tata Sky English",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tatasky.com/wps/portal/TataSky/services/tataskyservices/tata-sky-english-language",
       "priority": 5
     },
     {
       "name": "Tata Sky Fun Learn",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tatasky.com/wps/portal/TataSky/services/tataskyservices/tata-sky-fun-learn",
       "priority": 5
     },
     {
       "name": "Tata Sky Videoshala",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tatasky.com/",
       "priority": 5
     },

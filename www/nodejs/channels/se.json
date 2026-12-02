@@ -2,170 +2,169 @@
   "Sports": [
     {
       "name": "ATG",
-      "isFree": null,
       "keywords": "atg -live",
       "priority": 5
     },
     {
       "name": "C More Golf",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 5
     },
     {
       "name": "C More Mix",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 5
     },
     {
       "name": "C More Sport",
-      "isFree": false,
+      "isFree": true,
       "keywords": "c more sport -undefined -sf -kanalen",
       "website": "http://www.cmore.se/",
       "priority": 10
     },
     {
       "name": "C More Sport / SF Kanalen",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 10
     },
     {
       "name": "C More Tennis",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 5
     },
     {
       "name": "eSportsTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Sportkanalen",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sportkanalen.se/",
       "priority": 10
     },
     {
       "name": "TV4 Fotboll",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 5
     },
     {
       "name": "TV4 Hockey",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 5
     },
     {
       "name": "TV4 Motor",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 5
     },
     {
       "name": "TV4 Sport",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tv4 sport -live -1 -2 -3 -4 -xtra",
       "priority": 10
     },
     {
       "name": "TV4 Sportkanalen",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sportkanalen.se/",
       "priority": 10
     },
     {
       "name": "TV4 Sport Xtra",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tv4sportxtra.se/",
       "priority": 10
     },
     {
       "name": "TV4 Tennis",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 5
     },
     {
       "name": "V Sport 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "V Sport 3",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "V Sport Extra",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "V Sport Football",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "V Sport Golf",
-      "isFree": false,
+      "isFree": true,
       "website": "https://web.archive.org/web/20081022121248/http://www.viasatsport.se/content/blogcategory/29/38/",
       "priority": 10
     },
     {
       "name": "V Sport Live",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "V Sport Live 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "V Sport Live 3",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "V Sport Live 4",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "V Sport Live 5",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "V Sport Motor",
-      "isFree": false,
+      "isFree": true,
       "website": "https://web.archive.org/web/20081027070838/http://www.viasat4.no/sport/viasatmotor/",
       "priority": 10
     },
     {
       "name": "V Sport +",
-      "isFree": false,
+      "isFree": true,
       "website": "https://viaplay.fi/package_sport",
       "priority": 10
     },
     {
       "name": "V Sport Premium",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "V Sport Ultra",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "V Sport Vinter",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.viasat.no/content/viasat-hockey-4",
       "priority": 10
     },
@@ -176,7 +175,7 @@
     },
     {
       "name": "TV 12",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -186,12 +185,12 @@
     },
     {
       "name": "TV 6",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "TV 8",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -201,7 +200,7 @@
     },
     {
       "name": "V Sport Hockey",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
@@ -216,32 +215,32 @@
     },
     {
       "name": "Discovery",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV Global",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Nick Jr",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Nicktoons",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -262,32 +261,32 @@
     },
     {
       "name": "Animal Planet Nordic",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Cartoonito",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Cartoon Network Nordic",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Eurosport",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Eurosport 2",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Sky Showtime",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -297,7 +296,7 @@
     },
     {
       "name": "CNBC Nordic",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -307,17 +306,17 @@
     },
     {
       "name": "National Geographic Channel HD Scandinavia",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "National Geographic Channel Scandinavia",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "History",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
@@ -337,27 +336,27 @@
     },
     {
       "name": "Da Vinci Kids",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Al Jazeera English",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "BBC News",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Bloomberg Television",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "CBS Reality",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -372,47 +371,47 @@
     },
     {
       "name": "Deutsche Welle",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Discovery HD Showcase",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Discovery Science Europe",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Discovery Travel & Living Europe",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Discovery World Europe",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Disney",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "E!",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "ESPN Classic",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "EuroNews",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -427,7 +426,7 @@
     },
     {
       "name": "France 24",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -452,17 +451,17 @@
     },
     {
       "name": "Investigation Discovery",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Mezzo",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Mezzo Live",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -477,7 +476,7 @@
     },
     {
       "name": "Nat Geo Wild",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -502,12 +501,12 @@
     },
     {
       "name": "SABC News International",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sky News",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -517,12 +516,12 @@
     },
     {
       "name": "Travel Channel Europe",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "TV5Monde",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -548,12 +547,12 @@
     },
     {
       "name": "Öppna Kanalen Skövde",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Öppna Kanalen Stockholm",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -563,7 +562,7 @@
     },
     {
       "name": "BBC Earth",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -583,37 +582,37 @@
     },
     {
       "name": "C More Film",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal+ Comedy",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal+ Drama",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Comedy Central",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Discovery Mix",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Disney Junior",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Disney XD",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -643,7 +642,7 @@
     },
     {
       "name": "Hallmark Channel Scandilux",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -673,37 +672,37 @@
     },
     {
       "name": "MTV 80s",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV 90s",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV 00s",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Club MTV",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV Hits",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV Rocks",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV Live",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -713,7 +712,7 @@
     },
     {
       "name": "Paramount Network",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -723,7 +722,7 @@
     },
     {
       "name": "Showtime Scandinavia",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -733,12 +732,12 @@
     },
     {
       "name": "Sky Entertainment",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "SuperSport",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
@@ -748,7 +747,7 @@
     },
     {
       "name": "SVT Extra",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -758,7 +757,7 @@
     },
     {
       "name": "Toon Disney Scandinavia",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -778,17 +777,17 @@
     },
     {
       "name": "TV 21",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "TVG",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "TCM Nordic",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -798,7 +797,7 @@
     },
     {
       "name": "TNT",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -808,7 +807,7 @@
     },
     {
       "name": "VH1 Classic",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -818,17 +817,17 @@
     },
     {
       "name": "Viasat Sport 2",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Viasat Sport 3",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Viasat Sport 24",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
@@ -840,28 +839,28 @@
   "News": [
     {
       "name": "Di",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Expressen",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Miracle",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Aznews",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.aznews.tv/",
       "priority": 5
     },
     {
       "name": "TV4 News",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tv4news.se/",
       "priority": 5
     }
@@ -876,223 +875,223 @@
   "Entertainment": [
     {
       "name": "ATG Live",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Aftonbladet",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Dagens Industri",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Himlen TV 7",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kanal 10",
-      "isFree": null,
+      "isFree": true,
       "keywords": "kanal 10 -asia",
       "priority": 5
     },
     {
       "name": "Kanal 10 Asia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV 4 Nyheterna",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tv 4 nyheterna | tv4nyheterna",
       "priority": 5
     },
     {
       "name": "TV 4 Svensk Politik",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tv 4 svensk politik | tv4 svensk politik",
       "shortName": "T4SP",
       "priority": 5
     },
     {
       "name": "Västmanlands",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Västmanlands Television",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Aryen",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.aryen.tv/",
       "priority": 5
     },
     {
       "name": "Brhan",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "C More Action",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cmore.se/",
       "priority": 5
     },
     {
       "name": "C More Emotion",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cmore.se/",
       "priority": 5
     },
     {
       "name": "C More Extreme",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cmore.se/",
       "priority": 5
     },
     {
       "name": "C More First",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 5
     },
     {
       "name": "C More Live 2",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 5
     },
     {
       "name": "C More Live 3",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 5
     },
     {
       "name": "C More Live 4",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 5
     },
     {
       "name": "C More Live 5",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 5
     },
     {
       "name": "C More Live",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 5
     },
     {
       "name": "C More Stars",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 5
     },
     {
       "name": "Dalavision",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.dalavision.se",
       "priority": 5
     },
     {
       "name": "Discovery+ Extra",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.discoveryplus.com/",
       "priority": 7
     },
     {
       "name": "Discovery+ Extra 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.discoveryplus.com/",
       "priority": 7
     },
     {
       "name": "Discovery+ Extra 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.discoveryplus.com/",
       "priority": 7
     },
     {
       "name": "Discovery+ Extra 4",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.discoveryplus.com/",
       "priority": 7
     },
     {
       "name": "Discovery+ Extra 5",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.discoveryplus.com/",
       "priority": 7
     },
     {
       "name": "Discovery+ Extra 6",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.discoveryplus.com/",
       "priority": 7
     },
     {
       "name": "Discovery+ Extra 7",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.discoveryplus.com/",
       "priority": 7
     },
     {
       "name": "Discovery+ Extra 8",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.discoveryplus.com/",
       "priority": 7
     },
     {
       "name": "Glimt",
-      "isFree": null,
+      "isFree": true,
       "website": "https://glimt.tv/",
       "priority": 5
     },
     {
       "name": "Godare",
-      "isFree": null,
+      "isFree": true,
       "website": "https://godare.se/",
       "priority": 5
     },
     {
       "name": "Jonkopings Lokal",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.jonkopingtv.se/",
       "priority": 5
     },
     {
       "name": "Kanal 9",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.discoveryplus.com/se/channel/kanal-9",
       "priority": 5
     },
     {
       "name": "Lokal TV Uddevalla",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ltvu.se/",
       "priority": 5
     },
     {
       "name": "MTV",
-      "isFree": false,
+      "isFree": true,
       "keywords": "mtv -aitio -viihde",
       "website": "https://www.mtv.se/",
       "priority": 5
     },
     {
       "name": "MTV Aitio",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.mtv.fi/",
       "priority": 5
     },
@@ -1127,12 +1126,12 @@
     },
     {
       "name": "RTV AlbSe",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SF kanalen",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 5
     },
@@ -1144,30 +1143,30 @@
     },
     {
       "name": "Sky Showtime 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.skyshowtime.com/se",
       "priority": 5
     },
     {
       "name": "SportExpressen",
-      "isFree": null,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Sundskanalen",
-      "isFree": null,
+      "isFree": true,
       "website": "https://sundskanalen.se/",
       "priority": 5
     },
     {
       "name": "Suroyo",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.suroyotv.com/",
       "priority": 5
     },
     {
       "name": "Suryoyo Sat",
-      "isFree": null,
+      "isFree": true,
       "website": "http://suryoyosat.com/",
       "priority": 5
     },
@@ -1281,7 +1280,7 @@
     },
     {
       "name": "TV2Stad",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tv2stad.se/",
       "priority": 5
     },
@@ -1293,83 +1292,83 @@
     },
     {
       "name": "TV4 Hits",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 5
     },
     {
       "name": "TV4 Komedi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tv4.se/tv4komedi",
       "priority": 5
     },
     {
       "name": "TV4 Science Fiction",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV4 Sport Live",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 10
     },
     {
       "name": "TV4 Sport Live 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 10
     },
     {
       "name": "TV4 Sport Live 3",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 10
     },
     {
       "name": "TV4 Sport Live 4",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 10
     },
     {
       "name": "TV4 Stars",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 5
     },
     {
       "name": "TV Malmo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://malmomediakanal.se/",
       "priority": 5
     },
     {
       "name": "TV Malung Salen",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvmalung-salen.se/",
       "priority": 5
     },
     {
       "name": "TV Vision Sverige",
-      "isFree": null,
+      "isFree": true,
       "website": "https://visionsverige.com/",
       "priority": 5
     },
     {
       "name": "TV Vision Sweden",
-      "isFree": null,
+      "isFree": true,
       "website": "https://visionsverige.com/",
       "priority": 5
     },
     {
       "name": "Viasat Film Comedy",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "YouSat",
-      "isFree": null,
+      "isFree": true,
       "website": "https://yousat.tv/",
       "priority": 5
     }
@@ -1401,14 +1400,14 @@
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": true,
       "keywords": "national geographic -wild",
       "website": "http://www.natgeotv.com/se",
       "priority": 7
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.natgeotv.com/se",
       "priority": 7
     },
@@ -1421,19 +1420,19 @@
     },
     {
       "name": "Viasat Explore",
-      "isFree": false,
+      "isFree": true,
       "website": "https://viasatexplore.eu/",
       "priority": 5
     },
     {
       "name": "Viasat History",
-      "isFree": false,
+      "isFree": true,
       "website": "https://viasathistory.eu/",
       "priority": 7
     },
     {
       "name": "Viasat Nature",
-      "isFree": false,
+      "isFree": true,
       "website": "https://viasatnature.eu/",
       "priority": 5
     }
@@ -1441,7 +1440,7 @@
   "Kids": [
     {
       "name": "C More Kids",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 5
     }
@@ -1449,63 +1448,63 @@
   "Movies & Series": [
     {
       "name": "C More Series",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 5
     },
     {
       "name": "MTV Viihde",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cmore.se/",
       "priority": 5
     },
     {
       "name": "Paramount+ Movies",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.paramountplus.com/se/",
       "priority": 5
     },
     {
       "name": "Paramount+ Series",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.paramountplus.com/se/",
       "priority": 5
     },
     {
       "name": "TV4 Film",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tv4.se/tv4film",
       "priority": 5
     },
     {
       "name": "TV4 Guld",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tv4.se/guld",
       "priority": 5
     },
     {
       "name": "V Film Action",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "V Film Family",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "V Film Hits",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "V Film Premiere",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Viasat Film Drama",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
@@ -1526,7 +1525,7 @@
   "Music Videos": [
     {
       "name": "Musik i Syd",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.musikisydchannel.se/",
       "priority": 5
     }

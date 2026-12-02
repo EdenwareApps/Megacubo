@@ -57,7 +57,7 @@
     },
     {
       "name": "TNT-International",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {

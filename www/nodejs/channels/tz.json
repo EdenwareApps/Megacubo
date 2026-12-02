@@ -476,7 +476,7 @@
     },
     {
       "name": "Star Movies ,",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {

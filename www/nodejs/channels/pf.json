@@ -2,18 +2,18 @@
   "Entertainment": [
     {
       "name": "TNTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal+ Polynesie",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.canalplus.com/",
       "priority": 5
     },
     {
       "name": "Polynesie 1ere",
-      "isFree": null,
+      "isFree": true,
       "website": "https://la1ere.francetvinfo.fr/polynesie/",
       "priority": 5
     }
@@ -21,7 +21,7 @@
   "Music Videos": [
     {
       "name": "Tahiti Web Radio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tahitiwebradio.pf/",
       "priority": 5
     }

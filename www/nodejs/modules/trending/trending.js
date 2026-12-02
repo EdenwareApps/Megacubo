@@ -214,7 +214,11 @@ export default class Trending extends EntriesGroup {
             })
         }
         data.forEach((entry, i) => {
-            let ch = this.channels.isChannel(entry.nameTerms);
+            let ch = this.channels.isChannel(entry.name);
+            if ((!ch || ch.available === false) && this.channels.channelList?.isAffiliate(entry.name)) {
+                delete data[i]
+                return
+            }
             if (ch && ch.available === false) {
                 // known only through the full vocabulary (a paid channel in public
                 // mode): don't turn it into a channel group, it's not in the list
@@ -233,7 +237,7 @@ export default class Trending extends EntriesGroup {
             if (ch) {
                 const term = ch.name
                 if (typeof(groups[term]) == 'undefined') {
-                    groups[term] = []
+                    groups[term] = ch
                     gcount[term] = 0
                 }
                 if (typeof(entry.users) != 'undefined') {
@@ -254,15 +258,15 @@ export default class Trending extends EntriesGroup {
             }
         });
         Object.keys(groups).forEach(n => {
-            const name = ucWords(n);
             const isSearchTerm = gsearches.includes(n);
+            const name = isSearchTerm ? ucWords(n) : n;
             gentries.push(this.channels.toMetaEntry({
                 name,
                 type: 'group',
                 // search terms open a search, so a magnifier is more intuitive than the playback icon
                 fa: isSearchTerm ? 'fas fa-search' : 'fas fa-play-circle',
                 users: gcount[n],
-                url: mega.build(name, { terms: n.split(' '), mediaType: isSearchTerm ? 'all' : 'live' })
+                url: mega.build(name, { terms: groups[n].terms || n.split(' '), mediaType: isSearchTerm ? 'all' : 'live' })
             }));
         });
         data = data.filter(e => {

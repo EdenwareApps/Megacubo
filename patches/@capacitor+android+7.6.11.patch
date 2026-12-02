@@ -1,0 +1,14 @@
+diff --git a/node_modules/@capacitor/android/capacitor/src/main/java/com/getcapacitor/JSExport.java b/node_modules/@capacitor/android/capacitor/src/main/java/com/getcapacitor/JSExport.java
+index fa957cb..5d0ffbb 100644
+--- a/node_modules/@capacitor/android/capacitor/src/main/java/com/getcapacitor/JSExport.java
++++ b/node_modules/@capacitor/android/capacitor/src/main/java/com/getcapacitor/JSExport.java
+@@ -18,7 +18,8 @@ public class JSExport {
+     private static String CALLBACK_PARAM = "_callback";
+ 
+     public static String getGlobalJS(Context context, boolean loggingEnabled, boolean isDebug) {
+-        return "window.Capacitor = { DEBUG: " + isDebug + ", isLoggingEnabled: " + loggingEnabled + ", Plugins: {} };";
++        return "window.Capacitor = { DEBUG: " + isDebug + ", isLoggingEnabled: " + loggingEnabled + ", Plugins: {}, triggerEvent: function(){} };" +
++               "if(typeof queueMicrotask==='undefined'){queueMicrotask=function(callback){Promise.resolve().then(callback).catch(function(err){setTimeout(function(){throw err;},0);});};};";
+     }
+ 
+     public static String getMiscFileJS(ArrayList<String> paths, Context context) {

@@ -214,7 +214,7 @@
     },
     {
       "name": "Cartoonito",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -229,7 +229,7 @@
     },
     {
       "name": "SuperSport Maximo 1",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -254,32 +254,32 @@
     },
     {
       "name": "CNBC Africa",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Discovery Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Discovery IDx",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "E! Entertainment",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "ESPN 1 Africa",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "ESPN 2 Africa",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -299,7 +299,7 @@
     },
     {
       "name": "JimJam",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -314,7 +314,7 @@
     },
     {
       "name": "M-Net City",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -329,12 +329,12 @@
     },
     {
       "name": "Nat Geo Wild",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Nick Jr",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -359,7 +359,7 @@
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -369,7 +369,7 @@
     },
     {
       "name": "Travel Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -401,393 +401,393 @@
   "Entertainment": [
     {
       "name": "1FSTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://1freestatetv.co.za/",
       "priority": 5
     },
     {
       "name": "1KZN",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.1kzntv.co.za/",
       "priority": 5
     },
     {
       "name": "1Magic",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dstv.com/onemagic/en-za/home",
       "priority": 5
     },
     {
       "name": "1max",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Abol Duka",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dstv.com/aboltv/am-et/channel/%E1%8A%A0%E1%89%A3%E1%88%8D-%E1%8B%B1%E1%8A%AB",
       "priority": 5
     },
     {
       "name": "Abol",
-      "isFree": null,
+      "isFree": true,
       "website": "https://aboltv.dstv.com/",
       "priority": 5
     },
     {
       "name": "Afrokiddos",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Afroland Black Experience",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.afrolandtv.com/",
       "priority": 5
     },
     {
       "name": "Afroland Crime",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Anytime",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.anytimemedia.co.za",
       "priority": 5
     },
     {
       "name": "ATV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Big Brother Mzansi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Bongo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.africaxp.com/",
       "priority": 5
     },
     {
       "name": "Boom",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.boomtv.com.br/",
       "priority": 5
     },
     {
       "name": "Cape Town",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.capetowntv.org/",
       "priority": 5
     },
     {
       "name": "Champions TV Plus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Crime and Evidence",
-      "isFree": null,
+      "isFree": true,
       "website": "https://video.premiumfree.tv/",
       "priority": 5
     },
     {
       "name": "Diva",
-      "isFree": null,
+      "isFree": true,
       "website": "https://video.premiumfree.tv/?section=lifestylesection",
       "priority": 5
     },
     {
       "name": "eExtra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.etv.co.za/",
       "priority": 5
     },
     {
       "name": "ePlesier",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.etv.co.za/",
       "priority": 5
     },
     {
       "name": "eReality",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.etv.co.za/",
       "priority": 5
     },
     {
       "name": "eRewind",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.etv.co.za/",
       "priority": 5
     },
     {
       "name": "eSeries",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.etv.co.za/",
       "priority": 5
     },
     {
       "name": "e.tv",
-      "isFree": null,
+      "isFree": true,
       "keywords": "e tv -news -sport",
       "website": "https://www.etv.co.za/",
       "priority": 5
     },
     {
       "name": "Fresh",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.africaxp.com/",
       "priority": 5
     },
     {
       "name": "Galaxy Universal Network",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.galaxyun.tv/",
       "priority": 5
     },
     {
       "name": "Gau",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.gautv.co.za/",
       "priority": 5
     },
     {
       "name": "Glow",
-      "isFree": null,
+      "isFree": true,
       "website": "https://glowtv.co.za/",
       "priority": 5
     },
     {
       "name": "HGTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Honey",
-      "isFree": null,
+      "isFree": true,
       "website": "https://honey.dstv.com/",
       "priority": 5
     },
     {
       "name": "Ignition",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.timeslive.co.za/motoring/",
       "priority": 5
     },
     {
       "name": "INX Prime",
-      "isFree": null,
+      "isFree": true,
       "website": "https://inxprime.com/",
       "priority": 6
     },
     {
       "name": "KykNet",
-      "isFree": null,
+      "isFree": true,
       "keywords": "kyknet -lekker",
       "website": "https://kyknet.dstv.com/",
       "priority": 5
     },
     {
       "name": "kykNET&kie",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kyknet.dstv.com/kanaal/kyknet-kie",
       "priority": 5
     },
     {
       "name": "kykNET NOU!",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kyknet.dstv.com/kanaal/kyknet-nou",
       "priority": 5
     },
     {
       "name": "Life",
-      "isFree": null,
+      "isFree": true,
       "website": "https://video.premiumfree.tv/?section=documentarysection",
       "priority": 5
     },
     {
       "name": "Limelight",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.africaxp.com/",
       "priority": 5
     },
     {
       "name": "Limpopo",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.limpopotelevision.co.za/",
       "priority": 5
     },
     {
       "name": "LOL",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Magic Showcase",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dstv.com/mzansimagic/en-za/channel/magic-showcase",
       "priority": 5
     },
     {
       "name": "Maisha Magic Bongo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://maishamagicbongo.dstv.com/",
       "priority": 5
     },
     {
       "name": "Maisha Magic East",
-      "isFree": null,
+      "isFree": true,
       "website": "https://maishamagiceast.dstv.com/",
       "priority": 5
     },
     {
       "name": "Maisha Magic Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://maishamagicplus.dstv.com/",
       "priority": 5
     },
     {
       "name": "Maisha Magic Poa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dstv.com/maishamagicplus/en-ke/home",
       "priority": 5
     },
     {
       "name": "Maningue Kool",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dstv.com/maninguemagic/pt-mz/channel/maningue-kool",
       "priority": 5
     },
     {
       "name": "Maningue Magic",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dstv.com/maninguemagic/pt-mz/home",
       "priority": 5
     },
     {
       "name": "Me",
-      "isFree": null,
+      "isFree": true,
       "website": "https://m-net.dstv.com/channel/me",
       "priority": 5
     },
     {
       "name": "M-Net",
-      "isFree": false,
+      "isFree": true,
       "keywords": "m-net-movies -1 -movies -2 -3 -4 -men -of -action",
       "website": "https://m-net.dstv.com/",
       "priority": 5
     },
     {
       "name": "Moja Love",
-      "isFree": null,
+      "isFree": true,
       "website": "http://mojalove.co.za/",
       "priority": 5
     },
     {
       "name": "Mpuma Kapa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mpumakapa.tv/",
       "priority": 5
     },
     {
       "name": "Mpumalanga Broadcasting TV Station",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MTV",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.mtv.co.za/",
       "priority": 5
     },
     {
       "name": "MYtv",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.mytv.co.za/",
       "priority": 5
     },
     {
       "name": "Mzansi Magic",
-      "isFree": null,
+      "isFree": true,
       "keywords": "mzansi magic -music",
       "website": "https://www.dstv.com/mzansimagic/en-za/home",
       "priority": 5
     },
     {
       "name": "Mzansi Wethu",
-      "isFree": null,
+      "isFree": true,
       "website": "http://mzansimagic.dstv.com/category/channels/mzansi-wethu/",
       "priority": 5
     },
     {
       "name": "NuView",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nuviewtv.co.za/",
       "priority": 5
     },
     {
       "name": "OneZed",
-      "isFree": null,
+      "isFree": true,
       "website": "https://onezed.dstv.com/",
       "priority": 5
     },
     {
       "name": "Onse",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.onsetv.co.za/",
       "priority": 5
     },
     {
       "name": "Pearl Magic Loko",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dstv.com/pearlmagicprime/en-ug/home",
       "priority": 5
     },
     {
       "name": "Phuthuloha",
-      "isFree": null,
+      "isFree": true,
       "website": "https://phuthulohatv.co.za/",
       "priority": 5
     },
     {
       "name": "Pulse",
-      "isFree": null,
+      "isFree": true,
       "website": "https://video.premiumfree.tv/?section=lifestylesection",
       "priority": 5
     },
     {
       "name": "Rabboni",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rabboni.tv/",
       "priority": 5
     },
     {
       "name": "Rising Sun",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.risingsuntv.co.za/",
       "priority": 5
     },
     {
       "name": "ROV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rockofvictoryministries.org/",
       "priority": 5
     },
     {
       "name": "RPM",
-      "isFree": null,
+      "isFree": true,
       "keywords": "rpm",
       "website": "https://video.premiumfree.tv/?section=sportssection",
       "priority": 5
     },
     {
       "name": "SABC",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sabc1.co.za/",
       "priority": 5
     },
@@ -805,25 +805,25 @@
     },
     {
       "name": "Soweto",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sowetotv.co.za/",
       "priority": 5
     },
     {
       "name": "SWITCH'D ON Channel 109",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dstv.com/",
       "priority": 5
     },
     {
       "name": "SWITCH'D ON Channel 110",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dstv.com/",
       "priority": 5
     },
     {
       "name": "TBN",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tbnafrica.org/",
       "priority": 5
     },
@@ -835,80 +835,80 @@
     },
     {
       "name": "The Home",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.thehomechannel.co.za/",
       "priority": 5
     },
     {
       "name": "Trigger",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.africaxp.com/",
       "priority": 5
     },
     {
       "name": "True African",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tshwane",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tshwane.tv/",
       "priority": 5
     },
     {
       "name": "TV BRICS",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Universal TV",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.universaltv.co.za/",
       "priority": 5
     },
     {
       "name": "VIA",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.viatv.co.za/",
       "priority": 5
     },
     {
       "name": "Vuzu",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "World of Plenty",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Alem",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Magic",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.zeeafrica.tv/",
       "priority": 5
     },
     {
       "name": "Zee One",
-      "isFree": null,
+      "isFree": true,
       "website": "http://zeeone.zeeafrica.tv/",
       "priority": 5
     },
     {
       "name": "Zee TV",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.zee.com/business_channels/africa/",
       "priority": 5
     },
     {
       "name": "Zee World",
-      "isFree": null,
+      "isFree": true,
       "website": "http://zeeworld.zeeafrica.tv/",
       "priority": 5
     },
@@ -924,52 +924,52 @@
     },
     {
       "name": "AXN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "tvN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BBC Earth",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cartoon Network",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "History",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Food Network",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lifetime",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Crime & Investigation",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Comedy Central",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Moonbug",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -979,7 +979,7 @@
     },
     {
       "name": "Real Time",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -989,139 +989,139 @@
     },
     {
       "name": "Discovery Family",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BBC Lifestyle",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BBC UKTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NTA I",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sound City",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Discovery ID",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Star Khanya",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Africa Magic Family",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Africa Magic Epic",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "WildEarth",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Moja 9.9",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Studio Universal",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TNT Africa",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ROK",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zee Zonke",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Novelas+",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BLITZ",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Curiosity Channel",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RAI International",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Music Videos": [
     {
       "name": "Afrobeats",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BOKTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bokradio.co.za/",
       "priority": 5
     },
     {
       "name": "Channel O",
-      "isFree": null,
+      "isFree": true,
       "website": "http://channelo.dstv.com/",
       "priority": 5
     },
     {
       "name": "KykNet Lekker!",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kyknet.dstv.com/show/kyknet-lekker",
       "priority": 5
     },
     {
       "name": "MTV Base",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.mtvbase.com/",
       "priority": 5
     },
     {
       "name": "Mzansi Magic Music",
-      "isFree": null,
+      "isFree": true,
       "website": "http://mzansimagic.dstv.com/category/channels/mzansi-music/",
       "priority": 5
     },
     {
       "name": "Zambezi Magic",
-      "isFree": null,
+      "isFree": true,
       "website": "http://zambezimagic.dstv.com/",
       "priority": 5
     }
@@ -1129,124 +1129,124 @@
   "Movies & Series": [
     {
       "name": "Afriwood Blockbuster",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.africaxp.com/",
       "priority": 5
     },
     {
       "name": "Afriwood Series",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.africaxp.com/",
       "priority": 5
     },
     {
       "name": "Cine Magic",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dstv.com/mzansimagic/en-za/channel/cine-magic",
       "priority": 5
     },
     {
       "name": "Cinema Hausa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://video.premiumfree.tv/linear/cinema-hausa",
       "priority": 5
     },
     {
       "name": "eMovies",
-      "isFree": null,
+      "isFree": true,
       "keywords": "emovies -extra",
       "website": "https://www.etv.co.za/",
       "priority": 5
     },
     {
       "name": "eMovies Extra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.etv.co.za/",
       "priority": 5
     },
     {
       "name": "FliekNet",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kyknet.dstv.com/nuus/flieknet-spesiale-fliekkanaal-keer-terug-die-somervakansie",
       "priority": 5
     },
     {
       "name": "Maisha Magic Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://maishamagicmovies.dstv.com/",
       "priority": 5
     },
     {
       "name": "M-Net Movies",
-      "isFree": false,
+      "isFree": true,
       "website": "https://m-net.dstv.com/channel/m-net-movies-1-104",
       "priority": 5
     },
     {
       "name": "M-Net Movies 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://m-net.dstv.com/channel/m-net-movies-2-106",
       "priority": 5
     },
     {
       "name": "M-Net Movies 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://m-net.dstv.com/channel/m-net-movies-3-107",
       "priority": 5
     },
     {
       "name": "M-Net Movies 4",
-      "isFree": false,
+      "isFree": true,
       "website": "https://m-net.dstv.com/channel/m-net-movies-4-108",
       "priority": 5
     },
     {
       "name": "M-Net Movies Men of Action",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MovieRoom",
-      "isFree": null,
+      "isFree": true,
       "website": "https://movieroom.tv/",
       "priority": 5
     },
     {
       "name": "Mzansi Bioskop",
-      "isFree": null,
+      "isFree": true,
       "website": "http://mzansimagic.dstv.com/category/channels/mzansi-bioskop/",
       "priority": 5
     },
     {
       "name": "Novela Magic",
-      "isFree": null,
+      "isFree": true,
       "website": "https://m-net.dstv.com/channel/novela-magic-165",
       "priority": 5
     },
     {
       "name": "Zee Bollymovies",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.zeebollymovies.zeeafrica.tv/",
       "priority": 5
     },
     {
       "name": "M Movies 1",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "M Movies 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "M Movies 3",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "M Movies 4",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
@@ -1271,13 +1271,13 @@
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.natgeotv.com/za",
       "priority": 7
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.natgeotv.com/za/wild",
       "priority": 7
     },
@@ -1303,49 +1303,49 @@
   "News": [
     {
       "name": "BusinessDay",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.businesslive.co.za/multimedia/",
       "priority": 5
     },
     {
       "name": "CNBC",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cnbcafrica.com/",
       "priority": 5
     },
     {
       "name": "eNews Channel",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.enca.com/",
       "priority": 5
     },
     {
       "name": "e.tv News & Sport",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.openview.co.za/channel/open-news",
       "priority": 10
     },
     {
       "name": "Kruiskyk",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kruiskyk.tv/",
       "priority": 5
     },
     {
       "name": "LN24SA",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ln24sa.com/",
       "priority": 5
     },
     {
       "name": "Newzroom Afrika",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.newzroomafrika.tv/",
       "priority": 5
     },
     {
       "name": "People's Weather",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.peoplesweather.com/",
       "priority": 5
     },
@@ -1413,7 +1413,7 @@
     },
     {
       "name": "Arise News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1423,7 +1423,7 @@
     },
     {
       "name": "NDTV 24x7",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1435,43 +1435,43 @@
   "Kids": [
     {
       "name": "Disney Junior",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.disney.co.za/disney-junior/",
       "priority": 5
     },
     {
       "name": "eToonz",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.etv.co.za/",
       "priority": 5
     },
     {
       "name": "Kiddiwinks",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.africaxp.com/",
       "priority": 5
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nickelodeonafrica.com/",
       "priority": 5
     },
     {
       "name": "Nick Jr.",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nickelodeonafrica.com/",
       "priority": 5
     },
     {
       "name": "Nicktoons",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nickelodeonafrica.com/micro/nicktoons/qzj5mr",
       "priority": 5
     },
     {
       "name": "Txillo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1481,60 +1481,60 @@
     },
     {
       "name": "Baby TV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Disney Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DreamWorks",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Sports": [
     {
       "name": "ESPN 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://africa.espn.com/",
       "priority": 10
     },
     {
       "name": "ESPN",
-      "isFree": false,
+      "isFree": true,
       "website": "https://africa.espn.com/",
       "priority": 10
     },
     {
       "name": "Fight Night",
-      "isFree": null,
+      "isFree": true,
       "website": "https://video.premiumfree.tv/?section=sportssection",
       "priority": 5
     },
     {
       "name": "Gallop",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.galloptv.co.za/",
       "priority": 5
     },
     {
       "name": "Kiron Dog Race",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kironinteractive.com/",
       "priority": 5
     },
     {
       "name": "Kiron Fast League",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kironinteractive.com/",
       "priority": 5
     },
     {
       "name": "Racing 240",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.4racing.tv/",
       "priority": 5
     },
@@ -1546,255 +1546,255 @@
     },
     {
       "name": "Sports Connect",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.africaxp.com/",
       "priority": 10
     },
     {
       "name": "SuperSport Action",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport Blitz",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport Cricket",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport CSN",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport ESPN",
-      "isFree": false,
+      "isFree": true,
       "keywords": "supersport espn -2",
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport ESPN 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport Football",
-      "isFree": false,
+      "isFree": true,
       "keywords": "supersport football -plus",
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport Football Plus",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport GINX",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport Golf",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport Grandstand",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport LaLiga",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport Maximo",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport Maximo 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport Maximo 360",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport Motorsport",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport OTT",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport OTT 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport OTT 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport OTT 4",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport OTT 5",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport OTT 6",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport OTT 7",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport OTT 8",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport Play",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport Premier League",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport PSL",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport Rugby",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport Schools",
-      "isFree": false,
+      "isFree": true,
       "website": "http://supersportschools.com/",
       "priority": 10
     },
     {
       "name": "SuperSport Select",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport Select 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport Tennis",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport Variety",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport Variety 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport Variety 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "SuperSport Variety 4",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.com/",
       "priority": 10
     },
     {
       "name": "Tellytrack",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tellytrack.com/",
       "priority": 5
     },
     {
       "name": "Tellytrack 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tellytrack.com/",
       "priority": 5
     },
     {
       "name": "Tellytrack 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tellytrack.com/",
       "priority": 5
     },
     {
       "name": "Tellytrack 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tellytrack.com/",
       "priority": 5
     },
     {
       "name": "W-Sport",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.w-sport.com/",
       "priority": 10
     },
@@ -1806,22 +1806,22 @@
     },
     {
       "name": "beIN Sports",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SPOTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SuperSport Variety 1",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "PSL",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],

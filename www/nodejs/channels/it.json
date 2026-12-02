@@ -2,28 +2,28 @@
   "Entertainment": [
     {
       "name": "20 Mediaset",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "AB",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Alto Adige",
-      "isFree": null,
+      "isFree": true,
       "keywords": "alto adige tv | altoadige tv",
       "priority": 5
     },
     {
       "name": "Amuse Animation",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Antenna Tre Veneto",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -33,12 +33,12 @@
     },
     {
       "name": "Azzurra",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Big Name",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -48,7 +48,7 @@
     },
     {
       "name": "Brescia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -63,17 +63,17 @@
     },
     {
       "name": "CBL Classic",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CG Entertainment",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CafeTV 24",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -117,118 +117,118 @@
     },
     {
       "name": "Carina",
-      "isFree": null,
+      "isFree": true,
       "keywords": "carina tv | carinatv",
       "priority": 5
     },
     {
       "name": "Cartoonito",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Classical Harmony",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cusano Italia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cusano",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Deejay",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Donna",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Elive TV Brescia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Entella",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Esperia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Euro",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "FM ITALIA",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Focus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Food Network",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Giallo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Gold 78",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HGTV Italia",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HSE 24",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Hilando Fino",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Humanity",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Icaro",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Iris",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Italia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mediaset.it",
       "priority": 5
     },
@@ -240,135 +240,135 @@
     },
     {
       "name": "Iunior",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kiss Kiss Napoli",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kiss Kiss",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "La 5",
-      "isFree": null,
+      "isFree": true,
       "keywords": "la 5 | la5",
       "priority": 5
     },
     {
       "name": "La C",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "La TR3 Marsala",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lira",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lucania",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MMA",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Mecenate",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Mediaset Extra",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Mondo Kids",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Moods",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Motor",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Motor Trend",
-      "isFree": null,
+      "isFree": true,
       "keywords": "motor trend | motortrend",
       "priority": 5
     },
     {
       "name": "My Surf",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NSL",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Napoli Canale 21",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Parole di Vita",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "People are Awesome",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Primocanale",
-      "isFree": null,
+      "isFree": true,
       "keywords": "primocanale -italia",
       "priority": 5
     },
     {
       "name": "Primocanale Itália",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "R101",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RDS Social",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RMK TV Sciacca",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTC Telecalabria",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -378,39 +378,39 @@
     },
     {
       "name": "RTP",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rtp.pt",
       "priority": 5
     },
     {
       "name": "RTTR TV Trento",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTTR Trento",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTV San Marino",
-      "isFree": null,
+      "isFree": true,
       "keywords": "rtv san marino -sport",
       "priority": 5
     },
     {
       "name": "RTV Sport",
-      "isFree": null,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "RTV 38",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rai",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -441,7 +441,6 @@
     },
     {
       "name": "Rai Premium",
-      "isFree": true,
       "priority": 5
     },
     {
@@ -466,18 +465,18 @@
     },
     {
       "name": "Real Time",
-      "isFree": false,
+      "isFree": true,
       "keywords": "real time -italia -it",
       "priority": 5
     },
     {
       "name": "Real Time Italia",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ReggioTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -508,165 +507,165 @@
     },
     {
       "name": "Retemia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Retesole Lazio",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Reteveneta",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sardegna Uno",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Senato",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Siena",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sophia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Spike",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sportitalia",
-      "isFree": null,
+      "isFree": true,
       "keywords": "sportitalia -24 -motori -solocalcio",
       "priority": 10
     },
     {
       "name": "Sportitalia 24",
-      "isFree": null,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Sportitalia Motori",
-      "isFree": null,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Sportitalia Solocalcio",
-      "isFree": null,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Spotlight",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stereo 5",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Studio 100 Puglia",
-      "isFree": null,
+      "isFree": true,
       "shortName": "S1P",
       "priority": 5
     },
     {
       "name": "Super",
-      "isFree": null,
+      "isFree": true,
       "keywords": "super -j -tv -teramo -oristano | super tv",
       "priority": 5
     },
     {
       "name": "Super J TV Teramo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Super TV Oristano",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Supertoons",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TG Norba 24",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TGCOM 24",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TLN Tele Lazio Nord",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TRM",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TRM h24 Basilicata",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Luna",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Qui",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Sei",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Shows",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV UNO",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV7 Azzurra",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV7 Benevento",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV7 Triveneta",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -676,429 +675,429 @@
     },
     {
       "name": "TVL",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TVRS",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tele Abruzzo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tele Diogene",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tele Liguria Sud",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tele Milano",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tele Pavia",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tele pavia | telepavia",
       "priority": 5
     },
     {
       "name": "Tele Pegaso Catania",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tele Pordenone",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tele pordenone | telepordenone",
       "priority": 5
     },
     {
       "name": "Tele Quattro",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tele Studio Modena",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TeleArena",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TeleBoario",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TeleFormula",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TeleGenova",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TeleMia",
-      "isFree": null,
+      "isFree": true,
       "keywords": "telemia -extra",
       "priority": 5
     },
     {
       "name": "TeleMia Extra",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TeleTerni",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TeleTusciaSabina 2000",
-      "isFree": null,
+      "isFree": true,
       "shortName": "T 2",
       "priority": 5
     },
     {
       "name": "TeleVenezia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TeleVideo Agrigento",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Telebelluno",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tele Chiara",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tele chiara | telechiara",
       "shortName": "Telechiara",
       "priority": 5
     },
     {
       "name": "Telecolor Lombardia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Telecupole",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Telefoggia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Telefriuli",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Telegranda",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Teleliberta",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Telemolise",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Telenord",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Telenuova",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Telesud Trapani",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Teleticino",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Teletricolore",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Teletubbies",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tevere",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Top Crime",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Top Crimine",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Top Series",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Trentino",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Umbria",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "VH1 Italia",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vera",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Video Brescia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Video Calabria",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Videolina",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Videonovara",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Videostar Canale 193",
-      "isFree": null,
+      "isFree": true,
       "shortName": "VC",
       "priority": 5
     },
     {
       "name": "Vuemme",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Wine",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Yvii TV Sicilia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "teleMonteneve",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "12 TV Parma",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.12tvparma.it/",
       "priority": 5
     },
     {
       "name": "50 Canale",
-      "isFree": null,
+      "isFree": true,
       "website": "https://50canale.tv/",
       "priority": 5
     },
     {
       "name": "7 Gold",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.my7.tv/",
       "priority": 5
     },
     {
       "name": "A2i",
-      "isFree": null,
+      "isFree": true,
       "website": "https://a2itv.com/",
       "priority": 5
     },
     {
       "name": "ABC",
-      "isFree": null,
+      "isFree": true,
       "website": "https://abctv.it/",
       "priority": 5
     },
     {
       "name": "Agrigento",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.televideoagrigento.tv/",
       "priority": 5
     },
     {
       "name": "Air Italia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Alma",
-      "isFree": null,
+      "isFree": true,
       "website": "https://almamediaitalia.it/televisione/",
       "priority": 5
     },
     {
       "name": "Antenna 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://players.fluidstream.it/Antenna2TV/",
       "priority": 5
     },
     {
       "name": "Antenna Sicilia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.lasiciliaweb.it/live-antennasicilia/",
       "priority": 5
     },
     {
       "name": "Antenna Sud",
-      "isFree": null,
+      "isFree": true,
       "keywords": "antenna sud -extra",
       "website": "https://www.antennasud.com/streaming/",
       "priority": 5
     },
     {
       "name": "Antenna Sud Extra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.antennasud.com/streaming-92/",
       "priority": 5
     },
     {
       "name": "Antenna Tre",
-      "isFree": null,
+      "isFree": true,
       "keywords": "antenna tre -veneto",
       "website": "https://antennatre.medianordest.it/",
       "priority": 5
     },
     {
       "name": "Apulia Web",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.apuliawebtv.it/",
       "priority": 5
     },
     {
       "name": "Arezzo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.arezzotv.it/",
       "priority": 5
     },
     {
       "name": "Bella Liguria",
-      "isFree": null,
+      "isFree": true,
       "website": "https://player.zerounocast.it/playerbellaliguria.html",
       "priority": 5
     },
     {
       "name": "Bella",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bellaradio.it/",
       "priority": 5
     },
     {
       "name": "Bergamo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bergamotv.it/",
       "priority": 5
     },
     {
       "name": "BFC Forbes",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bfcvideo.com/category/forbes/",
       "priority": 5
     },
     {
       "name": "Bike",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bikechannel.it/",
       "priority": 5
     },
     {
       "name": "Blaze",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.blazetv.it/",
       "priority": 5
     },
     {
       "name": "Bom",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bomchannel.it/",
       "priority": 5
     },
     {
       "name": "Brindiamo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Caccia e Pesca",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cacciaepesca.tv/",
       "priority": 5
     },
     {
       "name": "Calabria",
-      "isFree": null,
+      "isFree": true,
       "website": "https://calabriatv.it/",
       "priority": 5
     },
     {
       "name": "Cam Tele 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.camtele3tv.it/",
       "priority": 5
     },
@@ -1176,13 +1175,13 @@
     },
     {
       "name": "Capri Casino",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.capri.tv/",
       "priority": 5
     },
     {
       "name": "Capri Fashion",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.retecapri.it/",
       "priority": 5
     },
@@ -1194,7 +1193,7 @@
     },
     {
       "name": "Channel 24",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1206,156 +1205,156 @@
     },
     {
       "name": "Class TV Moda",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvmoda.it/",
       "priority": 5
     },
     {
       "name": "Comedy Central",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.comedycentral.it/",
       "priority": 5
     },
     {
       "name": "Corallo Sat",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.corallo.org/",
       "priority": 5
     },
     {
       "name": "Deluxe 139",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Discovery",
-      "isFree": false,
+      "isFree": true,
       "website": "https://discoverychannel.it/",
       "priority": 7
     },
     {
       "name": "DI.TV 80",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.di-tv.net/diretta-streaming/ditv-80/",
       "priority": 5
     },
     {
       "name": "Di.TV 92",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.di-tv.net/diretta-streaming/streaming-di-tv-92/",
       "priority": 5
     },
     {
       "name": "DMAX",
-      "isFree": false,
+      "isFree": true,
       "keywords": "dmax -it",
       "website": "https://dmax.it/",
       "priority": 5
     },
     {
       "name": "E!",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.eonline.com/",
       "priority": 5
     },
     {
       "name": "Emilia-Romagna 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.modenaindiretta.it/",
       "priority": 5
     },
     {
       "name": "Epiqa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Espansione",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Extra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.extratv.it/",
       "priority": 5
     },
     {
       "name": "Fano",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.fanotv.it/",
       "priority": 5
     },
     {
       "name": "Fire",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "FM",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.fmtv.live/streaming/",
       "priority": 5
     },
     {
       "name": "FOX",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.foxtv.it/",
       "priority": 5
     },
     {
       "name": "Gambero Rosso",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.gamberorosso.it/",
       "priority": 5
     },
     {
       "name": "Genius 240",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vaughn.live/geniussrl",
       "priority": 5
     },
     {
       "name": "Gold",
-      "isFree": null,
+      "isFree": true,
       "keywords": "gold tv -sat",
       "website": "https://www.goldtv.it/",
       "priority": 5
     },
     {
       "name": "Gold TV Sat",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.grupposciscione.it/gold-tv-sat/",
       "priority": 5
     },
     {
       "name": "GO-TV Canale 163",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.go-tv.org/it/",
       "priority": 5
     },
     {
       "name": "Granducato",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.telegranducato.it/live-tv/",
       "priority": 5
     },
     {
       "name": "GRP VERATV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://grp.it/diretta/",
       "priority": 5
     },
     {
       "name": "HGTV",
-      "isFree": false,
+      "isFree": true,
       "keywords": "hgtv -italia",
       "website": "https://homegardentv.it/",
       "priority": 5
     },
     {
       "name": "Il 13",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.iltredici.it/",
       "priority": 5
     },
@@ -1366,18 +1365,18 @@
     },
     {
       "name": "Italian Fishing",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.italianfishingtv.it/",
       "priority": 5
     },
     {
       "name": "La4 Italia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "LA 7",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.la7.it/",
       "priority": 5
     },
@@ -1395,156 +1394,156 @@
     },
     {
       "name": "La 9",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.la9.it/",
       "priority": 5
     },
     {
       "name": "Lab",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.labtv.net/",
       "priority": 5
     },
     {
       "name": "LaC On Air",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.lacplay.it/dirette/lac-onair/",
       "priority": 5
     },
     {
       "name": "La F",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "La Nuova",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.lanuova.net/la-nuova-tv/",
       "priority": 5
     },
     {
       "name": "La Tr 3",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lazio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.laziotv.it/",
       "priority": 5
     },
     {
       "name": "Le Cronache",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.lecronache.info/diretta/",
       "priority": 5
     },
     {
       "name": "Life 120",
-      "isFree": null,
+      "isFree": true,
       "website": "https://life120.it/",
       "priority": 5
     },
     {
       "name": "Lombardia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.lombardiatv.com/",
       "priority": 5
     },
     {
       "name": "Love in Venice",
-      "isFree": null,
+      "isFree": true,
       "website": "https://live-tv-channels.org/livetv/love-in-venice-live-stream",
       "priority": 5
     },
     {
       "name": "Luna",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.teleliguriasud.it/diretta-lunatv/",
       "priority": 5
     },
     {
       "name": "MarcoPolo Travel",
-      "isFree": null,
+      "isFree": true,
       "website": "https://marcopolo.tv/",
       "priority": 5
     },
     {
       "name": "MEDIA 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://media24tv.it/",
       "priority": 5
     },
     {
       "name": "Mediaset Extra 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mediasetplay.mediaset.it/mediasetextra",
       "priority": 5
     },
     {
       "name": "Mediaset Italia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mediasetitalia.com/",
       "priority": 5
     },
     {
       "name": "MediaText",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mediatext.it/",
       "priority": 5
     },
     {
       "name": "Media",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.media-tv.it/",
       "priority": 5
     },
     {
       "name": "MediterraniaTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mediterraneatv.it/",
       "priority": 5
     },
     {
       "name": "Milanow",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mediapason.it/milanow/",
       "priority": 5
     },
     {
       "name": "Motori",
-      "isFree": null,
+      "isFree": true,
       "website": "https://motori.tv/",
       "priority": 5
     },
     {
       "name": "MS",
-      "isFree": null,
+      "isFree": true,
       "website": "http://mschannel.tv/",
       "priority": 5
     },
     {
       "name": "MS Motor",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.msmotor.tv/",
       "priority": 5
     },
     {
       "name": "MTV",
-      "isFree": false,
+      "isFree": true,
       "keywords": "mtv -music",
       "website": "https://www.mtv.it/",
       "priority": 5
     },
     {
       "name": "NewSignal",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.newsignal.it/",
       "priority": 5
     },
     {
       "name": "NoiTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.noitv.it/live/",
       "priority": 5
     },
@@ -1557,30 +1556,30 @@
     },
     {
       "name": "NTN",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nuovatvnazionale.it/",
       "priority": 5
     },
     {
       "name": "Nuova TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nuovatv.net/",
       "priority": 5
     },
     {
       "name": "Nuova TV 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nuovatv.net/",
       "priority": 5
     },
     {
       "name": "Odeon 24",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Onda",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ondatv.it/",
       "priority": 5
     },
@@ -1592,53 +1591,53 @@
     },
     {
       "name": "Otto",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ottochannel.tv/",
       "priority": 5
     },
     {
       "name": "Paradise",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Partenope",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.partenope.tv/",
       "priority": 5
     },
     {
       "name": "Passione Lotto",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Peer TV Alto Adige",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.peer.tv/it",
       "priority": 5
     },
     {
       "name": "Peer TV South Tyrol",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.peer.tv/en",
       "priority": 5
     },
     {
       "name": "Peer TV Sudtirol",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.peer.tv/",
       "priority": 5
     },
     {
       "name": "Pesca e Caccia",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cacciaepesca.tv/pesca/",
       "priority": 5
     },
     {
       "name": "Premium Stories",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1649,7 +1648,7 @@
     },
     {
       "name": "PrimAntenna",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.primantenna.tv/",
       "priority": 5
     },
@@ -1674,42 +1673,42 @@
     },
     {
       "name": "Promovideo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.promovideotv.com/",
       "priority": 5
     },
     {
       "name": "Quadrifoglio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.quadrifogliotv.it/",
       "priority": 5
     },
     {
       "name": "Quarto Canale Flegreo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Radio Cusano Italia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://cusanoitaliatv.it/",
       "priority": 5
     },
     {
       "name": "Radio Norba",
-      "isFree": null,
+      "isFree": true,
       "website": "https://radionorba.it/",
       "priority": 5
     },
     {
       "name": "Radio Roma Television",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.radioroma.it/diretta-radio-roma-television/",
       "priority": 5
     },
     {
       "name": "Radio Ticino",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1738,7 +1737,7 @@
     },
     {
       "name": "Rainbow",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1761,13 +1760,13 @@
     },
     {
       "name": "RDS Relax",
-      "isFree": false,
+      "isFree": true,
       "website": "https://rdsrelax.it/",
       "priority": 5
     },
     {
       "name": "Rei",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.reitv.it/live_tv.html",
       "priority": 5
     },
@@ -1791,7 +1790,7 @@
     },
     {
       "name": "Retecapri",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.retecapri.it/",
       "priority": 5
     },
@@ -1803,7 +1802,7 @@
     },
     {
       "name": "ReteSette",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rete7.cloud/",
       "priority": 5
     },
@@ -1815,25 +1814,25 @@
     },
     {
       "name": "Roma TV 82",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.grupposciscione.it/",
       "priority": 5
     },
     {
       "name": "Rossini",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rossinitv.it/",
       "priority": 5
     },
     {
       "name": "RTC Quarta Rete",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rtcquartarete.it",
       "priority": 5
     },
     {
       "name": "RTI Canale 14",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rticalabria.tv/",
       "priority": 5
     },
@@ -1845,20 +1844,20 @@
     },
     {
       "name": "RTV Ilirida",
-      "isFree": null,
+      "isFree": true,
       "keywords": "rtv ilirida -music",
       "website": "http://radioilirida.it/home/",
       "priority": 5
     },
     {
       "name": "S",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.soveratounotv.net/diretta-tv/",
       "priority": 5
     },
     {
       "name": "Sardegna",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sardegna1.it/",
       "priority": 5
     },
@@ -1869,60 +1868,60 @@
     },
     {
       "name": "Seila",
-      "isFree": null,
+      "isFree": true,
       "website": "https://seilatv.tv/",
       "priority": 5
     },
     {
       "name": "Sesta Rete",
-      "isFree": null,
+      "isFree": true,
       "website": "https://sestarete.tv.it/",
       "priority": 5
     },
     {
       "name": "Sfera",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sharing",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sharingtv.it/index.html#Diretta",
       "priority": 5
     },
     {
       "name": "Sicilia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.lyngsat.com/logo/tv/ss/sicilia_tv_it.png",
       "priority": 5
     },
     {
       "name": "Sisal TV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sisal.com/",
       "priority": 5
     },
     {
       "name": "Sisal TV 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sisal.com/",
       "priority": 5
     },
     {
       "name": "Sisal TV 3",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sisal.com/",
       "priority": 5
     },
     {
       "name": "Sisal TV 4",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sisal.com/",
       "priority": 5
     },
     {
       "name": "Sisal TV 5",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sisal.com/",
       "priority": 5
     },
@@ -1934,387 +1933,387 @@
     },
     {
       "name": "Sky Atlantic",
-      "isFree": false,
+      "isFree": true,
       "keywords": "sky atlantic -maratone",
       "website": "http://skyatlantic.sky.it/",
       "priority": 5
     },
     {
       "name": "Sky Atlantic Maratone",
-      "isFree": false,
+      "isFree": true,
       "website": "http://skyatlantic.sky.it/",
       "priority": 5
     },
     {
       "name": "Sky Investigation",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.it/",
       "priority": 5
     },
     {
       "name": "Sky Serie Anime",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.it/",
       "priority": 5
     },
     {
       "name": "Sky Uno",
-      "isFree": false,
+      "isFree": true,
       "keywords": "sky uno -vetrina",
       "website": "http://skyuno.sky.it/skyuno/",
       "priority": 5
     },
     {
       "name": "Sky Uno Vetrina",
-      "isFree": false,
+      "isFree": true,
       "website": "http://skyuno.sky.it/skyuno/",
       "priority": 5
     },
     {
       "name": "SNAI Virtuali",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SNAI Virtuali 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SNAI Virtuali 3",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SNAI Virtuali 8",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ST Europe",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.globusmagazine.it/st-europe-channel-radiotelevision/",
       "priority": 5
     },
     {
       "name": "Super Six",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.supersixtv.net/",
       "priority": 5
     },
     {
       "name": "T 9",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.grupposciscione.it/t9-2/",
       "priority": 5
     },
     {
       "name": "Taurianova",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.taurianovatv.it/",
       "priority": 5
     },
     {
       "name": "TCI",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tci-italia.it/",
       "priority": 5
     },
     {
       "name": "Tele A",
-      "isFree": null,
+      "isFree": true,
       "website": "https://palpro.it/telea/",
       "priority": 5
     },
     {
       "name": "Teleacras",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.teleacras.it/",
       "priority": 5
     },
     {
       "name": "Telebari",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.telebari.it/diretta-tv",
       "priority": 5
     },
     {
       "name": "Telecity Liguria",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.telecity.it/canali/telecity-liguria/",
       "priority": 5
     },
     {
       "name": "Telecity Lombardia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.telecity.it/canali/telecity-lombardia/",
       "priority": 5
     },
     {
       "name": "Telecity Piemonte",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.telecity.it/canali/telecity-piemonte/",
       "priority": 5
     },
     {
       "name": "Telecity Valle d'Aosta",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.telecity.it/canali/telecity-valle-daosta/",
       "priority": 5
     },
     {
       "name": "Tele Clusone",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.teleclusone.com/",
       "priority": 5
     },
     {
       "name": "Tele Costa Smeralda",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.telecostasmeralda.tv/",
       "priority": 5
     },
     {
       "name": "Teleiblea 89",
-      "isFree": null,
+      "isFree": true,
       "website": "https://reteiblea.it/streaming/",
       "priority": 5
     },
     {
       "name": "TeleJonio",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.telejonio.com/",
       "priority": 5
     },
     {
       "name": "Telelombardia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TeleMajg",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.telemajg.com/",
       "priority": 5
     },
     {
       "name": "Telemantova",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.telemantova.it/",
       "priority": 5
     },
     {
       "name": "TeleMistretta",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.telemistretta.it/",
       "priority": 5
     },
     {
       "name": "Tele Moda",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Telemontecarlo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Telenorba",
-      "isFree": null,
+      "isFree": true,
       "website": "https://norbaonline.it/",
       "priority": 5
     },
     {
       "name": "TeleNordest",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Telenova",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tele One 16",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mediaoneonline.it/diretta/",
       "priority": 5
     },
     {
       "name": "TeleRama",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.trnews.it/",
       "priority": 5
     },
     {
       "name": "TeleReggio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.reggionline.com/telereggio-streaming-diretta/",
       "priority": 5
     },
     {
       "name": "Teleregione",
-      "isFree": null,
+      "isFree": true,
       "keywords": "teleregione -live",
       "website": "https://www.teleregionecolor.com/teleregione-live-stream/",
       "priority": 5
     },
     {
       "name": "Teleregione Live",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.teleregionelive.it/streaming/",
       "priority": 5
     },
     {
       "name": "Teleromagna",
-      "isFree": null,
+      "isFree": true,
       "website": "https://teleromagna.it/it/live/teleromagna",
       "priority": 5
     },
     {
       "name": "Tele Roma Uno",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.teleromauno.com/",
       "priority": 5
     },
     {
       "name": "Telesardegna",
-      "isFree": null,
+      "isFree": true,
       "website": "https://telesardegna.it/",
       "priority": 5
     },
     {
       "name": "Telesirio Web",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.telesirio.it/",
       "priority": 5
     },
     {
       "name": "Telestense",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.telestense.it/",
       "priority": 5
     },
     {
       "name": "Telesud",
-      "isFree": null,
+      "isFree": true,
       "keywords": "telesud -trapani",
       "website": "http://www.telesud.it/",
       "priority": 5
     },
     {
       "name": "Teletruria",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.teletruria.it/",
       "priority": 5
     },
     {
       "name": "Teleuniverso",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.teleuniverso.it/diretta-streaming/",
       "priority": 5
     },
     {
       "name": "Televallo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.televallo.it/",
       "priority": 5
     },
     {
       "name": "Ten",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tenonline.tv/diretta-tv/#gsc.tab=0",
       "priority": 5
     },
     {
       "name": "TLT Molise",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tltmolise.it/",
       "priority": 5
     },
     {
       "name": "Top Calcio 24",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.mediapason.it/topcalcio24/",
       "priority": 5
     },
     {
       "name": "Top Planet",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mediapason.it/top-planet/",
       "priority": 5
     },
     {
       "name": "TRC Bologna",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bolognaindiretta.it/trc-bologna/",
       "priority": 5
     },
     {
       "name": "TRC Modena",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bolognaindiretta.it/trc-modena/",
       "priority": 5
     },
     {
       "name": "Tremedia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tremedia.it/",
       "priority": 5
     },
     {
       "name": "TRG Media",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.trgmedia.it/",
       "priority": 5
     },
     {
       "name": "TriS",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.teletris.it/",
       "priority": 5
     },
     {
       "name": "TRM h 24",
-      "isFree": null,
+      "isFree": true,
       "keywords": "trm h24 -basilicata",
       "website": "https://www.trmtv.it/",
       "priority": 5
     },
     {
       "name": "TSN Lecco",
-      "isFree": false,
+      "isFree": true,
       "website": "https://radiotsn.tv/tsn-lecco-live/",
       "priority": 5
     },
     {
       "name": "TSN Visual Radio",
-      "isFree": false,
+      "isFree": true,
       "website": "https://radiotsn.tv/tsn-visual-radio/",
       "priority": 5
     },
     {
       "name": "TT24 Teletutto",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.teletutto.it/in_diretta/12556.html",
       "priority": 5
     },
     {
       "name": "TT2 Teletutto",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.teletutto.it/in_diretta/12550.html",
       "priority": 5
     },
     {
       "name": "TT Teletutto",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.teletutto.it/in_diretta/",
       "priority": 5
     },
     {
       "name": "TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.1web.tv/",
       "priority": 5
     },
@@ -2332,143 +2331,143 @@
     },
     {
       "name": "TV Campane",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv.tvcampane.com/",
       "priority": 5
     },
     {
       "name": "TV Campane 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv.tvcampane.com/",
       "priority": 5
     },
     {
       "name": "TV Prato",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvprato.it/",
       "priority": 5
     },
     {
       "name": "TV Qui Modena",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Yes Italia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "UniNettuno University",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.uninettuno.tv/",
       "priority": 5
     },
     {
       "name": "Unire Blu",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.unire.gov.it/",
       "priority": 5
     },
     {
       "name": "Unire Sat",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.unire.gov.it/",
       "priority": 5
     },
     {
       "name": "Unire",
-      "isFree": null,
+      "isFree": true,
       "keywords": "unire tv -1 -2",
       "website": "http://www.unire.gov.it/",
       "priority": 5
     },
     {
       "name": "Unire TV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.unire.gov.it/",
       "priority": 5
     },
     {
       "name": "Unire TV 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.unire.gov.it/",
       "priority": 5
     },
     {
       "name": "Uno 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://uno4.it/diretta/",
       "priority": 5
     },
     {
       "name": "Value 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.value24.tv/",
       "priority": 5
     },
     {
       "name": "Video 33",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.video33.it/",
       "priority": 5
     },
     {
       "name": "Video Italia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://web.archive.org/web/20081205021909/http://www.videoitalia.it/",
       "priority": 5
     },
     {
       "name": "Videolina Sardegna",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Video Mediterraneo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.videomediterraneo.it/live/",
       "priority": 5
     },
     {
       "name": "VideoRegione",
-      "isFree": null,
+      "isFree": true,
       "website": "https://videoregione.it/",
       "priority": 5
     },
     {
       "name": "VideoTouring",
-      "isFree": null,
+      "isFree": true,
       "website": "https://progettotouring.it/videotouring/",
       "priority": 5
     },
     {
       "name": "Well",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.welltv.eu/",
       "priority": 5
     },
     {
       "name": "Zelig",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.areazelig.it/",
       "priority": 5
     },
     {
       "name": "CarinaTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.carinatv.it/",
       "priority": 5
     },
     {
       "name": "Italia2TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.italia2tv.it/",
       "priority": 5
     },
     {
       "name": "Telepavia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2483,113 +2482,113 @@
     },
     {
       "name": "tvN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BBC Earth",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Discovery Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lifetime",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "R101 TV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Music Videos": [
     {
       "name": "Company",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Euro Indie Music Chart",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Video Rola",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "m2o",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "7 RadioVisione",
-      "isFree": null,
+      "isFree": true,
       "website": "https://radio7note.com/",
       "priority": 5
     },
     {
       "name": "7 YOU & ME",
-      "isFree": null,
+      "isFree": true,
       "website": "https://radioyoume.com",
       "priority": 5
     },
     {
       "name": "Babayaga",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.babayaga.fun/",
       "priority": 5
     },
     {
       "name": "Classica",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.mondoclassica.it/",
       "priority": 5
     },
     {
       "name": "Lombardia Radio",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.lombardiaradiotv.it/",
       "priority": 5
     },
     {
       "name": "Mojito",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.mojitotv.it/",
       "priority": 5
     },
     {
       "name": "MTV Music",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.mtv.it/",
       "priority": 5
     },
     {
       "name": "Otto FM",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ottofm.com/",
       "priority": 5
     },
     {
       "name": "Radio Adige",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.radioadige.tv/",
       "priority": 5
     },
     {
       "name": "Radio Bruno",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.radiobruno.it/radio-bruno-tv/",
       "priority": 5
     },
@@ -2601,7 +2600,7 @@
     },
     {
       "name": "Radiofreccia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://play.rtl.it/live/17/radiofreccia-radiovisione/",
       "priority": 5
     },
@@ -2619,31 +2618,31 @@
     },
     {
       "name": "Radiolina",
-      "isFree": null,
+      "isFree": true,
       "website": "https://radiolina.it/",
       "priority": 5
     },
     {
       "name": "Radio Marte",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.radiomarte.it/marte/radio-marte-tv/",
       "priority": 5
     },
     {
       "name": "Radio Millenium",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.radiomillennium.it/streaming/streaming-radiomillenniumtv",
       "priority": 5
     },
     {
       "name": "RadioMusica",
-      "isFree": null,
+      "isFree": true,
       "website": "https://radiomusicatv.it/",
       "priority": 5
     },
     {
       "name": "Radio Parsifal Radio Visione",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.parsifal.it/desktop/",
       "priority": 5
     },
@@ -2679,38 +2678,38 @@
     },
     {
       "name": "RTV Ilirida Music",
-      "isFree": null,
+      "isFree": true,
       "website": "http://radioilirida.it/home/",
       "priority": 5
     },
     {
       "name": "Sky Classica",
-      "isFree": false,
+      "isFree": true,
       "website": "https://skymedia.it/canali/classica/",
       "priority": 5
     },
     {
       "name": "SL 48",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sl48.tv/web/home.asp",
       "priority": 5
     },
     {
       "name": "Studio 7",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.radiostudio7.net/tv",
       "priority": 5
     },
     {
       "name": "VH",
-      "isFree": null,
+      "isFree": true,
       "keywords": "vh1 -italia",
       "website": "https://www.mtv.it/topic/vh1",
       "priority": 5
     },
     {
       "name": "Zerouno TV Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2733,7 +2732,7 @@
     },
     {
       "name": "Class CNBC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2760,52 +2759,52 @@
     },
     {
       "name": "Sky TG 24",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TSN Tele Sondrio News",
-      "isFree": false,
+      "isFree": true,
       "keywords": "tsn tele sondrio news | tsn telesondrio news",
       "priority": 5
     },
     {
       "name": "TV7 News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tele Sondrio News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "A 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://antennatre.medianordest.it/live/",
       "priority": 5
     },
     {
       "name": "Adnkronos",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.adnkronos.com/",
       "priority": 5
     },
     {
       "name": "ByoBlu",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.byoblu.com/diretta-tv/",
       "priority": 5
     },
     {
       "name": "CalabriaUno",
-      "isFree": null,
+      "isFree": true,
       "website": "https://calabriauno.news/",
       "priority": 5
     },
     {
       "name": "Etna Espresso",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.radioetnaespresso.com/",
       "priority": 5
     },
@@ -2817,97 +2816,97 @@
     },
     {
       "name": "Giornale Radio News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://giornaleradio.fm/canali-tv/giornale-radio-news-tv",
       "priority": 5
     },
     {
       "name": "Giornale Radio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://giornaleradio.fm/canali-tv/giornaleradio-tv",
       "priority": 5
     },
     {
       "name": "Info Media News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://infomedianews.com/",
       "priority": 5
     },
     {
       "name": "LaC News 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.lacplay.it/dirette/lac-news24/",
       "priority": 5
     },
     {
       "name": "La Grande Italia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://grandeitaliatv.wordpress.com/",
       "priority": 5
     },
     {
       "name": "L'altro Corriere",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.laltrocorriere.it/",
       "priority": 5
     },
     {
       "name": "Minformo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.minformo.tv/",
       "priority": 5
     },
     {
       "name": "Pop Economy",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.popeconomy.tv/",
       "priority": 5
     },
     {
       "name": "Radio Roma News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.radioroma.it/",
       "priority": 5
     },
     {
       "name": "Sky Meteo 24",
-      "isFree": false,
+      "isFree": true,
       "website": "https://meteo.sky.it",
       "priority": 5
     },
     {
       "name": "Sky TG24 Eventi",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tg24.sky.it/",
       "priority": 5
     },
     {
       "name": "Sky TG24 Primo Piano",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tg24.sky.it/",
       "priority": 5
     },
     {
       "name": "Sky TG24 Rassegne",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tg24.sky.it/",
       "priority": 5
     },
     {
       "name": "TCF",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tcftv.it/",
       "priority": 5
     },
     {
       "name": "Telegela 647",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.quotidianodigela.it/telegela/",
       "priority": 5
     },
     {
       "name": "Telejato",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.telejato.it/",
       "priority": 5
     },
@@ -2925,7 +2924,7 @@
     },
     {
       "name": "Zerouno TV News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2965,7 +2964,7 @@
     },
     {
       "name": "CNBC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2975,7 +2974,7 @@
     },
     {
       "name": "TGCom24",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
@@ -3066,7 +3065,7 @@
   "Education & Culture": [
     {
       "name": "History Lab",
-      "isFree": false,
+      "isFree": true,
       "priority": 7
     },
     {
@@ -3105,26 +3104,26 @@
     },
     {
       "name": "History",
-      "isFree": false,
+      "isFree": true,
       "keywords": "history -lab",
       "website": "https://www.historychannel.it/",
       "priority": 7
     },
     {
       "name": "Nat Geo People",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": true,
       "keywords": "national geographic -wild",
       "website": "http://natgeotv.nationalgeographic.it/",
       "priority": 7
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.natgeowild.it/",
       "priority": 7
     },
@@ -3136,18 +3135,18 @@
     },
     {
       "name": "Sky Adventure",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sky Documentaries",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.it/",
       "priority": 5
     },
     {
       "name": "Sky Nature",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.it/",
       "priority": 5
     },
@@ -3185,370 +3184,363 @@
   "Movies & Series": [
     {
       "name": "Action Movies",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Cine 34",
-      "isFree": null,
       "keywords": "cine 34 | cine34",
       "priority": 5
     },
     {
       "name": "Comedy Movies",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Family Movies",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Minerva Bizzarro Movies",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Minerva Cinema Segreto",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Rai Movie",
-      "isFree": true,
       "keywords": "rai movie",
       "priority": 5
     },
     {
       "name": "AXN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Bizzarro Movies",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cinema Segreto",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Crime + Investigation",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Horror",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Paramount Network",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Premium Action",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Premium Cinema",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Premium Cinema 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Premium Cinema 3",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Premium Crime",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sky Cinema 4K",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tg24.sky.it/spettacolo/skycinema/home.html",
       "priority": 5
     },
     {
       "name": "Sky Cinema Action",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tg24.sky.it/spettacolo/skycinema/home.html",
       "priority": 5
     },
     {
       "name": "Sky Cinema Classics",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tg24.sky.it/spettacolo/skycinema/home.html",
       "priority": 5
     },
     {
       "name": "Sky Cinema Collection",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tg24.sky.it/spettacolo/skycinema/home.html",
       "priority": 5
     },
     {
       "name": "Sky Cinema Comedy",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tg24.sky.it/spettacolo/skycinema/home.html",
       "priority": 5
     },
     {
       "name": "Sky Cinema Drama",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tg24.sky.it/spettacolo/skycinema/home.html",
       "priority": 5
     },
     {
       "name": "Sky Cinema Due",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tg24.sky.it/spettacolo/skycinema/home.html",
       "priority": 5
     },
     {
       "name": "Sky Cinema Family",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tg24.sky.it/spettacolo/skycinema/home.html",
       "priority": 5
     },
     {
       "name": "Sky Cinema Italia",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tg24.sky.it/spettacolo/skycinema/home.html",
       "priority": 5
     },
     {
       "name": "Sky Cinema Mania",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tg24.sky.it/spettacolo/skycinema/home.html",
       "priority": 5
     },
     {
       "name": "Sky Cinema Max",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tg24.sky.it/spettacolo/skycinema/home.html",
       "priority": 5
     },
     {
       "name": "Sky Cinema Romance",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tg24.sky.it/spettacolo/skycinema/home.html",
       "priority": 5
     },
     {
       "name": "Sky Cinema Suspense",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tg24.sky.it/spettacolo/skycinema/home.html",
       "priority": 5
     },
     {
       "name": "Sky Cinema Uno",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tg24.sky.it/spettacolo/skycinema/home.html",
       "priority": 5
     },
     {
       "name": "Sky Crime",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.com/tv/cinema",
       "priority": 5
     },
     {
       "name": "Sky Primafila",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 10",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 11",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 12",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 13",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 14",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 15",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 16",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 17",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 18",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 19",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 2",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 20",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 21",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 22",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 23",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 24",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 25",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 26",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 27",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 28",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 3",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 4",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 5",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 6",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 7",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 8",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Primafila 9",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/offerta-sky/servizi/sky-primafila.html",
       "priority": 5
     },
     {
       "name": "Sky Serie",
-      "isFree": false,
+      "isFree": true,
       "keywords": "sky serie -anime",
       "website": "https://www.sky.it/",
       "priority": 5
     },
     {
       "name": "Twentyseven",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mediasetplay.mediaset.it/27twentyseven",
       "priority": 5
     },
     {
       "name": "Warner",
-      "isFree": null,
+      "isFree": true,
       "website": "https://warnertv.it/",
       "priority": 5
     }
@@ -3556,334 +3548,332 @@
   "Sports": [
     {
       "name": "RTV San Marino Sport",
-      "isFree": null,
       "priority": 10
     },
     {
       "name": "Rete8 Sport",
-      "isFree": null,
       "keywords": "rete 8 sport | rete8 sport",
       "priority": 10
     },
     {
       "name": "ACI Sport",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.acisport.it/",
       "priority": 10
     },
     {
       "name": "Class Horse",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.classhorse.tv/",
       "priority": 5
     },
     {
       "name": "EQUtv",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "GoldBet League",
-      "isFree": null,
+      "isFree": true,
       "website": "https://games.goldbet.it/Providers/MixedProvider/Casino-GenericCasinoMixed",
       "priority": 5
     },
     {
       "name": "GoldBet Racing",
-      "isFree": null,
+      "isFree": true,
       "website": "https://games.goldbet.it/Providers/MixedProvider/Casino-GenericCasinoMixed",
       "priority": 5
     },
     {
       "name": "Horse",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.classhorse.tv/",
       "priority": 5
     },
     {
       "name": "Inter",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.inter.it/it/intertv",
       "priority": 5
     },
     {
       "name": "Lazio Style",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sslazio.it/",
       "priority": 5
     },
     {
       "name": "MadeinBO",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.madeinbo.tv/",
       "priority": 5
     },
     {
       "name": "Milan",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.acmilan.com/",
       "priority": 5
     },
     {
       "name": "Nautical",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nauticalchannel.com/",
       "priority": 5
     },
     {
       "name": "Radio Roma",
-      "isFree": null,
+      "isFree": true,
       "keywords": "radio roma -news -television",
       "website": "https://www.radioroma.it/diretta-radio-roma/",
       "priority": 5
     },
     {
       "name": "Sky Calcio 10",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/",
       "priority": 5
     },
     {
       "name": "Sky Calcio 11",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/",
       "priority": 5
     },
     {
       "name": "Sky Sport 24",
-      "isFree": false,
+      "isFree": true,
       "website": "https://sport.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport 251",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport 252",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport 253",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport 254",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport 255",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport 256",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport 257",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport 258",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport 259",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport 4K",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport Action",
-      "isFree": false,
+      "isFree": true,
       "website": "https://sport.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport Arena",
-      "isFree": false,
+      "isFree": true,
       "website": "https://sport.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport Bar",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport Bar 2",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport Bar 3",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport Basket",
-      "isFree": false,
+      "isFree": true,
       "website": "https://sport.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport Calcio",
-      "isFree": false,
+      "isFree": true,
       "website": "https://sport.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport F",
-      "isFree": false,
+      "isFree": true,
       "website": "http://sport.sky.it/sport/formula1/home.html",
       "priority": 10
     },
     {
       "name": "Sky Sport Football",
-      "isFree": false,
+      "isFree": true,
       "website": "https://sport.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport Golf",
-      "isFree": false,
+      "isFree": true,
       "website": "https://sport.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport Legend",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport Max",
-      "isFree": false,
+      "isFree": true,
       "website": "https://sport.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport Mix",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.de/",
       "priority": 10
     },
     {
       "name": "Sky Sport Moto GP",
-      "isFree": false,
+      "isFree": true,
       "website": "http://sport.sky.it/sport/motogp/",
       "priority": 10
     },
     {
       "name": "Sky Sport Tennis",
-      "isFree": false,
+      "isFree": true,
       "website": "https://sport.sky.it/",
       "priority": 10
     },
     {
       "name": "Sky Sport Uno",
-      "isFree": false,
+      "isFree": true,
       "website": "https://sport.sky.it/",
       "priority": 10
     },
     {
       "name": "SporTVL",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvl.it/it/diretta-sportvl",
       "priority": 10
     },
     {
       "name": "SuperTennis",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.supertennis.tv/",
       "priority": 5
     },
     {
       "name": "TR Sport",
-      "isFree": null,
+      "isFree": true,
       "website": "https://teleromagna.it/it/live/tr-sport",
       "priority": 10
     },
     {
       "name": "Udinese",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.udinesetv.it/",
       "priority": 5
     },
     {
       "name": "Zona DAZN",
-      "isFree": false,
+      "isFree": true,
       "keywords": "zona dazn -2 -3 -4 -5",
       "website": "https://www.dazn.com/en-IT/schedule",
       "priority": 5
     },
     {
       "name": "Zona DAZN 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.dazn.com/en-IT/schedule",
       "priority": 5
     },
     {
       "name": "Zona DAZN 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.dazn.com/en-IT/schedule",
       "priority": 5
     },
     {
       "name": "Zona DAZN 4",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.dazn.com/en-IT/schedule",
       "priority": 5
     },
     {
       "name": "Zona DAZN 5",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.dazn.com/en-IT/schedule",
       "priority": 5
     },
     {
       "name": "beIN Sports",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SPOTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sky Sport NBA",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Solocalcio",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
@@ -4101,7 +4091,7 @@
   "Kids": [
     {
       "name": "BeJoy.kids",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bejoy.kids",
       "priority": 5
     },
@@ -4125,49 +4115,49 @@
     },
     {
       "name": "Boomerang",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.boomerangtv.it/",
       "priority": 5
     },
     {
       "name": "Cartoon Network",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cartoonnetwork.it/",
       "priority": 5
     },
     {
       "name": "DeA Junior",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.deajunior.it/",
       "priority": 5
     },
     {
       "name": "DeA Kids",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.deakids.it/",
       "priority": 5
     },
     {
       "name": "Frisbee",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.frisbeetv.it/",
       "priority": 5
     },
     {
       "name": "K 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.discoveryplus.com/it/channel/k2",
       "priority": 5
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nicktv.it/",
       "priority": 5
     },
     {
       "name": "Nick Jr.",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nickjr.it/",
       "priority": 5
     },
@@ -4178,12 +4168,12 @@
     },
     {
       "name": "Baby TV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Disney Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ]

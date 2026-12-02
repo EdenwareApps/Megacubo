@@ -106,9 +106,12 @@ class Downloads extends EventEmitter {
                     'accept-ranges': 'bytes',
                     'content-type': this.mimes[ext] || 'text/plain',
                     'cache-control': 'max-age=0, no-cache, no-store',
-                    //'content-disposition': 'attachment; filename="' + name + '"',
                     'connection': 'close'
                 }, req);
+                if (parsedUrl.query === 'download') {
+                    // Cross-origin download links rely on the server's attachment header.
+                    resHeaders['content-disposition'] = 'attachment';
+                }
                 if (pathname.match(new RegExp('^https?://'))) {
                     let reqHeaders = {
                         'content-encoding': 'identity'
@@ -280,6 +283,7 @@ class Downloads extends EventEmitter {
             this.map['./' + name] = file
         }
         if (triggerDownload) {
+            url += '?download'
             renderer.ui.emit('download', url, name)
             if(paths.android) {
                 osd.show(lang.FILE_SAVED_ON.format('Download', name), 'fas fa-check-circle', 'downloads', 'normal')

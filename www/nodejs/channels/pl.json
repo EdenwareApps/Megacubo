@@ -2,47 +2,47 @@
   "Entertainment": [
     {
       "name": "4FUN",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Echo 24",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Ezo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sfera",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV K Kujawy",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Kujawy",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Republika",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Torun",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Trwam",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -134,436 +134,436 @@
     },
     {
       "name": "TVT",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tvt -zgorzelec",
       "priority": 5
     },
     {
       "name": "TVT Zgorzelec",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Telewizja Pogranicze",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Telewizja Toruń",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "https://www.toruntv.pl/"
     },
     {
       "name": "Trwam",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "dlaCiebie",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "13 Ulica",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.13ulica.pl/",
       "priority": 5
     },
     {
       "name": "Active Family",
-      "isFree": null,
+      "isFree": true,
       "website": "https://activefamily.pl/",
       "priority": 5
     },
     {
       "name": "Adventure",
-      "isFree": null,
+      "isFree": true,
       "website": "https://adventuretv.pl/",
       "priority": 5
     },
     {
       "name": "Alfa TVP",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvp.pl/program-tv/alfa-tvp",
       "priority": 5
     },
     {
       "name": "American Crime",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rakuten.tv/pl/live_channels/american-crime-channel",
       "priority": 5
     },
     {
       "name": "Belsat",
-      "isFree": null,
+      "isFree": true,
       "website": "https://belsat.eu/",
       "priority": 5
     },
     {
       "name": "Bigtime",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rakuten.tv",
       "priority": 5
     },
     {
       "name": "Biznes 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.biznes24.pl/",
       "priority": 5
     },
     {
       "name": "BTB",
-      "isFree": null,
+      "isFree": true,
       "keywords": "btb -info -international -music",
       "website": "https://btb.j00r.us/",
       "priority": 5
     },
     {
       "name": "BTB International",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Buzzfeed Unsolved",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rakuten.tv/pl/live_channels/filmrise-buzzfeed-unsolved",
       "priority": 5
     },
     {
       "name": "Canal+ »",
-      "isFree": false,
+      "isFree": true,
       "website": "https://pl.canalplus.com/oferta-satelitarna/",
       "priority": 5
     },
     {
       "name": "CANAL+ 360",
-      "isFree": false,
+      "isFree": true,
       "website": "https://pl.canalplus.com/",
       "priority": 5
     },
     {
       "name": "Canal+ 4K Ultra",
-      "isFree": false,
+      "isFree": true,
       "website": "https://pl.canalplus.com/",
       "priority": 5
     },
     {
       "name": "Canal+ Domo",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal+ Extra",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal+ Extra 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal+ Extra 3",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal+ Extra 4",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal+ Extra 5",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal+ Extra 6",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal+ Extra 7",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal+ Kuchnia",
-      "isFree": false,
+      "isFree": true,
       "website": "https://canalpluskuchnia.pl/",
       "priority": 5
     },
     {
       "name": "Canal+ Now",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.canalplus.pl/",
       "priority": 5
     },
     {
       "name": "Canal+ Premium",
-      "isFree": false,
+      "isFree": true,
       "website": "https://pl.canalplus.com/",
       "priority": 5
     },
     {
       "name": "Canal+ Sport 5",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Car City Adventures",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rakuten.tv",
       "priority": 5
     },
     {
       "name": "CBS Reality",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cbsreality.tv/domowa.php",
       "priority": 5
     },
     {
       "name": "Comedy Central",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.comedycentral.pl/",
       "priority": 5
     },
     {
       "name": "Comedy Channel Extra",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Crime + Investigation Polsat",
-      "isFree": false,
+      "isFree": true,
       "keywords": "crime plus investigation polsat | crimeplusinvestigation polsat",
       "website": "https://www.crimeinvestigation.pl/",
       "priority": 5
     },
     {
       "name": "Discovery",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.discoverychannel.pl/",
       "priority": 7
     },
     {
       "name": "Discovery Life",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.discoverylife.pl/",
       "priority": 7
     },
     {
       "name": "Dr G Medical Examiner",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rakuten.tv/pl/live_channels/filmrise-dr-g-medical-examiner",
       "priority": 5
     },
     {
       "name": "DTX",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.dtxpolska.pl/",
       "priority": 5
     },
     {
       "name": "E!",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.eonline.com/",
       "priority": 5
     },
     {
       "name": "Emocje",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Fokus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.fokus.tv/",
       "priority": 5
     },
     {
       "name": "Food Network",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.foodnetwork.pl/",
       "priority": 5
     },
     {
       "name": "FOX",
-      "isFree": null,
+      "isFree": true,
       "keywords": "fox -comedy",
       "website": "http://www.foxtv.pl/",
       "priority": 5
     },
     {
       "name": "FOX Comedy",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.foxcomedy.pl/",
       "priority": 5
     },
     {
       "name": "Gold",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.totv.com.pl/",
       "priority": 5
     },
     {
       "name": "Golf Zone",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Grjngo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rakuten.tv",
       "priority": 5
     },
     {
       "name": "Hard Knocks Fighting Championship",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HBO 3",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.hbo.pl/HBOComedy.aspx",
       "priority": 6
     },
     {
       "name": "HGTV",
-      "isFree": false,
+      "isFree": true,
       "website": "https://hgtv.pl/",
       "priority": 5
     },
     {
       "name": "Home",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HTS Slubice",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.slubice.tv/",
       "priority": 5
     },
     {
       "name": "ITVN Europe",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.itvn.pl/",
       "priority": 5
     },
     {
       "name": "ITVN Extra",
-      "isFree": null,
+      "isFree": true,
       "website": "http://itvnextra.pl/",
       "priority": 5
     },
     {
       "name": "Jail",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rakuten.tv/pl/live_channels/jail",
       "priority": 5
     },
     {
       "name": "Kabaret",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kabarettv.pl/",
       "priority": 5
     },
     {
       "name": "Lifetime",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.lifetimetv.pl/",
       "priority": 5
     },
     {
       "name": "Mazowsze",
-      "isFree": null,
+      "isFree": true,
       "website": "http://mazowsze.tv/",
       "priority": 5
     },
     {
       "name": "Metro",
-      "isFree": null,
+      "isFree": true,
       "website": "https://metro.tv/",
       "priority": 5
     },
     {
       "name": "Moconomy",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rakuten.tv",
       "priority": 5
     },
     {
       "name": "Monster Jam",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Motowizja",
-      "isFree": null,
+      "isFree": true,
       "website": "https://motowizja.pl/",
       "priority": 5
     },
     {
       "name": "MTV",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.mtv.pl/",
       "priority": 5
     },
     {
       "name": "Murator",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv.murator.mediateka.pl/",
       "priority": 5
     },
     {
       "name": "NewTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.newtv.com.pl/",
       "priority": 5
     },
     {
       "name": "Novelas+",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nowa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nowa.tv/",
       "priority": 5
     },
     {
       "name": "PFL MMA",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "PinoTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Planete+",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.planeteplus.pl/",
       "priority": 5
     },
     {
       "name": "Pogoda 24",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Polonia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://polonia1.tv/",
       "priority": 5
     },
     {
       "name": "Polo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.polotv.pl/",
       "priority": 5
     },
@@ -588,7 +588,7 @@
     },
     {
       "name": "Polsat Comedy Central Extra",
-      "isFree": false,
+      "isFree": true,
       "website": "http://comedycentral.pl/family",
       "priority": 5
     },
@@ -644,13 +644,13 @@
     },
     {
       "name": "Poradnik Zdrowie",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv.poradnikzdrowie.mediateka.pl/",
       "priority": 5
     },
     {
       "name": "Power",
-      "isFree": null,
+      "isFree": true,
       "website": "https://powertv.pl/",
       "priority": 5
     },
@@ -662,65 +662,65 @@
     },
     {
       "name": "Raciborz 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.raciborz24.pl/",
       "priority": 5
     },
     {
       "name": "Radiowa Czworka",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.polskieradio.pl",
       "priority": 5
     },
     {
       "name": "Red Carpet",
-      "isFree": null,
+      "isFree": true,
       "keywords": "red carpet tv -international",
       "website": "https://red-carpet.pl/",
       "priority": 5
     },
     {
       "name": "Red Carpet TV International",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Romance",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.romance-tv.pl/",
       "priority": 5
     },
     {
       "name": "Royalworld",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rakuten.tv/pl/live_channels/royalworld-pl",
       "priority": 5
     },
     {
       "name": "Sci Fi",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.scifiuniversal.pl/",
       "priority": 5
     },
     {
       "name": "Shades of Black",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Stars",
-      "isFree": null,
+      "isFree": true,
       "website": "http://starstv.eu/",
       "priority": 5
     },
     {
       "name": "Strongman Champions League",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "StudioMed",
-      "isFree": null,
+      "isFree": true,
       "website": "http://studiomed.tv/",
       "priority": 5
     },
@@ -731,158 +731,158 @@
     },
     {
       "name": "Superstacja",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Swiebodzin",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.swiebodzin.tv/",
       "priority": 5
     },
     {
       "name": "Szlagier",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.szlagiertv.com/",
       "priority": 5
     },
     {
       "name": "Tarnowska",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tarnowska.tv/",
       "priority": 5
     },
     {
       "name": "TBN Polska",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tbnpolska.tv/",
       "priority": 5
     },
     {
       "name": "Tele 5",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tele 5 | tele5",
       "website": "https://www.tele5.pl/",
       "priority": 5
     },
     {
       "name": "Telewizja Gorzow",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.telewizjagorzow.pl/",
       "priority": 5
     },
     {
       "name": "Telewizja Imperium",
-      "isFree": null,
+      "isFree": true,
       "website": "https://imperiummedia.pl/",
       "priority": 5
     },
     {
       "name": "Telewizja iTTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Telewizja Jaslo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvjaslo.pl/",
       "priority": 5
     },
     {
       "name": "Telewizja Luban",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tvluban.pl/",
       "priority": 5
     },
     {
       "name": "Telewizja Narew",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.narew.info/",
       "priority": 5
     },
     {
       "name": "Telewizja Obiektyw",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvobiektyw.pl/",
       "priority": 5
     },
     {
       "name": "Telewizja Olsztyn",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.telewizjaolsztyn.pl/",
       "priority": 5
     },
     {
       "name": "Telewizja Pogranicze Glubczyce",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Telewizja Regionalna Zary",
-      "isFree": null,
+      "isFree": true,
       "website": "https://telewizjazary.pl/",
       "priority": 5
     },
     {
       "name": "Telewizja Relax",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvrelax.pl/",
       "priority": 5
     },
     {
       "name": "Telewizja Sudecka",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvsudecka.pl/",
       "priority": 5
     },
     {
       "name": "Telewizja Zabrze",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvzabrze.pl/",
       "priority": 5
     },
     {
       "name": "Timeless Dizi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://dizi.pl/",
       "priority": 5
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tlcpolska.pl/",
       "priority": 5
     },
     {
       "name": "TNA Wrestling",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TNT",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TOP Barca",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Top Million Dollar Agent",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rakuten.tv/pl/live_channels/top-million-dollar-agent",
       "priority": 5
     },
     {
       "name": "Top Movies Polska",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rakuten.tv",
       "priority": 5
     },
     {
       "name": "Travel",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.travelchanneltv.pl/",
       "priority": 5
     },
@@ -894,7 +894,7 @@
     },
     {
       "name": "TV 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tv4.pl/",
       "priority": 5
     },
@@ -906,7 +906,7 @@
     },
     {
       "name": "TV ASTA",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvasta.pl/",
       "priority": 5
     },
@@ -923,25 +923,25 @@
     },
     {
       "name": "TV Dami",
-      "isFree": null,
+      "isFree": true,
       "website": "https://dami24.pl/",
       "priority": 5
     },
     {
       "name": "TVK Stella",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvkstella.pl",
       "priority": 5
     },
     {
       "name": "TV Mazowsze",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvmazowsze.pl/",
       "priority": 5
     },
     {
       "name": "TVN",
-      "isFree": false,
+      "isFree": true,
       "keywords": "tvn -7 -fabula -style -turbo",
       "website": "http://www.tvn.pl/",
       "priority": 5
@@ -955,7 +955,7 @@
     },
     {
       "name": "TVN24 BiS",
-      "isFree": false,
+      "isFree": true,
       "website": "http://tvn24bis.pl/",
       "priority": 5
     },
@@ -967,37 +967,37 @@
     },
     {
       "name": "TVN Fabula",
-      "isFree": false,
+      "isFree": true,
       "website": "http://tvnfabula.pl/",
       "priority": 5
     },
     {
       "name": "TVN Style",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tvnstyle.pl/",
       "priority": 5
     },
     {
       "name": "TVN Turbo",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tvnturbo.pl/",
       "priority": 5
     },
     {
       "name": "TV Okazje",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvokazje.pl/",
       "priority": 5
     },
     {
       "name": "TV Orion",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvorion.pl",
       "priority": 5
     },
     {
       "name": "TVP",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvp1.tvp.pl/",
       "priority": 5
     },
@@ -1079,121 +1079,121 @@
     },
     {
       "name": "TV Regionalna Lubin",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "tvregionalna",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvregionalna.pl/",
       "priority": 5
     },
     {
       "name": "TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv.ropczyce.eu/",
       "priority": 5
     },
     {
       "name": "TVS",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvs.pl/",
       "priority": 5
     },
     {
       "name": "TV Slowianin",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvslowianin.pl/",
       "priority": 5
     },
     {
       "name": "TV Toya",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tvtoya.pl/",
       "priority": 5
     },
     {
       "name": "Twoja",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Viasat Explore Classic",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.rakuten.tv/",
       "priority": 5
     },
     {
       "name": "Viasat True Crime",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ViDoc",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "VOD",
-      "isFree": null,
+      "isFree": true,
       "keywords": "vod -202 -203 -204 -205 -206 -207 -208",
       "priority": 5
     },
     {
       "name": "VOD 202",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cyfrowypolsat.pl/vod/tv/",
       "priority": 5
     },
     {
       "name": "VOD 203",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cyfrowypolsat.pl/vod/tv/",
       "priority": 5
     },
     {
       "name": "VOD 204",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cyfrowypolsat.pl/vod/tv/",
       "priority": 5
     },
     {
       "name": "VOD 205",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cyfrowypolsat.pl/vod/tv/",
       "priority": 5
     },
     {
       "name": "VOD 206",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cyfrowypolsat.pl/vod/tv/",
       "priority": 5
     },
     {
       "name": "VOD 207",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cyfrowypolsat.pl/vod/tv/",
       "priority": 5
     },
     {
       "name": "VOD 208",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cyfrowypolsat.pl/vod/tv/",
       "priority": 5
     },
     {
       "name": "Water Planet",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "World Billiards",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "W Polsce",
-      "isFree": null,
+      "isFree": true,
       "website": "http://wpolsce.pl/",
       "priority": 5
     },
@@ -1205,35 +1205,35 @@
     },
     {
       "name": "Zachodniopomorska Telewizja",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.zachodniopomorska.tv/",
       "priority": 5
     },
     {
       "name": "Zee One",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Z Nation",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zoom",
-      "isFree": null,
+      "isFree": true,
       "website": "http://zoomtv.pl/",
       "priority": 5
     },
     {
       "name": "TVN International",
-      "isFree": false,
+      "isFree": null,
       "keywords": "tvn international -extra",
       "priority": 5
     },
     {
       "name": "TVN International Extra",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -1315,22 +1315,22 @@
     },
     {
       "name": "Polsat 2 HD*",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Polsat News HD*",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Polsat Sport 1 HD*",
-      "isFree": true,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Polsat Sport 2 HD*",
-      "isFree": true,
+      "isFree": null,
       "priority": 10
     },
     {
@@ -1345,17 +1345,17 @@
     },
     {
       "name": "Polsat Cafe HD*",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Polsat Play HD*",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Polsat Film HD*",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -1366,22 +1366,22 @@
     },
     {
       "name": "Polsat Seriale HD*",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Polsat Viasat Explore HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Polsat Viasat History HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Polsat Music HD*",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -1412,42 +1412,42 @@
     },
     {
       "name": "TVN24 BiS HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "TVN Fabuła",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "TVN Style HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "TVN Turbo HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "HGTV HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Food Network HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Discovery Channel HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Discovery Science HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
@@ -1457,7 +1457,7 @@
     },
     {
       "name": "TLC HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -1467,22 +1467,22 @@
     },
     {
       "name": "Discovery Life HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Warner TV HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Cartoon Network HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Cartoonito HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -1492,107 +1492,107 @@
     },
     {
       "name": "Canal+ 1 HD*",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal+ Sport HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Canal+ Sport 5 HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Canal+ 360 HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal+ Extra 4 HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal+ Extra 8",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal+ Extra 9",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal+ Extra 10",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal+ Extra 11",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal+ Extra 12",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal+ Extra 13",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal+ Extra 14",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal+ Extra 15",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal+ Extra 16",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal+ Extra 17",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal+ Extra 18",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal+ Film HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal+ Seriale HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal+ Kuchnia HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Canal+ Domo HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Ale Kino+ HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -1675,102 +1675,102 @@
     },
     {
       "name": "Sky News",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sky Sport Box Office",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Sky Sport Main Event",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Sky Sport Premier League",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Sky Sport Futbol",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Sky Sport Golf",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Sky Sport Action",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Sky Sport Arena",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Sky Sport Mix",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Sky Sport News",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Sky Sport Racing",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Sky Cinema Premiere",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sky Cinema Select",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sky Cinema Hits",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sky Cinema Family",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sky Cinema Action",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sky Cinema Comedy",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sky Cinema Drama",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sky Cinema Sci Fi Horror",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sky Kids",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -1780,12 +1780,12 @@
     },
     {
       "name": "BBC Lifestyle HD*",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "HBO 3 HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 6
     },
     {
@@ -1800,52 +1800,52 @@
     },
     {
       "name": "Comedy Central HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV Polska HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Disney Channel HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Disney XD",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Disney Jr",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "FX HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "FX Comedy HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "National Geographic HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "National Geographic Wild HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
@@ -1880,7 +1880,7 @@
     },
     {
       "name": "TVC Reality",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -1895,12 +1895,12 @@
     },
     {
       "name": "AMC",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sundance",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -1926,17 +1926,17 @@
     },
     {
       "name": "History HD*",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "History 2",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Crime+Investigation Polsat HD*",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -1991,12 +1991,12 @@
     },
     {
       "name": "Bloomberg",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Arirang",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -2016,7 +2016,7 @@
     },
     {
       "name": "Show TV HD*",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -2051,12 +2051,12 @@
     },
     {
       "name": "Mezzo",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Mezzo Live",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -2106,7 +2106,7 @@
     },
     {
       "name": "Reality Kings",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -2116,7 +2116,7 @@
     },
     {
       "name": "Culture - history",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
@@ -2131,7 +2131,7 @@
     },
     {
       "name": "Sky Cinema Animation",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -2316,17 +2316,17 @@
     },
     {
       "name": "RTL",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "VOX",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Phoenix",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -2336,7 +2336,7 @@
     },
     {
       "name": "Prima",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -2351,12 +2351,12 @@
     },
     {
       "name": "Discovery Science",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Cartoonito",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -2381,47 +2381,47 @@
     },
     {
       "name": "Sky Sport Cricket",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Sky Sport Tennis",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Sky Cinema Classics",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sky Cinema Thriller",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "BBC Earth",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "E! Entertainment",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV Polska",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "FX",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "FX Comedy",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -2431,12 +2431,12 @@
     },
     {
       "name": "History",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Sport Klub",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
@@ -2451,76 +2451,76 @@
     },
     {
       "name": "Canal+ Sport",
-      "isFree": false,
+      "isFree": true,
       "keywords": "canalplus sport -2 -3 -4 -5",
       "website": "https://tv.pl.canalplus.com/sport/oferta-sportowa",
       "priority": 10
     },
     {
       "name": "Canal+ Dokument",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.canalplus.pl/dokument",
       "priority": 5
     },
     {
       "name": "Eska",
-      "isFree": null,
+      "isFree": true,
       "keywords": "eska tv -extra",
       "website": "https://www.eska.tv/",
       "priority": 5
     },
     {
       "name": "Eska TV Extra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.eska.tv/",
       "priority": 5
     },
     {
       "name": "JAZZ",
-      "isFree": null,
+      "isFree": true,
       "website": "https://en.jazztelevision.tv/jazz",
       "priority": 5
     },
     {
       "name": "Nicktoons",
-      "isFree": false,
+      "isFree": true,
       "website": "http://nicktoons.nick.com.pl/",
       "priority": 5
     },
     {
       "name": "Paramount Network",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.paramountchannel.pl/",
       "priority": 5
     },
     {
       "name": "Canal+ Sport 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tv.pl.canalplus.com/sport/oferta-sportowa",
       "priority": 10
     },
     {
       "name": "Eleven Sports",
-      "isFree": false,
+      "isFree": true,
       "keywords": "eleven sports 1 -4k",
       "website": "https://www.elevensports.pl/",
       "priority": 10
     },
     {
       "name": "Eleven Sports 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.elevensports.pl/",
       "priority": 10
     },
     {
       "name": "Eleven Sports 4",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.elevensports.pl/",
       "priority": 10
     },
     {
       "name": "TV Republika Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvrepublika.pl/",
       "priority": 5
     },
@@ -2531,22 +2531,22 @@
     },
     {
       "name": "AXN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Crime & Investigation",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Relax",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "PROART",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
@@ -2558,7 +2558,7 @@
     },
     {
       "name": "Animal Planet",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.animalplanet.pl/",
       "priority": 5
     },
@@ -2570,49 +2570,49 @@
     },
     {
       "name": "Discovery Historia",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.discoveryhistoria.pl/",
       "priority": 7
     },
     {
       "name": "Investigation Discovery",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.discoverychannel.pl/",
       "priority": 7
     },
     {
       "name": "Nat Geo People",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": true,
       "keywords": "national geographic -wild",
       "website": "http://www.natgeotv.com/pl",
       "priority": 7
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.natgeotv.com/pl/wild",
       "priority": 7
     },
     {
       "name": "Polsat Viasat Explore",
-      "isFree": false,
+      "isFree": true,
       "website": "https://viasatexplore.pl/",
       "priority": 5
     },
     {
       "name": "Polsat Viasat History",
-      "isFree": false,
+      "isFree": true,
       "website": "https://viasathistory.pl/",
       "priority": 7
     },
     {
       "name": "Polsat Viasat Nature",
-      "isFree": false,
+      "isFree": true,
       "website": "https://viasatnature.pl/",
       "priority": 5
     },
@@ -2638,79 +2638,79 @@
   "Music Videos": [
     {
       "name": "4 Fun Dance",
-      "isFree": null,
+      "isFree": true,
       "website": "https://4fun.tv/dance",
       "priority": 5
     },
     {
       "name": "4 Fun",
-      "isFree": null,
+      "isFree": true,
       "website": "https://4fun.tv/",
       "priority": 5
     },
     {
       "name": "BTB Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://btb.j00r.us",
       "priority": 5
     },
     {
       "name": "Disco Polo Music",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.discopolomusic.pl/",
       "priority": 5
     },
     {
       "name": "Eska Hity na Czasie",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv.eska.mediateka.pl/",
       "priority": 5
     },
     {
       "name": "Eska Rock Dobrze Rockuje",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv.eskarock.mediateka.pl/",
       "priority": 5
     },
     {
       "name": "HiDance",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv.hidance.mediateka.pl/",
       "priority": 5
     },
     {
       "name": "HiMusic",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv.himusic.mediateka.pl/",
       "priority": 5
     },
     {
       "name": "Junior Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kino Polska Muzyka",
-      "isFree": null,
+      "isFree": true,
       "keywords": "kino polska muzyka -international",
       "website": "http://kinopolskamuzyka.pl/",
       "priority": 5
     },
     {
       "name": "Mixtape",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mixtapetv.pl/",
       "priority": 5
     },
     {
       "name": "Music Box Polska",
-      "isFree": null,
+      "isFree": true,
       "website": "https://musicboxtv.pl/",
       "priority": 5
     },
     {
       "name": "Music+",
-      "isFree": null,
+      "isFree": true,
       "website": "https://telewizjamusicplus.pl/",
       "priority": 5
     },
@@ -2722,18 +2722,18 @@
     },
     {
       "name": "SAYHi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv.sayhi.mediateka.pl/",
       "priority": 5
     },
     {
       "name": "Ultra TV 4K",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "VH",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2752,13 +2752,13 @@
   "Kids": [
     {
       "name": "4 Fun Kids",
-      "isFree": null,
+      "isFree": true,
       "website": "https://4fun.tv/kids",
       "priority": 5
     },
     {
       "name": "Cartoon Classics",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rakuten.tv/pl/live_channels/cartoon-classics",
       "priority": 5
     },
@@ -2770,31 +2770,31 @@
     },
     {
       "name": "Disney",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.disney.pl/",
       "priority": 5
     },
     {
       "name": "Disney Junior",
-      "isFree": false,
+      "isFree": true,
       "website": "http://disneyjunior.disney.com/",
       "priority": 5
     },
     {
       "name": "Kapitan Bomba",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cda.pl/tv/kapitan_bomba",
       "priority": 5
     },
     {
       "name": "MiniMini+",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.miniminiplus.pl/",
       "priority": 5
     },
     {
       "name": "Nick Jr",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.nickjr.com.pl/",
       "priority": 5
     },
@@ -2806,19 +2806,19 @@
     },
     {
       "name": "Porucznik Kabura",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cda.pl/tv/porucznik_kabura",
       "priority": 5
     },
     {
       "name": "TeenNick",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nick.com.pl/",
       "priority": 5
     },
     {
       "name": "Top Kids",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2836,69 +2836,69 @@
     },
     {
       "name": "Baby TV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ducktv",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Movies & Series": [
     {
       "name": "Ale Kino+",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.alekinoplus.pl/",
       "priority": 5
     },
     {
       "name": "Canal+ Film",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tv.pl.canalplus.com/film/oferta-filmowa",
       "priority": 5
     },
     {
       "name": "Canal+ Seriale",
-      "isFree": false,
+      "isFree": true,
       "website": "https://pl.canalplus.com/",
       "priority": 5
     },
     {
       "name": "CBS Europa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cbseuropa.eu/",
       "priority": 5
     },
     {
       "name": "HBO",
-      "isFree": false,
+      "isFree": true,
       "keywords": "hbo -2 -3",
       "website": "http://www.hbo.pl/",
       "priority": 6
     },
     {
       "name": "HBO 2",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.hbo.pl/HBO2.aspx",
       "priority": 6
     },
     {
       "name": "Kino Polska",
-      "isFree": null,
+      "isFree": true,
       "keywords": "kino polska -international -muzyka",
       "website": "http://kinopolska.pl/",
       "priority": 5
     },
     {
       "name": "Kino",
-      "isFree": null,
+      "isFree": true,
       "website": "https://spiintl.com/channels/kinotv",
       "priority": 5
     },
     {
       "name": "Novela",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.novela.tv/",
       "priority": 5
     },
@@ -2929,7 +2929,7 @@
     },
     {
       "name": "Warner",
-      "isFree": null,
+      "isFree": true,
       "website": "https://warnertv.pl/",
       "priority": 5
     }
@@ -2937,54 +2937,54 @@
   "Sports": [
     {
       "name": "Cafe Futbol",
-      "isFree": null,
+      "isFree": true,
       "website": "https://embed.pluscdn.pl/embed/XNgSz8/media/1517831/live",
       "priority": 5
     },
     {
       "name": "Canal+ Sport 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tv.pl.canalplus.com/sport/oferta-sportowa",
       "priority": 10
     },
     {
       "name": "Canal+ Sport 4",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tv.pl.canalplus.com/sport/oferta-sportowa",
       "priority": 10
     },
     {
       "name": "Eleven Sports 1 4K",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Eleven Sports 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.elevensports.pl/",
       "priority": 10
     },
     {
       "name": "Extreme Sports Channel Polska",
-      "isFree": null,
+      "isFree": true,
       "website": "http://pl.extreme.com/",
       "priority": 10
     },
     {
       "name": "Golf",
-      "isFree": null,
+      "isFree": true,
       "website": "http://golfchannel.pl/",
       "priority": 5
     },
     {
       "name": "Gramy Dalej",
-      "isFree": null,
+      "isFree": true,
       "website": "https://embed-e2-16.pluscdn.pl/embed/XNgSz8/media/1517832/live",
       "priority": 5
     },
     {
       "name": "NSport+",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.nsport.pl/",
       "priority": 10
     },
@@ -3034,7 +3034,7 @@
     },
     {
       "name": "RACER International",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rakuten.tv/pl/live_channels/racer-international",
       "priority": 5
     },
@@ -3046,12 +3046,12 @@
     },
     {
       "name": "beIN Sports",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SPOTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
@@ -3064,7 +3064,7 @@
     },
     {
       "name": "NewsWorld",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rakuten.tv/pl/live_channels/newsworld",
       "priority": 5
     },
@@ -3094,37 +3094,37 @@
     },
     {
       "name": "RTVP",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rtvpodlasie.pl/",
       "priority": 5
     },
     {
       "name": "Super Express",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv.se.mediateka.pl/",
       "priority": 5
     },
     {
       "name": "Telewizja Biznesowa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://telewizjabiznesowa.pl/",
       "priority": 5
     },
     {
       "name": "The Reuters 60",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rakuten.tv/pl/live_channels/reuters-new",
       "priority": 5
     },
     {
       "name": "Truso",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.truso.tv/",
       "priority": 5
     },
     {
       "name": "TVMN",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvmn.pl/",
       "priority": 5
     },
@@ -3142,7 +3142,7 @@
     },
     {
       "name": "TV Wielkopolska",
-      "isFree": null,
+      "isFree": true,
       "website": "https://wielkopolska.tv/",
       "priority": 5
     },
@@ -3183,7 +3183,7 @@
     },
     {
       "name": "CNBC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {

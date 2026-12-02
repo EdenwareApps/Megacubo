@@ -193,8 +193,8 @@ class PerformanceProfiles extends Timer {
             { template: 'question', text: lang.PERFORMANCE_MODE, fa: 'fas fa-tachometer-alt' },
             { template: 'message', text: txt },
             { template: 'option', id: 'high', fa: cur == 'high' ? 'fas fa-check-circle' : '', text: lang.COMPLETE },
-            { template: 'option', id: 'low', fa: cur == 'low' ? 'fas fa-check-circle' : '', text: lang.FOR_SLOW_DEVICES }
-        ], cur);
+            { template: 'option', id: 'low', fa: cur == 'low' ? 'fas fa-check-circle' : '', text: lang.FOR_SLOW_DEVICES, ...(setup && { details: lang.RECOMMENDED }) }
+        ], setup ? 'low' : cur);
         console.log('performance-callback', ret);
         if (typeof(this.profiles[ret]) != 'undefined') {
             console.log('performance-callback set', this.profiles[ret])
@@ -580,7 +580,7 @@ class Options extends OptionsExportImport {
             return true
         })
     }
-    async country(suggestedCountries, force) {
+    async country(suggestedCountries, force, confirm = false) {
         if (!Array.isArray(suggestedCountries) || !suggestedCountries.length) {
             suggestedCountries = lang.alternateCountries;
         }
@@ -594,16 +594,20 @@ class Options extends OptionsExportImport {
                 return { template: 'option', fa: 'fas fa-globe', text, id };
             }));
             opts.push({ template: 'option', text: lang.OTHER_COUNTRIES, details: lang.ALL, fa: 'fas fa-globe', id: 'countries' });
-            let ret = suggestedCountries.length == 1 ? suggestedCountries[0] : (await menu.dialog(opts));
+            let ret = !confirm && suggestedCountries.length == 1 ? suggestedCountries[0] : await menu.dialog(opts, confirm ? suggestedCountries[0] : undefined, confirm);
             if (ret == 'countries') {
                 const nopts = opts.slice(0, 1).concat(lang.countries.getCountries().map(id => {
                     const text = lang.countries.getCountryName(id, to);
                     return { template: 'option', fa: 'fas fa-globe', text, id };
                 }));
                 ret = await menu.dialog(nopts);
+                while (confirm && !ret) {
+                    ret = await menu.dialog(opts, suggestedCountries[0], true);
+                    if (ret == 'countries') ret = await menu.dialog(nopts);
+                }
             }
             osd.show(lang.PROCESSING, 'fa-mega busy-x', 'countries', 'persistent'); // update language of message
-            if (!ret && force) {
+            if (!ret && force && !confirm) {
                 ret = suggestedCountries[0];
             }
             if (ret && lang.countries.countryCodeExists(ret)) {

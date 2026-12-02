@@ -443,7 +443,6 @@
   "Sports": [
     {
       "name": "One Golf",
-      "isFree": true,
       "priority": 5
     },
     {
@@ -454,13 +453,13 @@
     },
     {
       "name": "Geo Super",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.geosuper.tv/",
       "priority": 5
     },
     {
       "name": "Ten Sports Pakistan",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     }
   ],
@@ -921,7 +920,7 @@
     },
     {
       "name": "Cartoon Network",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cartoonnetwork.com.pk/",
       "priority": 5
     },
@@ -938,7 +937,7 @@
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nickpakistan.tv/",
       "priority": 5
     }
@@ -1033,7 +1032,6 @@
   "Added": [
     {
       "name": "Geo",
-      "isFree": true,
       "priority": 5
     }
   ]

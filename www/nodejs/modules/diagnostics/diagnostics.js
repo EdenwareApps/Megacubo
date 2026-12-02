@@ -1,7 +1,7 @@
 import { EventEmitter } from 'node:events';
 import { exec } from 'node:child_process';
 import { clone, kbfmt } from '../utils/utils.js';
-import { default as cds } from 'check-disk-space';
+import { checkDiskSpace } from 'check-disk-space';
 import osd from '../osd/osd.js'
 import menu from '../menu/menu.js'
 import lang from '../lang/lang.js';
@@ -101,7 +101,7 @@ class Diagnostics extends EventEmitter {
         console.error('REPORT => ' + report)
     }
     async checkDisk() {
-        return cds(this.folder); // {diskPath: 'C:', free: 12345678, size: 98756432}
+        return checkDiskSpace(this.folder); // {diskPath: 'C:', free: 12345678, size: 98756432}
     }
     checkDiskOSD() {
         this.checkDisk().then(data => {

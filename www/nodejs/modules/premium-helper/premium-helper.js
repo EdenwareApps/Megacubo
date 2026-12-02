@@ -23,6 +23,7 @@ class PremiumHelper {
     constructor() {
         this.config = {};
         menu.prependFilter(this.hook.bind(this));
+        this.bindEPGEntries();
         renderer.ready(() => this.setupUpsell());
     }
     /**
@@ -83,7 +84,7 @@ class PremiumHelper {
             start = parseInt(start);
         }
         const now = parseInt(Date.now() / 1000);
-        if (!start || start <= now) {
+        if (!start || start <= now + 600) {
             return this._epgProgramAction(start, ch, programme, terms, icon);
         }
         let text = lang.START_DATE + ': ' + moment(start * 1000).format('L LT');
@@ -160,7 +161,27 @@ class PremiumHelper {
         } else if (!/^[a-z][a-z0-9+.-]*:/i.test(url)) {
             url = 'https://' + url;
         }
-        return url;
+        return this.withInterfaceLang(url);
+    }
+    /**
+     * The app UI language beats the browser's Accept-Language: the hub checkout
+     * reads `lang` (interface only -- country, currency and price stay
+     * server-side). Unset/unknown locale keeps the previous behavior, and a
+     * `lang` already present in the configured URL is never overwritten.
+     */
+    withInterfaceLang(url) {
+        let parsed;
+        try {
+            parsed = new URL(url);
+        } catch (e) {
+            return url;
+        }
+        if (!/^(www\.)?(megacubo\.tv|edenware\.app)$/i.test(parsed.hostname)) return url;
+        if (parsed.searchParams.get('lang')) return url;
+        // The hub normalizes the code (pt-BR -> pt, uk -> ua) and ignores what
+        // it does not support, so no whitelist is kept here.
+        if (lang.locale) parsed.searchParams.set('lang', lang.locale);
+        return parsed.toString();
     }
     open() {
         renderer.ui.emit('open-external-url', this.buyUrl());

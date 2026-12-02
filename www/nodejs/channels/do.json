@@ -1737,7 +1737,6 @@
   "Movies & Series": [
     {
       "name": "Cinevision Canal 19",
-      "isFree": true,
       "shortName": "CC",
       "priority": 5
     },

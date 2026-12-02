@@ -61,7 +61,7 @@
     },
     {
       "name": "MTV Finland",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -86,72 +86,72 @@
     },
     {
       "name": "Eurosport 1",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "MTV Liiga 3",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "MTV Liiga 4",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "MTV Liiga 6",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "MTV Liiga UHD",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "V Sport 1",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "V Sport 1 Suomi",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "V Sport 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "V Sport Premium",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "V Sport Live 1",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "V Sport Live 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "V Sport Live 3",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "V Sport Live 4",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "V Sport Live 5",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -166,12 +166,12 @@
     },
     {
       "name": "V Sport Ultra HD",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "V Film Premiere",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -191,77 +191,77 @@
     },
     {
       "name": "Cartoon Network",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Disney Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     }
   ],
   "Entertainment": [
     {
       "name": "AlfaTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "YLE TV",
-      "isFree": null,
+      "isFree": true,
       "keywords": "yle tv 1 | yle tv1",
       "priority": 5
     },
     {
       "name": "YLE TV 2",
-      "isFree": null,
+      "isFree": true,
       "keywords": "yle tv 2 | yle tv2",
       "priority": 5
     },
     {
       "name": "YLE TV Teema & Fem",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ArvasTV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.arvastv.fi/",
       "priority": 5
     },
     {
       "name": "Discovery",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.discovery.fi/",
       "priority": 7
     },
     {
       "name": "Eveo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.eveo.fi/",
       "priority": 5
     },
     {
       "name": "FOX",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.foxtv.fi/",
       "priority": 5
     },
     {
       "name": "Frii",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.discoveryplus.com/fi/channel/frii",
       "priority": 5
     },
     {
       "name": "INEZ",
-      "isFree": null,
+      "isFree": true,
       "website": "https://inez.fi/fi/",
       "priority": 5
     },
     {
       "name": "IskelmaTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://iskelmatv.fi/",
       "priority": 5
     },
@@ -285,13 +285,13 @@
     },
     {
       "name": "Kutonen",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.discoveryplus.com/fi/channel/kutonen",
       "priority": 5
     },
     {
       "name": "Larsmo Nar-TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.larsmonartv.com/",
       "priority": 5
     },
@@ -302,18 +302,18 @@
     },
     {
       "name": "Love Nature",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Malax Lokal-TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://malaxtv.fi/",
       "priority": 5
     },
     {
       "name": "MTV",
-      "isFree": false,
+      "isFree": true,
       "keywords": "mtv -aitio -ava -juniori -max -sub -urheilu -1 -2 -uutiset -viihde",
       "website": "http://www.musictelevision.fi/",
       "priority": 5
@@ -326,34 +326,34 @@
     },
     {
       "name": "MTV Aitio",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MTV Ava",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.mtv.fi/",
       "priority": 5
     },
     {
       "name": "MTV Max",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cmore.fi/sport",
       "priority": 5
     },
     {
       "name": "MTV Sub",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MTV Viihde",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nar-TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nartv.fi/",
       "priority": 5
     },
@@ -365,98 +365,98 @@
     },
     {
       "name": "Oho Live",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ohotv.fi/",
       "priority": 5
     },
     {
       "name": "Onni",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.onnitv.fi/",
       "priority": 5
     },
     {
       "name": "PeTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.petalaxtv.fi/",
       "priority": 5
     },
     {
       "name": "Pulsea",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.pulsea.fi/",
       "priority": 5
     },
     {
       "name": "SF-kanalen",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SkyShowtime",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SkyShowtime 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "STAR",
-      "isFree": null,
+      "isFree": true,
       "website": "http://starchannel.fi/",
       "priority": 5
     },
     {
       "name": "Sundom",
-      "isFree": null,
+      "isFree": true,
       "website": "https://951.fi/",
       "priority": 5
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.discoveryplus.com/fi/channel/tlc",
       "priority": 5
     },
     {
       "name": "TV 5",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dplay.fi/kanavat/tv5",
       "priority": 5
     },
     {
       "name": "TV Finland",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Viasat Explore",
-      "isFree": false,
+      "isFree": true,
       "website": "https://viasatexplore.eu/",
       "priority": 5
     },
     {
       "name": "Viasat History",
-      "isFree": false,
+      "isFree": true,
       "website": "https://viasathistory.eu/",
       "priority": 7
     },
     {
       "name": "Viasat Nature",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "WorTV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.wortv.fi/",
       "priority": 5
     },
     {
       "name": "Yle Fem",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -475,13 +475,13 @@
   "Kids": [
     {
       "name": "C More Juniori",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cmore.fi/juniori",
       "priority": 5
     },
     {
       "name": "MTV Juniori",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.mtv.fi/juniori",
       "priority": 5
     }
@@ -489,26 +489,26 @@
   "Movies & Series": [
     {
       "name": "Hero",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Music Videos": [
     {
       "name": "JRTV Jarviradio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.jarviradio.fi/",
       "priority": 5
     },
     {
       "name": "Navahang",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.navahang.com/",
       "priority": 5
     },
     {
       "name": "YleX",
-      "isFree": null,
+      "isFree": true,
       "website": "https://areena.yle.fi/podcastit/ohjelmat/ylex",
       "priority": 5
     }
@@ -522,14 +522,14 @@
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": true,
       "keywords": "national geographic -wild",
       "website": "http://www.natgeotv.com/fi",
       "priority": 7
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.natgeotv.com/fi",
       "priority": 7
     }
@@ -537,19 +537,19 @@
   "Sports": [
     {
       "name": "MTV Urheilu",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cmore.fi/sport",
       "priority": 5
     },
     {
       "name": "MTV Urheilu 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.cmore.fi/sport",
       "priority": 5
     },
     {
       "name": "Viaplay",
-      "isFree": false,
+      "isFree": true,
       "website": "https://viaplaytv.fi/",
       "priority": 5
     }
@@ -557,19 +557,19 @@
   "News": [
     {
       "name": "MTV Uutiset",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.mtvuutiset.fi/",
       "priority": 5
     },
     {
       "name": "Nopola News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nopolanews.fi/",
       "priority": 5
     },
     {
       "name": "Posi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://positv.fi/",
       "priority": 5
     }

@@ -81,22 +81,20 @@ if (hasPremium) {
   console.log(`  ⚠ Skipping node_modules (no premium features)`);
 }
 
-// Copy specific required dependencies (bytenode, koffi only for Windows)
-console.log('📦 Copying specific dependencies...');
-const requiredDeps = ['bytenode'];
+// Install the native module alongside premium.js, replacing any staged copy.
+const appModules = join(rootDir, 'temp', 'clean-app', 'dist', 'node_modules');
+mkdirSync(appModules, { recursive: true });
+cpSync(join(rootDir, 'node_modules', 'bytenode'), join(appModules, 'bytenode'), { recursive: true });
 
-if (targetPlatform === 'win') {
-  requiredDeps.push('koffi');
-}
-
-requiredDeps.forEach(dep => {
-  try {
-    execSync(`cp -r "${join(rootDir, 'node_modules', dep)}" "${join(rootDir, 'temp', 'clean-app', 'dist', 'node_modules')}"`, { stdio: 'pipe' });
-    console.log(`  ✓ dist/node_modules/${dep}`);
-  } catch (e) {
-    console.warn(`  ⚠ ${dep} not found in root node_modules`);
+if (targetPlatform === 'win' || targetPlatform === 'all') {
+  const source = join(rootDir, 'node_modules', 'koffi');
+  const destination = join(appModules, 'koffi');
+  if (hasPremium && !existsSync(join(source, 'build', 'koffi', 'win32_x64', 'koffi.node'))) {
+    throw new Error('The Windows x64 Koffi binary is missing');
   }
-});
+  rmSync(destination, { recursive: true, force: true });
+  cpSync(source, destination, { recursive: true });
+}
 
 // 3. Copy lang, renderer and data folders
 console.log('🌍 Copying lang, renderer and data folders...');

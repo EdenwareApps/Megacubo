@@ -2,12 +2,12 @@
   "News": [
     {
       "name": "N1",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Balkan",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.balkantv.rs/",
       "priority": 5
     },
@@ -25,19 +25,19 @@
     },
     {
       "name": "Front",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.korpus.rs/",
       "priority": 5
     },
     {
       "name": "Informer",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.informer.rs/",
       "priority": 5
     },
     {
       "name": "N",
-      "isFree": null,
+      "isFree": true,
       "keywords": "n1 -rs",
       "website": "https://rs.n1info.com/",
       "priority": 5
@@ -46,17 +46,17 @@
   "Entertainment": [
     {
       "name": "Kurir",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Marš",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -76,63 +76,63 @@
     },
     {
       "name": "Red",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Belle Amie",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Hram",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Pi Canal Pirot",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Agro",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.agrotv.net/",
       "priority": 5
     },
     {
       "name": "Amari",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.amaritv.tv/",
       "priority": 5
     },
     {
       "name": "B",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvprodaja.rs/",
       "priority": 5
     },
     {
       "name": "Balkan Trip",
-      "isFree": null,
+      "isFree": true,
       "website": "https://balkantrip.tv/",
       "priority": 5
     },
     {
       "name": "Belle Amie",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.belami.rs/",
       "priority": 5
     },
     {
       "name": "Blic",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.ringier.rs/",
       "priority": 5
     },
     {
       "name": "Brainz",
-      "isFree": null,
+      "isFree": true,
       "website": "https://brainz.center/",
       "priority": 5
     },
@@ -144,71 +144,71 @@
     },
     {
       "name": "Cafe&Club",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.muzzik.tv/",
       "priority": 5
     },
     {
       "name": "Dankos plus",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.dankostv.rs/",
       "priority": 5
     },
     {
       "name": "Decija",
-      "isFree": null,
+      "isFree": true,
       "website": "http://decija.tv/",
       "priority": 5
     },
     {
       "name": "Discovery",
-      "isFree": false,
+      "isFree": true,
       "priority": 7
     },
     {
       "name": "Dunav",
-      "isFree": null,
+      "isFree": true,
       "website": "https://dunavtelevizija.rs/",
       "priority": 5
     },
     {
       "name": "EDU",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.edutelevision.com/",
       "priority": 5
     },
     {
       "name": "EG Melody",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Eko vizija",
-      "isFree": null,
+      "isFree": true,
       "website": "http://ekovzija.rs/",
       "priority": 5
     },
     {
       "name": "EX YU Melody",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "FOX",
-      "isFree": null,
+      "isFree": true,
       "keywords": "fox -crime -life -movies",
       "website": "https://www.foxtv.rs/emisije/fox",
       "priority": 5
     },
     {
       "name": "Gradska M televizija",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.gradska.tv/",
       "priority": 5
     },
     {
       "name": "HA HA",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.pink.rs/haha",
       "priority": 5
     },
@@ -233,82 +233,82 @@
     },
     {
       "name": "Hits Melody",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Humana TV Plus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Hype 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.bolja.rs/",
       "priority": 5
     },
     {
       "name": "Hype",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.hypetv.rs/",
       "priority": 5
     },
     {
       "name": "IDJTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://idjtv.com/",
       "priority": 5
     },
     {
       "name": "Insajder TV kanal",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.insajder.net/",
       "priority": 5
     },
     {
       "name": "Insta",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.instagram.com/narodnatv.rs/",
       "priority": 5
     },
     {
       "name": "K",
-      "isFree": null,
+      "isFree": true,
       "website": "http://k1tv.rs/",
       "priority": 5
     },
     {
       "name": "KA",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.katv.rs/",
       "priority": 5
     },
     {
       "name": "Kitchen",
-      "isFree": null,
+      "isFree": true,
       "website": "http://kitchentv.rs/",
       "priority": 5
     },
     {
       "name": "Koreni",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "LOL",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.pink.rs/lol",
       "priority": 5
     },
     {
       "name": "Moj astrolog",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mojastrolog.tv/",
       "priority": 5
     },
     {
       "name": "Moja",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rem.rs/en/media-service-providers-register/993#gsc.tab=0",
       "priority": 5
     },
@@ -320,55 +320,55 @@
     },
     {
       "name": "Mostnet",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Narodna",
-      "isFree": null,
+      "isFree": true,
       "website": "https://pinkmediagroup.net/",
       "priority": 5
     },
     {
       "name": "Nova",
-      "isFree": null,
+      "isFree": true,
       "keywords": "nova -max -series -sport",
       "website": "https://nova.rs/",
       "priority": 5
     },
     {
       "name": "Nova Max",
-      "isFree": null,
+      "isFree": true,
       "website": "https://novas.tv/",
       "priority": 5
     },
     {
       "name": "Nova Series",
-      "isFree": false,
+      "isFree": true,
       "website": "https://novas.tv/",
       "priority": 5
     },
     {
       "name": "Novosadska",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.novosadska.tv/",
       "priority": 5
     },
     {
       "name": "NTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://novosadska.tv/",
       "priority": 5
     },
     {
       "name": "Pannon",
-      "isFree": null,
+      "isFree": true,
       "website": "https://pannonrtv.com/",
       "priority": 5
     },
     {
       "name": "Pester",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.pester.tv/",
       "priority": 5
     },
@@ -482,7 +482,7 @@
     },
     {
       "name": "Pop Melody",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -530,18 +530,18 @@
     },
     {
       "name": "Q",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rock&Roll",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.muzzik.tv/",
       "priority": 5
     },
     {
       "name": "RTP",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtp.rs/",
       "priority": 5
     },
@@ -647,559 +647,559 @@
     },
     {
       "name": "Sandzak",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sandzak.tv/",
       "priority": 5
     },
     {
       "name": "SAT",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sattelevizija.com/",
       "priority": 5
     },
     {
       "name": "Sci Fi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://scifi.rs/",
       "priority": 5
     },
     {
       "name": "Slobodna Televizija",
-      "isFree": null,
+      "isFree": true,
       "website": "https://slobodna.rs/",
       "priority": 5
     },
     {
       "name": "Sremska",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sremska.tv/",
       "priority": 5
     },
     {
       "name": "Studio B",
-      "isFree": null,
+      "isFree": true,
       "website": "https://studiob.rs/",
       "priority": 5
     },
     {
       "name": "Super D+",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.info24.rs/",
       "priority": 5
     },
     {
       "name": "Super Sat",
-      "isFree": null,
+      "isFree": true,
       "website": "https://info24.rs/",
       "priority": 5
     },
     {
       "name": "SUPERSTAR 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.pink.rs/",
       "priority": 5
     },
     {
       "name": "SUPERSTAR",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Super TV Smederevo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvsuper.rs/",
       "priority": 5
     },
     {
       "name": "T",
-      "isFree": null,
+      "isFree": true,
       "website": "https://t1.rs/",
       "priority": 5
     },
     {
       "name": "Tanjug",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tanjug.rs/",
       "priority": 5
     },
     {
       "name": "Televizija Fokus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Televizija Pruga",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.pruga.rs/",
       "priority": 5
     },
     {
       "name": "Tesla",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tesla-tv.com/",
       "priority": 5
     },
     {
       "name": "Timeless Dizi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://timelessdramachannel.com/dizi-srbija/",
       "priority": 5
     },
     {
       "name": "TMS Televizija Telemark",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvtelemark.rs/",
       "priority": 5
     },
     {
       "name": "Toxic Folk",
-      "isFree": null,
+      "isFree": true,
       "website": "https://toxictv.rs/",
       "priority": 5
     },
     {
       "name": "Toxic",
-      "isFree": null,
+      "isFree": true,
       "website": "https://toxictv.rs/",
       "priority": 5
     },
     {
       "name": "Turizam",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.turizamtv.rs/",
       "priority": 5
     },
     {
       "name": "TV 4S",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV 5",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tv 5 -uzice",
       "priority": 5
     },
     {
       "name": "TV 5 Uzice",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tv5.rs/",
       "priority": 5
     },
     {
       "name": "TV Apatin",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvapatin.com/",
       "priority": 5
     },
     {
       "name": "TV AS",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtvas.rs/",
       "priority": 5
     },
     {
       "name": "TV Backa",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvbackavrbas.rs/",
       "priority": 5
     },
     {
       "name": "TV Banat",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvbanat.com/",
       "priority": 5
     },
     {
       "name": "TV Becej",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvbecej.rs/",
       "priority": 5
     },
     {
       "name": "TV Bor",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtvbor.rs/",
       "priority": 5
     },
     {
       "name": "TV Bujanovac",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtv-bujanovac.rs/",
       "priority": 5
     },
     {
       "name": "TV Caribrod",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtcaribrod.rs/",
       "priority": 5
     },
     {
       "name": "TV Centar",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvcentar.rs/",
       "priority": 5
     },
     {
       "name": "TV Cink",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cink.co.rs/",
       "priority": 5
     },
     {
       "name": "TV City",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtvcityub.rs/",
       "priority": 5
     },
     {
       "name": "TV Delta",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Diskos",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV DR",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Forum",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.foruminfo.rs/",
       "priority": 5
     },
     {
       "name": "TV Fruska Gora",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvfruskagora.rs/",
       "priority": 5
     },
     {
       "name": "TV Galaksija 32",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtvgalaksija.rs/",
       "priority": 5
     },
     {
       "name": "TV GM Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.gmpress.rs/",
       "priority": 5
     },
     {
       "name": "TV Hit Plus Batocina",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Homolje",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV IKS",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.infokanal.rs/",
       "priority": 5
     },
     {
       "name": "TV Info 24",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tv info 24 -plus",
       "website": "https://info24.rs/",
       "priority": 5
     },
     {
       "name": "TV Info 24 plus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://info24.rs/",
       "priority": 5
     },
     {
       "name": "TV Istok",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvistok.com/",
       "priority": 5
     },
     {
       "name": "TV Jasenica",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvjasenica.rs/",
       "priority": 5
     },
     {
       "name": "TV Jefimija",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.jefimija.tv/",
       "priority": 5
     },
     {
       "name": "TV K-",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV K 23",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.k23tv.com/",
       "priority": 5
     },
     {
       "name": "TV Kanal 25",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvkanal25.rs/",
       "priority": 5
     },
     {
       "name": "TV Kanal 9",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kanal9tv.com/",
       "priority": 5
     },
     {
       "name": "TV Kanal M",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtvparacin.rs/",
       "priority": 5
     },
     {
       "name": "TV K::CN",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tvkcn.net/",
       "priority": 5
     },
     {
       "name": "TV K::CN 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tvkcn.net/",
       "priority": 5
     },
     {
       "name": "TV K::CN 3",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tvkcn.net/",
       "priority": 5
     },
     {
       "name": "TV K::CN Istok",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tvkcn.net/",
       "priority": 5
     },
     {
       "name": "TV K::CN Jug",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tvkcn.net/",
       "priority": 5
     },
     {
       "name": "TV K:CN K",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tvkcn.net/",
       "priority": 5
     },
     {
       "name": "TV K:CN Raska",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tvkcn.net/",
       "priority": 5
     },
     {
       "name": "TV K::CN Sever",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvkcn.net/",
       "priority": 5
     },
     {
       "name": "TV K::CN Zapad",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tvkcn.net/",
       "priority": 5
     },
     {
       "name": "TV Kikinda",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvkikinda.rs/",
       "priority": 5
     },
     {
       "name": "TV Kladovo",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvkladovo.com/",
       "priority": 5
     },
     {
       "name": "TV Kragujevac",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtk.co.rs/",
       "priority": 5
     },
     {
       "name": "TV Kraljevo",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtvkraljevo.com/",
       "priority": 5
     },
     {
       "name": "TV Krusevac",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtk.rs/",
       "priority": 5
     },
     {
       "name": "TV Kursumlija",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtvkursumlija.com/",
       "priority": 5
     },
     {
       "name": "TV Lav",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tv lav -plus",
       "priority": 5
     },
     {
       "name": "TV Lav Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvlav.rs/",
       "priority": 5
     },
     {
       "name": "TV Leskovac",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvl.rs/",
       "priority": 5
     },
     {
       "name": "TV Lotel Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.lotel.rs/",
       "priority": 5
     },
     {
       "name": "TV Mag",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtvmag.co.rs/",
       "priority": 5
     },
     {
       "name": "TV Marsh",
-      "isFree": null,
+      "isFree": true,
       "website": "http://marsh.rs/",
       "priority": 5
     },
     {
       "name": "TV Melos",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Mix",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.mixtv.rs/",
       "priority": 5
     },
     {
       "name": "TV Mlava",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtvmlava.com/",
       "priority": 5
     },
     {
       "name": "TV Most",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvmost.info/",
       "priority": 5
     },
     {
       "name": "TV Mreza Most",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvmost.rs/",
       "priority": 5
     },
     {
       "name": "TV Nais",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.televizija-nais.business.site/",
       "priority": 5
     },
     {
       "name": "TV Novi Becej",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvnovibecej.rs/",
       "priority": 5
     },
     {
       "name": "TV Palma plus",
-      "isFree": null,
+      "isFree": true,
       "website": "http://ptt.rs/",
       "priority": 5
     },
     {
       "name": "TV Pancevo",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtvpancevo.rs/",
       "priority": 5
     },
     {
       "name": "TV Panon",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.pannonrtv.com/",
       "priority": 5
     },
     {
       "name": "TV P Canal",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Petrovec",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvpetrovec.com/",
       "priority": 5
     },
     {
       "name": "TV Pi Kanal",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtvpicanal.com/",
       "priority": 5
     },
     {
       "name": "TV Pirot",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Plana",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvplus.rs/",
       "priority": 5
     },
     {
       "name": "TV Podrinje",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtvpodrinje.rs/",
       "priority": 5
     },
     {
       "name": "TV Pozega",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mts.rs/",
       "priority": 5
     },
     {
       "name": "TV Priboj",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1209,121 +1209,121 @@
     },
     {
       "name": "TV Raca",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Ras",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rastv.rs/",
       "priority": 5
     },
     {
       "name": "TV Ritam",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtvritam.com/",
       "priority": 5
     },
     {
       "name": "TV Sabac",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sabac.tv/",
       "priority": 5
     },
     {
       "name": "TV Saga",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.magplus.rs/",
       "priority": 5
     },
     {
       "name": "TV Santos",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtvsantos.com/",
       "priority": 5
     },
     {
       "name": "TV Sezam",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvkcn.net/",
       "priority": 5
     },
     {
       "name": "TV Skay",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.skay.tv/",
       "priority": 5
     },
     {
       "name": "TV Smederevo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Sokobanja",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Sombor",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtvsrece.com/",
       "priority": 5
     },
     {
       "name": "TV Subotica",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvsubotica.com/",
       "priority": 5
     },
     {
       "name": "TV Sunce",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtvsunce.com/",
       "priority": 5
     },
     {
       "name": "TV Trans",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Trstenik",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtvtrstenik.rs/",
       "priority": 5
     },
     {
       "name": "TV VA Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.valjevoplus.rs/",
       "priority": 5
     },
     {
       "name": "TV Vranje",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtv-vranje.rs/",
       "priority": 5
     },
     {
       "name": "TV Vrnjacka Banja",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Vujic",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV YU Eco",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.yueco.rs/",
       "priority": 5
     },
     {
       "name": "TV Zlatar",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mts.rs/",
       "priority": 5
     },
@@ -1335,25 +1335,25 @@
     },
     {
       "name": "UNA",
-      "isFree": null,
+      "isFree": true,
       "website": "https://unaworld.tv/",
       "priority": 5
     },
     {
       "name": "V 5",
-      "isFree": null,
+      "isFree": true,
       "website": "http://vtv.rs/",
       "priority": 5
     },
     {
       "name": "Vesti",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.pink.rs/",
       "priority": 5
     },
     {
       "name": "Vranjska Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.vranjskaplustv.rs/",
       "priority": 5
     },
@@ -1365,43 +1365,43 @@
     },
     {
       "name": "Zadruga Live",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.zadruga.tv/",
       "priority": 5
     },
     {
       "name": "Zadruga Live 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.zadruga.tv/",
       "priority": 5
     },
     {
       "name": "Zadruga Live 3",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.zadruga.tv/",
       "priority": 5
     },
     {
       "name": "Zadruga Live 4",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.zadruga.tv/",
       "priority": 5
     },
     {
       "name": "Zdravlje",
-      "isFree": null,
+      "isFree": true,
       "website": "https://zdravljetv.rs/",
       "priority": 5
     },
     {
       "name": "Zelena TV zdravlje",
-      "isFree": null,
+      "isFree": true,
       "website": "http://zelenatvzdravlje.com/",
       "priority": 5
     },
     {
       "name": "Zona Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tvzonaplus.rs/",
       "priority": 5
     }
@@ -1409,114 +1409,114 @@
   "Music Videos": [
     {
       "name": "Muzzik AMVA 2020",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Muzzik Cafe&Club Serbia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Muzzik HipHop Serbia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Muzzik Jeka Serbia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Muzzik Mediteraneo Serbia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Muzzik OKK Serbia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Muzzik Replay Serbia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Muzzik Rock&Roll Serbia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Muzzik Saculatac Serbia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Muzzik TV Serbia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Muzzik Worldwide Serbia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Duga Plus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "http://www.tvdugaplus.com/"
     },
     {
       "name": "Bravo Music",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.pink.rs/",
       "priority": 5
     },
     {
       "name": "CityPlay",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DM Sat",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.dmsat.tv/",
       "priority": 5
     },
     {
       "name": "ELECTRO",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.muzzik.tv/",
       "priority": 5
     },
     {
       "name": "FLASHBACK",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.muzzik.tv/",
       "priority": 5
     },
     {
       "name": "Folk Melody",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Grand",
-      "isFree": null,
+      "isFree": true,
       "website": "https://grand.online/grand-tv",
       "priority": 5
     },
     {
       "name": "JEKA",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.muzzik.tv/",
       "priority": 5
     },
     {
       "name": "MOBA",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.muzzik.tv/",
       "priority": 5
     },
@@ -1534,53 +1534,53 @@
     },
     {
       "name": "MTS",
-      "isFree": null,
+      "isFree": true,
       "website": "https://muzzik.spectar.tv/#/electro",
       "priority": 5
     },
     {
       "name": "MUZZIK",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.muzzik.tv/",
       "priority": 5
     },
     {
       "name": "Muzzik HipHop",
-      "isFree": null,
+      "isFree": true,
       "keywords": "muzzik hiphop -serbia",
       "website": "https://www.muzzik.tv/",
       "priority": 5
     },
     {
       "name": "Muzzik Mediteraneo",
-      "isFree": null,
+      "isFree": true,
       "keywords": "muzzik mediteraneo -serbia",
       "website": "https://www.muzzik.tv/",
       "priority": 5
     },
     {
       "name": "Muzzik Replay",
-      "isFree": null,
+      "isFree": true,
       "keywords": "muzzik replay -serbia",
       "website": "https://www.muzzik.tv/",
       "priority": 5
     },
     {
       "name": "Muzzik Saculatac",
-      "isFree": null,
+      "isFree": true,
       "keywords": "muzzik saculatac -serbia",
       "website": "https://www.muzzik.tv/",
       "priority": 5
     },
     {
       "name": "Nisville",
-      "isFree": null,
+      "isFree": true,
       "website": "http://nisville.com/",
       "priority": 5
     },
     {
       "name": "OKK",
-      "isFree": null,
+      "isFree": true,
       "website": "https://muzzik.co.uk/",
       "priority": 5
     },
@@ -1636,37 +1636,37 @@
     },
     {
       "name": "POP STAR",
-      "isFree": null,
+      "isFree": true,
       "website": "https://muzzik.co.uk/",
       "priority": 5
     },
     {
       "name": "Radio Hit FM",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.hitfm.rs/",
       "priority": 5
     },
     {
       "name": "Radio Karolina",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.karolina.rs/",
       "priority": 5
     },
     {
       "name": "Radio Lola",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.karolina.rs/",
       "priority": 5
     },
     {
       "name": "Radio S",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.smedia.rs/",
       "priority": 5
     },
     {
       "name": "RIVIERA",
-      "isFree": null,
+      "isFree": true,
       "website": "https://muzzik.co.uk/",
       "priority": 5
     },
@@ -1684,43 +1684,43 @@
     },
     {
       "name": "SEE MUZZIK",
-      "isFree": null,
+      "isFree": true,
       "website": "https://muzzik.co.uk/",
       "priority": 5
     },
     {
       "name": "SENSE",
-      "isFree": null,
+      "isFree": true,
       "website": "https://muzzik.co.uk/",
       "priority": 5
     },
     {
       "name": "Skymusic Entertainment",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.skyentertainmentgroup.rs/",
       "priority": 5
     },
     {
       "name": "TDI Radio",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tdiradio.com/",
       "priority": 5
     },
     {
       "name": "TIKTAK",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.muzzik.tv/",
       "priority": 5
     },
     {
       "name": "Top",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.top-tv.rs/",
       "priority": 5
     },
     {
       "name": "Toxic Rap",
-      "isFree": null,
+      "isFree": true,
       "website": "https://toxictv.rs/",
       "priority": 5
     },
@@ -1732,13 +1732,13 @@
     },
     {
       "name": "ZICO",
-      "isFree": null,
+      "isFree": true,
       "website": "https://zico.tv/",
       "priority": 5
     },
     {
       "name": "ZZ",
-      "isFree": null,
+      "isFree": true,
       "website": "https://muzzik.co.uk/",
       "priority": 5
     }
@@ -1746,167 +1746,167 @@
   "Sports": [
     {
       "name": "Arena Esport",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/",
       "priority": 10
     },
     {
       "name": "Arena Fight",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/",
       "priority": 5
     },
     {
       "name": "Arena Sport",
-      "isFree": false,
+      "isFree": true,
       "keywords": "arena sport 1 -premium",
       "website": "https://www.tvarenasport.com/",
       "priority": 10
     },
     {
       "name": "Arena Sport 10",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/",
       "priority": 10
     },
     {
       "name": "Arena Sport 1 Premium",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/",
       "priority": 10
     },
     {
       "name": "Arena Sport 1x 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/",
       "priority": 10
     },
     {
       "name": "Arena Sport 2",
-      "isFree": false,
+      "isFree": true,
       "keywords": "arena sport 2 -premium",
       "website": "https://www.tvarenasport.com/",
       "priority": 10
     },
     {
       "name": "Arena Sport 2 Premium",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/",
       "priority": 10
     },
     {
       "name": "Arena Sport 3",
-      "isFree": false,
+      "isFree": true,
       "keywords": "arena sport 3 -premium",
       "website": "https://www.tvarenasport.com/",
       "priority": 10
     },
     {
       "name": "Arena Sport 3 Premium",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/",
       "priority": 10
     },
     {
       "name": "Arena Sport 4",
-      "isFree": false,
+      "isFree": true,
       "keywords": "arena sport 4 -premium",
       "website": "https://www.tvarenasport.com/",
       "priority": 10
     },
     {
       "name": "Arena Sport 4 Premium",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/",
       "priority": 10
     },
     {
       "name": "Arena Sport 5",
-      "isFree": false,
+      "isFree": true,
       "keywords": "arena sport 5 -premium",
       "website": "https://www.tvarenasport.com/",
       "priority": 10
     },
     {
       "name": "Arena Sport 5 Premium",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/",
       "priority": 10
     },
     {
       "name": "Arena Sport 6",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/",
       "priority": 10
     },
     {
       "name": "Arena Sport 7",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/",
       "priority": 10
     },
     {
       "name": "Arena Sport 8",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/",
       "priority": 10
     },
     {
       "name": "Arena Sport 9",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/",
       "priority": 10
     },
     {
       "name": "Arena Sport Adrenalin",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/",
       "priority": 10
     },
     {
       "name": "Arena Sport Tenis",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/",
       "priority": 10
     },
     {
       "name": "Fortuna",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtvfortuna.com/",
       "priority": 5
     },
     {
       "name": "Lov i ribolov",
-      "isFree": null,
+      "isFree": true,
       "website": "https://unitedmedia.net/media-outlet/lov-i-ribolov/",
       "priority": 5
     },
     {
       "name": "Nova Sport",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nova-sport.com/",
       "priority": 10
     },
     {
       "name": "SOS Kanal Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.soskanal.net/",
       "priority": 5
     },
     {
       "name": "Telebet",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Partizan",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.partizan.tv/",
       "priority": 5
     },
     {
       "name": "Zvezda",
-      "isFree": null,
+      "isFree": true,
       "website": "http://crvenazvezdafk.com/",
       "priority": 5
     }
@@ -1914,128 +1914,128 @@
   "Movies & Series": [
     {
       "name": "Cinemania",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.unitedmedia.net/channel/cinemania/",
       "priority": 5
     },
     {
       "name": "CineStar TV",
-      "isFree": false,
+      "isFree": true,
       "website": "https://cinestartvchannels.rs/kanal/cinestartv-1/",
       "priority": 5
     },
     {
       "name": "CineStar TV 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://cinestartvchannels.rs/kanal/cinestartv-2/",
       "priority": 5
     },
     {
       "name": "CineStar TV Action",
-      "isFree": false,
+      "isFree": true,
       "website": "https://cinestartvchannels.rs/kanal/cinestartv-action/",
       "priority": 5
     },
     {
       "name": "CineStar TV Comedy",
-      "isFree": false,
+      "isFree": true,
       "website": "https://cinestartvchannels.rs/kanal/cinestar-tv-comedy-family/",
       "priority": 5
     },
     {
       "name": "CineStar TV Fantasy",
-      "isFree": false,
+      "isFree": true,
       "website": "https://cinestartvchannels.rs/kanal/cinestartv-fantasy/",
       "priority": 5
     },
     {
       "name": "CineStar TV Premiere",
-      "isFree": false,
+      "isFree": true,
       "website": "https://cinestartvchannels.rs/kanal/cinestartv-premiere-1/",
       "priority": 5
     },
     {
       "name": "CineStar TV Premiere 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://cinestartvchannels.rs/kanal/cinestartv-premiere-2/",
       "priority": 5
     },
     {
       "name": "Elita live",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.pink.rs/",
       "priority": 5
     },
     {
       "name": "Elita live 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.pink.rs/",
       "priority": 5
     },
     {
       "name": "Elita live 3",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.pink.rs/",
       "priority": 5
     },
     {
       "name": "Elita live 4",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.pink.rs/",
       "priority": 5
     },
     {
       "name": "Euro Cinema",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.centroscena.rs/",
       "priority": 5
     },
     {
       "name": "Euro Cinema 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.centroscena.rs/",
       "priority": 5
     },
     {
       "name": "Euro Cinema 3",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.centroscena.rs/",
       "priority": 5
     },
     {
       "name": "Euro Cinema 4",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.centroscena.rs/",
       "priority": 5
     },
     {
       "name": "Film Klub",
-      "isFree": null,
+      "isFree": true,
       "keywords": "film klub -extra",
       "website": "http://www.filmklub.rs/",
       "priority": 5
     },
     {
       "name": "Film Klub Extra",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.filmklub.rs/",
       "priority": 5
     },
     {
       "name": "FOX Crime",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.foxtv.rs/emisije/foxcrime",
       "priority": 5
     },
     {
       "name": "FOX Life",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxtv.rs/emisije/foxlife",
       "priority": 5
     },
     {
       "name": "FOX Movies",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxtv.rs/emisije/fox-movies",
       "priority": 5
     },
@@ -2103,37 +2103,37 @@
   "Kids": [
     {
       "name": "Dexy",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dexy.co.rs/",
       "priority": 5
     },
     {
       "name": "IDJKids",
-      "isFree": null,
+      "isFree": true,
       "website": "https://idjkids.tv",
       "priority": 5
     },
     {
       "name": "Kazbuka",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tsmedia.rs/a21660/en/tv-brands-and-partners/Kazbuka.html",
       "priority": 5
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nick.tv/",
       "priority": 5
     },
     {
       "name": "Nick Jr.",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nick.tv/",
       "priority": 5
     },
     {
       "name": "Pikaboo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -2150,7 +2150,7 @@
     },
     {
       "name": "Vavoom",
-      "isFree": null,
+      "isFree": true,
       "website": "https://unitedmedia.net/sr/kanal/vavoom/",
       "priority": 5
     }
@@ -2170,14 +2170,14 @@
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": true,
       "keywords": "national geographic -wild",
       "website": "https://nationalgeographic.rs/",
       "priority": 7
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.natgeotv.com/rs",
       "priority": 7
     }

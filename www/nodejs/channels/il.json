@@ -2,12 +2,12 @@
   "News": [
     {
       "name": "Channel 2 News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Channel 2",
-      "isFree": null,
+      "isFree": true,
       "keywords": "channel 2 -news",
       "priority": 5
     },
@@ -49,19 +49,19 @@
     },
     {
       "name": "Relevant",
-      "isFree": null,
+      "isFree": true,
       "website": "https://relevant.co.il/",
       "priority": 5
     },
     {
       "name": "TV7 Israel News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tv7israelnews.com/",
       "priority": 5
     },
     {
       "name": "Yes News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.yes.co.il/",
       "priority": 5
     }
@@ -99,70 +99,66 @@
   "Sports": [
     {
       "name": "Sport 2",
-      "isFree": null,
       "priority": 10
     },
     {
       "name": "Sport 3",
-      "isFree": null,
       "priority": 10
     },
     {
       "name": "Sport 4",
-      "isFree": null,
       "priority": 10
     },
     {
       "name": "Sports",
-      "isFree": null,
       "priority": 10
     },
     {
       "name": "5Gold",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sport5.co.il/",
       "priority": 5
     },
     {
       "name": "5Live",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sport5.co.il/",
       "priority": 5
     },
     {
       "name": "5Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sport5.co.il/",
       "priority": 5
     },
     {
       "name": "5Sport",
-      "isFree": null,
+      "isFree": true,
       "keywords": "5sport -4k",
       "website": "http://www.sport5.co.il/",
       "priority": 10
     },
     {
       "name": "5Sport 4K",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sport5.co.il/",
       "priority": 10
     },
     {
       "name": "5Stars",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sport5.co.il/",
       "priority": 5
     },
     {
       "name": "One 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.one.co.il/",
       "priority": 5
     },
     {
       "name": "Sport",
-      "isFree": null,
+      "isFree": true,
       "website": "https://sport1.maariv.co.il/",
       "priority": 10
     }
@@ -170,7 +166,7 @@
   "Entertainment": [
     {
       "name": "As a Child",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -180,12 +176,12 @@
     },
     {
       "name": "Hala",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Israel Pars",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -195,7 +191,7 @@
     },
     {
       "name": "Kabbalah for the People",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -205,17 +201,17 @@
     },
     {
       "name": "Knesset",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Makan 33",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Musayof",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -225,55 +221,55 @@
     },
     {
       "name": "Ynet Live",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Big Brother Israel",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.mako.co.il/tv-bigbrother",
       "priority": 5
     },
     {
       "name": "Channel 13",
-      "isFree": null,
+      "isFree": true,
       "website": "https://13tv.co.il/",
       "priority": 5
     },
     {
       "name": "Comedy Central",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.comedycentral.co.il/he/home",
       "priority": 5
     },
     {
       "name": "E!",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.eonline.com/",
       "priority": 5
     },
     {
       "name": "Ego",
-      "isFree": null,
+      "isFree": true,
       "keywords": "ego -total",
       "website": "https://www.ananey.com/channels/ego/",
       "priority": 5
     },
     {
       "name": "Ego Total",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ananey.com/channels/ego/",
       "priority": 5
     },
     {
       "name": "Food",
-      "isFree": null,
+      "isFree": true,
       "website": "https://xnet.ynet.co.il/home/0",
       "priority": 5
     },
     {
       "name": "Good Life",
-      "isFree": null,
+      "isFree": true,
       "website": "https://xnet.ynet.co.il/home/0",
       "priority": 5
     },
@@ -285,17 +281,17 @@
     },
     {
       "name": "Home +",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Humour",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ILTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://iltv.tv/",
       "priority": 5
     },
@@ -307,74 +303,74 @@
     },
     {
       "name": "Now 14",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.now14.co.il/",
       "priority": 5
     },
     {
       "name": "One",
-      "isFree": null,
+      "isFree": true,
       "keywords": "one -2",
       "website": "http://www.one.co.il/",
       "priority": 5
     },
     {
       "name": "Ran TV Israel",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.radioran.co.il/",
       "priority": 5
     },
     {
       "name": "The Israeli Network",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tin.tv/",
       "priority": 5
     },
     {
       "name": "Viva",
-      "isFree": false,
+      "isFree": true,
       "keywords": "viva -plus -sheli",
       "website": "https://viva.walla.co.il/item/1683908",
       "priority": 5
     },
     {
       "name": "Viva Plus",
-      "isFree": false,
+      "isFree": true,
       "website": "https://viva.walla.co.il/item/1888338",
       "priority": 5
     },
     {
       "name": "Viva Sheli",
-      "isFree": false,
+      "isFree": true,
       "website": "https://viva.walla.co.il/",
       "priority": 5
     },
     {
       "name": "Wiz",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.wiztv.co.il/",
       "priority": 5
     },
     {
       "name": "Yam Tichoni 25",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Yes Docu",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.yes.co.il/",
       "priority": 5
     },
     {
       "name": "Yes DVDbox",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.yes.co.il/",
       "priority": 5
     },
     {
       "name": "Yes Israeli",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.yes.co.il/",
       "priority": 5
     },
@@ -388,66 +384,66 @@
   "Music Videos": [
     {
       "name": "Channel 24",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Kids": [
     {
       "name": "Arutz HaYeladim",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kidstv.co.il/",
       "priority": 5
     },
     {
       "name": "Disney",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.disney.co.il/",
       "priority": 5
     },
     {
       "name": "Disney Junior",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.disney.co.il/disney-junior/",
       "priority": 5
     },
     {
       "name": "Hop!",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.hop.co.il/",
       "priority": 5
     },
     {
       "name": "Junior",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": true,
       "website": "http://nick.co.il/",
       "priority": 5
     },
     {
       "name": "Nick Jr.",
-      "isFree": false,
+      "isFree": true,
       "website": "http://nick.co.il/",
       "priority": 5
     },
     {
       "name": "TeenNick",
-      "isFree": null,
+      "isFree": true,
       "website": "http://nick.co.il/",
       "priority": 5
     },
     {
       "name": "Zoom",
-      "isFree": null,
+      "isFree": true,
       "website": "http://zoomtv.co.il/",
       "priority": 5
     }
@@ -455,35 +451,35 @@
   "Movies & Series": [
     {
       "name": "AXN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Bollyshow",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Yes Movies Action",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.yes.co.il/",
       "priority": 5
     },
     {
       "name": "Yes Movies Comedy",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.yes.co.il/",
       "priority": 5
     },
     {
       "name": "Yes Movies Drama",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.yes.co.il/",
       "priority": 5
     },
     {
       "name": "Yes Movies Kids",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.yes.co.il/",
       "priority": 5
     },
@@ -514,14 +510,14 @@
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": true,
       "keywords": "national geographic -wild",
       "website": "http://natgeotv.com/asia",
       "priority": 7
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "website": "http://natgeotv.com/asia",
       "priority": 7
     }

@@ -2,12 +2,12 @@
   "Entertainment": [
     {
       "name": "Caca Vision",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal Macau",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -51,7 +51,7 @@
     },
     {
       "name": "RTP",
-      "isFree": null,
+      "isFree": true,
       "keywords": "rtp | rtp 1 | rtp1",
       "shortName": "RTP",
       "website": "https://www.rtp.pt/rtp1",
@@ -89,12 +89,12 @@
     },
     {
       "name": "TV Fatima",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Mana",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -111,94 +111,94 @@
     },
     {
       "name": "Águeda",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "https://agueda.tv/"
     },
     {
       "name": "ADVNCE",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Alma Lusa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "AMC Break",
-      "isFree": false,
+      "isFree": true,
       "website": "https://blazetv.pt/",
       "priority": 5
     },
     {
       "name": "ARTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://canal.parlamento.pt",
       "priority": 5
     },
     {
       "name": "Bom Som",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal Nos",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nos.pt/particulares/televisao/canais/exclusivos/Pages/canal-nos.aspx",
       "priority": 5
     },
     {
       "name": "Canal Q",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.canalq.pt/",
       "priority": 5
     },
     {
       "name": "Canal Um Europa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Casa e Cozinha",
-      "isFree": null,
+      "isFree": true,
       "website": "https://casa-e-cozinha.pt/",
       "priority": 5
     },
     {
       "name": "CM",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cm-tv.pt/",
       "priority": 5
     },
     {
       "name": "ConecTV Algarve",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.conectv.tv/",
       "priority": 5
     },
     {
       "name": "Conta La",
-      "isFree": null,
+      "isFree": true,
       "website": "https://conta-la.pt/",
       "priority": 5
     },
     {
       "name": "Discovery",
-      "isFree": false,
+      "isFree": true,
       "website": "https://discoverychannel.com.pt/programacao/discovery-channel",
       "priority": 9
     },
     {
       "name": "FOX",
-      "isFree": null,
+      "isFree": true,
       "keywords": "fox -comedy -crime -life -movies",
       "website": "http://fox.canais-fox.pt/",
       "priority": 9
     },
     {
       "name": "FOX Comedy",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.foxcomedy.pt/",
       "priority": 9
     },
@@ -217,7 +217,7 @@
     },
     {
       "name": "Historia",
-      "isFree": false,
+      "isFree": true,
       "website": "https://canalhistoria.pt/",
       "priority": 5
     },
@@ -241,36 +241,36 @@
     },
     {
       "name": "LocalVisao",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MTV",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.mtv.pt/",
       "priority": 5
     },
     {
       "name": "Norte Litoral",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nortelitoral.tv/",
       "priority": 5
     },
     {
       "name": "Nos Studios",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nos.pt/particulares/televisao/canais/exclusivos/Pages/nos-studios.aspx?channel=547",
       "priority": 5
     },
     {
       "name": "Novum Canal",
-      "isFree": null,
+      "isFree": true,
       "website": "https://novumcanal.pt/",
       "priority": 5
     },
     {
       "name": "Radio Sines",
-      "isFree": null,
+      "isFree": true,
       "website": "https://radiosines.sapo.pt/",
       "priority": 5
     },
@@ -282,13 +282,13 @@
     },
     {
       "name": "RTPi America",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtp.pt/rtpinternacional",
       "priority": 5
     },
     {
       "name": "RTPi Asia",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtp.pt/rtpinternacional",
       "priority": 5
     },
@@ -318,42 +318,42 @@
     },
     {
       "name": "S+",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Star",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.starchannel.pt/",
       "priority": 5
     },
     {
       "name": "Star Comedy",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.startv.pt/programacao/starcomedy",
       "priority": 5
     },
     {
       "name": "Star Crime",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.startv.pt/programacao/starcrime",
       "priority": 5
     },
     {
       "name": "Star Life",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.startv.pt/programacao/starlife",
       "priority": 5
     },
     {
       "name": "Syfy",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.syfy.pt/",
       "priority": 5
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": true,
       "website": "https://discoverychannel.com.pt/programacao/tlc",
       "priority": 5
     },
@@ -377,12 +377,12 @@
     },
     {
       "name": "TV Verdade",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "VITEC Azores",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.azorestv.com/",
       "priority": 5
     },
@@ -405,22 +405,22 @@
     },
     {
       "name": "AXN",
-      "isFree": false,
+      "isFree": null,
       "priority": 9
     },
     {
       "name": "AXN Movies",
-      "isFree": false,
+      "isFree": null,
       "priority": 9
     },
     {
       "name": "Star Channel Portugal",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Star Movies",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -430,7 +430,7 @@
     },
     {
       "name": "AMC Portugal",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -440,12 +440,12 @@
     },
     {
       "name": "Disney Channel Portugal",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Disney Jr",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -455,12 +455,12 @@
     },
     {
       "name": "Cartoon Network",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Nick Jr",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -520,7 +520,7 @@
     },
     {
       "name": "BTV",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -530,42 +530,42 @@
     },
     {
       "name": "Premiere",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "DAZN 1 Portugal",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "DAZN 2 Portugal",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "DAZN 3 Portugal",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "DAZN 4 Portugal",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "DAZN 5 Portugal",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "DAZN 6 Portugal",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Syfy Portugal",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -580,12 +580,12 @@
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": null,
       "priority": 9
     },
     {
       "name": "AMC Crime",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -610,17 +610,17 @@
     },
     {
       "name": "Discovery Science",
-      "isFree": false,
+      "isFree": null,
       "priority": 9
     },
     {
       "name": "E!",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Discovery Showcase",
-      "isFree": false,
+      "isFree": null,
       "priority": 9
     },
     {
@@ -630,7 +630,7 @@
     },
     {
       "name": "Cartoonito",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -655,22 +655,22 @@
     },
     {
       "name": "TeleSur",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Mezzo",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Mezzo Live",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "RAI News 24",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -680,7 +680,7 @@
     },
     {
       "name": "Bloomberg",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -690,12 +690,12 @@
     },
     {
       "name": "VH1 Classic",
-      "isFree": false,
+      "isFree": null,
       "priority": 9
     },
     {
       "name": "CNBC",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -705,7 +705,7 @@
     },
     {
       "name": "MTV Music",
-      "isFree": false,
+      "isFree": null,
       "priority": 9
     },
     {
@@ -715,22 +715,22 @@
     },
     {
       "name": "MTV Rocks",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "DW",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "RTL",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "VOX",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -740,7 +740,7 @@
     },
     {
       "name": "Adult Swim",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -770,7 +770,7 @@
     },
     {
       "name": "PRO TV International",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -780,12 +780,12 @@
     },
     {
       "name": "Phoenix InfoNews",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Phoenix CNE",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -795,17 +795,17 @@
     },
     {
       "name": "Canal 11",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "TVR International",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -820,47 +820,47 @@
     },
     {
       "name": "tvN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BBC Earth",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "History",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Discovery Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Food Network",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HGTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lifetime",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Crime & Investigation",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Comedy Central",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -875,62 +875,62 @@
     },
     {
       "name": "AMC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "E! Entertainment",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Caca e Pesca",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "OneToro TV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Motorvision",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MyZen TV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Fight Network",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Trace Brasil",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Trace Urban",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Trace Toca",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MCM Top",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MCM Pop",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -940,27 +940,27 @@
     },
     {
       "name": "TV Zimbo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ZAP Viva",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Benfica TV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "A Bola TV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BVN",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -970,14 +970,14 @@
     },
     {
       "name": "M6",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "News": [
     {
       "name": "Canal Parlamento",
-      "isFree": null,
+      "isFree": true,
       "shortName": "Parlamento",
       "website": "https://www.parlamento.pt",
       "priority": 5
@@ -1003,25 +1003,23 @@
     },
     {
       "name": "SIC Notícias",
-      "isFree": true,
       "website": "https://www.sicnoticias.pt",
       "priority": 10
     },
     {
       "name": "TVI 24",
-      "isFree": true,
       "website": "https://tvi24.iol.pt",
       "priority": 10
     },
     {
       "name": "CNN Portugal",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cnnportugal.pt/",
       "priority": 5
     },
     {
       "name": "News Now",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nowcanal.pt/",
       "priority": 5
     },
@@ -1075,7 +1073,7 @@
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.natgeo.pt/",
       "priority": 9
     },
@@ -1089,77 +1087,76 @@
   "Sports": [
     {
       "name": "Benfica",
-      "isFree": null,
       "website": "https://www.benfica.tv",
       "priority": 10
     },
     {
       "name": "A Bola",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.abolatv.pt/",
       "priority": 5
     },
     {
       "name": "Campo Pequeno",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.campopequeno.com/campopequenotv/",
       "priority": 5
     },
     {
       "name": "Sporting",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sporting.pt/",
       "priority": 10
     },
     {
       "name": "Sport TV Africa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sporttv.pt/sport-tv-africa/#733",
       "priority": 10
     },
     {
       "name": "beIN Sports",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SPOTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DAZN 1",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DAZN 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DAZN 3",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DAZN 4",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DAZN 5",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Eurosport 1",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Eurosport 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
@@ -1338,31 +1335,31 @@
     },
     {
       "name": "Animax",
-      "isFree": false,
+      "isFree": true,
       "website": "https://web.archive.org/web/20110430212548/http://www.animax.pt/",
       "priority": 5
     },
     {
       "name": "Canal Panda",
-      "isFree": null,
+      "isFree": true,
       "website": "https://canalpanda.pt/",
       "priority": 5
     },
     {
       "name": "Disney",
-      "isFree": false,
+      "isFree": true,
       "website": "http://tv.disney.pt/",
       "priority": 5
     },
     {
       "name": "Disney Junior",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.disney.pt/disney-channel/disney-junior/",
       "priority": 5
     },
     {
       "name": "Panda Kids",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tuamc.tv/canal-panda/",
       "priority": 5
     },
@@ -1373,66 +1370,65 @@
     },
     {
       "name": "Baby TV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Disney Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Movies & Series": [
     {
       "name": "Kuriakos Cine",
-      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal Blast",
-      "isFree": null,
+      "isFree": true,
       "website": "http://canalblast.com/",
       "priority": 5
     },
     {
       "name": "Canal Hollywood",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.canalhollywood.pt/",
       "priority": 5
     },
     {
       "name": "Cine Mundo",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cinemundo.pt/canalcinemundo/",
       "priority": 5
     },
     {
       "name": "DSTV Pipoca",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cinemundo.pt/dstvpipoca/",
       "priority": 5
     },
     {
       "name": "FOX Crime",
-      "isFree": null,
+      "isFree": true,
       "website": "http://foxcrime.canais-fox.pt/",
       "priority": 9
     },
     {
       "name": "FOX Life",
-      "isFree": false,
+      "isFree": true,
       "website": "http://foxlife.canais-fox.pt/",
       "priority": 9
     },
     {
       "name": "FOX Movies",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.foxmovies.com.pt/",
       "priority": 9
     },
     {
       "name": "Morangos com Acucar",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvi.iol.pt/morangoscomacucar/",
       "priority": 5
     },
@@ -1443,7 +1439,7 @@
     },
     {
       "name": "TLN Network",
-      "isFree": null,
+      "isFree": true,
       "website": "http://afiliados.televisa-networks.com/programacion/tlnetwork/",
       "priority": 5
     },
@@ -1462,25 +1458,25 @@
     },
     {
       "name": "Famatv",
-      "isFree": null,
+      "isFree": true,
       "website": "https://famatv.pt/",
       "priority": 5
     },
     {
       "name": "NPC Radio e",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nasciparacantar.pt/",
       "priority": 5
     },
     {
       "name": "ON FM",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.onfm.pt/",
       "priority": 5
     },
     {
       "name": "RFPtv",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rfptv.pt/",
       "priority": 5
     }

@@ -539,63 +539,63 @@
     },
     {
       "name": "Personal Sports",
-      "isFree": true,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Tigo SAT Network",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Tigo",
-      "isFree": true,
+      "isFree": null,
       "keywords": "tigo -cinema -series -ppv -max -teledeportes -paraguay -s -a -movies -music -sat -network -sports -sportsplus",
       "priority": 5
     },
     {
       "name": "One Sports",
-      "isFree": true,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "One Max",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Tigo Movies",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Tigo Cinema & Series PPV",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Tigo Music",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "RPC",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "TV Pública Paraguay",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Tigo Max (Teledeportes Paraguay S",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Tigo Max",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     }
   ],

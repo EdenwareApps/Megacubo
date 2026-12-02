@@ -786,7 +786,7 @@
     },
     {
       "name": "Viva TV Canal 45",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {

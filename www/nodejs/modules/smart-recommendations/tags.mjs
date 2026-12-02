@@ -169,8 +169,6 @@ export class Tags extends EventEmitter{
     }
     async reset() {
         this._channelTermsCache = null // Clear cache when channels reload
-        // Clear pending expansions to allow fresh expansions after reset
-        this.pendingExpansions.clear()
         if(this.queue.size) {
             return this.queue.onIdle()
         }
@@ -321,18 +319,20 @@ export class Tags extends EventEmitter{
             const name = row.originalName || row.name;
             if (!name) return // Skip rows without name
             
-            const category = global.channels.getChannelCategory?.(name);
+            const channelList = global.channels.channelList
+            const canonicalName = channelList?.canonicalChannelName?.(name) || name
+            const category = global.channels.getChannelCategory?.(canonicalName);
             if (category) {
                 const lcCategory = category.toLowerCase();
                 const watchedTime = row.watched?.time || 180
                 data[lcCategory] = (data[lcCategory] || 0) + watchedTime;
             }
 
-            const cs = row.watched?.categories || [];
+            const cs = Array.isArray(row.watched?.categories) ? [...row.watched.categories] : [];
             if (category && !cs.includes(category)) {
                 cs.push(category);
             }
-            if (row.groupName && !cs.includes(row.groupName)) {
+            if (row.groupName && !channelList?.isAffiliate?.(name) && !cs.includes(row.groupName)) {
                 cs.push(row.groupName);
             }            
             if(row?.watched?.name) {
@@ -418,8 +418,8 @@ export class Tags extends EventEmitter{
                     const ch = global.channels.isChannel(e)
                     if (ch) {
                         // It's a channel - add channel name terms, will try EPG for programme
-                        channelEntries.push({ name: ch.name, users, terms: terms(ch.name) })
-                        const entryTerms = global.channels.entryTerms?.(e)
+                        const entryTerms = ch.terms || terms(ch.name)
+                        channelEntries.push({ name: ch.name, users, terms: entryTerms })
                         if (Array.isArray(entryTerms)) {
                             addToMap(entryTerms, users * 0.3) // Channel terms with reduced weight
                         }
@@ -449,7 +449,8 @@ export class Tags extends EventEmitter{
                             const data = epgResults[channelName]
                             if (data && Array.isArray(data.programmes) && data.programmes.length > 0) {
                                 const programme = data.programmes[0]
-                                if (programme && programme.title) {
+                                const channelList = global.channels.channelList
+                                if (programme?.title && !channelList?.isAffiliate?.(programme.channel || data.channel)) {
                                     const programmeTerms = terms(programme.title)
                                     if (Array.isArray(programmeTerms)) {
                                         addToMap(programmeTerms, users * 0.5) // Programme weight proportional to audience

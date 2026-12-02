@@ -223,7 +223,7 @@
     },
     {
       "name": "MTV Más",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -670,23 +670,19 @@
   "Sports": [
     {
       "name": "Best Cable Sports Perú",
-      "isFree": true,
       "priority": 10,
       "website": "https://bestcableperu.com.pe/tv6.html"
     },
     {
       "name": "Contacto Deportivo",
-      "isFree": true,
       "priority": 5
     },
     {
       "name": "Monterrico",
-      "isFree": true,
       "priority": 5
     },
     {
       "name": "Ovacion",
-      "isFree": true,
       "priority": 5
     },
     {
@@ -710,7 +706,7 @@
     },
     {
       "name": "Movistar Deportes",
-      "isFree": false,
+      "isFree": true,
       "website": "http://movistardeportes.pe/",
       "priority": 5
     },
@@ -1544,13 +1540,13 @@
     },
     {
       "name": "Movistar Plus",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.movistarplus.pe/",
       "priority": 5
     },
     {
       "name": "MTV Mas Ancash",
-      "isFree": false,
+      "isFree": true,
       "website": "https://mtvnoticiasancash.com/",
       "priority": 5
     },
@@ -2122,7 +2118,7 @@
     },
     {
       "name": "Viva TV Yurimaguas",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.vivatvonline.com/",
       "priority": 5
     },
@@ -2468,7 +2464,6 @@
   "Movies & Series": [
     {
       "name": "TelSatel Cine",
-      "isFree": true,
       "priority": 5
     },
     {

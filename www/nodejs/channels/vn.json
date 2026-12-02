@@ -2,35 +2,35 @@
   "Kids": [
     {
       "name": "Cartoon Network Vietnam",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Ant",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Binh Phuoc TV 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bptv.vn/",
       "priority": 5
     },
     {
       "name": "K, Kids",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kplus.vn/",
       "priority": 5
     },
     {
       "name": "ON BiBi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bibi.vn/",
       "priority": 5
     },
     {
       "name": "ON Kids",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtvcab.vn",
       "priority": 5
     },
@@ -41,76 +41,76 @@
     },
     {
       "name": "Baby TV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Disney Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Entertainment": [
     {
       "name": "BRT",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Bến Tre",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "http://thbt.vn/"
     },
     {
       "name": "Channel V",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cà Mau",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Da Nang TV",
-      "isFree": null,
+      "isFree": true,
       "keywords": "da nang tv 1 | da nang tv1",
       "priority": 5
     },
     {
       "name": "Da Nang TV 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Dao Lane Xang",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Dhammasapha",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "FBNC",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Gia Lai",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Good Idea",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HBTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -140,331 +140,331 @@
     },
     {
       "name": "HTVC Ca Nhạc",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HTVC Du Lịch Cuộc Sống",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HTVC Gia Đình",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HTVC Phim",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HTVC Phụ Nữ",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HTVC Thuần Việt",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HTVC,",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Hmong TV Network",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HmongUSA",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Houng Fa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ISTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "KhmerTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Khomsanh",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kien Giang",
-      "isFree": null,
+      "isFree": true,
       "keywords": "kien giang tv -1 | kiengiangtv",
       "shortName": "Kien Giang TV",
       "priority": 5
     },
     {
       "name": "Kien Giang TV",
-      "isFree": null,
+      "isFree": true,
       "keywords": "kien giang tv 1 | kiengiangtv1",
       "shortName": "Kien Giang TV",
       "priority": 5
     },
     {
       "name": "LA34 Long An",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lao Champa TV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lao Champa TV 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lao Champa TV 3",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lao Heritage Foundation",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lao Muslim",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lao Net",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lao SV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lao-Thai US",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Laos Planet",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Look Thoong",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NAT",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Oh Muang Lao",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "PNTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "PTP Phú Yên",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "QRT",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Quốc Hội",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "http://quochoitv.vn/"
     },
     {
       "name": "Supreme Master",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tea",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tien Giang",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.thtg.vn/",
       "priority": 5
     },
     {
       "name": "VITV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "VTC 4",
-      "isFree": null,
+      "isFree": true,
       "keywords": "vtc4 -yeah1 -family",
       "priority": 5
     },
     {
       "name": "VTC4 Yeah1 Family",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "VTC 5",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "VTC 6",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vajtswv Txojlus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vanphenh",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vati Lao",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Việt Mỹ",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vĩnh Long",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vĩnh Long 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Đồng Nai",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Đồng Nai 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Air",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "An Giang TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://angiangtv.vn/",
       "priority": 5
     },
     {
       "name": "An Giang TV 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://angiangtv.vn/",
       "priority": 5
     },
     {
       "name": "An Giang TV 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://angiangtv.vn/",
       "priority": 5
     },
     {
       "name": "An Ninh The Gioi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://antg.cand.com.vn/",
       "priority": 5
     },
     {
       "name": "An Ninh",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.antv.gov.vn/",
       "priority": 5
     },
     {
       "name": "An Vien",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.avg.vn/",
       "priority": 5
     },
     {
       "name": "Bac Giang",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.bacgiangtv.vn/",
       "priority": 5
     },
     {
       "name": "Bac Kan",
-      "isFree": null,
+      "isFree": true,
       "website": "http://backantv.vn/",
       "priority": 5
     },
     {
       "name": "Bac Lieu",
-      "isFree": null,
+      "isFree": true,
       "website": "https://thbl.vn/",
       "priority": 5
     },
     {
       "name": "Bac Ninh",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bacninhtv.vn/",
       "priority": 5
     },
     {
       "name": "Ba Ria Vung Tau",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.brt.vn/",
       "priority": 5
     },
     {
       "name": "Binh Dinh",
-      "isFree": null,
+      "isFree": true,
       "website": "http://binhdinhtv.vn/",
       "priority": 5
     },
     {
       "name": "Binh Duong TV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.btv.org.vn/",
       "priority": 5
     },
@@ -488,26 +488,26 @@
     },
     {
       "name": "Binh Phuoc TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bptv.vn/",
       "priority": 5
     },
     {
       "name": "Binh Phuoc TV 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bptv.vn/",
       "priority": 5
     },
     {
       "name": "Binh Thuan",
-      "isFree": null,
+      "isFree": true,
       "keywords": "binh thuan tv -6",
       "website": "http://binhthuantv.vn/",
       "priority": 5
     },
     {
       "name": "Can Tho",
-      "isFree": null,
+      "isFree": true,
       "keywords": "can tho tv -2 -3",
       "website": "https://canthotv.vn/",
       "priority": 5
@@ -520,103 +520,103 @@
     },
     {
       "name": "Cao Bang",
-      "isFree": null,
+      "isFree": true,
       "website": "http://caobangtv.vn/",
       "priority": 5
     },
     {
       "name": "Dak Lak",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.drt.org.vn/",
       "priority": 5
     },
     {
       "name": "Dak Nong",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.truyenhinhdaknong.vn/",
       "priority": 5
     },
     {
       "name": "Dien Bien",
-      "isFree": null,
+      "isFree": true,
       "website": "https://dienbientv.vn/",
       "priority": 5
     },
     {
       "name": "Dong Nai TV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://dnrtv.org.vn/",
       "priority": 5
     },
     {
       "name": "Dong Nai TV 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://dnrtv.org.vn/",
       "priority": 5
     },
     {
       "name": "Dong Nai TV 3",
-      "isFree": null,
+      "isFree": true,
       "website": "http://dnrtv.org.vn/",
       "priority": 5
     },
     {
       "name": "Dong Thap",
-      "isFree": null,
+      "isFree": true,
       "website": "http://thdt.vn/",
       "priority": 5
     },
     {
       "name": "E",
-      "isFree": null,
+      "isFree": true,
       "website": "http://echannel.vn/",
       "priority": 5
     },
     {
       "name": "Ha Giang",
-      "isFree": null,
+      "isFree": true,
       "website": "http://hagiangtv.vn/",
       "priority": 5
     },
     {
       "name": "Hai Phong",
-      "isFree": null,
+      "isFree": true,
       "website": "https://thhp.vn/",
       "priority": 5
     },
     {
       "name": "Ha Nam",
-      "isFree": null,
+      "isFree": true,
       "website": "http://hanamtv.vn/",
       "priority": 5
     },
     {
       "name": "HanoiTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hanoitv.vn/",
       "priority": 5
     },
     {
       "name": "HanoiTV 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hanoitv.vn/",
       "priority": 5
     },
     {
       "name": "Ha Tinh",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hatinhtv.vn/",
       "priority": 5
     },
     {
       "name": "Hau Giang",
-      "isFree": null,
+      "isFree": true,
       "website": "https://haugiangtivi.vn/",
       "priority": 5
     },
     {
       "name": "HDTV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.haiduongtv.com.vn/truyen-hinh-truc-tuyen.html",
       "priority": 5
     },
@@ -634,7 +634,7 @@
     },
     {
       "name": "HTVC Family",
-      "isFree": null,
+      "isFree": true,
       "website": "http://htvc.vn",
       "priority": 5
     },
@@ -646,184 +646,184 @@
     },
     {
       "name": "HTVC Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "http://htvc.vn",
       "priority": 5
     },
     {
       "name": "HTVC Pure Vietnamese",
-      "isFree": null,
+      "isFree": true,
       "website": "http://htvc.vn",
       "priority": 5
     },
     {
       "name": "HTVC Travel and Life",
-      "isFree": null,
+      "isFree": true,
       "website": "http://htvc.vn",
       "priority": 5
     },
     {
       "name": "HTVC Women",
-      "isFree": null,
+      "isFree": true,
       "website": "http://htvc.vn",
       "priority": 5
     },
     {
       "name": "Hung Yen",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hungyentv.vn/",
       "priority": 5
     },
     {
       "name": "Info",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Khanh Hoa",
-      "isFree": null,
+      "isFree": true,
       "website": "http://khanhhoa.tv/",
       "priority": 5
     },
     {
       "name": "Kon Tum",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kontumtv.vn/",
       "priority": 5
     },
     {
       "name": "K, Life",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kplus.vn/",
       "priority": 5
     },
     {
       "name": "Lai Chau",
-      "isFree": null,
+      "isFree": true,
       "website": "http://laichautv.vn/",
       "priority": 5
     },
     {
       "name": "Lam Dong",
-      "isFree": null,
+      "isFree": true,
       "website": "http://lamdongtv.vn/",
       "priority": 5
     },
     {
       "name": "Lang Son",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.langsontv.vn/",
       "priority": 5
     },
     {
       "name": "Lao Cai",
-      "isFree": null,
+      "isFree": true,
       "website": "http://laocaitv.vn/",
       "priority": 5
     },
     {
       "name": "Mien Tay",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nam Dinh",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.namdinhtv.vn/",
       "priority": 5
     },
     {
       "name": "Nghe An",
-      "isFree": null,
+      "isFree": true,
       "website": "https://truyenhinhnghean.vn/",
       "priority": 5
     },
     {
       "name": "Ninh Binh",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nbtv.vn/",
       "priority": 5
     },
     {
       "name": "Ninh Thuan",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.ninhthuantv.vn/",
       "priority": 5
     },
     {
       "name": "ON Life",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtvcab.vn",
       "priority": 5
     },
     {
       "name": "ON Style",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtvcab.vn",
       "priority": 5
     },
     {
       "name": "ON Vie Drama",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtvcab.vn",
       "priority": 5
     },
     {
       "name": "Oy Lao",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Phu Tho",
-      "isFree": null,
+      "isFree": true,
       "website": "https://phuthotv.vn/",
       "priority": 5
     },
     {
       "name": "Phu Yen",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.ptpphuyen.vn/",
       "priority": 5
     },
     {
       "name": "QPVN",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.qpvn.vn/",
       "priority": 5
     },
     {
       "name": "Quang Binh",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.qbtv.vn/",
       "priority": 5
     },
     {
       "name": "Quang Nam",
-      "isFree": null,
+      "isFree": true,
       "website": "http://qrt.vn/",
       "priority": 5
     },
     {
       "name": "Quang Ngai",
-      "isFree": null,
+      "isFree": true,
       "website": "http://quangngaitv.vn/",
       "priority": 5
     },
     {
       "name": "Quang Ninh TV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://baoquangninh.com.vn/",
       "priority": 5
     },
     {
       "name": "Quang Ninh TV 3",
-      "isFree": null,
+      "isFree": true,
       "website": "http://baoquangninh.com.vn/",
       "priority": 5
     },
     {
       "name": "Quang Tri",
-      "isFree": null,
+      "isFree": true,
       "website": "http://quangtritv.vn/",
       "priority": 5
     },
@@ -931,7 +931,7 @@
     },
     {
       "name": "SCTV4K",
-      "isFree": null,
+      "isFree": true,
       "website": "https://sctv.com.vn",
       "priority": 5
     },
@@ -973,200 +973,200 @@
     },
     {
       "name": "Soc Trang TV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://thst.vn/",
       "priority": 5
     },
     {
       "name": "Soc Trang TV 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://thst.vn/",
       "priority": 5
     },
     {
       "name": "Son La",
-      "isFree": null,
+      "isFree": true,
       "website": "http://sonlatv.vn/",
       "priority": 5
     },
     {
       "name": "Tay Ninh",
-      "isFree": null,
+      "isFree": true,
       "website": "http://ttv11.vn/",
       "priority": 5
     },
     {
       "name": "Tay Ninh TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://la34.com.vn/",
       "priority": 5
     },
     {
       "name": "Thai Binh",
-      "isFree": null,
+      "isFree": true,
       "website": "http://thaibinhtv.vn/",
       "priority": 5
     },
     {
       "name": "Thai Nguyen",
-      "isFree": null,
+      "isFree": true,
       "keywords": "thai nguyen tv -2",
       "website": "https://thainguyentv.vn/",
       "priority": 5
     },
     {
       "name": "Thai Nguyen TV 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://thainguyentv.vn/",
       "priority": 5
     },
     {
       "name": "Thanh Hoa",
-      "isFree": null,
+      "isFree": true,
       "website": "http://truyenhinhthanhhoa.vn/",
       "priority": 5
     },
     {
       "name": "Thua Thien Hue",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.trt.com.vn/",
       "priority": 5
     },
     {
       "name": "Today",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.todaytv.vn/",
       "priority": 5
     },
     {
       "name": "Tra Vinh",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tra vinh tv -2",
       "website": "https://www.thvli.vn/live/thvl5-hd",
       "priority": 5
     },
     {
       "name": "TTXVN",
-      "isFree": null,
+      "isFree": true,
       "website": "http://vnanet.vn/",
       "priority": 5
     },
     {
       "name": "Tuyen Quang",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tuyenquangtv.vn/",
       "priority": 5
     },
     {
       "name": "VFamily",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vietnam Today",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vietnamtoday.vtv.vn/",
       "priority": 5
     },
     {
       "name": "Vinh Long TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.thvl.vn/",
       "priority": 5
     },
     {
       "name": "Vinh Long TV 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.thvl.vn/",
       "priority": 5
     },
     {
       "name": "Vinh Long TV 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.thvli.vn/live/thvl3-hd",
       "priority": 5
     },
     {
       "name": "Vinh Long TV 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.thvli.vn/live/thvl4-hd",
       "priority": 5
     },
     {
       "name": "Vinh Phuc",
-      "isFree": null,
+      "isFree": true,
       "website": "http://vinhphuctv.vn/",
       "priority": 5
     },
     {
       "name": "VTC",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtc.gov.vn/live/",
       "priority": 5
     },
     {
       "name": "VTC 10",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtc.gov.vn/live/",
       "priority": 5
     },
     {
       "name": "VTC 11",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtc.gov.vn/live/",
       "priority": 5
     },
     {
       "name": "VTC 12",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtc.gov.vn/live/",
       "priority": 5
     },
     {
       "name": "VTC 13",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtc.gov.vn/live/",
       "priority": 5
     },
     {
       "name": "VTC 14",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtc.gov.vn/live/",
       "priority": 5
     },
     {
       "name": "VTC 16",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtc.gov.vn/live/",
       "priority": 5
     },
     {
       "name": "VTC 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtc.gov.vn/live/",
       "priority": 5
     },
     {
       "name": "VTC 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtc.gov.vn/live/",
       "priority": 5
     },
     {
       "name": "VTC 7",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtc.gov.vn/live/",
       "priority": 5
     },
     {
       "name": "VTC 8",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtc.gov.vn/live/",
       "priority": 5
     },
     {
       "name": "VTC 9",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtc.gov.vn/live/",
       "priority": 5
     },
@@ -1233,13 +1233,13 @@
     },
     {
       "name": "VTVCab",
-      "isFree": null,
+      "isFree": true,
       "website": "http://giaitritv.vn/",
       "priority": 5
     },
     {
       "name": "VTVCab 7",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtv.vn/vtvcab-7.html",
       "priority": 5
     },
@@ -1251,19 +1251,19 @@
     },
     {
       "name": "Yeah",
-      "isFree": null,
+      "isFree": true,
       "website": "https://yeah1.com/",
       "priority": 5
     },
     {
       "name": "Yen Bai",
-      "isFree": null,
+      "isFree": true,
       "website": "https://yenbaitv.org.vn/",
       "priority": 5
     },
     {
       "name": "You",
-      "isFree": null,
+      "isFree": true,
       "website": "http://youtv.vn/",
       "priority": 5
     },
@@ -1279,62 +1279,62 @@
     },
     {
       "name": "AXN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "tvN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BBC Earth",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cartoon Network",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "History",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Discovery Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Food Network",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HGTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lifetime",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Crime & Investigation",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Comedy Central",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1344,37 +1344,37 @@
     },
     {
       "name": "Ha Noi 1",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Ha Noi 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Hue TV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Da Nang 1",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Da Nang 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Quang Ninh 1",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Quang Ninh 3",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1389,7 +1389,7 @@
     },
     {
       "name": "THP3",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
@@ -1460,49 +1460,49 @@
     },
     {
       "name": "K, Sport",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kplus.vn/",
       "priority": 10
     },
     {
       "name": "K, Sport 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kplus.vn/",
       "priority": 10
     },
     {
       "name": "ON Football",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtvcab.vn",
       "priority": 5
     },
     {
       "name": "ON Golf",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtvcab.vn",
       "priority": 5
     },
     {
       "name": "ON Sports",
-      "isFree": null,
+      "isFree": true,
       "keywords": "on sports -news",
       "website": "https://vtvcab.vn",
       "priority": 10
     },
     {
       "name": "ON Sports News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtvcab.vn",
       "priority": 10
     },
     {
       "name": "beIN Sports",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SPOTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
@@ -1552,68 +1552,68 @@
   "Movies & Series": [
     {
       "name": "Box Movie",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.intheboxtv.eu/",
       "priority": 5
     },
     {
       "name": "HTVC Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "http://htvc.vn",
       "priority": 5
     },
     {
       "name": "K, Cine",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kplus.vn/",
       "priority": 5
     },
     {
       "name": "ON Cine",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtvcab.vn",
       "priority": 5
     },
     {
       "name": "ON Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtvcab.vn",
       "priority": 5
     },
     {
       "name": "ON Phim Viet",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtvcab.vn",
       "priority": 5
     },
     {
       "name": "Paramount Network",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.paramountnetwork.com/",
       "priority": 5
     },
     {
       "name": "Phim Hay",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Music Videos": [
     {
       "name": "HTVC Music",
-      "isFree": null,
+      "isFree": true,
       "website": "http://htvc.vn",
       "priority": 5
     },
     {
       "name": "MTV",
-      "isFree": false,
+      "isFree": true,
       "website": "http://mtvwe.com",
       "priority": 5
     },
     {
       "name": "ON Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vtvcab.vn",
       "priority": 5
     }
@@ -1621,13 +1621,13 @@
   "News": [
     {
       "name": "VCAL",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.vcal.tv/",
       "priority": 5
     },
     {
       "name": "V News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vnews.gov.vn/?v=live",
       "priority": 5
     },
@@ -1679,7 +1679,7 @@
     },
     {
       "name": "CNBC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {

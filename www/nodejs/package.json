@@ -2,9 +2,9 @@
   "name": "megacubo",
   "displayName": "Megacubo",
   "icon": "./default_icon.png",
-  "version": "17.8.0",
+  "version": "17.8.1",
   "megacubo": {
-    "revision": "17583"
+    "revision": "17585"
   },
   "main": "dist/main.js",
   "type": "commonjs",

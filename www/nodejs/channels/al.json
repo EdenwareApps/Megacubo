@@ -2,82 +2,82 @@
   "Music Videos": [
     {
       "name": "Supersonic",
-      "isFree": null,
+      "isFree": true,
       "keywords": "super sonic tv | supersonic tv",
       "priority": 5,
       "website": "https://www.super-sonic.tv/"
     },
     {
       "name": "AlbKanale Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://albportal.net/",
       "priority": 5
     },
     {
       "name": "City",
-      "isFree": null,
+      "isFree": true,
       "website": "https://cityradio.al/",
       "priority": 5
     },
     {
       "name": "Click",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Club",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Folklorit",
-      "isFree": null,
+      "isFree": true,
       "website": "https://cityradio.al/",
       "priority": 5
     },
     {
       "name": "Folk Plus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Klan Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvklan.al/kategoria/programe/musical-musiklan/",
       "priority": 5
     },
     {
       "name": "Melody",
-      "isFree": null,
+      "isFree": true,
       "website": "https://melodytv.al/",
       "priority": 5
     },
     {
       "name": "My Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://digitalb.al/",
       "priority": 5
     },
     {
       "name": "Siti Shqip",
-      "isFree": null,
+      "isFree": true,
       "website": "https://cityradio.al/",
       "priority": 5
     },
     {
       "name": "STV Folk",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.super-sonic.tv/",
       "priority": 5
     },
     {
       "name": "TV Blue Sky Music",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTSH",
-      "isFree": true,
+      "isFree": null,
       "keywords": "rtsh -1 -2 -24 -3 -agro -femije -film -gjirokastra -korca -kukesi -kuvend -muzike -plus -satelit -shkolle -shqip -sport",
       "priority": 5
     },
@@ -88,7 +88,7 @@
     },
     {
       "name": "TVA",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -98,7 +98,7 @@
     },
     {
       "name": "Klan Kosova",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -128,7 +128,7 @@
     },
     {
       "name": "Euronews",
-      "isFree": true,
+      "isFree": null,
       "keywords": "euronews -albania -group",
       "priority": 5
     },
@@ -154,7 +154,7 @@
     },
     {
       "name": "TV Blue Sky",
-      "isFree": false,
+      "isFree": null,
       "keywords": "tv blue sky -music",
       "priority": 5
     },
@@ -195,7 +195,7 @@
     },
     {
       "name": "TV 6,1 Vlora",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -250,17 +250,17 @@
     },
     {
       "name": "Tring",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "HBO",
-      "isFree": false,
+      "isFree": null,
       "priority": 6
     },
     {
       "name": "HBO 3",
-      "isFree": false,
+      "isFree": null,
       "priority": 6
     },
     {
@@ -270,7 +270,7 @@
     },
     {
       "name": "Star Life",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -280,17 +280,17 @@
     },
     {
       "name": "AMC",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Nat Geo Wild",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -300,22 +300,22 @@
     },
     {
       "name": "Discovery",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "Investigation Discovery",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Animal Planet",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -325,7 +325,7 @@
     },
     {
       "name": "History (U.S",
-      "isFree": false,
+      "isFree": null,
       "priority": 7
     },
     {
@@ -335,32 +335,32 @@
     },
     {
       "name": "Disney",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Disney XD",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Nick Jr",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Cartoon Network",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Cartoonito",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -375,23 +375,23 @@
     },
     {
       "name": "SuperSport",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Tring Sport",
-      "isFree": false,
+      "isFree": null,
       "keywords": "tring sport -1 -2 -3 -4 -5 -news",
       "priority": 10
     },
     {
       "name": "Eurosport",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
       "name": "Eurosport 2",
-      "isFree": false,
+      "isFree": null,
       "priority": 10
     },
     {
@@ -401,37 +401,37 @@
     },
     {
       "name": "MTV Europe",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV Hits",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV Dance",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV 90s",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV Live",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV 00s",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "MTV 80s",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -446,7 +446,7 @@
     },
     {
       "name": "ABC News",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -466,7 +466,7 @@
     },
     {
       "name": "Euronews Group",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -486,12 +486,12 @@
     },
     {
       "name": "E!",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Food Network",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -551,27 +551,27 @@
     },
     {
       "name": "Kino Premiere",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Kino Premiere 2",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Kino Premiere 3",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Kino Premiere 4",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Kino Premiere 5",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -626,42 +626,42 @@
     },
     {
       "name": "Sky Hits",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sky Max",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sky Aksion",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sky Drama",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sky Komedi",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sky Family",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sky Shqip",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sky Novela",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -681,17 +681,17 @@
     },
     {
       "name": "Sky Shkencë",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sky Planet",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sky Histori",
-      "isFree": false,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -771,48 +771,48 @@
     },
     {
       "name": "CNA",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cna.al/",
       "priority": 5
     },
     {
       "name": "Star Plus",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.starplus-tv.com/",
       "priority": 5
     },
     {
       "name": "Max",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Film Aksion",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.digitalb.al/",
       "priority": 5
     },
     {
       "name": "Film Autor",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.digitalb.al/",
       "priority": 5
     },
     {
       "name": "Film Hits",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.digitalb.al/",
       "priority": 5
     },
     {
       "name": "Film Komedi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.digitalb.al/",
       "priority": 5
     },
     {
       "name": "Gold",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.digitalb.al/",
       "priority": 5
     }
@@ -825,77 +825,77 @@
     },
     {
       "name": "Fax News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "News24",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Ora News",
-      "isFree": null,
+      "isFree": true,
       "keywords": "ora news | oranews",
       "shortName": "Oranews",
       "priority": 5
     },
     {
       "name": "Q Sport News",
-      "isFree": null,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "A2 CNN",
-      "isFree": null,
+      "isFree": true,
       "website": "https://a2news.com/",
       "priority": 5
     },
     {
       "name": "AdriaNet",
-      "isFree": null,
+      "isFree": true,
       "website": "https://adrianet.al/",
       "priority": 5
     },
     {
       "name": "Info 24",
-      "isFree": null,
+      "isFree": true,
       "website": "https://info24.al/",
       "priority": 5
     },
     {
       "name": "Klan News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvklan.al/kategoria/klan-news/",
       "priority": 5
     },
     {
       "name": "ntv",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ntv.al/",
       "priority": 5
     },
     {
       "name": "Panorama",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.panorama.com.al/panoramatv/",
       "priority": 5
     },
     {
       "name": "Scan",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.scan-tv.com/",
       "priority": 5
     },
     {
       "name": "Top News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://top-channel.tv/",
       "priority": 5
     },
     {
       "name": "TV Bulqiza",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.btvnews.al/",
       "priority": 5
     }
@@ -903,19 +903,19 @@
   "Kids": [
     {
       "name": "Çufo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "https://www.digitalb.al/"
     },
     {
       "name": "Bubble",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tring.al/familjare/televizion/permbajtja/femije/",
       "priority": 5
     },
     {
       "name": "Junior",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.digitalb.al/",
       "priority": 5
     },
@@ -936,72 +936,72 @@
   "Entertainment": [
     {
       "name": "21 Mix",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "21 Plus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "21 Popullore",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "21 RTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "21 TV Macedonia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "A",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ALPO",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ARTA",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ATD",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Adria",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "AlbMusik",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "AlbUK",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Albania Folk",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Albanian TV America",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1011,120 +1011,120 @@
     },
     {
       "name": "BBF Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BabyTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Digitalb",
-      "isFree": null,
+      "isFree": true,
       "keywords": "digitalb -aktion -autor -big -brother -vip -1 -2 -drame -dy -eurofilm -family -histori -hits -komedi -natyra -nje -shkense -stinet -thriller",
       "priority": 5
     },
     {
       "name": "Digitalb Aktion",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Digitalb Autor",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Digitalb Big Brother VIP",
-      "isFree": null,
+      "isFree": true,
       "shortName": "DBBV",
       "priority": 5
     },
     {
       "name": "Digitalb Big Brother VIP 2",
-      "isFree": null,
+      "isFree": true,
       "shortName": "DBBV 2",
       "priority": 5
     },
     {
       "name": "Digitalb DY",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Digitalb Dramë",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Digitalb Eurofilm",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Digitalb Family",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Digitalb Histori",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Digitalb Hits",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Digitalb Komedi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Digitalb Natyra",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Digitalb Një",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Digitalb Shkensë",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Digitalb Stinët",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Digitalb Thriller",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Drame",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Elrodi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "First",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Frame",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1134,64 +1134,64 @@
     },
     {
       "name": "Kanali 7",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Klan",
-      "isFree": null,
+      "isFree": true,
       "keywords": "klan -makedonia -plus",
       "priority": 5
     },
     {
       "name": "Klan Makedonia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Klan Plus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Komedi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kosova",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MPT 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Muse",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Novela",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Opoja",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Peace",
-      "isFree": null,
+      "isFree": true,
       "keywords": "peace tv -albanian",
       "priority": 5
     },
     {
       "name": "Pendimi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1293,184 +1293,184 @@
     },
     {
       "name": "RTV Dukagjini",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTV Fontana",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTV Ilirida",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTVislam",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Report",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rita",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Shenja",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sofia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Syri",
-      "isFree": null,
+      "isFree": true,
       "keywords": "syri",
       "priority": 5
     },
     {
       "name": "TV 7 Albania",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Dielli",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Llapi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Opoja",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Plisi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tip",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Top",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tring 3",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tring Action",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tring Comedy",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tring Fantasy",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tring History",
-      "isFree": false,
+      "isFree": true,
       "priority": 7
     },
     {
       "name": "Tring Jolly",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tring Kids",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tring Life",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tring Planet",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tring Shqip",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tring Super",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tring Tring",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tring World",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Turbo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "U Smile",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "V Plus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Zjarr Televizion",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "dTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ADN",
-      "isFree": null,
+      "isFree": true,
       "website": "https://adntv.org/",
       "priority": 5
     },
     {
       "name": "Aventurat",
-      "isFree": null,
+      "isFree": true,
       "website": "https://aventurat.tv/",
       "priority": 5
     },
@@ -1482,7 +1482,7 @@
     },
     {
       "name": "Blu",
-      "isFree": null,
+      "isFree": true,
       "website": "https://blutv.al/",
       "priority": 5
     },
@@ -1500,13 +1500,13 @@
     },
     {
       "name": "Explorer Shkence",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.digitalb.al/",
       "priority": 5
     },
     {
       "name": "Flutura",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1516,66 +1516,66 @@
     },
     {
       "name": "Korca Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://korcaplus1.weebly.com/",
       "priority": 5
     },
     {
       "name": "MCN",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.mcntv.al/",
       "priority": 5
     },
     {
       "name": "Ora",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.oranews.tv/",
       "priority": 5
     },
     {
       "name": "Tring International",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tring.al/",
       "priority": 5
     },
     {
       "name": "Tropoja Televizion",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tropoja.tv/",
       "priority": 5
     },
     {
       "name": "TV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tv1-channel.tv/",
       "priority": 5
     },
     {
       "name": "TV Johaniter",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvjohaniter.com/",
       "priority": 5
     },
     {
       "name": "TV Klan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvklan.al/",
       "priority": 5
     },
     {
       "name": "TV Rozafa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Skampa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://elbasaninews.tv/",
       "priority": 5
     },
     {
       "name": "Vizion Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.vizionplus.tv/",
       "priority": 5
     },
@@ -1589,55 +1589,55 @@
   "Movies & Series": [
     {
       "name": "3 Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tring.al/",
       "priority": 5
     },
     {
       "name": "Film Drame",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.digitalb.al/",
       "priority": 5
     },
     {
       "name": "Film Thriller",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.digitalb.al/",
       "priority": 5
     },
     {
       "name": "Smile",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tring.al/",
       "priority": 5
     },
     {
       "name": "Stinet",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.digitalb.al/",
       "priority": 5
     },
     {
       "name": "Tring Classic",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tring.al/",
       "priority": 5
     },
     {
       "name": "Tring Collection",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tring.al/",
       "priority": 5
     },
     {
       "name": "Tring Family",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tring.al/",
       "priority": 5
     },
     {
       "name": "Tring Novelas",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tring.al/",
       "priority": 5
     }
@@ -1671,67 +1671,67 @@
   "Sports": [
     {
       "name": "SuperSport 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.al/",
       "priority": 10
     },
     {
       "name": "SuperSport 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.al/",
       "priority": 10
     },
     {
       "name": "SuperSport 4",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.al/",
       "priority": 10
     },
     {
       "name": "SuperSport 5",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.al/",
       "priority": 10
     },
     {
       "name": "SuperSport 6",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.al/",
       "priority": 10
     },
     {
       "name": "SuperSport 7",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.supersport.al/",
       "priority": 10
     },
     {
       "name": "Tring Sport 2",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tring.al/",
       "priority": 10
     },
     {
       "name": "Tring Sport 3",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tring.al/",
       "priority": 10
     },
     {
       "name": "Tring Sport 4",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tring.al/",
       "priority": 10
     },
     {
       "name": "Tring Sport 5",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tring.al/",
       "priority": 10
     },
     {
       "name": "Tring Sport News",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tring.al/",
       "priority": 10
     }

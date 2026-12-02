@@ -115,12 +115,12 @@
     },
     {
       "name": "AXN",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Comedy Central",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -170,12 +170,12 @@
     },
     {
       "name": "Eurosport",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Eurosport 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -220,7 +220,7 @@
     },
     {
       "name": "AMC",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -235,17 +235,17 @@
     },
     {
       "name": "Discovery Channel Hungary",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "BBC Earth",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -255,7 +255,7 @@
     },
     {
       "name": "History (U.S",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -270,12 +270,12 @@
     },
     {
       "name": "Animal Planet",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Nat Geo Wild",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -285,7 +285,7 @@
     },
     {
       "name": "TLC Europe",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -315,27 +315,27 @@
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Nick Jr",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Cartoon Network Central & Eastern Europe",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Cartoonito",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Disney",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -345,7 +345,7 @@
     },
     {
       "name": "MTV Global",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -370,7 +370,7 @@
     },
     {
       "name": "Mezzo",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -405,17 +405,17 @@
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "National Geographic Central Europe",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Nat Geo",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -435,12 +435,12 @@
     },
     {
       "name": "Discovery Showcase",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "History 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -505,17 +505,17 @@
     },
     {
       "name": "VIVA Hungary",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Comedy Central Extra",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Comedy Central Family",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -530,7 +530,7 @@
     },
     {
       "name": "Disney Junior Hungary",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -550,22 +550,22 @@
     },
     {
       "name": "AXN White",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Sony Max",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "AXN Black",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Sony Movie",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -580,22 +580,22 @@
     },
     {
       "name": "Cartoon Network Too",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Animax",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Discovery World",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Discovery Travel&Living",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -605,17 +605,17 @@
     },
     {
       "name": "Discovery Science",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Discovery Civilization",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Discovery Sci Trek",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -640,17 +640,17 @@
     },
     {
       "name": "AXN Sci Fi",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "AXN Crime",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
       "name": "Hallmark",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -776,35 +776,35 @@
   "Music Videos": [
     {
       "name": "1Mus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "1Music Channel Hungary",
-      "isFree": null,
+      "isFree": true,
       "shortName": "1CH",
       "priority": 5
     },
     {
       "name": "H!T Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Music",
-      "isFree": null,
+      "isFree": true,
       "website": "http://1music.hu/",
       "priority": 5
     },
     {
       "name": "Muzsika",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rtl.hu/",
       "priority": 5
     },
     {
       "name": "Slager",
-      "isFree": null,
+      "isFree": true,
       "website": "https://slagertv.tv/",
       "priority": 5
     }
@@ -812,87 +812,87 @@
   "Entertainment": [
     {
       "name": "1Music Hungary",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Apostol",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Balaton",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Budakalasz",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cool",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "FEM 3",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Halom",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Hatoscsatorna",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Hegyvidek Tv Budapest",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Izaura",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kecskemeti",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Komlos",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Life",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lóverseny közvetítés",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Ozdi Varosi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Pannon RTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -902,17 +902,17 @@
     },
     {
       "name": "Sorozat+",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV7 Bekescsaba",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tisza",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -923,13 +923,13 @@
     },
     {
       "name": "16tv Budapest",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.16tv.hu/",
       "priority": 5
     },
     {
       "name": "Alfold",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.hajdupress.hu/alfoldtv",
       "priority": 5
     },
@@ -941,19 +941,19 @@
     },
     {
       "name": "AXN Spin",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.axnspin.com/",
       "priority": 5
     },
     {
       "name": "Bajai",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.bajaitelevizio.hu/",
       "priority": 5
     },
     {
       "name": "Berente",
-      "isFree": null,
+      "isFree": true,
       "website": "https://berente.hu",
       "priority": 5
     },
@@ -965,61 +965,61 @@
     },
     {
       "name": "Budapest Europa Televizio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bpetv.org/",
       "priority": 5
     },
     {
       "name": "Cegledi Varosi Televizio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ctv.hu/",
       "priority": 5
     },
     {
       "name": "City",
-      "isFree": null,
+      "isFree": true,
       "website": "https://citytv.hu/",
       "priority": 5
     },
     {
       "name": "Csurgo",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.csurgotv.hu/",
       "priority": 5
     },
     {
       "name": "Daru",
-      "isFree": null,
+      "isFree": true,
       "website": "https://balmazujvaros.hu/daru-tv",
       "priority": 5
     },
     {
       "name": "Digi Animal World",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.digi-animalworld.tv/",
       "priority": 5
     },
     {
       "name": "Digi Life",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.digilife.hu/",
       "priority": 5
     },
     {
       "name": "Digi World",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.digiworld.hu/",
       "priority": 5
     },
     {
       "name": "Discovery",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.discoverychannel.hu/",
       "priority": 7
     },
     {
       "name": "DSTV",
-      "isFree": false,
+      "isFree": true,
       "website": "http://dstv.hu/",
       "priority": 5
     },
@@ -1031,43 +1031,43 @@
     },
     {
       "name": "Egyker",
-      "isFree": null,
+      "isFree": true,
       "website": "https://media1.hu/cimke/egyker-tv/",
       "priority": 5
     },
     {
       "name": "ESTV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://estv.hu/",
       "priority": 5
     },
     {
       "name": "Fehervar",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.fehervartv.hu/",
       "priority": 5
     },
     {
       "name": "FIX",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.fixhd.tv/",
       "priority": 5
     },
     {
       "name": "Fonix",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.fonixtv.hu/",
       "priority": 5
     },
     {
       "name": "Food Network",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.foodnetworktv.com/",
       "priority": 5
     },
     {
       "name": "Galaxy 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://galaxy4.network4.hu/",
       "priority": 5
     },
@@ -1079,223 +1079,223 @@
     },
     {
       "name": "Golya",
-      "isFree": null,
+      "isFree": true,
       "website": "https://cuttingroom.hu/",
       "priority": 5
     },
     {
       "name": "Gyongyosi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://gyongyostv.hu/",
       "priority": 5
     },
     {
       "name": "Hangulat",
-      "isFree": null,
+      "isFree": true,
       "website": "https://onlinestream.live/hangulat-tv/online/9001-1",
       "priority": 5
     },
     {
       "name": "Hegyvidek",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hegyvidektv.hu/",
       "priority": 5
     },
     {
       "name": "Heti",
-      "isFree": null,
+      "isFree": true,
       "website": "https://heti.tv/",
       "priority": 5
     },
     {
       "name": "Hevizi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hevizitv.hu",
       "priority": 5
     },
     {
       "name": "HGTV",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.hgtv.co.hu/",
       "priority": 5
     },
     {
       "name": "Jaszsagi Tersegi",
-      "isFree": null,
+      "isFree": true,
       "website": "http://jttv.hu",
       "priority": 5
     },
     {
       "name": "Jocky",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv2play.hu/jockytv",
       "priority": 5
     },
     {
       "name": "Kanizsa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kanizsatv.hu/",
       "priority": 5
     },
     {
       "name": "Kapos",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kapos.hu/kapostv/",
       "priority": 5
     },
     {
       "name": "Karcag",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.karcagtv.hu",
       "priority": 5
     },
     {
       "name": "Kiskoros",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.kiskorostv.hu",
       "priority": 5
     },
     {
       "name": "Kolcsey",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kolcseytv.hu/",
       "priority": 5
     },
     {
       "name": "KolorTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kolorline.hu/kolortv",
       "priority": 5
     },
     {
       "name": "Komaromi Televizio",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.komaromtv.hu/",
       "priority": 5
     },
     {
       "name": "Ladany",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.ladanytv.hu/",
       "priority": 5
     },
     {
       "name": "Light",
-      "isFree": null,
+      "isFree": true,
       "keywords": "light channel -transylvania",
       "priority": 5
     },
     {
       "name": "Makoi Varosi Televizio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://makotv.hu/",
       "priority": 5
     },
     {
       "name": "Mezokovesdi Televizio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kovesdimedia.com/mezokovesdi-televizio.html",
       "priority": 5
     },
     {
       "name": "Miskolc",
-      "isFree": null,
+      "isFree": true,
       "website": "https://minap.hu/miskolc-tv",
       "priority": 5
     },
     {
       "name": "Mora Net",
-      "isFree": null,
+      "isFree": true,
       "website": "https://moranettv.hu/",
       "priority": 5
     },
     {
       "name": "MTV",
-      "isFree": false,
+      "isFree": true,
       "website": "http://mtv.co.hu/",
       "priority": 5
     },
     {
       "name": "NYTV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://nyiregyhazitv.hu/",
       "priority": 5
     },
     {
       "name": "Obuda",
-      "isFree": null,
+      "isFree": true,
       "website": "http://obudatv.hu/",
       "priority": 5
     },
     {
       "name": "Oroszlanyi Varosi Televizio",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.oroszlanyimedia.hu/",
       "priority": 5
     },
     {
       "name": "Orszaggyules: OGY plenaris",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.parlament.hu/elo-kozvetitesek",
       "priority": 5
     },
     {
       "name": "Orszaggyules: OGY TAB",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.parlament.hu/elo-kozvetitesek",
       "priority": 5
     },
     {
       "name": "Ozone",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ozonetv.hu/",
       "priority": 5
     },
     {
       "name": "PestiTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://pestitv.pestisracok.hu/",
       "priority": 5
     },
     {
       "name": "PilisTV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.pilistelevizio.hu/",
       "priority": 5
     },
     {
       "name": "Prime",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv2play.hu/prime",
       "priority": 6
     },
     {
       "name": "PVTV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://pvtv.hu/",
       "priority": 5
     },
     {
       "name": "Rabakozi Televizio",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.molnarkft.hu/rabakozi-tv",
       "priority": 5
     },
     {
       "name": "Rakosmente",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rakosmentetv.hu/",
       "priority": 5
     },
     {
       "name": "RegioPlusz",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.regioplusztv.hu",
       "priority": 5
     },
     {
       "name": "Romance",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1318,13 +1318,13 @@
     },
     {
       "name": "SIXO",
-      "isFree": null,
+      "isFree": true,
       "website": "https://szikszo.hu/",
       "priority": 5
     },
     {
       "name": "Soltvadkerti Televizio",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.soltvadkertitv.hu/",
       "priority": 5
     },
@@ -1336,73 +1336,73 @@
     },
     {
       "name": "Super TV 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv2play.hu/supertv2",
       "priority": 5
     },
     {
       "name": "Szarvasi Televizio",
-      "isFree": null,
+      "isFree": true,
       "website": "http://videotar.szarvasnet.hu/",
       "priority": 5
     },
     {
       "name": "Szecseny",
-      "isFree": null,
+      "isFree": true,
       "website": "http://szecseny.hu/szecsenytv/",
       "priority": 5
     },
     {
       "name": "Szeged",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv.szeged.hu/",
       "priority": 5
     },
     {
       "name": "Szolnok",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.szolnoktv.hu/",
       "priority": 5
     },
     {
       "name": "Szombathelyi Televizio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sztv.hu/online/elo-adas",
       "priority": 5
     },
     {
       "name": "Tatai",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tataitv.hu/",
       "priority": 5
     },
     {
       "name": "TelePaks",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.telepaks.net/",
       "priority": 5
     },
     {
       "name": "The Fishing & Hunting",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.fishingandhuntingtv.com/",
       "priority": 5
     },
     {
       "name": "Total Dance",
-      "isFree": null,
+      "isFree": true,
       "website": "http://totaldancetv.hu/",
       "priority": 5
     },
     {
       "name": "Trimedio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://trimedio.tv",
       "priority": 5
     },
     {
       "name": "TV 13",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv13.hu/",
       "priority": 5
     },
@@ -1420,49 +1420,49 @@
     },
     {
       "name": "TV 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv4.network4.hu/",
       "priority": 5
     },
     {
       "name": "TV Budakalasz",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.szentendre.media.hu/tv-budakalasz",
       "priority": 5
     },
     {
       "name": "TV Eger",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tveger.hu/",
       "priority": 5
     },
     {
       "name": "TV Keszthely",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvkeszthely.hu/",
       "priority": 5
     },
     {
       "name": "TV Paprika",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tvpaprika.hu/",
       "priority": 5
     },
     {
       "name": "TV Szentendre",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tvszentendre.hu/",
       "priority": 5
     },
     {
       "name": "Ujbuda",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ujbuda.hu/",
       "priority": 5
     },
     {
       "name": "Vasarhelyi Televizio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://vasarhelyitelevizio.hu/",
       "priority": 5
     },
@@ -1480,7 +1480,7 @@
     },
     {
       "name": "Volgyhid",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mediakft.hu",
       "priority": 5
     },
@@ -1492,31 +1492,31 @@
     },
     {
       "name": "Williams",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.williams.hu/",
       "priority": 5
     },
     {
       "name": "XV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://csokonai15.hu/",
       "priority": 5
     },
     {
       "name": "Zalaegerszegi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://zegtv.hu/",
       "priority": 5
     },
     {
       "name": "Zenebutik",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv2play.hu/zenebutik",
       "priority": 5
     },
     {
       "name": "Zuglo",
-      "isFree": null,
+      "isFree": true,
       "website": "http://zuglotv.hu/",
       "priority": 5
     }
@@ -1524,54 +1524,54 @@
   "Sports": [
     {
       "name": "Arena 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://arena4.network4.hu/",
       "priority": 5
     },
     {
       "name": "Digi Sport",
-      "isFree": null,
+      "isFree": true,
       "website": "http://digisport.hu/",
       "priority": 10
     },
     {
       "name": "Digi Sport 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://digisport.hu/",
       "priority": 10
     },
     {
       "name": "Digi Sport 3",
-      "isFree": null,
+      "isFree": true,
       "website": "http://digisport.hu/",
       "priority": 10
     },
     {
       "name": "FitHD",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.fithd.hu/",
       "priority": 5
     },
     {
       "name": "Loverseny kozvetites",
-      "isFree": null,
+      "isFree": true,
       "website": "https://lovifogadas.hu/",
       "priority": 5
     },
     {
       "name": "M4 Sport",
-      "isFree": null,
+      "isFree": true,
       "website": "https://m4sport.hu/",
       "priority": 10
     },
     {
       "name": "Match 4",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Spiler",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv2play.hu/spilertv/kiemelt_tartalmak",
       "priority": 5
     },
@@ -1597,73 +1597,73 @@
   "Movies & Series": [
     {
       "name": "Cinemax 2 Central Europe",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cinemax.eu/",
       "priority": 5
     },
     {
       "name": "Cinemax Central Europe",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cinemax.eu/",
       "priority": 5
     },
     {
       "name": "Film 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://film4.network4.hu/",
       "priority": 5
     },
     {
       "name": "Film Mania",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.filmmaniatv.hu/",
       "priority": 5
     },
     {
       "name": "Film Now",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.digi-film.hu/",
       "priority": 5
     },
     {
       "name": "HBO 2 Central Europe",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.hbo-europe.com/",
       "priority": 6
     },
     {
       "name": "HBO 3 Central Europe",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.hbo-europe.com/",
       "priority": 6
     },
     {
       "name": "HBO Central Europe",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.hbo-europe.com/",
       "priority": 6
     },
     {
       "name": "Magyar Mozi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://magyarmozitv.hu/",
       "priority": 5
     },
     {
       "name": "Mozi+",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv2play.hu/moziplusz",
       "priority": 5
     },
     {
       "name": "Paramount Network",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.paramountnetwork.hu/",
       "priority": 5
     },
     {
       "name": "Viasat Film",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.viasatfilm.hu/",
       "priority": 5
     }
@@ -1683,13 +1683,13 @@
     },
     {
       "name": "History",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.historychannel.co.hu/hu",
       "priority": 7
     },
     {
       "name": "Investigation Discovery",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.investigationdiscovery.com/",
       "priority": 7
     },
@@ -1701,25 +1701,25 @@
     },
     {
       "name": "National Geographic Wild",
-      "isFree": false,
+      "isFree": true,
       "website": "http://natgeotv.com/hu/wild",
       "priority": 7
     },
     {
       "name": "Viasat Explore",
-      "isFree": false,
+      "isFree": true,
       "website": "https://viasatexplore.hu/",
       "priority": 5
     },
     {
       "name": "Viasat History",
-      "isFree": false,
+      "isFree": true,
       "website": "http://viasat-history.hu/",
       "priority": 7
     },
     {
       "name": "Viasat Nature",
-      "isFree": false,
+      "isFree": true,
       "website": "http://viasat-nature.hu/",
       "priority": 5
     }
@@ -1727,24 +1727,24 @@
   "Kids": [
     {
       "name": "Disney Junior",
-      "isFree": false,
+      "isFree": true,
       "website": "http://disneyjunior.disney.com/",
       "priority": 5
     },
     {
       "name": "M2 Petofi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nicktoons",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nickelodeon.hu/",
       "priority": 5
     },
     {
       "name": "TeenNick",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.nickelodeon.hu/",
       "priority": 5
     },
@@ -1758,7 +1758,7 @@
   "News": [
     {
       "name": "Hir",
-      "isFree": null,
+      "isFree": true,
       "website": "https://hirtv.hu/",
       "priority": 5
     }

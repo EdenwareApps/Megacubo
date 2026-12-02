@@ -2,7 +2,7 @@
   "Entertainment": [
     {
       "name": "RTK",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -22,37 +22,37 @@
     },
     {
       "name": "21 Mix",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rtv21.tv/",
       "priority": 5
     },
     {
       "name": "21 Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rtv21.tv/",
       "priority": 5
     },
     {
       "name": "AMOL",
-      "isFree": null,
+      "isFree": true,
       "website": "https://amoltv.net/",
       "priority": 5
     },
     {
       "name": "DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://dtvmedia.net/",
       "priority": 5
     },
     {
       "name": "First",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.first-channel.tv/",
       "priority": 5
     },
     {
       "name": "Istogu",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -63,13 +63,13 @@
     },
     {
       "name": "Prime",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.artmotion.net/tv/",
       "priority": 6
     },
     {
       "name": "PRO",
-      "isFree": null,
+      "isFree": true,
       "website": "https://pro1.tv/",
       "priority": 5
     },
@@ -123,118 +123,118 @@
     },
     {
       "name": "Syri Vision",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.syri-vision.tv/live-tv/",
       "priority": 5
     },
     {
       "name": "T 7",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.televizioni7.com/",
       "priority": 5
     },
     {
       "name": "Tema",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvtema.net/",
       "priority": 5
     },
     {
       "name": "Teve",
-      "isFree": null,
+      "isFree": true,
       "website": "https://teve1.info/",
       "priority": 5
     },
     {
       "name": "Travelingo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Arberia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rtvarberia.com/rtv-arberia-live/",
       "priority": 5
     },
     {
       "name": "TV Arberia 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rtvarberia.com/live-tv2/",
       "priority": 5
     },
     {
       "name": "TV Arberia 5",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rtvarberia.com/tv-arberia-5/",
       "priority": 5
     },
     {
       "name": "TV Dielli",
-      "isFree": null,
+      "isFree": true,
       "website": "http://stream.tvdielli.com/",
       "priority": 5
     },
     {
       "name": "TV Festina",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Llapi",
-      "isFree": null,
+      "isFree": true,
       "website": "https://visionpress.tv/",
       "priority": 5
     },
     {
       "name": "TV Malisheva",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.malisheva.tv/",
       "priority": 5
     },
     {
       "name": "TV Mitrovica",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rtvmitrovica.com/tv-mitrovica/",
       "priority": 5
     },
     {
       "name": "TV Opinion",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Opoja",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Prizreni",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvprizreni.net/",
       "priority": 5
     },
     {
       "name": "TV Syri",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.syri-vision.tv/",
       "priority": 5
     },
     {
       "name": "Zeri",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Kids": [
     {
       "name": "21 Junior",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rtv21.tv/",
       "priority": 5
     },
     {
       "name": "TV Arberia 3 Femije",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rtvarberia.com/live-femije/",
       "priority": 5
     }
@@ -242,7 +242,7 @@
   "Music Videos": [
     {
       "name": "21 Popullore",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rtv21.tv/",
       "priority": 5
     },
@@ -260,13 +260,13 @@
     },
     {
       "name": "TV Arberia 4 Muzike",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rtvarberia.com/tv-arberia-4-muzike/",
       "priority": 5
     },
     {
       "name": "TV Arberia Retro Hits",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtvarberia.com/tv-arberia-retro-hits/",
       "priority": 5
     }
@@ -274,13 +274,13 @@
   "News": [
     {
       "name": "ATV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://atvlive.tv/",
       "priority": 5
     },
     {
       "name": "Kanal 10",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kanal10.live/",
       "priority": 5
     },
@@ -292,7 +292,7 @@
     },
     {
       "name": "TV Arta",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.koha.net/arta-tv/14427/tv-arta-live/",
       "priority": 5
     }
@@ -314,19 +314,19 @@
   "Movies & Series": [
     {
       "name": "Episode",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.artmotion.net/tv/",
       "priority": 5
     },
     {
       "name": "Kino",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.artmotion.net/tv/",
       "priority": 5
     },
     {
       "name": "Kino 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.artmotion.net/tv/",
       "priority": 5
     }
@@ -334,83 +334,83 @@
   "Sports": [
     {
       "name": "K Sport",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kujtesa.com/",
       "priority": 10
     },
     {
       "name": "K Sport 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kujtesa.com/",
       "priority": 10
     },
     {
       "name": "K Sport 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kujtesa.com/",
       "priority": 10
     },
     {
       "name": "K Sport 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kujtesa.com/",
       "priority": 10
     },
     {
       "name": "K Sport 5",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kujtesa.com/",
       "priority": 10
     },
     {
       "name": "Sport",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.artmotion.net/tv/",
       "priority": 10
     },
     {
       "name": "Sport 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.artmotion.net/tv/",
       "priority": 10
     },
     {
       "name": "Sport 3",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.artmotion.net/tv/",
       "priority": 10
     },
     {
       "name": "Sport 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.artmotion.net/tv/",
       "priority": 10
     },
     {
       "name": "Sport 5",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.artmotion.net/tv/",
       "priority": 10
     },
     {
       "name": "Sport 6",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.artmotion.net/tv/",
       "priority": 10
     },
     {
       "name": "SuperSport Kosova",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "SuperSport Kosova 2",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "SuperSport Kosova 3",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     }
   ],

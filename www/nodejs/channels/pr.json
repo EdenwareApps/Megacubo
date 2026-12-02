@@ -280,27 +280,27 @@
     },
     {
       "name": "WITA",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "WMEI",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "WSJU",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Media of Puerto Rico",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Mayagüez",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     }
   ],

@@ -6,7 +6,7 @@ import { EPG_CONFIG } from './config.js'
 import { DatabaseFactory } from './database/DatabaseFactory.js'
 import config from '../../config/config.js'
 import ConnRacing from '@edenware/conn-racing'
-import { parseCommaDelimitedURIs, ucWords } from '../../utils/utils.js'
+import { affiliateNameKeys, parseCommaDelimitedURIs, ucWords } from '../../utils/utils.js'
 import setupUtils from '../../multi-worker/utils.js'
 import { getFilename } from 'cross-dirname'
 import { terms, match, resolveListDatabaseFile } from '../../lists/tools.js'
@@ -523,11 +523,11 @@ export default class EPGManager extends EPGPaginateChannelsList {
     await this.sync(config)
     this.debug && console.log('sync completed')
     
-    // Wait for EPGs to load completely before starting curation
-    await this.waitForEPGsLoaded()
-
-    // Start data curation AFTER EPGs are loaded and saved
+    // Wait for guide data in the background so startup can return over IPC.
     setTimeout(async () => {
+      try {
+        await this.waitForEPGsLoaded()
+
         // Wait for at least one EPG to have data
         let attempts = 0
         const maxAttempts = 60 // 60 seconds max wait
@@ -552,10 +552,10 @@ export default class EPGManager extends EPGPaginateChannelsList {
         }
         
         // First clean old data, then perform curation
-        this.performDataCuration().catch(err => {
-          console.error('Data curation failed:', err)
-        })
-        this.debug && console.log('🎨 Curation enabled - starting data curation process')
+        await this.performDataCuration()
+      } catch (err) {
+        console.error('Background EPG curation failed:', err)
+      }
     }, 5000) // Initial 5 second delay before starting to check
   }
 
@@ -2169,32 +2169,6 @@ export default class EPGManager extends EPGPaginateChannelsList {
                 epgStatus.error = null
                 status.loadedEPGs++
               } else {
-                // For configured EPGs or EPGs with some future programmes, optional cleanup
-
-                const now = Date.now() / 1000
-                try {
-                  // Check if db.count exists before calling
-                  let expiredCount = 0
-                  if (epg.db && epg.db.count && typeof epg.db.count === 'function' && !epg.db.destroyed && !epg.db.closed) {
-                    expiredCount = await epg.db.count({ end: { '<': now } }).catch(() => 0)
-                  }
-                  if (expiredCount > 128) {
-                    const deletedCount = await epg.db.delete({ end: { '<': now } }).catch(() => 0)
-                    this.debug && console.log(`🧹 Cleaned ${deletedCount} expired programmes from ${url} (${expiredCount} found)`) 
-                    if (epg && epg._calculateProgrammeCounts) {
-                      try {
-                        await epg._calculateProgrammeCounts()
-                        // Update state after counts change
-                        await this.updateState()
-                      } catch (err) {
-                        console.warn(`Failed to recalculate _programmeCounts after cleanup for ${url}:`, err)
-                      }
-                    }
-                  }
-                } catch (cleanErr) {
-                  console.warn(`Error cleaning expired data from ${url}:`, cleanErr.message)
-                }
-
                 epgStatus.readyState = 'error'
                 epgStatus.state = 'error'
                 epgStatus.error = 'EPG_INSUFFICIENT_FUTURE_PROGRAMMES'
@@ -2672,7 +2646,7 @@ export default class EPGManager extends EPGPaginateChannelsList {
     this.scoreMode = mode
   }
 
-  async getRecommendations(categories, until, limit = 24) {
+  async getRecommendations(categories, until, limit = 24, { excludedChannelKeys = [], networkChannelNames = [] } = {}) {
     // Debug logs melhorados
     this.debug && console.log(`🎯 getRecommendations called with categories type: ${typeof categories}`)
     this.debug && console.log(`🎯 categories is null/undefined: ${categories == null}`)
@@ -2689,6 +2663,8 @@ export default class EPGManager extends EPGPaginateChannelsList {
     const untilTime = until || (now + 6 * 3600) // Default to 6 hours in the future if until is null
     let results = []
     const processedCategories = new Set()
+    const excluded = new Set(excludedChannelKeys)
+    const networkNames = new Map(networkChannelNames)
 
     this.debug && console.log(`🎯 Time filtering: now=${now}, until=${untilTime}, untilParam=${until}`)
 
@@ -2727,8 +2703,14 @@ export default class EPGManager extends EPGPaginateChannelsList {
 
           for (const programme of scoredProgrammes) {
             if (programme.start <= untilTime && programme.end > now) {
+              // Exclude affiliate feeds before fuzzy channel matching and title deduplication.
+              const keys = affiliateNameKeys(programme.channel)
+              if (keys.some(key => excluded.has(key))) continue
+              const network = keys.map(key => networkNames.get(key)).find(Boolean)
+              if (network && this.channelTermsIndex && !Object.hasOwn(this.channelTermsIndex, network)) continue
               results.push({
                 ...programme,
+                channel: network || programme.channel,
                 epgUrl: epg.url
               })
             }

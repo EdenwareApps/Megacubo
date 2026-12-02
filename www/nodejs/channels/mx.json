@@ -2,7 +2,7 @@
   "News": [
     {
       "name": "AMX Noticias",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -12,7 +12,7 @@
     },
     {
       "name": "CBN Español",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -22,52 +22,51 @@
     },
     {
       "name": "ForoTV",
-      "isFree": null,
-      "retransmits": "TV Azteca",
+      "isFree": true,
       "shortName": "Foro",
       "website": "https://www.tvazteca.com/forotv",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "MVM Noticias",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Televisa News Mexico",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ACM Canal 54",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Acustik",
-      "isFree": null,
+      "isFree": true,
       "website": "https://acustik.mx/",
       "priority": 5
     },
     {
       "name": "BITV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.binoticias.com/tv-en-vivo",
       "priority": 5
     },
     {
       "name": "Cable Noticias Jalisco",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal 18 NTRT",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Efekto",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.efekto.tv/",
       "priority": 5
     },
@@ -79,13 +78,13 @@
     },
     {
       "name": "Excelsior",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.excelsior.com.mx/tv",
       "priority": 5
     },
     {
       "name": "Foro",
-      "isFree": null,
+      "isFree": true,
       "keywords": "foro mx",
       "website": "https://www.nmas.com.mx/foro-tv",
       "priority": 5
@@ -98,137 +97,137 @@
     },
     {
       "name": "Global Media",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.globalmedia.mx/",
       "priority": 5
     },
     {
       "name": "Info TV 9",
-      "isFree": null,
+      "isFree": true,
       "website": "https://canalnuevezacatecas.com.mx/",
       "priority": 5
     },
     {
       "name": "Meganoticias",
-      "isFree": null,
+      "isFree": true,
       "website": "https://meganoticias.mx/",
       "priority": 5
     },
     {
       "name": "Milenio Television",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.milenio.com/mileniotv",
       "priority": 5
     },
     {
       "name": "MiSURtv",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "MVS Noticias",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mvsnoticias.com/",
       "priority": 5
     },
     {
       "name": "NNVeracruz",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nnveracruz.com.mx/",
       "priority": 5
     },
     {
       "name": "N+",
-      "isFree": null,
+      "isFree": true,
       "keywords": "nplus -bajio -media",
       "website": "https://www.nmas.com.mx/",
       "priority": 5
     },
     {
       "name": "N+ Bajio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.nmas.com.mx/en-vivo",
       "priority": 5
     },
     {
       "name": "N+ Media",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NRT Mexico Internacional",
-      "isFree": null,
+      "isFree": true,
       "website": "https://noticiasnrt.com/",
       "priority": 5
     },
     {
       "name": "NRT Mexico Region Carbonifera",
-      "isFree": null,
+      "isFree": true,
       "website": "https://noticiasnrt.com/",
       "priority": 5
     },
     {
       "name": "NRT Mexico Region Centro",
-      "isFree": null,
+      "isFree": true,
       "website": "https://noticiasnrt.com/",
       "priority": 5
     },
     {
       "name": "NRT Mexico Region Sureste",
-      "isFree": null,
+      "isFree": true,
       "website": "https://noticiasnrt.com/",
       "priority": 5
     },
     {
       "name": "Paralelo 20 650 AM",
-      "isFree": null,
+      "isFree": true,
       "website": "https://paraleloveinte.com/",
       "priority": 5
     },
     {
       "name": "PSN Canal 45. 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://psn.si/",
       "priority": 5
     },
     {
       "name": "Reporte TV-Noticias",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TN23 Mexico",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.canal13mexico.com/",
       "priority": 5
     },
     {
       "name": "UDG TV Noticias",
-      "isFree": null,
+      "isFree": true,
       "website": "https://udgtv.com/44noticias",
       "priority": 5
     },
     {
       "name": "WeatherSpy",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.weatherspy.tv/",
       "priority": 5
     },
     {
       "name": "WOWmx.TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.wowmx.tv/",
       "priority": 5
     },
     {
       "name": "XHZAE-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://grupozer.mx/",
       "priority": 5
     },
     {
       "name": "XHZER-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://grupozer.mx/",
       "priority": 5
     },
@@ -239,7 +238,7 @@
     },
     {
       "name": "Canal 5",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -256,230 +255,222 @@
   "Entertainment": [
     {
       "name": "ADN 40",
-      "isFree": null,
+      "isFree": true,
       "keywords": "adn 40 | adn40",
       "website": "https://www.adn40.mx",
       "priority": 5
     },
     {
       "name": "Alcarria",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal 28",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal 44 Chihuahua",
-      "isFree": null,
+      "isFree": true,
       "shortName": "C4C",
       "priority": 5
     },
     {
       "name": "Canal Mundo+",
       "isFree": true,
-      "retransmits": "Canal Once",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal Once Internacional",
       "isFree": true,
-      "retransmits": "Canal Once",
       "shortName": "Canal Once",
       "website": "https://www.canaloncedigital.mx",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal Once TV IPN",
       "isFree": true,
-      "retransmits": "Canal Once",
       "shortName": "Canal Once",
       "website": "https://www.canaloncedigital.mx",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Claro Sports",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "CorTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Energía Musical",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Genesis",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Governo do México",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Hipodromo de las Americas",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Icrtv Colima",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Imagen",
-      "isFree": null,
+      "isFree": true,
       "shortName": "Imagen",
       "website": "https://www.imagentv.com",
       "priority": 5
     },
     {
       "name": "Jalisco",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "La Octava",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Mexiquense",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Milenio",
-      "isFree": null,
+      "isFree": true,
       "shortName": "Milenio",
       "website": "https://www.milenio.com",
       "priority": 5
     },
     {
       "name": "Milenio Televisión",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Multimedios Guadalajara",
-      "isFree": null,
-      "retransmits": "Multimedios",
+      "isFree": true,
       "shortName": "Multimedios",
       "website": "https://www.multimedios.com",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Multimedios Laguna",
-      "isFree": null,
-      "retransmits": "Multimedios",
-      "priority": 8
+      "isFree": true,
+      "priority": 5
     },
     {
       "name": "Multimedios Monterrey",
-      "isFree": null,
-      "retransmits": "Multimedios",
+      "isFree": true,
       "shortName": "Multimedios",
       "website": "https://www.multimedios.com",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "México Travel",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "https://mexicotravelchannel.com.mx/"
     },
     {
       "name": "Noticias Canal 10",
-      "isFree": null,
+      "isFree": true,
       "shortName": "NC",
       "priority": 5
     },
     {
       "name": "Once Mexico",
       "isFree": true,
-      "retransmits": "Canal Once",
       "shortName": "Canal Once",
       "website": "https://www.canaloncedigital.mx",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "POP",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Quiero",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RCG 2 Saltillo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RCG 3 Saltillo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RCG",
-      "isFree": null,
+      "isFree": true,
       "keywords": "rcg tv -2 -3",
       "priority": 5
     },
     {
       "name": "RCG TV 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RCG TV 3",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTQ Queretaro",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sintesis",
-      "isFree": null,
+      "isFree": true,
       "keywords": "sintesis tv | sintesistv",
       "shortName": "SintesisTV",
       "priority": 5
     },
     {
       "name": "Sipse TV Cancun",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TELE SISTEMA CANAL 9",
-      "isFree": null,
+      "isFree": true,
       "shortName": "TSC 9",
       "priority": 5
     },
     {
       "name": "TV Azteca 7",
       "isFree": true,
-      "retransmits": "TV Azteca",
       "shortName": "Azteca 7",
       "website": "https://www.tvazteca.com",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "TV Lobo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -491,143 +482,143 @@
     },
     {
       "name": "TVMAS",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TVP",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tvp -culiacan -los -mochis -obregon",
       "priority": 5
     },
     {
       "name": "TVP Culiacán",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "https://tvpacifico.mx/"
     },
     {
       "name": "TVP Los Mochis",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TVP Obregón",
-      "isFree": null,
+      "isFree": true,
       "priority": 5,
       "website": "https://tvpacifico.mx/"
     },
     {
       "name": "Tabasco Hoy",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TeleFormula",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Telemar Campeche",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Telemax",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Teleritmo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Tlaxcala Televisión",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Transmedia Televisión Morelia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "UDG 44",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Uno",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "12 Vision Encarnacion",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "15TV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://15tv.com.mx/",
       "priority": 5
     },
     {
       "name": "8.1 Mas Nogales",
-      "isFree": null,
+      "isFree": true,
       "website": "https://8nogales.tv/",
       "priority": 5
     },
     {
       "name": "8NTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ntv.com.mx/envivo/",
       "priority": 5
     },
     {
       "name": "Acatlan TV Canal 23",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Allende",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Anesma",
-      "isFree": null,
+      "isFree": true,
       "website": "https://anesma.net/",
       "priority": 5
     },
     {
       "name": "Antena",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.antenatele.com.mx/",
       "priority": 5
     },
     {
       "name": "Arco TV Hidalgo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://arcotvhidalgo.com/",
       "priority": 5
     },
     {
       "name": "Asi Sucede Guanajuato",
-      "isFree": null,
+      "isFree": true,
       "website": "https://asisucedegto.mx/",
       "priority": 5
     },
     {
       "name": "Az Clic",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvazteca.com/tvpaga/notas/clic",
       "priority": 5
     },
     {
       "name": "Az Mundo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvazteca.com/tvpaga/notas/mundo",
       "priority": 5
     },
@@ -644,80 +635,79 @@
     },
     {
       "name": "B15 Fresnillo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://b15.com.mx/",
       "priority": 5
     },
     {
       "name": "B15 Zacatecas",
-      "isFree": null,
+      "isFree": true,
       "website": "https://b15.com.mx/",
       "priority": 5
     },
     {
       "name": "Beat Box",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "bitMe",
-      "isFree": null,
+      "isFree": true,
       "keywords": "bitme -latin -america",
       "website": "https://www.bitme.gg/",
       "priority": 5
     },
     {
       "name": "bitMe Latin America",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.bitme.gg/",
       "priority": 5
     },
     {
       "name": "C9NTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://c9ntv.mx/",
       "priority": 5
     },
     {
       "name": "Cadena Sur Multimedios",
-      "isFree": null,
+      "isFree": true,
       "website": "http://cadenasurmultimedios.mx/site/",
       "priority": 5
     },
     {
       "name": "California Medios",
-      "isFree": null,
+      "isFree": true,
       "website": "https://californiamedios.com/",
       "priority": 5
     },
     {
       "name": "Canal 10.",
       "isFree": true,
-      "retransmits": "Canal Once",
       "website": "https://www.diezpuntounotam.com/",
-      "priority": 8,
+      "priority": 5,
       "keywords": "canal 10 -cancun"
     },
     {
       "name": "Canal 105 de Tacambaro",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal 10 Cancun",
-      "isFree": null,
+      "isFree": true,
       "website": "https://noticias.canal10.tv/",
       "priority": 5
     },
     {
       "name": "Canal 10 Durango",
-      "isFree": null,
+      "isFree": true,
       "website": "https://canal10.com.mx/sitio/",
       "priority": 5
     },
     {
       "name": "Canal 10 San Pedro",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -810,25 +800,23 @@
     {
       "name": "Canal 16.",
       "isFree": true,
-      "retransmits": "Canal Once",
       "website": "https://www.setpuebla.mx/",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal 16. 2",
       "isFree": true,
-      "retransmits": "Canal Once",
       "website": "https://www.setpuebla.mx/",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal 16 TV Sur Ocozocoautla",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal 19",
-      "isFree": null,
+      "isFree": true,
       "website": "https://canal19tvregional.wixsite.com/canal19",
       "priority": 5
     },
@@ -867,13 +855,13 @@
     },
     {
       "name": "Canal 25",
-      "isFree": null,
+      "isFree": true,
       "keywords": "canal 25 -tenosique",
       "priority": 5
     },
     {
       "name": "Canal 25 Tenosique",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -885,79 +873,78 @@
     {
       "name": "Canal 26. 2",
       "isFree": true,
-      "retransmits": "Canal Once",
       "website": "https://ryta.com.mx/",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal 29 de Airecable",
-      "isFree": null,
+      "isFree": true,
       "website": "https://airecable.com/",
       "priority": 5
     },
     {
       "name": "Canal 29 Monclova",
-      "isFree": null,
+      "isFree": true,
       "website": "https://impulsotelevision.com/",
       "priority": 5
     },
     {
       "name": "Canal 2 Television de La Cruz",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.televisiondelacruz.com/",
       "priority": 5
     },
     {
       "name": "Canal 30 Cintalapa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal 30 Stars",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal 33 Tijuana",
-      "isFree": null,
+      "isFree": true,
       "website": "https://canal66.tv/",
       "priority": 5
     },
     {
       "name": "Canal 37",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal 3 TG TVCable",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal 44",
-      "isFree": null,
+      "isFree": true,
       "keywords": "canal 44 -chihuahua",
       "website": "https://canal44.com/",
       "priority": 5
     },
     {
       "name": "Canal 47",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal 48 TV Universo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal 4 de Matehuala",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal 51",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -978,24 +965,24 @@
     },
     {
       "name": "Canal 6 de Tamazula",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal 6 Tecpan",
-      "isFree": null,
+      "isFree": true,
       "website": "http://canal6tecpan.com.mx/",
       "priority": 5
     },
     {
       "name": "Canal 6",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.canal6tv.com/",
       "priority": 5
     },
     {
       "name": "Canal 6 TV Cable Hidalguense",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvcablehidalguense.com/",
       "priority": 5
     },
@@ -1013,129 +1000,120 @@
     },
     {
       "name": "Canal 8 Telecable Carbonifera",
-      "isFree": null,
+      "isFree": true,
       "website": "https://telcammuzquiz.com/",
       "priority": 5
     },
     {
       "name": "Canal 8 Tu Nueva Vision",
-      "isFree": null,
+      "isFree": true,
       "website": "https://canal8tnv.com.mx/",
       "priority": 5
     },
     {
       "name": "Canal 96 Tizimin",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Canal del Congreso 45.",
       "isFree": true,
-      "retransmits": "Canal Once",
       "website": "https://www.canaldelcongreso.gob.mx/",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal del Congreso 45. 2",
       "isFree": true,
-      "retransmits": "Canal Once",
       "website": "https://www.canaldelcongreso.gob.mx/",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal del Congreso 45. 3",
       "isFree": true,
-      "retransmits": "Canal Once",
       "website": "https://www.canaldelcongreso.gob.mx/",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal Doce Huejutla",
       "isFree": true,
-      "retransmits": "Canal Once",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal Doce Panuco",
       "isFree": true,
-      "retransmits": "Canal Once",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal Doce Tantoyuca",
       "isFree": true,
-      "retransmits": "Canal Once",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal Doce",
       "isFree": true,
-      "retransmits": "Canal Once",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal Ocho",
       "isFree": true,
-      "retransmits": "Canal Once",
       "website": "https://canalochotv.com/",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal Parlamento del Congreso de Jalisco",
       "isFree": true,
-      "retransmits": "Canal Once",
       "website": "https://canalparlamento.congresojal.gob.mx/",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Car One",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.carone.tv/",
       "priority": 5
     },
     {
       "name": "CB TV Michoacan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://cbtelevision.com.mx/",
       "priority": 5
     },
     {
       "name": "Cepropie",
-      "isFree": null,
+      "isFree": true,
       "website": "http://cepropie.gob.mx/",
       "priority": 5
     },
     {
       "name": "Citro 6 TV La Imagen de Alamo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvalamo.com.mx/digital.php",
       "priority": 5
     },
     {
       "name": "City",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CNR Television",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cnrnoticias.tv/",
       "priority": 5
     },
     {
       "name": "Coahuila Television",
-      "isFree": null,
+      "isFree": true,
       "website": "https://coahuilartv.com.mx/",
       "priority": 5
     },
     {
       "name": "Comunique",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CreaLaTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.creala.tv/",
       "priority": 5
     },
@@ -1147,169 +1125,169 @@
     },
     {
       "name": "Despierta",
-      "isFree": null,
+      "isFree": true,
       "website": "https://despierta.tv/",
       "priority": 5
     },
     {
       "name": "DiezTV Encarnacion",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Discovery Home & Health Latin America",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tudiscovery.com/hh",
       "priority": 7
     },
     {
       "name": "Distrito Comedia",
-      "isFree": false,
+      "isFree": true,
       "website": "http://televisa-networks.com/programacion/distrito-comedia/",
       "priority": 5
     },
     {
       "name": "Eclipse",
-      "isFree": null,
+      "isFree": true,
       "website": "https://grupoeclipse.com.mx/tv/",
       "priority": 5
     },
     {
       "name": "Ecovision 27",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "El Nu9ve",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.televisa.com/el-nueve/",
       "priority": 5
     },
     {
       "name": "Encadena",
-      "isFree": null,
+      "isFree": true,
       "website": "https://encadena.mx/",
       "priority": 5
     },
     {
       "name": "Enlace 13",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.enlace.org/",
       "priority": 5
     },
     {
       "name": "Entornotvc",
-      "isFree": null,
+      "isFree": true,
       "website": "https://etntvc.com/",
       "priority": 5
     },
     {
       "name": "Espacio Television",
-      "isFree": null,
+      "isFree": true,
       "website": "https://espaciotelevision.mx/",
       "priority": 5
     },
     {
       "name": "Expresa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://expresatv.com.mx/",
       "priority": 5
     },
     {
       "name": "FreeTV 8. 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.freetv.com/",
       "priority": 5
     },
     {
       "name": "Frontera",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "FX",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.canalfx.tv/",
       "priority": 5
     },
     {
       "name": "Gobierno de la Republica",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.presidencia.gob.mx/",
       "priority": 5
     },
     {
       "name": "Golden",
-      "isFree": null,
+      "isFree": true,
       "keywords": "golden -edge -multiplex -plus -premier -2",
       "website": "http://televisa-networks.ioncom.mx/portfolio/golden/",
       "priority": 5
     },
     {
       "name": "Golden Edge",
-      "isFree": false,
+      "isFree": true,
       "website": "https://televisa-networks.com/portfolio/golden-edge/",
       "priority": 5
     },
     {
       "name": "Golden Multiplex",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Golden Plus",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Hidalgo",
-      "isFree": null,
+      "isFree": true,
       "website": "http://radioytelevision.hidalgo.gob.mx/pag/hidalgotelevision.html",
       "priority": 5
     },
     {
       "name": "Hola! 13",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "IERTBCS Canal 8. 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://iert.bcs.gob.mx/canal-8-1-2/",
       "priority": 5
     },
     {
       "name": "IMRyT",
-      "isFree": null,
+      "isFree": true,
       "website": "http://imryt.org/",
       "priority": 5
     },
     {
       "name": "INFO 7",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.info7.mx/tv-en-vivo",
       "priority": 5
     },
     {
       "name": "Ingenio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://aprende.gob.mx/",
       "priority": 5
     },
     {
       "name": "ITV Deportes",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Justicia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://justiciatv.mx/",
       "priority": 5
     },
     {
       "name": "La Mexicana",
-      "isFree": null,
+      "isFree": true,
       "website": "http://lamexicana.tv/",
       "priority": 5
     },
@@ -1334,160 +1312,154 @@
     },
     {
       "name": "Los Altos Television",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Maussan Television",
-      "isFree": null,
+      "isFree": true,
       "website": "https://maussantelevision.com/",
       "priority": 5
     },
     {
       "name": "Mayavision",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mayavision.com.mx/",
       "priority": 5
     },
     {
       "name": "MC",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Megacanal",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Metropoli Television",
-      "isFree": null,
+      "isFree": true,
       "website": "https://metropolitelevision.com/",
       "priority": 5
     },
     {
       "name": "Mexicanal",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mexicanal.com/",
       "priority": 5
     },
     {
       "name": "Multimedios Bajio",
-      "isFree": null,
-      "retransmits": "Multimedios",
+      "isFree": true,
       "website": "https://www.multimedios.com/video/bajio-tv-en-vivo/v17351",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Multimedios CDMX",
-      "isFree": null,
-      "retransmits": "Multimedios",
+      "isFree": true,
       "website": "https://www.multimedios.com/television",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Multimedios Ciudad Juarez",
-      "isFree": null,
-      "retransmits": "Multimedios",
+      "isFree": true,
       "website": "https://www.multimedios.com/video/ciudad-juarez-tv-en-vivo/v19824",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Multimedios Plus",
-      "isFree": null,
-      "retransmits": "Multimedios",
+      "isFree": true,
       "website": "https://www.multimediostv.com/programas",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Multimedios Puebla",
-      "isFree": null,
-      "retransmits": "Multimedios",
+      "isFree": true,
       "website": "https://www.multimedios.com/video/puebla-tv-en-vivo/v17946",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Multimedios Saltillo",
-      "isFree": null,
-      "retransmits": "Multimedios",
+      "isFree": true,
       "website": "https://www.multimedios.com/video/saltillo-tv-en-vivo/v17784",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "MVS",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mvstv.com/",
       "priority": 5
     },
     {
       "name": "Nayarit Comunica",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nayaritcomunica.com/",
       "priority": 5
     },
     {
       "name": "No Name",
-      "isFree": null,
+      "isFree": true,
       "website": "https://nonametv.net/",
       "priority": 5
     },
     {
       "name": "NuestraVision",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nueve",
-      "isFree": null,
+      "isFree": true,
       "keywords": "nueve",
       "website": "https://www.televisa.com/el-nueve/",
       "priority": 5
     },
     {
       "name": "OnC. 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Panico",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.pctvcanales.mx/canales/panico.aspx",
       "priority": 5
     },
     {
       "name": "PSN",
-      "isFree": null,
+      "isFree": true,
       "keywords": "psn -canal -45 -2",
       "website": "https://psn.si/",
       "priority": 5
     },
     {
       "name": "Queretaro Femenil",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.vbmedia.com.mx",
       "priority": 5
     },
     {
       "name": "Radiotele",
-      "isFree": null,
+      "isFree": true,
       "website": "https://radiotele.tv/",
       "priority": 5
     },
     {
       "name": "Raly",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ralytv.com/",
       "priority": 5
     },
     {
       "name": "Red de las Artes",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cenart.gob.mx/red-de-las-artes-canal-23/",
       "priority": 5
     },
     {
       "name": "RMS",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1497,12 +1469,12 @@
     },
     {
       "name": "Salud",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Secrets",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 5
     },
@@ -1514,67 +1486,67 @@
     },
     {
       "name": "SIPSE TVCUN 8.",
-      "isFree": null,
+      "isFree": true,
       "website": "https://sipseplay.com/",
       "priority": 5
     },
     {
       "name": "Sistema Michoacano de",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sistemamichoacano.tv/television",
       "priority": 5
     },
     {
       "name": "Sky One",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.sky.com.mx/",
       "priority": 5
     },
     {
       "name": "Sky View",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 5
     },
     {
       "name": "Solo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://solotv.mx/",
       "priority": 5
     },
     {
       "name": "Sony",
-      "isFree": false,
+      "isFree": true,
       "website": "https://la.sonychannel.com/",
       "priority": 5
     },
     {
       "name": "SQCS Canal 4",
-      "isFree": null,
+      "isFree": true,
       "website": "https://qroo.gob.mx/sqcs",
       "priority": 5
     },
     {
       "name": "Suma",
-      "isFree": null,
+      "isFree": true,
       "website": "https://uaeh.edu.mx/suma/tv/index.html",
       "priority": 5
     },
     {
       "name": "Super 9",
-      "isFree": null,
+      "isFree": true,
       "website": "https://super9.com.mx/",
       "priority": 5
     },
     {
       "name": "Super Channel 12",
-      "isFree": null,
+      "isFree": true,
       "website": "https://superchannel12.com",
       "priority": 5
     },
     {
       "name": "Tamazvision",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1584,53 +1556,53 @@
     },
     {
       "name": "TDN Mexico",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.televisanetworks.tv/perfil.asp?idc=24",
       "priority": 5
     },
     {
       "name": "Tele 10",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TELE 4 Ojocaliente",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Telebachillerato",
-      "isFree": null,
+      "isFree": true,
       "website": "https://aprende.gob.mx/",
       "priority": 5
     },
     {
       "name": "Tele Cienega",
-      "isFree": null,
+      "isFree": true,
       "website": "https://telecienega.com.mx/",
       "priority": 5
     },
     {
       "name": "Telemaya",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mayacable.com/",
       "priority": 5
     },
     {
       "name": "Tele Mexico",
-      "isFree": null,
+      "isFree": true,
       "website": "https://aprende.gob.mx/",
       "priority": 5
     },
     {
       "name": "Teleplay Sureste",
-      "isFree": null,
+      "isFree": true,
       "website": "https://teleplay.tv/",
       "priority": 5
     },
     {
       "name": "Tele Saltillo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.zocalo.com.mx/category/video/",
       "priority": 5
     },
@@ -1642,118 +1614,118 @@
     },
     {
       "name": "Televisa Chiapas",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Televisa Del Bajio",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Televisa Del Golfo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Televisa Durango",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Televisa Morelos",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Televisa Oaxaca",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Televisa Puebla",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Televisa Queretaro",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Televisa Quintana Roo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Televisa Saltillo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Televisa San Luis Potosi",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Televisa Sinaloa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Televisa Victoria",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Televisa Yucatan",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Television Altena",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvctepa.com/WEB/tva.html",
       "priority": 5
     },
     {
       "name": "Tele Yucatan",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.teleyucatan.gob.mx/",
       "priority": 5
     },
     {
       "name": "Tlaxcala",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tlaxcalatelevision.tv/",
       "priority": 5
     },
     {
       "name": "Torreon TV Canal 28",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TRC",
-      "isFree": null,
+      "isFree": true,
       "website": "http://trccampeche.gob.mx/",
       "priority": 5
     },
     {
       "name": "TUDN",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tudn.mx/",
       "priority": 5
     },
     {
       "name": "Turistik",
-      "isFree": null,
+      "isFree": true,
       "website": "https://turistiktv.com.mx/",
       "priority": 5
     },
     {
       "name": "TV5 Tu Canal",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -1790,146 +1762,146 @@
     },
     {
       "name": "TVeo Canal",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Guanajuato",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvguanajuato.com/",
       "priority": 5
     },
     {
       "name": "TV Hot",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 5
     },
     {
       "name": "TV Independencia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvindependencia.com/",
       "priority": 5
     },
     {
       "name": "TV Libertad",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvlibertad.mx/",
       "priority": 5
     },
     {
       "name": "TV Mar La Paz",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvmar.tv/",
       "priority": 5
     },
     {
       "name": "TV Mar Los Cabos",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvmar.tv/",
       "priority": 5
     },
     {
       "name": "TV Mar Puerto Vallarta",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvmar.tv/",
       "priority": 5
     },
     {
       "name": "TV Mexiquense",
-      "isFree": null,
+      "isFree": true,
       "website": "https://radioytvmexiquense.mx/",
       "priority": 5
     },
     {
       "name": "Tvmezquital",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Migrante",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mxplus.tv/television/tv-migrante",
       "priority": 5
     },
     {
       "name": "TV Monarca",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvmonarca.com/",
       "priority": 5
     },
     {
       "name": "TV Parras",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvparras.com/",
       "priority": 5
     },
     {
       "name": "TVP Mazatlan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvpacifico.mx/",
       "priority": 5
     },
     {
       "name": "TvQ Tabasco",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvq.mx/",
       "priority": 5
     },
     {
       "name": "TV San Luis",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TVT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvt.mx/",
       "priority": 5
     },
     {
       "name": "TV Tierra Colorada",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Universidad",
-      "isFree": null,
+      "isFree": true,
       "website": "https://aprende.gob.mx/",
       "priority": 5
     },
     {
       "name": "TVX Canal 18",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Zacatlan",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "UDG",
-      "isFree": null,
+      "isFree": true,
       "keywords": "udg tv -noticias",
       "website": "http://udgtv.com/canal44/",
       "priority": 5
     },
     {
       "name": "Ultra TV Puebla",
-      "isFree": null,
+      "isFree": true,
       "website": "https://puebla.ultralaradio.mx/",
       "priority": 5
     },
     {
       "name": "UMTV",
-      "isFree": null,
+      "isFree": true,
       "website": "http://umtv.mx/",
       "priority": 5
     },
     {
       "name": "Unicable",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.unicable.tv/",
       "priority": 5
     },
@@ -1941,289 +1913,289 @@
     },
     {
       "name": "VB Media",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.vbmedia.com.mx",
       "priority": 5
     },
     {
       "name": "Veracidad",
-      "isFree": null,
+      "isFree": true,
       "website": "http://veracidadchannel.com/",
       "priority": 5
     },
     {
       "name": "Veracruz Multimedios",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vextremo",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 5
     },
     {
       "name": "VIA El Canal de Celaya",
-      "isFree": null,
+      "isFree": true,
       "website": "https://viaelcanaldecelaya.tv/",
       "priority": 5
     },
     {
       "name": "ViBE",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.vibetv.mx/",
       "priority": 5
     },
     {
       "name": "Vibra",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Videa Plataforma",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.videatelevision.com.mx/",
       "priority": 5
     },
     {
       "name": "Video Rola",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.videorola.com/",
       "priority": 5
     },
     {
       "name": "ViX Familia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ViX Jajaja",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ViX Parejas",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "VO Media",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "World",
-      "isFree": null,
+      "isFree": true,
       "website": "https://worldtv.mx/",
       "priority": 5
     },
     {
       "name": "XEFB-TDT",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "XEFE-TDT",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "XEIMT-TDT 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.canal22.org.mx/",
       "priority": 5
     },
     {
       "name": "XEJ-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://xejtv.com/",
       "priority": 5
     },
     {
       "name": "XET-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.televisa.com/canal5",
       "priority": 5
     },
     {
       "name": "XETV-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.televisa.com/canal5/",
       "priority": 5
     },
     {
       "name": "XETV-TDT 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.televisa.com/canal5/",
       "priority": 5
     },
     {
       "name": "XEVT 104.1 FM",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.xevt.com/",
       "priority": 5
     },
     {
       "name": "XEWH-TDT",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "XEWT-TDT",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "XHBC-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.televisaregional.com/mexicali/",
       "priority": 5
     },
     {
       "name": "XHBZC-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://iert.bcs.gob.mx/",
       "priority": 5
     },
     {
       "name": "XHCCA-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://trccampeche.gob.mx/canal/",
       "priority": 5
     },
     {
       "name": "XHDF-TDT",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "XHFGL-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.el15.mx/",
       "priority": 5
     },
     {
       "name": "XHFN-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.info7.mx/",
       "priority": 5
     },
     {
       "name": "XHG-TDT",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "XHGV-TDT",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "XHICCH-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.canal44.com/",
       "priority": 5
     },
     {
       "name": "XHIJ-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.canal44.com/",
       "priority": 5
     },
     {
       "name": "XHILA-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.canal66.tv/",
       "priority": 5
     },
     {
       "name": "XHJK-TDT",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "XHKG-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "http://xhkg.tv/",
       "priority": 5
     },
     {
       "name": "XHMZ-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvpacifico.mx/tv-en-linea/mazatlan",
       "priority": 5
     },
     {
       "name": "XHPBZC-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.setpuebla.mx/television/",
       "priority": 5
     },
     {
       "name": "XHRIO-TV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "XHSDD-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://15tv.com.mx/",
       "priority": 5
     },
     {
       "name": "XHST-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.teleyucatan.gob.mx/en_vivo",
       "priority": 5
     },
     {
       "name": "XHS-TV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "XHTJB-TDT",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "XHTPG-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.10tv.nayarit.gob.mx/",
       "priority": 5
     },
     {
       "name": "XHTRES-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://heraldodemexico.com.mx/tv.html",
       "priority": 5
     },
     {
       "name": "XHTTG-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "http://radiotvycine.chiapas.gob.mx/en-vivo/",
       "priority": 5
     },
     {
       "name": "XHX-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.lasestrellas.tv/",
       "priority": 5
     },
     {
       "name": "XHZHZ-TDT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.sizart.org.mx/",
       "priority": 5
     },
     {
       "name": "Xti Network",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ZAZ",
-      "isFree": null,
+      "isFree": true,
       "website": "https://zaztv.com/",
       "priority": 5
     }
@@ -2267,16 +2239,14 @@
     {
       "name": "Canal Cultural Huauchinango",
       "isFree": true,
-      "retransmits": "Canal Once",
       "website": "https://www.canalcultural.tv/",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal Iberoamericano",
       "isFree": true,
-      "retransmits": "Canal Once",
       "website": "https://www.ilce.edu.mx/index.php/radio-y-tv",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "El Sonorense",
@@ -2304,7 +2274,7 @@
     },
     {
       "name": "History",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.historyplay.tv/",
       "priority": 7
     },
@@ -2334,7 +2304,7 @@
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.nationalgeographicla.com/",
       "priority": 7
     },
@@ -2536,8 +2506,7 @@
     {
       "name": "Canal Catorce",
       "isFree": true,
-      "retransmits": "Canal Once",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Capital 21",
@@ -2634,113 +2603,113 @@
   "Music Videos": [
     {
       "name": "Conecta",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Bandamax",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.bandamax.tv/",
       "priority": 10
     },
     {
       "name": "D 99",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.mmradio.com/estaciones/d99-989-fm-monterrey",
       "priority": 5
     },
     {
       "name": "Exa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://exa.tv/",
       "priority": 5
     },
     {
       "name": "La Imagen de Tierra Caliente",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hispanatv.com/c/13/la-imagen",
       "priority": 5
     },
     {
       "name": "La Luperrona Ciudad Guzman",
-      "isFree": null,
+      "isFree": true,
       "website": "https://laluperrona.com/",
       "priority": 5
     },
     {
       "name": "La Luperrona Colima",
-      "isFree": null,
+      "isFree": true,
       "website": "https://laluperrona.com/",
       "priority": 5
     },
     {
       "name": "La Luperrona Ocotlan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://laluperrona.com/",
       "priority": 5
     },
     {
       "name": "La Mejor",
-      "isFree": null,
+      "isFree": true,
       "website": "https://lamejor.com.mx/",
       "priority": 5
     },
     {
       "name": "La Ranchera de Cuauhtemoc",
-      "isFree": null,
+      "isFree": true,
       "website": "https://dp.gbmradio.com/",
       "priority": 5
     },
     {
       "name": "La Voz Grupera",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.vozfmradio.com/",
       "priority": 5
     },
     {
       "name": "Lobo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.lobotv.com.mx/",
       "priority": 5
     },
     {
       "name": "NU Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Ola Grupera",
-      "isFree": null,
+      "isFree": true,
       "website": "https://gruperaola.wixsite.com/olagruperamagazine-3",
       "priority": 5
     },
     {
       "name": "Radar TV 71",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.radarfm.mx/",
       "priority": 5
     },
     {
       "name": "Radio y Television Budokan",
-      "isFree": null,
+      "isFree": true,
       "website": "https://budokanveracruzmultimedios.com/",
       "priority": 5
     },
     {
       "name": "TeleHit",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.telehit.com/",
       "priority": 5
     },
     {
       "name": "Telehit Musica",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.telehit.com/musica",
       "priority": 5
     },
     {
       "name": "Vision Television",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.vozfmradio.com/",
       "priority": 5
     }
@@ -2748,270 +2717,269 @@
   "Movies & Series": [
     {
       "name": "Moovimex",
-      "isFree": null,
       "priority": 5
     },
     {
       "name": "Az Cinema",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvazteca.com/tvpaga/notas/cinema",
       "priority": 5
     },
     {
       "name": "Az Corazon",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvazteca.com/tvpaga/notas/corazon",
       "priority": 5
     },
     {
       "name": "CineLatino",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cinelatino.com/",
       "priority": 5
     },
     {
       "name": "Cinema Dinamita",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.cinemadinamita.com/",
       "priority": 5
     },
     {
       "name": "Cinema Platino",
-      "isFree": null,
+      "isFree": true,
       "keywords": "cinema platino -2",
       "website": "http://www.pctvcanales.mx/canales/platino",
       "priority": 5
     },
     {
       "name": "Cinema Platino 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.pctvcanales.mx/canales/platino",
       "priority": 5
     },
     {
       "name": "Cine Mexicano",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.pctvcanales.mx/canales/cine-mexicano",
       "priority": 5
     },
     {
       "name": "Claro Cinema",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.claro.com/",
       "priority": 5
     },
     {
       "name": "De Pelicula Clasico",
-      "isFree": null,
+      "isFree": true,
       "website": "http://televisa-networks.ioncom.mx/portfolio/de-pelicula/",
       "priority": 5
     },
     {
       "name": "De Pelicula Europa",
-      "isFree": null,
+      "isFree": true,
       "website": "http://televisa-networks.ioncom.mx/portfolio/de-pelicula/",
       "priority": 5
     },
     {
       "name": "De Pelicula Latin America",
-      "isFree": null,
+      "isFree": true,
       "website": "http://televisa-networks.ioncom.mx/portfolio/de-pelicula/",
       "priority": 5
     },
     {
       "name": "De Pelicula Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "http://televisa-networks.ioncom.mx/portfolio/de-pelicula/",
       "priority": 5
     },
     {
       "name": "Filmex",
-      "isFree": null,
+      "isFree": true,
       "keywords": "filmex -clasico",
       "website": "https://www.xumo.tv/live-guide/filmex",
       "priority": 5
     },
     {
       "name": "Filmex Clasico",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.xumo.tv/live-guide/filmex-clasico",
       "priority": 5
     },
     {
       "name": "Golden Premier",
-      "isFree": false,
+      "isFree": true,
       "keywords": "golden premier -2",
       "website": "https://televisa-networks.com/golden-premier/",
       "priority": 5
     },
     {
       "name": "Golden Premier 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://televisa-networks.com/golden-premier/",
       "priority": 5
     },
     {
       "name": "MultiPremier",
-      "isFree": null,
+      "isFree": true,
       "website": "https://multipremier.com/",
       "priority": 5
     },
     {
       "name": "MyTime Movie Network",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mytimemovienetwork.com/",
       "priority": 5
     },
     {
       "name": "Popcorn Central",
-      "isFree": null,
+      "isFree": true,
       "website": "https://popcorncentraltv.com/",
       "priority": 5
     },
     {
       "name": "Sky Premiere",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 5
     },
     {
       "name": "Sky Premiere 10",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 5
     },
     {
       "name": "Sky Premiere 11",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 5
     },
     {
       "name": "Sky Premiere 12",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 5
     },
     {
       "name": "Sky Premiere 13",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 5
     },
     {
       "name": "Sky Premiere 14",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 5
     },
     {
       "name": "Sky Premiere 15",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 5
     },
     {
       "name": "Sky Premiere 2",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 5
     },
     {
       "name": "Sky Premiere 3",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 5
     },
     {
       "name": "Sky Premiere 4",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 5
     },
     {
       "name": "Sky Premiere 5",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 5
     },
     {
       "name": "Sky Premiere 6",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 5
     },
     {
       "name": "Sky Premiere 7",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 5
     },
     {
       "name": "Sky Premiere 8",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 5
     },
     {
       "name": "Sky Premiere 9",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 5
     },
     {
       "name": "Star",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.star-latam.com/",
       "priority": 5
     },
     {
       "name": "Teleclasica",
-      "isFree": null,
+      "isFree": true,
       "website": "http://teleclasica.com",
       "priority": 5
     },
     {
       "name": "TLN Network",
-      "isFree": null,
+      "isFree": true,
       "website": "http://afiliados.televisa-networks.com/programacion/tlnetwork/",
       "priority": 5
     },
     {
       "name": "Tlnovelas Europa",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.televisa.com/tlnovelas",
       "priority": 5
     },
     {
       "name": "Tlnovelas Latin America",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.televisa.com/tlnovelas",
       "priority": 5
     },
     {
       "name": "Tlnovelas Mexico",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.televisa.com/tlnovelas",
       "priority": 5
     },
     {
       "name": "ViX Cine Club",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vix Novelas de Oro",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ViX Novelas de Romance",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "ViX Villanos",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
@@ -3025,132 +2993,132 @@
   "Sports": [
     {
       "name": "Afizzionados",
-      "isFree": null,
+      "isFree": true,
       "website": "https://afizzionados.tv/",
       "priority": 5
     },
     {
       "name": "AyM Sports",
-      "isFree": null,
+      "isFree": true,
       "website": "http://aymsports.net/",
       "priority": 10
     },
     {
       "name": "FOX Sports",
-      "isFree": false,
+      "isFree": true,
       "keywords": "fox sports -2 -3 -premium",
       "website": "http://www.foxsports.com.mx/",
       "priority": 10
     },
     {
       "name": "FOX Sports 2",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.foxsports.com.mx/",
       "priority": 10
     },
     {
       "name": "FOX Sports 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.foxsports.com.mx/",
       "priority": 10
     },
     {
       "name": "FOX Sports Premium",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.foxsports.com.mx/",
       "priority": 10
     },
     {
       "name": "Hi! Sports",
-      "isFree": null,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "LevelUp",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.levelup.com/",
       "priority": 5
     },
     {
       "name": "Liga Mexicana de Beisbol",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.lmb.com.mx/",
       "priority": 5
     },
     {
       "name": "Mega Sports",
-      "isFree": null,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "PX Sports",
-      "isFree": null,
+      "isFree": true,
       "website": "http://pxsports.com/",
       "priority": 10
     },
     {
       "name": "Sky Sports",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 10
     },
     {
       "name": "Sky Sports 16",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 10
     },
     {
       "name": "Sky Sports 2",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 10
     },
     {
       "name": "Sky Sports 21",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 10
     },
     {
       "name": "Sky Sports 24",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 10
     },
     {
       "name": "Sky Sports 3",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 10
     },
     {
       "name": "Sky Sports 34",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 10
     },
     {
       "name": "Sky Sports 6",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 10
     },
     {
       "name": "Sky Sports 8",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 10
     },
     {
       "name": "Sky Sports 9",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.sky.com.mx/",
       "priority": 10
     },
     {
       "name": "TNT Sports",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tntsports.com.mx/",
       "priority": 10
     },
@@ -3162,7 +3130,7 @@
     },
     {
       "name": "ViX Lo Mejor de La Liga",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],

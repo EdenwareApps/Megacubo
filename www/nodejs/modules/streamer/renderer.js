@@ -1652,7 +1652,6 @@ class StreamerClientControls extends StreamerAudioUI {
         } else {
             button.addEventListener('click', () => main.emit(action), {passive: true})
         }
-        if(name == 'cast' && parent.Manager) parent.Manager.exitPage.touch()
         this.emit('added-player-button', id, name, button, fa)
     }
     getPlayerButton(id){

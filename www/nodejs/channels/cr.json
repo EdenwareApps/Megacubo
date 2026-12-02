@@ -474,7 +474,7 @@
     },
     {
       "name": "TVN 14",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tvn14.com/",
       "priority": 5
     },

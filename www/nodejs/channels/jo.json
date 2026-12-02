@@ -20,12 +20,12 @@
   "Kids": [
     {
       "name": "Toyor Al-Jannah",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Karameesh",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -55,7 +55,7 @@
     },
     {
       "name": "Tala Kids Club",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.talakidsclub.com/",
       "priority": 5
     }
@@ -63,17 +63,17 @@
   "Entertainment": [
     {
       "name": "Al Mamlaka",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Amman",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Jordan",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -83,22 +83,22 @@
     },
     {
       "name": "7 Stars",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "A One",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Awdeh",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Azhari",
-      "isFree": null,
+      "isFree": true,
       "website": "http://azharitv.net/",
       "priority": 5
     },
@@ -110,124 +110,124 @@
     },
     {
       "name": "Deretna",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.deretna.net/",
       "priority": 5
     },
     {
       "name": "Fact International",
-      "isFree": null,
+      "isFree": true,
       "website": "http://factjo.com/",
       "priority": 5
     },
     {
       "name": "Hala",
-      "isFree": null,
+      "isFree": true,
       "keywords": "hala -control -studio",
       "website": "https://www.hala.jo/",
       "priority": 5
     },
     {
       "name": "Ismaoona",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.ismaoona.com/",
       "priority": 5
     },
     {
       "name": "Jordan Archive",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Jordan Comedy",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Jordan Drama",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Jordan Kitchen",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Jordan Tourism",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Josat",
-      "isFree": null,
+      "isFree": true,
       "website": "https://josat.tv/",
       "priority": 5
     },
     {
       "name": "Kaifa",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.kaifatv.com/",
       "priority": 5
     },
     {
       "name": "Qudaah",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Radio Fann Jordan City View",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Radio Fann Jordan Control Studio",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Radio Fann Jordan Studio",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Radio Yaqeen Jordan City View",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Radio Yaqeen Jordan Control Studio",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Radio Yaqeen Jordan Studio",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rotana Radio Jordan City View",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rotana Radio Jordan Control Studio",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rotana Radio Jordan Studio",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rotana Tarab Jordan City View",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rotana Tarab Jordan Control Studio",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -244,46 +244,46 @@
     },
     {
       "name": "Yarmouk",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Music Videos": [
     {
       "name": "Nojoum",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rotana Tarab Jordan: City View",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rotana Tarab Jordan: Control Studio",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Amen FM",
-      "isFree": null,
+      "isFree": true,
       "website": "http://amenfm.jo/",
       "priority": 5
     },
     {
       "name": "Jeish FM",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.jeishfm.jo/",
       "priority": 5
     },
     {
       "name": "Jordan Songs",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Melody FM",
-      "isFree": null,
+      "isFree": true,
       "keywords": "melody fm -jordan",
       "website": "https://melody-fm.com/",
       "priority": 5
@@ -338,47 +338,47 @@
     },
     {
       "name": "Rotana Radio Jordan: City View",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rotana Radio Jordan: Control Studio",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Rotana Radio Jordan: Studio",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
   "News": [
     {
       "name": "Alhaqeqa Aldawlia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.factjo.com/Pages.aspx?id=6",
       "priority": 5
     },
     {
       "name": "Altaghier",
-      "isFree": null,
+      "isFree": true,
       "website": "https://altaghier.tv/",
       "priority": 5
     },
     {
       "name": "ANB",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Hala Control Studio",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hala.jo/",
       "priority": 5
     },
     {
       "name": "Jordan Now",
-      "isFree": null,
+      "isFree": true,
       "website": "https://jordannowtv.net/",
       "priority": 5
     },
@@ -406,19 +406,19 @@
   "Sports": [
     {
       "name": "Jordan Sport",
-      "isFree": null,
+      "isFree": true,
       "keywords": "jordan sport -2",
       "priority": 10
     },
     {
       "name": "Jordan Sport 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.jrtv.gov.jo/",
       "priority": 10
     },
     {
       "name": "Sport",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.jrtv.gov.jo/",
       "priority": 10
     }

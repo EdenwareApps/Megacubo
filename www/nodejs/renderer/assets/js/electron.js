@@ -2,32 +2,37 @@ var ffmpeg = electron.ffmpeg
 
 class ExitPage {
 	constructor(){
-		this.startTime = this.time()
-		this.interval = 72 * 3600
-		if(!this.get('last-open')){
-			this.set('last-open', this.startTime)
-		}
+		this.interval = 48 * 3600
+		this.lastOpenTime(this.time())
 	}
 	time(){
 		return Date.now() / 1000
 	}
-	allow(){
-		if(!this.url) return
-		const now = this.time(), lastOpen = parseInt(this.get('last-open'))
-		if((now - this.startTime) < 10){
-			return false
+	lastOpenTime(now){
+		const lastOpen = Number(this.get('last-open'))
+		if(Number.isFinite(lastOpen) && lastOpen > 0 && lastOpen <= now){
+			return lastOpen
 		}
-		if((now - lastOpen) < this.interval){
-			return false
-		}
-		this.touch()
-		return true
-	}
-	touch(){
-		this.set('last-open', this.time())
+		this.set('last-open', now)
+		return now
 	}
 	open(){
-		this.allow() && electron.openExternal(this.url)
+		if(this.opening) return this.opening
+		if(!this.url) return
+		const now = this.time()
+		if(now - this.lastOpenTime(now) < this.interval) return
+		this.opening = this.openExternal(this.url).finally(() => {
+			this.opening = null
+		})
+		return this.opening
+	}
+	async openExternal(url){
+		try {
+			await electron.openExternal(url)
+			this.set('last-open', this.time())
+		} catch(err) {
+			console.error('ExitPage: failed to open', url, err)
+		}
 	}
 	get(key){
 		return localStorage.getItem(key)
@@ -516,8 +521,13 @@ class WindowManager extends WindowManagerCommon {
 			this.resizeListenerDisabled = false
 		}, 500)
 	}
-	close(){
-		this.exitPage.open()
-		electron.window.close()
+	async close(){
+		if(this.closing) return
+		this.closing = true
+		try {
+			await this.exitPage.open()
+		} finally {
+			electron.window.close()
+		}
 	}
 }

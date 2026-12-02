@@ -2,12 +2,12 @@
   "News": [
     {
       "name": "CNN Philippines",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DZRH News",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -17,38 +17,38 @@
     },
     {
       "name": "Abante",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.abante.com.ph/",
       "priority": 5
     },
     {
       "name": "ANC",
-      "isFree": null,
+      "isFree": true,
       "keywords": "anc -global",
       "website": "https://news.abs-cbn.com/anc",
       "priority": 5
     },
     {
       "name": "ANC Global",
-      "isFree": null,
+      "isFree": true,
       "website": "https://news.abs-cbn.com/anc",
       "priority": 5
     },
     {
       "name": "Bandera News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bandera.inquirer.net/",
       "priority": 10
     },
     {
       "name": "Bilyonaryo News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bnc.ph/",
       "priority": 5
     },
     {
       "name": "Brigada News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.brigadanews.ph/brigada-news-tv/",
       "priority": 5
     },
@@ -65,36 +65,36 @@
     },
     {
       "name": "Media Pilipinas",
-      "isFree": null,
+      "isFree": true,
       "website": "https://cignal.tv/channels/250/mptv",
       "priority": 5
     },
     {
       "name": "News 5",
-      "isFree": null,
+      "isFree": true,
       "website": "https://news.tv5.com.ph/",
       "priority": 5
     },
     {
       "name": "Nueva Ecija TV 48",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "One News",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.onenews.ph/",
       "priority": 5
     },
     {
       "name": "One",
-      "isFree": null,
+      "isFree": true,
       "website": "https://cignal.tv/channels/174/one-ph",
       "priority": 5
     },
     {
       "name": "RNG Luzon",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rngph.com/",
       "priority": 5
     },
@@ -111,42 +111,42 @@
     },
     {
       "name": "VHFBand I",
-      "isFree": null,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "VHFBand III",
-      "isFree": null,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "UHFBands IV and V",
-      "isFree": null,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "DYSS",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DYPT",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DYET",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DYLS",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DYPR",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -156,92 +156,92 @@
     },
     {
       "name": "DXMK",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DXRV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DXGM",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DXAL",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DXCC",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DXTE",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DXCO",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DXJC",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DXET",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DXMJ",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DXWW",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DXNP",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DXTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DXRA",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DXAN",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Premier Sports 1",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Tap Actionflix",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "The Filipino Channel",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -256,17 +256,17 @@
     },
     {
       "name": "AXN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Crime and Investigation",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "History Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 7
     },
     {
@@ -311,7 +311,7 @@
     },
     {
       "name": "CNBC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -405,22 +405,22 @@
     },
     {
       "name": "DepEd",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Great Commission",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "INC",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Life TV Asia",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -430,12 +430,12 @@
     },
     {
       "name": "PEP",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Pilipinas",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -445,12 +445,12 @@
     },
     {
       "name": "Super Radyo DZBB",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "A2Z",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -461,51 +461,51 @@
     },
     {
       "name": "Aliw Channel 23",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "All",
-      "isFree": null,
+      "isFree": true,
       "website": "https://alltv.ph/",
       "priority": 5
     },
     {
       "name": "Bee TV 7 Butuan",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BuKo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://cignal.tv/channels/223/buko",
       "priority": 5
     },
     {
       "name": "Colours",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "CongressTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "DZBB DT",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.gmanetwork.com/",
       "priority": 5
     },
     {
       "name": "DZRJ DTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rjplanet.com/",
       "priority": 5
     },
     {
       "name": "ETC",
-      "isFree": null,
+      "isFree": true,
       "website": "https://etc.com.ph/",
       "priority": 5
     },
@@ -548,107 +548,107 @@
     },
     {
       "name": "Hallypop",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.gmanetwork.com/entertainment/tv/gma_hallypop/",
       "priority": 5
     },
     {
       "name": "Heart of Asia",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.gmanetwork.com/entertainment/tv/heart_of_asia_channel",
       "priority": 5
     },
     {
       "name": "IBC 13",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ibctv.com.ph/",
       "priority": 5
     },
     {
       "name": "Jeepney",
-      "isFree": null,
+      "isFree": true,
       "website": "https://cablechannels.abs-cbn.com/jeepneytv",
       "priority": 5
     },
     {
       "name": "Kapamilya",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ent.abs-cbn.com/articles-news/everything-you-need-to-know-about-kapamilya-channel-12340",
       "priority": 5
     },
     {
       "name": "Kapatid TV 5",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.kapatidinternational.com/",
       "priority": 5
     },
     {
       "name": "Lifestyle Network",
-      "isFree": null,
+      "isFree": true,
       "website": "http://lifestylenetwork.tv/",
       "priority": 5
     },
     {
       "name": "Lifetime",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.lifetimeasia.com/",
       "priority": 5
     },
     {
       "name": "Metro",
-      "isFree": null,
+      "isFree": true,
       "website": "https://metro.style/",
       "priority": 5
     },
     {
       "name": "Mindanow Network",
-      "isFree": null,
+      "isFree": true,
       "website": "https://mindanownetwork.com/",
       "priority": 5
     },
     {
       "name": "One Media Network",
-      "isFree": null,
+      "isFree": true,
       "website": "https://onemedianetwork9.godaddysites.com/",
       "priority": 5
     },
     {
       "name": "One Screen",
-      "isFree": null,
+      "isFree": true,
       "website": "https://cignal.tv/channels/182/one-screen",
       "priority": 5
     },
     {
       "name": "PBO",
-      "isFree": null,
+      "isFree": true,
       "website": "https://pbo.com.ph/",
       "priority": 5
     },
     {
       "name": "PIE",
-      "isFree": null,
+      "isFree": true,
       "website": "https://pie.com.ph/",
       "priority": 5
     },
     {
       "name": "Pinoy Box Office Global",
-      "isFree": null,
+      "isFree": true,
       "website": "https://pbo.com.ph/",
       "priority": 5
     },
     {
       "name": "Pinoy Xtreme",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "PRTV Prime Media",
-      "isFree": null,
+      "isFree": true,
       "priority": 6
     },
     {
       "name": "PRTV Tacloban",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -660,72 +660,72 @@
     },
     {
       "name": "Radyo Bandido",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rjplanet.com/",
       "priority": 10
     },
     {
       "name": "RPTV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sari Sari",
-      "isFree": null,
+      "isFree": true,
       "website": "https://viva.com.ph/media/paytvs/domestic",
       "priority": 5
     },
     {
       "name": "SolarFlix",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Solar Learning",
-      "isFree": null,
+      "isFree": true,
       "website": "https://solarlearning.ph/",
       "priority": 5
     },
     {
       "name": "Tagalized Movie",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.viva.com.ph/",
       "priority": 5
     },
     {
       "name": "TAP",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tapdmv.com/TapTV.html",
       "priority": 5
     },
     {
       "name": "TeleRadyo",
-      "isFree": null,
+      "isFree": true,
       "keywords": "teleradyo -global",
       "website": "http://news.abs-cbn.com/dzmm/",
       "priority": 5
     },
     {
       "name": "TeleRadyo Global",
-      "isFree": null,
+      "isFree": true,
       "website": "http://news.abs-cbn.com/dzmm/",
       "priority": 5
     },
     {
       "name": "TV 5",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tv5.com.ph/",
       "priority": 5
     },
     {
       "name": "TV Maria",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvmaria.ph/",
       "priority": 5
     },
     {
       "name": "UNTV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.untvweb.com/",
       "priority": 5
     },
@@ -741,37 +741,37 @@
     },
     {
       "name": "tvN",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BBC Earth",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TLC",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Discovery Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Food Network",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "HGTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Comedy Central",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -781,17 +781,17 @@
     },
     {
       "name": "Kapamilya Channel",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Yey!",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "One PH",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -803,32 +803,32 @@
   "Music Videos": [
     {
       "name": "Dreamstar",
-      "isFree": null,
+      "isFree": true,
       "website": "https://dreamstartv.com/",
       "priority": 5
     },
     {
       "name": "Myx",
-      "isFree": null,
+      "isFree": true,
       "keywords": "myx -middle -east",
       "website": "https://myx.global/",
       "priority": 5
     },
     {
       "name": "Myx Middle East",
-      "isFree": null,
+      "isFree": true,
       "website": "https://myx.global/",
       "priority": 5
     },
     {
       "name": "Pinoy Hits",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.gmanetwork.com/entertainment/tv/pinoy_hits/",
       "priority": 5
     },
     {
       "name": "Rock of Manila",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rjplanet.com/",
       "priority": 5
     }
@@ -842,31 +842,31 @@
     },
     {
       "name": "Blast Sports",
-      "isFree": null,
+      "isFree": true,
       "website": "https://app.blasttv.ph/",
       "priority": 10
     },
     {
       "name": "Horse Racing",
-      "isFree": null,
+      "isFree": true,
       "website": "https://cignal.tv/channels/157/horse-racing",
       "priority": 5
     },
     {
       "name": "Liga",
-      "isFree": null,
+      "isFree": true,
       "website": "http://sports.abs-cbn.com/",
       "priority": 5
     },
     {
       "name": "NBA TV Philippines",
-      "isFree": false,
+      "isFree": true,
       "website": "https://cignal.tv/channels/190/nba-tv-philippines",
       "priority": 5
     },
     {
       "name": "One Sports",
-      "isFree": null,
+      "isFree": true,
       "website": "http://plus.tv5.com.ph/",
       "priority": 10,
       "_altWebsites": [
@@ -875,80 +875,80 @@
     },
     {
       "name": "PBA Rush",
-      "isFree": null,
+      "isFree": true,
       "website": "https://cignal.tv/channels/145/pba-rush",
       "priority": 5
     },
     {
       "name": "Premier Football",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tapdmv.com/PremierFootball.html",
       "priority": 5
     },
     {
       "name": "Premier Sports",
-      "isFree": false,
+      "isFree": true,
       "keywords": "premier sports -2",
       "website": "http://www.tapdmv.com/PremierSports/index.html",
       "priority": 10
     },
     {
       "name": "Premier Sports 2",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.tapdmv.com/PremierSports/index.html",
       "priority": 10
     },
     {
       "name": "Premier Tennis",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tapdmv.com/PremierTennis.html",
       "priority": 5
     },
     {
       "name": "Solar Sports",
-      "isFree": null,
+      "isFree": true,
       "website": "http://solarsports.com.ph/",
       "priority": 10
     },
     {
       "name": "TAP Edge",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tapdmv.com/tap-edge.html",
       "priority": 5
     },
     {
       "name": "TAP Sports",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tapdmv.com/tap-sports.html",
       "priority": 10
     },
     {
       "name": "UAAP Varsity",
-      "isFree": null,
+      "isFree": true,
       "website": "https://cignal.tv/channels/232/uaap-varsity-channel",
       "priority": 5
     },
     {
       "name": "beIN Sports",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "SPOTV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Kids": [
     {
       "name": "Cartoon Network",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.cartoonnetwork.com.ph/",
       "priority": 5
     },
     {
       "name": "Nickelodeon",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.nick-asia.com/",
       "priority": 5
     },
@@ -959,95 +959,95 @@
     },
     {
       "name": "Baby TV",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Disney Channel",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     }
   ],
   "Movies & Series": [
     {
       "name": "Celestial Classic Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.cmclassic.tv/index.php?location/PH",
       "priority": 5
     },
     {
       "name": "Cinema One",
-      "isFree": null,
+      "isFree": true,
       "keywords": "cinema one -global",
       "website": "http://cablechannels.abs-cbn.com/cinemaone",
       "priority": 5
     },
     {
       "name": "Cinema One Global",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cine Mo!",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "FOX Life",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.foxlife.tv/",
       "priority": 5
     },
     {
       "name": "I Heart Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.gmanetwork.com/entertainment/tv/i_heart_movies/",
       "priority": 5
     },
     {
       "name": "K Movies Pinoy",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Paramount Network",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.paramountnetwork.com/",
       "priority": 5
     },
     {
       "name": "TAP Action Flix",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tapdmv.com/TapActionFlix/index.html",
       "priority": 5
     },
     {
       "name": "TAP Movies",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.tapdmv.com/TapMovies/index.html",
       "priority": 5
     },
     {
       "name": "TeleNovela",
-      "isFree": null,
+      "isFree": true,
       "website": "http://telenovelachannel.com/",
       "priority": 5
     },
     {
       "name": "Universal",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.universalchannel.asia/",
       "priority": 5
     },
     {
       "name": "Viva Cinema",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.viva.com.ph/",
       "priority": 5
     },
     {
       "name": "Warner",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.warnertvasia.com/",
       "priority": 5
     }
@@ -1055,7 +1055,7 @@
   "Education & Culture": [
     {
       "name": "History",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.historyasia.com/",
       "priority": 7
     },
@@ -1067,7 +1067,7 @@
     },
     {
       "name": "National Geographic",
-      "isFree": false,
+      "isFree": true,
       "website": "http://natgeotv.com/asia",
       "priority": 7
     },

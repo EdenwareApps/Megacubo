@@ -16,7 +16,6 @@ import renderer from '../bridge/bridge.js'
 import paths from '../paths/paths.js'
 import { clone, getDomain, insertEntry, moment, ts2clock, trackPromise } from '../utils/utils.js'
 import Search from '../search/search.js'
-import { parse } from '../serialize/serialize.js'
 import { ChannelsList } from './channel-list.js'
 import ready from '../ready/ready.js'
 
@@ -57,14 +56,31 @@ class ChannelsData extends EventEmitter {
             listChanged = true
             this.channelList && this.channelList.destroy()
             this.channelList = new ChannelsList(countries, { onlyFree, includeAdult, profile })
+            this.channelList.on('changed', () => {
+                this.invalidateChannelPages()
+                this.emit('loaded', true)
+                renderer.ready(() => menu.updateHomeFilters())
+            })
         }
-        const changed = await this.channelList.load(refresh)
+        const channelList = this.channelList
+        const changed = await channelList.load(refresh)
+        if (channelList !== this.channelList) return
         this.loaded = true
-        this.emit('loaded', changed)
+        const updated = listChanged || changed
+        this.emit('loaded', updated)
         this.ready.done()
-        if (listChanged || changed) {
-            await this.trending.update().catch(err => console.error(err))
+        if (updated) {
+            this.invalidateChannelPages()
+            if (!this.trending.updating) await this.trending.update().catch(err => console.error(err))
             renderer.ready(() => menu.updateHomeFilters())
+        }
+    }
+    invalidateChannelPages() {
+        const livePrefix = lang.LIVE + '/'
+        for (const path of Object.keys(menu.pages)) {
+            if (path === lang.LIVE || path.startsWith(livePrefix) || path.split('/').includes(lang.EDIT_CHANNEL_LIST)) {
+                delete menu.pages[path]
+            }
         }
     }
 }
@@ -194,7 +210,7 @@ class ChannelsEPG extends ChannelsData {
                     contentType: p.contentType || '',
                     title: p.title
                 },
-                action: this.epgProgramAction.bind(this, p.start, ch, p, terms, epgIcon)
+                action: () => this.epgProgramAction(p.start, ch, p, terms, epgIcon)
             }
         })
     }
@@ -209,12 +225,18 @@ class ChannelsEPG extends ChannelsData {
     }
     epgPrepareSearch(e) {
         let ret = { name: e.originalName || e.name }, map = config.get('epg-map'), mapped = map[ret.name];
+        if (e.affiliate) return { ...ret, affiliate: true, terms: e.terms }
         if (mapped && this.epgCandidateAllowed(mapped)) {
             ret.searchName = mapped;
         }
         ret.terms = this.entryTerms(e, true)
         ret.terms = this.expandTerms(ret.terms)
         return ret;
+    }
+    epgProgrammesForChannel(info, channel) {
+        const programmes = Array.isArray(info?.programmes) ? info.programmes : []
+        if (channel.affiliate || !this.channelList) return programmes
+        return programmes.filter(p => !this.channelList.isAffiliate(p?.channel || info.channel))
     }
     async epgChannel(e, limit) {
         if (typeof (limit) != 'number')
@@ -244,11 +266,9 @@ class ChannelsEPG extends ChannelsData {
         if (!global.lists?.epg?.loaded) throw 'epg not loaded';
         const channel = this.epgPrepareSearch(entry)
         const info = await global.lists.getLiveNowAndNext(channel, { limit: 2 })
-        if (!info || !Array.isArray(info.programmes) || !info.programmes.length) {
-            throw 'not found 2'
-        }
+        const programmes = this.epgProgrammesForChannel(info, channel)
         const nowTs = Date.now() / 1000
-        const current = info.programmes.find(p => p && p.start <= nowTs && p.end > nowTs) || info.programmes[0]
+        const current = programmes.find(p => p && p.start <= nowTs && p.end > nowTs) || programmes[0]
         if (current && current.title) {
             return current.title
         }
@@ -263,16 +283,17 @@ class ChannelsEPG extends ChannelsData {
         if (!global.lists?.epg?.loaded) throw 'epg not loaded'
         const channel = this.epgPrepareSearch(entry)
         const info = await global.lists.getLiveNowAndNext(channel, { limit: 2 })
-        if (!info || !Array.isArray(info.programmes) || !info.programmes.length) {
+        const programmes = this.epgProgrammesForChannel(info, channel)
+        if (!programmes.length) {
             throw 'not found 1'
         }
         const nowTs = Date.now() / 1000
-        const current = info.programmes.find(p => p && p.start <= nowTs && p.end > nowTs) || info.programmes[0]
+        const current = programmes.find(p => p && p.start <= nowTs && p.end > nowTs) || programmes[0]
         if (!current || !current.title) {
             throw 'not found 2'
         }
         const ret = { now: current }
-        const nextProgramme = info.programmes.find(p => p && p.start > nowTs)
+        const nextProgramme = programmes.find(p => p && p.start > nowTs)
         if (nextProgramme) {
             let start = moment(nextProgramme.start * 1000).fromNow()
             start = start.charAt(0).toUpperCase() + start.slice(1)
@@ -292,13 +313,8 @@ class ChannelsEPG extends ChannelsData {
         const nowTs = Date.now() / 1000
         for (const ch of chs) {
             const key = ch.name
-            const info = epgData ? epgData[key] : null
-            if (!info || !Array.isArray(info?.programmes)) {
-                ret[key] = false
-                continue
-            }
-            const current = info.programmes.find(p => p && p.start <= nowTs && p.end > nowTs) || info.programmes[0] || null
-            ret[key] = current || false
+            const programmes = this.epgProgrammesForChannel(epgData?.[key], ch)
+            ret[key] = programmes.find(p => p && p.start <= nowTs && p.end > nowTs) || programmes[0] || false
         }
         return ret
     }
@@ -311,10 +327,11 @@ class ChannelsEPG extends ChannelsData {
             return !!(e.terms || allowedTypes.includes(e.type) || (typeof (e.url) == 'string' && mega.isMega(e.url)))
         }
         const targets = []
+        const now = Date.now() / 1000
         for (const entry of entries) {
-            if (!entry || typeof (entry) != 'object' || !isCandidate(entry)) continue
+            if (!entry || typeof (entry) != 'object' || entry.programme?.start > now || !isCandidate(entry)) continue
             const name = entry.originalName || entry.name
-            let descriptor = this.isChannel(entry)
+            let descriptor = entry.affiliate ? { name, affiliate: true, terms: entry.terms } : this.isChannel(entry)
             if (!descriptor && name && typeof (entry.url) == 'string' && mega.isMega(entry.url)) {
                 // mega:// entries (recommendations, trending, history) don't carry terms,
                 // build the search descriptor straight from the entry itself
@@ -417,7 +434,7 @@ class ChannelsEPG extends ChannelsData {
                 { template: 'message', text },
                 { template: 'option', id: 'ok', fa: 'fas fa-check-circle', text: 'OK' }
             ], 'ok').catch(err => console.error(err));
-        } else if (start <= (now + 300)) { // if it will start in less than 5 min, open it anyway            
+        } else if (start <= now + 600) {
             let url = mega.build(ch, { terms });
             global.streamer.play({
                 name: ch,
@@ -526,92 +543,50 @@ class ChannelsEditing extends ChannelsEPG {
                 });
             }
             if (category) {
-                const name = o.originalName || o.name;
-                entries.push(...[
+                const name = o.originalName || o.name
+                const { channelList } = this
+                const channels = channelList.categories[category]
+                const index = Array.isArray(channels) ? channels.findIndex(channel => channelList.channelName(channel) === name) : -1
+                if (index !== -1) entries.push(
                     {
-                        name: lang.RENAME, type: 'input', details: name, value: name, action: (data, val) => {
-                            const category = _category;
-                            const name = o.originalName || o.name;
-                            console.warn('RENAME', name, 'TO', val, category);
-                            if (val && val != name) {
-                                if (category === '__proto__' || category === 'constructor' || category === 'prototype') {
-                                    return;
-                                }
-                                let i = -1;
-                                this.channelList.categories[category].some((n, j) => {
-                                    if (n.substr(0, name.length) == name) {
-                                        i = j;
-                                        return true;
-                                    }
-                                });
-                                if (i != -1) {
-                                    let t = (o.terms || e.terms || terms);
-                                    t = t && t.name ? t.name : (Array.isArray(t) ? t.join(' ') : name);
-                                    this.channelList.categories[category][i] = this.channelList.compactName(val, t);
-                                    this.emit('edited', 'rename', e.name, val, e);
-                                    console.warn('RENAMED', this.channelList.categories[category][i], category, i);
-                                    this.channelList.save().then(() => {
-                                        const category = _category;
-                                        console.warn('RENAMED*', this.channelList.categories[category][i], category, i);
-                                        let destPath = menu.path.replace(name, val).replace('/' + lang.RENAME, '');
-                                        console.log('opening', destPath);
-                                        menu.refresh(true, destPath);
-                                        osd.show(lang.CHANNEL_RENAMED, 'fas fa-check-circle', 'channels', 'normal');
-                                    }).catch(err => console.error(err));
-                                }
-                            }
+                        name: lang.RENAME, type: 'input', details: name, value: name, action: async (data, val) => {
+                            val = String(val || '').trim()
+                            const current = channelList.categories[category]
+                            const index = current?.findIndex(channel => channelList.channelName(channel) === name) ?? -1
+                            if (index === -1 || !val || current.some(channel => channelList.channelName(channel) === val)) return
+                            const { terms } = channelList.expandName(current[index])
+                            current[index] = channelList.compactName(val, terms)
+                            await channelList.save()
+                            this.emit('edited', 'rename', e.name, val, e)
+                            const path = menu.path.split('/').map(part => part === name ? val : part).join('/')
+                            await menu.open(path, undefined, true)
+                            osd.show(lang.CHANNEL_RENAMED, 'fas fa-check-circle', 'channels', 'normal')
                         }
                     },
                     {
-                        name: lang.SEARCH_TERMS, type: 'input', value: () => {
-                            let t = (o.terms || e.terms || terms)
-                            if (t && t.name) {
-                                t = t.name
-                            }
-                            t = Array.isArray(t) ? t.join(' ') : name
-                            return t
-                        }, action: async (entry, val) => {
-                            const category = _category;
-                            if (!category || category == '__proto__' || category == 'constructor' || category == 'prototype') {
-                                return console.error('Invalid category name:', category);
-                            }
-                            if (!this.channelList.categories[category])
-                                return console.error('Category not found:', category);
-                            let i = -1;
-                            this.channelList.categories[category].some((n, j) => {
-                                if (n.substr(0, name.length) == name) {
-                                    i = j
-                                    return true
-                                }
-                            })
-                            if (i != -1) {
-                                this.channelList.channelsIndex = null;
-                                this.channelList.categories[category][i] = this.channelList.compactName(name, val.replaceAll(',', ' '))
-                                this.emit('edited', 'searchTerms', e, val)
-                                e.terms = global.lists.tools.terms(val)
-                                o.terms = e.terms
-                                await this.channelList.save()
-                                menu.refreshNow()
-                            }
+                        name: lang.SEARCH_TERMS, type: 'input', value: channelList.expandName(channels[index]).terms.join(' '),
+                        action: async (entry, val) => {
+                            const current = channelList.categories[category]
+                            const index = current?.findIndex(channel => channelList.channelName(channel) === name) ?? -1
+                            if (index === -1) return
+                            current[index] = channelList.compactName(name, String(val || '').replaceAll(',', ' ').trim())
+                            await channelList.save()
+                            this.emit('edited', 'searchTerms', e, val)
+                            menu.refreshNow(true)
                         }
                     },
                     {
                         name: lang.REMOVE, fa: 'fas fa-trash', type: 'action', details: o.name, action: async () => {
-                            const category = _category;
-                            console.warn('REMOVE', name);
-                            if (!this.channelList.categories[category]) {
-                                menu.open(lang.LIVE).catch(e => menu.displayErr(e));
-                                return;
-                            }
-                            this.channelList.categories[category] = this.channelList.categories[category].filter(c => {
-                                return c.split(',')[0] != name;
-                            });
-                            await this.channelList.save();
-                            menu.refresh(true, menu.dirname(menu.dirname(menu.path)));
-                            osd.show(lang.CHANNEL_REMOVED, 'fas fa-check-circle', 'channels', 'normal');
+                            const current = channelList.categories[category]
+                            if (!Array.isArray(current)) return
+                            channelList.categories[category] = current.filter(channel => channelList.channelName(channel) !== name)
+                            await channelList.save()
+                            const parent = menu.dirname(menu.path)
+                            await menu.open(parent.endsWith('/' + lang.EDIT_CHANNELS) ? parent : menu.dirname(parent), undefined, true)
+                            osd.show(lang.CHANNEL_REMOVED, 'fas fa-check-circle', 'channels', 'normal')
                         }
                     }
-                ]);
+                )
             }
             return entries;
         };
@@ -624,17 +599,14 @@ class ChannelsEditing extends ChannelsEPG {
     getCategoryEntry() {
         return {
             name: lang.ADD_CATEGORY, fa: 'fas fa-plus-square', type: 'input', action: async (data, val) => {
-                let categories = this.channelList.getCategories();
-                if (val && !categories.map(c => c.name).includes(val)) {
-                    console.warn('ADD', val);
-                    this.channelList.categories[val] = [];
-                    await this.channelList.save();
-                    console.warn('saved', lang.LIVE + '/' + val + '/' + lang.EDIT_CATEGORY);
-                    delete menu.pages[lang.LIVE];
-                    menu.open(lang.LIVE + '/' + val + '/' + lang.EDIT_CATEGORY + '/' + lang.EDIT_CHANNELS).catch(e => menu.displayErr(e));
-                }
+                const { channelList } = this
+                val = String(val || '').trim()
+                if (!channelList.validCategoryName(val) || Object.hasOwn(channelList.categories, val)) return
+                channelList.categories[val] = []
+                await channelList.save()
+                menu.refreshNow(true)
             }
-        };
+        }
     }
     editCategoriesEntry() {
         return {
@@ -642,61 +614,55 @@ class ChannelsEditing extends ChannelsEPG {
             type: 'group',
             fa: 'fas fa-tasks',
             renderer: async () => {
-                this.disableWatchNowAuto = true;
-                return this.channelList.getCategories(false).map(c => this.editCategoryEntry(c, true));
+                this.disableWatchNowAuto = true
+                return [this.getCategoryEntry(), ...this.channelList.getCategories().map(c => this.editCategoryEntry(c, true))]
             }
-        };
+        }
     }
     editCategoryEntry(cat, useCategoryName) {
-        let category = Object.assign({}, cat);
-        Object.assign(category, { fa: 'fas fa-tasks', path: undefined });
+        const category = { ...cat, fa: 'fas fa-tasks', path: undefined }
         if (useCategoryName !== true) {
-            Object.assign(category, { name: lang.EDIT_CATEGORY, rawname: lang.EDIT_CATEGORY, type: 'select', details: category.name });
+            Object.assign(category, { name: lang.EDIT_CATEGORY, rawname: lang.EDIT_CATEGORY, type: 'select', details: category.name })
         }
-        category.renderer = async (c, e) => {
-            this.disableWatchNowAuto = true;
-            let entries = [
-                this.addChannelEntry(category, false),
+        category.renderer = async () => {
+            this.disableWatchNowAuto = true
+            return [
+                this.addChannelEntry(cat),
                 {
                     name: lang.EDIT_CHANNELS, fa: 'fas fa-th', details: cat.name, type: 'group', renderer: () => {
-                        return new Promise((resolve, reject) => {
-                            let entries = c.entries.map(e => {
-                                return this.editChannelEntry(e, cat.name, {});
-                            });
-                            entries.unshift(this.addChannelEntry(cat));
-                            resolve(entries);
-                        });
+                        const current = this.channelList.getCategories().find(category => category.name === cat.name)
+                        const entries = current?.entries.map(e => this.editChannelEntry(e, cat.name, {})) || []
+                        return [this.addChannelEntry(cat), ...entries]
                     }
                 },
                 {
                     name: lang.RENAME_CATEGORY, fa: 'fas fa-edit', type: 'input', details: cat.name, value: cat.name, action: async (e, val) => {
-                        console.warn('RENAME', cat.name, 'TO', val);
-                        if (val && val != cat.name && typeof (this.channelList.categories[val]) == 'undefined') {
-                            let o = this.channelList.categories[cat.name];
-                            delete this.channelList.categories[cat.name];
-                            this.channelList.categories[val] = o;
-                            await this.channelList.save();
-                            let destPath = menu.path.replace(cat.name, val).replace('/' + lang.RENAME_CATEGORY, '');
-                            menu.refresh(true, destPath);
-                            osd.show(lang.CATEGORY_RENAMED, 'fas fa-check-circle', 'channels', 'normal');
-                        }
+                        const { channelList } = this
+                        val = String(val || '').trim()
+                        if (!channelList.validCategoryName(val) || Object.hasOwn(channelList.categories, val)) return
+                        const channels = channelList.categories[cat.name]
+                        if (!Array.isArray(channels)) return
+                        delete channelList.categories[cat.name]
+                        channelList.categories[val] = channels
+                        await channelList.save()
+                        const path = menu.path.split('/').map(part => part === cat.name ? val : part).join('/')
+                        await menu.open(path, undefined, true)
+                        osd.show(lang.CATEGORY_RENAMED, 'fas fa-check-circle', 'channels', 'normal')
                     }
                 },
                 {
                     name: lang.REMOVE_CATEGORY, fa: 'fas fa-trash', type: 'action', details: cat.name, action: async () => {
-                        delete this.channelList.categories[cat.name];
-                        await this.channelList.save();
-                        menu.open(lang.LIVE).catch(e => menu.displayErr(e));
-                        osd.show(lang.CATEGORY_REMOVED, 'fas fa-check-circle', 'channels', 'normal');
+                        delete this.channelList.categories[cat.name]
+                        await this.channelList.save()
+                        await menu.open(useCategoryName ? menu.dirname(menu.path) : lang.LIVE, undefined, true)
+                        osd.show(lang.CATEGORY_REMOVED, 'fas fa-check-circle', 'channels', 'normal')
                     }
                 }
-            ];
-            console.warn('editcat entries', entries);
-            return entries;
-        };
-        return category;
+            ]
+        }
+        return category
     }
-    addChannelEntry(cat, inline) {
+    addChannelEntry(cat) {
         return {
             name: lang.ADD_CHANNEL,
             details: cat.name,
@@ -704,22 +670,18 @@ class ChannelsEditing extends ChannelsEPG {
             type: 'input',
             placeholder: lang.CHANNEL_NAME,
             action: async (data, val) => {
-                const catName = cat.name;
-                this.disableWatchNowAuto = true;
-                if (val && !Object.keys(this.channelList.categories).map(c => c.name).includes(val)) {
-                    if (this.channelList.categories[catName] && !this.channelList.categories[catName].includes(val)) {
-                        this.channelList.categories[catName].push(val);
-                        await this.channelList.save();
-                        let targetPath = menu.path;
-                        if (inline !== true) {
-                            targetPath = menu.dirname(targetPath);
-                        }
-                        menu.refreshNow();
-                        osd.show(lang.CHANNEL_ADDED, 'fas fa-check-circle', 'channels', 'normal');
-                    }
-                }
+                this.disableWatchNowAuto = true
+                const { channelList } = this
+                const channels = channelList.categories[cat.name]
+                val = String(val || '').trim()
+                const name = channelList.channelName(val)
+                if (!Array.isArray(channels) || !name || channels.some(channel => channelList.channelName(channel) === name)) return
+                channels.push(val)
+                await channelList.save()
+                menu.refreshNow(true)
+                osd.show(lang.CHANNEL_ADDED, 'fas fa-check-circle', 'channels', 'normal')
             }
-        };
+        }
     }
 }
 class ChannelsAutoWatchNow extends ChannelsEditing {
@@ -1045,7 +1007,17 @@ class Channels extends ChannelsKids {
         // displayed list lacks them, and without 'Globo News' a 'Globo News' entry would be
         // taken for 'Globo' and inherit its stream and EPG
         let tms, tmsKey, chs = this.channelList.channelsIndexAll || this.channelList.channelsIndex || {};
-        if (Array.isArray(terms)) {
+        const name = Array.isArray(terms) ? terms.join(' ') : typeof terms === 'string' ? terms :
+            terms.programme?.channel || terms.originalName || terms.name
+        if (terms.affiliate && this.channelList.isAffiliate(name)) {
+            return { name, terms: global.lists.tools.terms(name), available: true }
+        }
+        const canonical = this.channelList.canonicalChannelName(name)
+        const mapped = canonical !== name
+        if (mapped) {
+            if (!Object.hasOwn(chs, canonical)) return
+            tmsKey = canonical
+        } else if (Array.isArray(terms)) {
             tms = terms;
             tmsKey = tms.join(' ')
             if (this.channelList.isChannelCache[tmsKey])
@@ -1059,16 +1031,16 @@ class Channels extends ChannelsKids {
                 tms = chs[terms]
             }
         }
-        let chosen, chosenScore = -1;
-        Object.keys(chs).forEach(name => {
-            let score = global.lists.tools.match(chs[name], tms, false);
-            if (score) {
-                if (score > chosenScore) {
+        let chosen = mapped ? canonical : undefined, chosenScore = mapped ? 3 : -1;
+        if (!mapped) {
+            Object.keys(chs).forEach(name => {
+                const score = global.lists.tools.match(chs[name], tms, false);
+                if (score && score > chosenScore) {
                     chosen = name;
                     chosenScore = score;
                 }
-            }
-        });
+            });
+        }
         if (chosenScore > 1) {
             if (typeof (this.channelList.isChannelCache[chosen]) == 'undefined') {
                 let alts = {}, excludes = [], chTerms = clone(chs[chosen]?.name || chs[chosen]);
@@ -1131,20 +1103,27 @@ class Channels extends ChannelsKids {
     }
     // Regional stations that retransmit the given channel (and, for a station
     // itself, its siblings), ready to be played as a live entry
-    async getAffiliates(entry, limit = 250) {
+    async getAffiliates(entry, limit = Infinity) {
         if (!entry || !this.channelList) return []
-        let name;
-        try {
-            const ch = this.isChannel(entry)
-            name = (ch && ch.name) || entry.originalName || entry.name || (entry.programme && entry.programme.channel)
-        } catch (err) {
-            console.error('channels.getAffiliates error: ' + err)
-        }
+        let name = typeof entry === 'string' ? entry :
+            entry.programme?.channel || entry.originalName || entry.name
         if (!name) return []
-        return await this.channelList.getAffiliates(name, limit).catch(err => {
-            console.error('channels.getAffiliates error: ' + err)
-            return []
-        }) || []
+
+        const list = this.channelList
+        const channel = this.isChannel(name)
+        const affiliates = await list.getAffiliates(list.isAffiliate(name) ? name : channel?.name || name, limit)
+        if (affiliates.length || !channel?.terms?.length) return affiliates
+
+        // Renaming a channel keeps its original search terms. An exact network
+        // name in those terms can still open the station list.
+        const names = channel.terms.filter(term => !term.startsWith('-')).join(' ').split(' | ')
+        for (const candidate of names) {
+            const network = list.canonicalChannelName(candidate)
+            if (network === name || network === candidate) continue
+            const matches = await list.getAffiliates(network, limit)
+            if (matches.length) return matches
+        }
+        return affiliates
     }
     async get(terms) {
         // Track channels.get() to detect hangs - this is called when opening metaEntry dialog
@@ -1184,6 +1163,9 @@ class Channels extends ChannelsKids {
             return []
         }
 
+        const queryName = terms.join(' ')
+        const canonical = this.channelList.canonicalChannelName(queryName)
+        const isNetworkAlias = canonical !== queryName
         Object.keys(this.channelList.channelsIndex).sort().forEach(name => {
             if (typeof (already[name]) === 'undefined') {
                 let channelTerms = this.channelList.channelsIndex[name]
@@ -1191,7 +1173,7 @@ class Channels extends ChannelsKids {
                     console.warn('searchChannels: channelTerms for', name, 'is not an array:', channelTerms)
                     channelTerms = []
                 }
-                const score = matchAll ? 1 : this.cmatch(channelTerms, terms, partial)
+                const score = matchAll || (isNetworkAlias && canonical === name) ? 1 : this.cmatch(channelTerms, terms, partial)
                 if (score) {
                     already[name] = null
                     entries.push({
@@ -1232,6 +1214,7 @@ class Channels extends ChannelsKids {
             }
             const epgResults = await this.epgSearch(terms, true)
             epgEntries = epgResults.map(e => {
+                if (this.channelList.isAffiliate(e.programme.channel)) return
                 const ch = this.isChannel(e.programme.channel)
                 if (ch && ch.available === false) {
                     return; // paid channel, absent from a public-lists setup
@@ -1463,7 +1446,14 @@ class Channels extends ChannelsKids {
         if (!meta.originalName) {
             meta.originalName = meta.name
         }
-        if (mega.isMega(meta.url)) {
+        const programme = meta.programme
+        if (programme?.start > Date.now() / 1000) {
+            const channel = programme.channel || meta.originalName
+            meta.type = 'action'
+            meta.fa = meta.fa || 'fas fa-play-circle'
+            meta.action = () => this.epgProgramAction(programme.start, channel, programme, terms, programme.icon || meta.icon)
+            delete meta.renderer
+        } else if (mega.isMega(meta.url)) {
             const urlAtts = mega.parse(meta.url)
             let atts = Object.assign({}, urlAtts);
             Object.assign(atts, meta);
@@ -1745,20 +1735,8 @@ class Channels extends ChannelsKids {
         }
         return entries;
     }
-    importFile(data) {
-        console.log('Categories file', data);
-        try {
-            data = parse(data);
-            if (typeof (data) == 'object') {
-                this.channelList.setCategories(data);
-                osd.show('OK', 'fas fa-check-circle faclr-green', 'options', 'normal');
-            } else {
-                throw new Error('Not a JSON file.');
-            }
-        }
-        catch (e) {
-            menu.displayErr('Invalid file', e);
-        }
+    async importFile(data, channelList = this.channelList) {
+        await channelList.setCategories(JSON.parse(String(data).replace(/^\uFEFF/, '')))
     }
     exportImportOption() {
         return {
@@ -1788,8 +1766,14 @@ class Channels extends ChannelsKids {
                     type: 'action',
                     fa: 'fas fa-file-import',
                     action: async () => {
-                        const file = await menu.chooseFile('application/json');
-                        this.importFile(await fs.promises.readFile(file));
+                        const channelList = this.channelList
+                        try {
+                            const file = await menu.chooseFile('application/json')
+                            await this.importFile(await fs.promises.readFile(file, 'utf8'), channelList)
+                            menu.refreshNow(true)
+                        } catch (err) {
+                            if (err !== 'File not selected') menu.displayErr(err)
+                        }
                     }
                 },
                 {
@@ -1798,9 +1782,14 @@ class Channels extends ChannelsKids {
                     fa: 'fas fa-undo-alt',
                     action: async () => {
                         osd.show(lang.PROCESSING, 'fa-mega busy-x', 'options', 'persistent');
-                        await this.channelList.reset();
-                        await this.load();
-                        osd.show('OK', 'fas fa-check-circle faclr-green', 'options', 'normal');
+                        try {
+                            await this.channelList.reset()
+                            menu.refreshNow(true)
+                            osd.show('OK', 'fas fa-check-circle faclr-green', 'options', 'normal')
+                        } catch (err) {
+                            osd.hide('options')
+                            menu.displayErr(err)
+                        }
                     }
                 }
             ]

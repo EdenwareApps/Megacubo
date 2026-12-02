@@ -7,86 +7,86 @@
     },
     {
       "name": "N1 BIH",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Alternativna",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.atvbl.com/",
       "priority": 5
     },
     {
       "name": "ATV",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.atvbl.rs/vijesti/bih",
       "priority": 5
     },
     {
       "name": "N",
-      "isFree": null,
+      "isFree": true,
       "keywords": "n1 -bih",
       "website": "https://ba.n1info.com/",
       "priority": 5
     },
     {
       "name": "TV Slon Info",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BN Televizija",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Face",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Cinema",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vikom Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Balkan Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BMC Etno",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Kontakt",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "City",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TNT KIDS",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Obiteljska televizija Valentino",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "VALENTINO ETNO",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -96,12 +96,12 @@
     },
     {
       "name": "NTV Patria",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "IN televizija",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -111,37 +111,37 @@
     },
     {
       "name": "Kablovska televizija KG-",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BDC Televizija",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RA-TV",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV GLAS DRINE",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "tb",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Inicijativa",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Info Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.infoplus.ba/",
       "priority": 5
     },
@@ -152,72 +152,72 @@
     },
     {
       "name": "TATABRADA",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV ONE",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "B1 TELEVIZIJA",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TROPIK",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Sport Klub",
-      "isFree": false,
+      "isFree": true,
       "priority": 10
     },
     {
       "name": "Nova",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Nova M",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Grand",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Grand TV 2",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Lov i Ribolov",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "IDJ",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Pikaboo",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Vavom",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Croatian Music",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
@@ -229,71 +229,71 @@
   "Entertainment": [
     {
       "name": "B",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BHRT",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "BN",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Malta",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "NTV IC",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTV BPK",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTV HB",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Slon Extra",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "Alfa",
-      "isFree": null,
+      "isFree": true,
       "website": "https://alfatv.ba/",
       "priority": 5
     },
     {
       "name": "Behar",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.behar.tv/",
       "priority": 5
     },
     {
       "name": "BHT",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bhrt.ba/",
       "priority": 5
     },
     {
       "name": "BN 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rtvbn.tv/",
       "priority": 5
     },
     {
       "name": "Dobra",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.dobratv.com/",
       "priority": 5
     },
@@ -305,86 +305,86 @@
     },
     {
       "name": "Hema",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hematv.ba/cgi-sys/softsuspendedpage.pl",
       "priority": 5
     },
     {
       "name": "Herceg",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.herceg.tv/",
       "priority": 5
     },
     {
       "name": "HIT Televizija",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rtvhit.com/",
       "priority": 5
     },
     {
       "name": "ITV Master",
-      "isFree": null,
+      "isFree": true,
       "website": "https://itv-master.com/",
       "priority": 5
     },
     {
       "name": "ITV Story",
-      "isFree": null,
+      "isFree": true,
       "website": "https://itv-story.com/",
       "priority": 5
     },
     {
       "name": "K 3",
-      "isFree": null,
+      "isFree": true,
       "website": "http://tvk3.info/",
       "priority": 5
     },
     {
       "name": "Kanal 6",
-      "isFree": null,
+      "isFree": true,
       "website": "https://kanal6.ba/",
       "priority": 5
     },
     {
       "name": "Kuvo",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.kuvo.tv/",
       "priority": 5
     },
     {
       "name": "NEON",
-      "isFree": null,
+      "isFree": true,
       "website": "https://ntv.ba/",
       "priority": 5
     },
     {
       "name": "NTV IC Kakanj",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.ntvic.ba/",
       "priority": 5
     },
     {
       "name": "NTV Jata",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvjata.com/",
       "priority": 5
     },
     {
       "name": "OBN",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.obn.ba/",
       "priority": 5
     },
     {
       "name": "O Kanal",
-      "isFree": null,
+      "isFree": true,
       "keywords": "o kanal -plus",
       "website": "https://okanal.ba/",
       "priority": 5
     },
     {
       "name": "O Kanal Plus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://okanal.oslobodjenje.ba/",
       "priority": 5
     },
@@ -402,90 +402,90 @@
     },
     {
       "name": "Posavina",
-      "isFree": null,
+      "isFree": true,
       "website": "https://posavinatv.com/",
       "priority": 5
     },
     {
       "name": "PRO",
-      "isFree": null,
+      "isFree": true,
       "website": "https://protv.ba/",
       "priority": 5
     },
     {
       "name": "RTRS plus",
-      "isFree": null,
+      "isFree": true,
       "website": "https://plus.rtrs.tv/",
       "priority": 5
     },
     {
       "name": "RTRS",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.rtrs.tv/",
       "priority": 5
     },
     {
       "name": "RTV 7 Tuzla",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rtv7.ba/",
       "priority": 5
     },
     {
       "name": "RTV Bugojno",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rtvbugojno.ba/",
       "priority": 5
     },
     {
       "name": "RTV Cazin",
-      "isFree": null,
+      "isFree": true,
       "website": "https://crt.ba/",
       "priority": 5
     },
     {
       "name": "RTV Doboj",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rtvdoboj.org/",
       "priority": 5
     },
     {
       "name": "RTV Glas Drine",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rtvglasdrine.com/",
       "priority": 5
     },
     {
       "name": "RTV IS",
-      "isFree": null,
+      "isFree": true,
       "website": "https://is-radio.com/",
       "priority": 5
     },
     {
       "name": "RTV Jablanica",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rtvjablanica.ba/",
       "priority": 5
     },
     {
       "name": "RTV-KD",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rtv-kd.com/",
       "priority": 5
     },
     {
       "name": "RTV Lukavac",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rtvlukavac.ba/",
       "priority": 5
     },
     {
       "name": "RTV Maglaj",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "RTV Sana",
-      "isFree": null,
+      "isFree": true,
       "website": "https://sanartv.ba/",
       "priority": 5
     },
@@ -503,90 +503,90 @@
     },
     {
       "name": "RTV Vikom",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.vikom.tv/",
       "priority": 5
     },
     {
       "name": "RTV Visoko",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.visoko-rtv.ba/",
       "priority": 5
     },
     {
       "name": "RTV Zenica",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.rtvze.ba/",
       "priority": 5
     },
     {
       "name": "RTV Zivinice",
-      "isFree": null,
+      "isFree": true,
       "website": "https://rtvzivinice.tv/",
       "priority": 5
     },
     {
       "name": "Smart Televizija",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvsmart.ba/",
       "priority": 5
     },
     {
       "name": "Super",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.supertelevizija.com/",
       "priority": 5
     },
     {
       "name": "Televizija 5",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.televizija5.ba/",
       "priority": 5
     },
     {
       "name": "Televizija M",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tv-m.net/",
       "priority": 5
     },
     {
       "name": "TOK",
-      "isFree": null,
+      "isFree": true,
       "website": "https://toktv.ba/",
       "priority": 5
     },
     {
       "name": "TV Arena",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Podrinje",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvpodrinje.com/",
       "priority": 5
     },
     {
       "name": "TVSA",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.tvsa.ba/",
       "priority": 5
     },
     {
       "name": "TV Simic",
-      "isFree": null,
+      "isFree": true,
       "priority": 5
     },
     {
       "name": "TV Zepce",
-      "isFree": null,
+      "isFree": true,
       "keywords": "tv zepce -2 -etno",
       "website": "https://tvzepce.wixsite.com/tvzepce",
       "priority": 5
     },
     {
       "name": "TV Zepce 2",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvzepce.wixsite.com/tvzepce",
       "priority": 5
     },
@@ -599,25 +599,25 @@
   "Sports": [
     {
       "name": "Arena Sport",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/ba",
       "priority": 10
     },
     {
       "name": "Arena Sport 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/ba",
       "priority": 10
     },
     {
       "name": "Arena Sport 3",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/ba",
       "priority": 10
     },
     {
       "name": "Arena Sport 4",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.tvarenasport.com/ba",
       "priority": 10
     }
@@ -637,7 +637,7 @@
     },
     {
       "name": "MTV Igman",
-      "isFree": false,
+      "isFree": true,
       "website": "http://www.mtvigman.ba",
       "priority": 4
     }
@@ -645,19 +645,19 @@
   "Music Videos": [
     {
       "name": "BN Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://bnmusictv.com/",
       "priority": 5
     },
     {
       "name": "ELTA",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.eltatv.net/",
       "priority": 5
     },
     {
       "name": "ELTA 2",
-      "isFree": null,
+      "isFree": true,
       "website": "http://www.eltatv.net/",
       "priority": 5
     },
@@ -682,7 +682,7 @@
     },
     {
       "name": "Hayatovci",
-      "isFree": null,
+      "isFree": true,
       "website": "https://www.hayat.ba/",
       "priority": 5
     },
@@ -694,25 +694,25 @@
     },
     {
       "name": "Izvorna",
-      "isFree": null,
+      "isFree": true,
       "website": "http://izvornatv.com/",
       "priority": 5
     },
     {
       "name": "Sevdah",
-      "isFree": null,
+      "isFree": true,
       "website": "https://sevdah.tv/",
       "priority": 5
     },
     {
       "name": "TV Zepce Etno",
-      "isFree": null,
+      "isFree": true,
       "website": "https://tvzepce.wixsite.com/tvzepce",
       "priority": 5
     },
     {
       "name": "Valentino Music",
-      "isFree": null,
+      "isFree": true,
       "website": "https://valentinobh.com/",
       "priority": 5
     }

@@ -49,37 +49,37 @@
     },
     {
       "name": "Africa Magic Family",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.dstv.com/africamagic/en-ng/channel/africa-magic-family",
       "priority": 5
     },
     {
       "name": "Africa Magic Hausa",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.dstv.com/africamagic/en-ng/channel/africa-magic-hausa",
       "priority": 5
     },
     {
       "name": "Africa Magic Igbo",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.dstv.com/africamagic/en-ng/channel/africa-magic-igbo",
       "priority": 5
     },
     {
       "name": "Africa Magic Showcase",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.dstv.com/africamagic/en-ng/channel/africa-magic-showcase",
       "priority": 5
     },
     {
       "name": "Africa Magic Urban",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.dstv.com/africamagic/en-ng/channel/africa-magic-urban",
       "priority": 5
     },
     {
       "name": "Africa Magic Yoruba",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.dstv.com/africamagic/en-ng/channel/africa-magic-yoruba",
       "priority": 5
     },
@@ -147,26 +147,26 @@
     },
     {
       "name": "Bet 9JA Gold",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.bet9ja.com/",
       "priority": 5
     },
     {
       "name": "Bet 9JA Serie A",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.bet9ja.com/",
       "priority": 5
     },
     {
       "name": "Bet 9JA Virtual Game",
-      "isFree": false,
+      "isFree": true,
       "keywords": "bet 9ja virtual game -2",
       "website": "https://www.bet9ja.com/",
       "priority": 5
     },
     {
       "name": "Bet 9JA Virtual Game 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.bet9ja.com/",
       "priority": 5
     },
@@ -300,7 +300,7 @@
     },
     {
       "name": "GoTV Guide",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.gotvafrica.com/",
       "priority": 5
     },
@@ -709,7 +709,7 @@
     },
     {
       "name": "TNT",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tnttv247.com/",
       "priority": 5
     },
@@ -864,166 +864,166 @@
     },
     {
       "name": "Africa Independent Television",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "AKBC",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Arise News",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Degue Broadcasting Network",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Galaxy Television",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "News Central",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Nigerian Television Authority",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Ogun State Television",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Silverbird Television",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Superscreen",
-      "isFree": true,
+      "isFree": null,
       "keywords": "superscreen",
       "website": "https://superscreen.tv/",
       "priority": 5
     },
     {
       "name": "Televista",
-      "isFree": true,
+      "isFree": null,
       "keywords": "televista",
       "website": "https://www.televista.me/",
       "priority": 5
     },
     {
       "name": "Wale Adenuga Production",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Media of Nigeria",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Nigerian newspapers",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Cinema of Nigeria",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Telecommunications in Nigeria",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Daawa",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "1TV Network",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "El-zion Global Network",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Gamji TV - Gusau",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Koga",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Minaj Systems Tv Obosi",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Minaj Broadcast Network Obosi",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Minaj Broadcasting International",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Murhi International Television",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Nassarawa Broadcasting Service",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Odenigbo FM Obosi Anambra state",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Ondo State Radiovision Corporation",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "OYJ",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Rhema",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "Sunna trcv",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
       "name": "TVC Entertainment",
-      "isFree": true,
+      "isFree": null,
       "priority": 5
     },
     {
@@ -1241,19 +1241,19 @@
     },
     {
       "name": "Bet 9JA Dog Racing",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.bet9ja.com/",
       "priority": 5
     },
     {
       "name": "Bet 9JA Football",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.bet9ja.com/",
       "priority": 5
     },
     {
       "name": "Bet 9JA League 2",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.bet9ja.com/",
       "priority": 5
     },
@@ -1771,7 +1771,7 @@
   "Movies & Series": [
     {
       "name": "Africa Magic Epic",
-      "isFree": false,
+      "isFree": true,
       "website": "https://www.dstv.com/africamagic/en-ng/channel/africa-magic-epic",
       "priority": 5
     },

@@ -72,8 +72,8 @@ class Language extends EventEmitter {
         const countriesTz = this.countries.getCountriesFromTZ(this.timezone.minutes);
         const ranked = this.rankCountryCandidates(this.hints, countriesTz);
         if (force !== true) {
-            const country = config.get('country');
-            if (country) {
+            const country = String(config.get('country') || '').trim().toLowerCase();
+            if (country && this.countries.countryCodeExists(country)) {
                 this.isTrusted = true;
                 this.alternateCountries = ranked.map(c => c.code).filter(c => c != country).slice(0, 8);
                 this.countryCode = country;
@@ -139,7 +139,9 @@ class Language extends EventEmitter {
             const country = this.countries.getCountry(c.code)
             c.population = (country && country.population) || 0
         })
-        return ranked.sort((a, b) => (b.score - a.score) || (b.population - a.population))
+        return ranked.sort((a, b) =>
+            Number(b.code === systemRegion) - Number(a.code === systemRegion) ||
+            (b.score - a.score) || (b.population - a.population))
     }
     async getCountriesLanguages(codes) {
         let languages = [];

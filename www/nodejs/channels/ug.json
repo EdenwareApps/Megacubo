@@ -103,7 +103,7 @@
     },
     {
       "name": "HGTV Uganda",
-      "isFree": false,
+      "isFree": true,
       "priority": 4
     },
     {
@@ -177,7 +177,7 @@
     },
     {
       "name": "TBS",
-      "isFree": false,
+      "isFree": true,
       "website": "http://tbsmedia.org/",
       "priority": 4
     },
@@ -431,7 +431,7 @@
     },
     {
       "name": "Sky Television",
-      "isFree": false,
+      "isFree": true,
       "priority": 5
     },
     {

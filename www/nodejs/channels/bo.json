@@ -865,7 +865,7 @@
     },
     {
       "name": "TV OFF",
-      "isFree": false,
+      "isFree": true,
       "website": "https://tvoff.tv/",
       "priority": 5
     },

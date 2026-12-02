@@ -530,7 +530,7 @@
         </div>
         <div class="content-out">
             <content role="region" onmousemove={(event) => main?.menu?.closeOnHover?.(event)}>
-                <VirtualGrid width="var(--menu-width)" height="var(--menu-height)" items={items || []} let:item itemWidth={itemWidth} itemHeight={itemHeight} bind:this={virtualGrid} bind:range bind:isTop bind:isBottom bind:refresh>
+                <VirtualGrid width="var(--menu-width)" height="var(--menu-height)" items={items || []} itemWidth={itemWidth} itemHeight={itemHeight} bind:this={virtualGrid} bind:range bind:isTop bind:isBottom bind:refresh>
                     {#snippet children(item)}
                     <a href="{item.url}" tabindex="{item.tabindex}" class="{item.class} {selectedIndex == item.tabindex ? 'selected' : ''} {rowOf(item) === focusedRow ? 'focus-row' : ''}" title="{item.name}" aria-label="{item.name}" 
                         data-type="{item.type}" data-path="{item.path}" key="{item.key}"  draggable="false" 
