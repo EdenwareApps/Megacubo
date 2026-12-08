@@ -401,7 +401,15 @@
             lang = main.lang;
         });
         main.on('config', updateViewSize);
+        main.on('wizard-pending', pending => document.body.classList.toggle('wizard-pending', !!pending));
         main.waitMain(() => {
+            const config = main.config || {};
+            const setupComplete = Boolean(
+                (config.lists && config.lists.length) ||
+                config['community-mode-lists-amount'] ||
+                (config['setup-completed'] && config['public-lists'] === 'only')
+            );
+            document.body.classList.toggle('wizard-pending', !setupComplete);
             initApp().catch(err => console.error(err)).finally(() => {
                 const reset = async () => {
                     const {selectedIndex, scrollTop} = spatialNavigation.reset()
@@ -591,6 +599,10 @@
 </div>
 <Dialog bind:this={dialog}></Dialog>
 <style global>
+body.wizard-pending #menu,
+body.wizard-pending #menubar {
+    pointer-events: none !important;
+}
 svelte-virtual-grid-viewport {
     -webkit-overflow-scrolling: touch;
     scroll-snap-type: y mandatory;

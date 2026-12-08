@@ -79,6 +79,8 @@ async function initializeElectron() {
 // Check multiple conditions to handle different execution contexts
 
 const isMainModule = !process.env.MEGACUBO_AS_LIBRARY && !globalThis.MEGACUBO_AS_MODULE
+const isAutostartLaunch = process.argv.includes('--autostart')
+const getRendererConfig = () => ({ ...config.all(), _systemAutostart: isAutostartLaunch })
 
 if (isMainModule) {
     console.log('🚀 Running as main module, initializing Electron...')
@@ -261,7 +263,9 @@ onexit(() => {
     }
 })
 console.log('App started')
-let initialized, isStreamerReady, playOnLoaded, tuningHintShown, showingSlowBroadcastDialog
+let initialized, isStreamerReady, isMenuReady, playOnLoaded, tuningHintShown, showingSlowBroadcastDialog
+let setupNeedsWizard = false
+let premiumReady = Promise.resolve()
 
 const debug = !isMainModule || process.argv.includes('--inspect')
 
@@ -292,7 +296,9 @@ if (debug) {
 global.activeEPG = ''
 global.wizardPending = true
 streamer.tuning = null
-
+const startupStartedAt = Date.now()
+const markStartup = name => console.log('[startup-timing]', name, Date.now() - startupStartedAt, 'ms')
+renderer.ui.on('wizard-visible', () => markStartup('wizard-visible'))
 const setupCompleted = () => {
     const l = config.get('lists')
     const hasLists = Boolean(l && l.length)
@@ -305,6 +311,25 @@ const setupCompleted = () => {
         config.set('setup-completed', fine)
     }
     return fine
+}
+let setupWizardPromise = null
+const startSetupWizard = () => {
+    if (setupWizardPromise || !setupNeedsWizard || !isMenuReady) return setupWizardPromise
+    setupWizardPromise = (async () => {
+        try {
+            global.wizard = new Wizard()
+            await global.wizard.init()
+        } catch (err) {
+            console.error('Setup wizard failed:', err)
+            menu.displayErr(err)
+        } finally {
+            setupNeedsWizard = false
+            global.wizardPending = false
+            renderer.ui.emit('wizard-pending', false)
+            lists.manager?.handleWizardComplete?.()
+        }
+    })()
+    return setupWizardPromise
 }
 const setNetworkConnectionState = state => {
     if (state && isStreamerReady) {
@@ -604,10 +629,26 @@ const setupRendererHandlers = () => {
         }
     })
     ui.once('menu-ready', () => {
-        menu.start()
-        icons.refresh()
+        isMenuReady = true
+        markStartup('menu-ready')
+        setupNeedsWizard = !setupCompleted()
+        if (setupNeedsWizard) {
+            global.wizardPending = true
+            renderer.ui.emit('wizard-pending', true)
+            lists.loader.reset()
+            startSetupWizard()
+            icons.refresh()
+            return
+        }
+        global.wizardPending = false
+        renderer.ui.emit('wizard-pending', false)
+        premiumReady.finally(() => {
+            menu.start()
+            icons.refresh()
+        })
     })
     ui.once('streamer-ready', async () => {
+        markStartup('streamer-ready')
         isStreamerReady = true
         streamer.state.sync()
 
@@ -794,6 +835,30 @@ const initElectronWindow = async () => {
     await channels.updateUserTasks(app).catch(err => console.error(err))
     await app.whenReady()
 
+    const applyAutostart = enabled => {
+        try {
+            if (process.platform === 'linux') {
+                const desktopDir = path.join(app.getPath('appData'), 'autostart')
+                const desktopFile = path.join(desktopDir, 'megacubo.desktop')
+                if (enabled) {
+                    fs.mkdirSync(desktopDir, { recursive: true })
+                    const executable = app.getPath('exe').replace(/\\/g, '\\\\').replace(/"/g, '\\"')
+                    fs.writeFileSync(desktopFile, `[Desktop Entry]\nType=Application\nName=Megacubo\nExec="${executable}" --autostart\nX-GNOME-Autostart-enabled=true\n`)
+                } else if (fs.existsSync(desktopFile)) fs.unlinkSync(desktopFile)
+            } else if (app.setLoginItemSettings) app.setLoginItemSettings({ openAtLogin: !!enabled, args: ['--autostart'] })
+        } catch (err) { console.error('Could not update automatic startup:', err.message || err) }
+    }
+    if (config.userSet('autostart-enabled')) applyAutostart(config.get('autostart-enabled'))
+    config.on('change', (keys, data) => { if (keys.includes('autostart-enabled')) applyAutostart(data['autostart-enabled']) })
+    const startupWindow = config.get('startup-window')
+    const autostartFullscreen = isAutostartLaunch && startupWindow === 'fullscreen'
+    const keepWindowHidden = isAutostartLaunch && !autostartFullscreen
+    renderer.ui.once('renderer-app-ready', () => {
+        if (isAutostartLaunch && !autostartFullscreen) {
+            renderer.ui.emit('system-startup-tray')
+        }
+    })
+
     app.on('browser-window-created', (_, window) => {
         console.log('Browser window created')
         electron.remote.enable(window.webContents)
@@ -923,8 +988,10 @@ const initElectronWindow = async () => {
     
     // Show window immediately after creation for debugging
     console.log('🪟 Showing window immediately for debugging...')
-    window.show()
-    window.focus()
+    if (!keepWindowHidden) {
+        window.show()
+        window.focus()
+    }
 
     app.on('browser-window-focus', () => {
         // We'll use Ctrl+M to enable Miniplayer instead of minimizing
@@ -937,6 +1004,7 @@ const initElectronWindow = async () => {
     app.on('second-instance', (event, commandLine) => {
         if (window) {
             window.isMinimized() || window.restore()
+            window.show()
             window.focus()
             renderer.ui.emit('arguments', commandLine)
         }
@@ -954,22 +1022,25 @@ const initElectronWindow = async () => {
         }
         console.log('🌉 Bridge ready, loading URL on port:', port)
         window.loadURL('http://127.0.0.1:'+ port +'/renderer/electron.html', { userAgent: renderer.ui.ua })
-        window.setAlwaysOnTop(true) // trick to take focus
-        window.focus()
-        window.setAlwaysOnTop(false)
+        if (!keepWindowHidden) {
+            window.setAlwaysOnTop(true) // trick to take focus
+            window.focus()
+            window.setAlwaysOnTop(false)
         console.log('🌐 URL loaded, showing window again...')
-        window.show()
+            window.show()
+        }
         console.log('✅ Window should be visible now!')
     })
 }
 console.log('Main module loaded.')
-const init = async (locale, timezone, systemRegion) => {
+const init = async (locale, timezone, systemRegion, deferCountryDetection = false) => {
     if (initialized) return
     
     // Check startup window configuration
     const startupWindow = config.get('startup-window')
     console.log('🔧 Startup window configuration:', startupWindow)
-    if (startupWindow !== 'miniplayer') {
+    const openAtStartup = startupWindow === 'fullscreen' || (!isAutostartLaunch && startupWindow !== 'miniplayer')
+    if (openAtStartup) {
         console.log('🪟 Showing window (not miniplayer mode)')
         if (global?.window) {
             global.window.show()
@@ -978,11 +1049,12 @@ const init = async (locale, timezone, systemRegion) => {
             console.warn('⚠️ Global window not available')
         }
     } else {
-        console.log('📱 Starting in miniplayer mode')
+        console.log(isAutostartLaunch ? 'Starting in system tray' : 'Starting in miniplayer mode')
     }
     
     initialized = true
-    await lang.load(locale, config.get('locale'), paths.cwd + '/lang', timezone, systemRegion).catch(e => menu.displayErr(e))
+    await lang.load(locale, config.get('locale'), paths.cwd + '/lang', timezone, systemRegion, { deferCountry: deferCountryDetection }).catch(e => menu.displayErr(e))
+    markStartup('translations-loaded')
     console.log('Language loaded.')
     moment.locale([
         lang.locale +'-'+ lang.countryCode,
@@ -991,22 +1063,33 @@ const init = async (locale, timezone, systemRegion) => {
     
     global.theme = new Theme()
     
-    console.log('Initializing premium...')
-
-    const Premium = await import('./modules/premium-helper/premium-helper.js')
-    if(Premium) {
-        const p = typeof(Premium.default) == 'function' ? Premium.default : Premium
-        global.premium = new p()
-    }
+    // Premium can initialize in the background. It must not hold up main-ready,
+    // because first-time users need to see the setup wizard as soon as language
+    // resources are ready.
+    premiumReady = import('./modules/premium-helper/premium-helper.js').then(Premium => {
+        if (Premium) {
+            const p = typeof(Premium.default) == 'function' ? Premium.default : Premium
+            global.premium = new p()
+        }
+    }).catch(err => {
+        console.error('Premium initialization failed:', err)
+    })
     if (!paths.android) {
         renderer.ready(() => {
             const updateExitPage = () => {
+                const profile = lists.contentProfile?.effective() || 'general'
+                const params = new URLSearchParams({
+                    ver: paths.manifest.version,
+                    inf: '',
+                    'content-profile': profile
+                })
                 const url = options.prm()
                     ? null
-                    : cloud.server + '/out.php?ver=' + paths.manifest.version + '&inf='
+                    : cloud.server + '/out.php?' + params
                 renderer.ui.emit('exit-page', url)
             }
             renderer.ui.on('premium-state', updateExitPage)
+            lists.contentProfile?.on('changed', updateExitPage)
             config.on('change', keys => {
                 if (keys.includes('premium-license') || keys.includes('premium-disable')) updateExitPage()
             })
@@ -1160,32 +1243,20 @@ const init = async (locale, timezone, systemRegion) => {
         const setupComplete = setupCompleted()
         // remember if wizard still needs to run
         global.wizardPending = !setupComplete;
-        const manager = lists.manager
+        setupNeedsWizard = !setupComplete
+        markStartup('language-and-main-ready')
         menu.addFilter(downloads.hook.bind(downloads))
-        lists.loader.reset()
+        renderer.ui.emit('wizard-pending', !setupComplete)
         if (!setupComplete) {
-            // Ensure menu is ready before starting wizard
-            await new Promise(resolve => {
-                if (menu && menu.dialogs && menu.dialogs.dialog) {
-                    resolve()
-                } else {
-                    renderer.ui.once('menu-ready', () => {
-                        // Give menu a moment to fully initialize
-                        setTimeout(resolve, 100)
-                    })
-                }
-            })
-            const wizard = new Wizard()
-            global.wizard = wizard
-            await wizard.init()
+            startSetupWizard()
+        } else {
+            lists.loader.reset()
         }
-        global.wizardPending = false;
-        manager?.handleWizardComplete?.();
         await crashlog.send().catch(err => console.error(err))
 
         let c = {}
         const promises = []
-        promises.push(lists.ready())
+        if (setupComplete) promises.push(lists.ready())
         promises.push(recommendations.initialize())
         promises.push(cloud.get('configure').then(n => c = n).catch(e => err = e))
         await Promise.allSettled(promises)
@@ -1202,7 +1273,7 @@ const init = async (locale, timezone, systemRegion) => {
         renderer.ui.emit('arguments', process.argv)
     })
     console.warn('Prepared to connect.')
-    renderer.ui.emit('main-ready', config.all(), lang.getTexts())
+    renderer.ui.emit('main-ready', getRendererConfig(), lang.getTexts())
     await storage.cleanup()
 }
 // Language hints reported by the OS through Electron. They are fresher than
@@ -1244,8 +1315,9 @@ const getOperatingSystemLocale = () => {
         return { languages: [], region: null }
     })
 }
-renderer.ui.once('get-lang-callback', async (locale, timezone, ua, online) => {
+renderer.ui.once('get-lang-callback', async (locale, timezone, ua, online, nativeLocalePromise) => {
     console.log('[main] get-lang-callback', timezone, ua, online)
+    markStartup('language-hints-received')
     if (timezone) {
         moment.tz.setDefault(timezone.name)
     }
@@ -1256,14 +1328,19 @@ renderer.ui.once('get-lang-callback', async (locale, timezone, ua, online) => {
         setNetworkConnectionState(online)
     }
     if (!initialized) {
-        const sys = await getOperatingSystemLocale()
+        const nativeLocale = nativeLocalePromise && typeof nativeLocalePromise.then === 'function'
+            ? await nativeLocalePromise.catch(() => null)
+            : nativeLocalePromise
+        const sys = paths.android && nativeLocale?.languages?.length
+            ? { languages: nativeLocale.languages, region: nativeLocale.region || null }
+            : await getOperatingSystemLocale()
         const hints = mergeLanguageHints(mergeLanguageHints(sys.languages, getSystemLanguageHints()), locale)
         console.log('get-lang-callback 1', hints, sys.region)
-        init(hints, timezone, sys.region)
+        init(hints, timezone, sys.region, true)
     } else {
         console.log('get-lang-callback 2')
         lang.ready().catch(e => menu.displayErr(e)).finally(() => {
-            renderer.ui.emit('main-ready', config.all(), lang.getTexts())
+            renderer.ui.emit('main-ready', getRendererConfig(), lang.getTexts())
         })
     }
 })

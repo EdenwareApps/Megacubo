@@ -6,7 +6,9 @@ import Limiter from '../limiter/limiter.js';
 class Lookup {
   constructor(servers) {
     this.cacheKey = 'lookup';
-    this.ttl = 3600; // default TTL: 1 hour
+    // Keep DNS answers for their normal short TTL and retain a last-good fallback.
+    // Hosts may rotate, so this fallback must be revalidated on each TTL expiry.
+    this.ttl = 3600;
     this.failureTTL = 30; // default TTL in case of failure: 30 seconds
     this.data = {};
     this.ttlData = {};
@@ -53,10 +55,12 @@ class Lookup {
       }
   
       // Return the cached result if it is valid
-      if (this.data?.[hostname] && this.ttlData[hostname] > now) {
+      if (this.data?.[hostname]?.length && this.ttlData[hostname] > now) {
         return this._format(hostname, options);
       }
     }
+
+    const stale = this.data?.[hostname]?.length ? [...this.data[hostname]] : null;
 
     let resolve
     this.promises[hostname] = new Promise(res => resolve = res)
@@ -114,7 +118,7 @@ class Lookup {
                 resolved = true;
                 fastResult = [...new Set(collectedResults)];
                 // Cache immediately with fast result
-                if (fastResult.length || !this.data?.[hostname]) {
+                if (fastResult.length || !this.data?.[hostname]?.length) {
                   this.data[hostname] = fastResult;
                 }
                 this.ttlData[hostname] = fastResult.length ? now + this.ttl : now + this.failureTTL;
@@ -124,7 +128,7 @@ class Lookup {
               else if (!resolved && validResultCount === maxWaitForResults) {
                 resolved = true;
                 fastResult = [...new Set(collectedResults)];
-                if (fastResult.length || !this.data[hostname]) {
+                if (fastResult.length || !this.data[hostname]?.length) {
                   this.data[hostname] = fastResult;
                 }
                 this.ttlData[hostname] = fastResult.length ? now + this.ttl : now + this.failureTTL;
@@ -176,7 +180,7 @@ class Lookup {
           resolved = true;
           if (collectedResults.length > 0) {
             fastResult = [...new Set(collectedResults)];
-            if (fastResult.length || !this.data[hostname]) {
+            if (fastResult.length || !this.data?.[hostname]?.length) {
               this.data[hostname] = fastResult;
             }
             this.ttlData[hostname] = fastResult.length ? now + this.ttl : now + this.failureTTL;
@@ -216,6 +220,8 @@ class Lookup {
           
           // Update cache with consolidated result (overwrites fast result)
           this.data[hostname] = consolidatedIps;
+          // Keep a fresh DNS answer only for its normal cache window. The IP
+          // remains stored as a last-known-good fallback after this expires.
           this.ttlData[hostname] = now + this.ttl;
           // OPTIMIZATION: Use save() instead of _save() to respect limiter and reduce write frequency
           this.save();
@@ -224,10 +230,16 @@ class Lookup {
             console.log('lookup* consolidated result', hostname, consolidatedIps);
           }
         } else {
-          // All resolvers failed - mark as failure in cache
+          // All resolvers failed. Preserve the last good answer or configured IP.
           if (!this.data[hostname]?.length) {
-            this.data[hostname] = [];
-            this.ttlData[hostname] = now + this.failureTTL;
+            const fallback = this.defaultIp(hostname);
+            if (fallback) {
+              this.data[hostname] = fallback;
+              this.ttlData[hostname] = now + this.ttl;
+            } else {
+              this.data[hostname] = [];
+              this.ttlData[hostname] = now + this.failureTTL;
+            }
             // OPTIMIZATION: Use save() instead of _save() to respect limiter and reduce write frequency
             this.save();
           }
@@ -248,8 +260,39 @@ class Lookup {
       console.log('lookup', hostname, resultArray);
     }
 
+    if (!this.data?.[hostname]?.length && stale?.length) {
+      this.data[hostname] = stale;
+      // Recheck DNS periodically while continuing to serve the stale answer.
+      this.ttlData[hostname] = now + this.ttl;
+      this.save();
+    } else if (stale?.length && this.ttlData[hostname] <= now) {
+      // DNS failed, but the persisted answer remains usable. Retry after the
+      // normal TTL instead of issuing a resolver query on every request.
+      this.ttlData[hostname] = now + this.ttl;
+      this.save();
+    }
+    if (!this.data?.[hostname]?.length) {
+      const fallback = this.defaultIp(hostname);
+      if (fallback) {
+        this.data[hostname] = fallback;
+        this.ttlData[hostname] = now + this.ttl;
+        this.save();
+      }
+    }
     return this._format(hostname, options);
   } 
+
+  defaultIp(hostname) {
+    if (!/(^|\.)((megacubo\.net)|(megacubo\.tv)|(edenware\.app))$/i.test(hostname)) return null;
+    const configured = config.get('megacubo-default-ip');
+    if (typeof configured !== 'string' || !configured.trim()) return null;
+    // Cloudflare can return multiple edge IPs; retain both as fallback options.
+    const ips = configured.split(',').map(value => value.trim()).filter(ip => {
+      const octets = ip.split('.');
+      return octets.length === 4 && octets.every(part => /^\d{1,3}$/.test(part) && Number(part) <= 255);
+    });
+    return ips.length ? ips : null;
+  }
 
   // Private method that selects the preferred IPs according to the configuration
   _promotePreferableIpVersion(ips, family) {
@@ -271,8 +314,12 @@ class Lookup {
 
   defer(hostname, ip) {
     if (this.data?.[hostname]?.length && this.data[hostname].includes(ip)) {
-      this.data[hostname] = this.data[hostname].filter(ip => ip !== ip);
-      this.data[hostname].push(ip);
+      this.data[hostname] = this.data[hostname].filter(cachedIp => cachedIp !== ip);
+      if (!this.data[hostname].length) {
+        const fallback = this.defaultIp(hostname);
+        if (fallback) this.data[hostname].push(...fallback.filter(fallbackIp => fallbackIp !== ip));
+      }
+      if (this.data[hostname].length) this.ttlData[hostname] = Date.now() / 1000 + this.ttl;
       // OPTIMIZATION: Use save() instead of _save() to respect limiter and reduce write frequency
       this.save();
     }
@@ -295,6 +342,8 @@ class Lookup {
           delete this.ttlData[key]
           continue
         }
+        // An expired entry is still useful as stale fallback, but must not
+        // become fresh on load or DNS will never be renewed.
         if (this.promises?.[key] && this.data[key].length) {
           this.promises[key].resolve()
         }

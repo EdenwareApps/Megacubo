@@ -202,7 +202,7 @@ class Language extends EventEmitter {
         }
         return false;
     }
-    async load(languageHint, explicitLanguage, folder, timezone, systemRegion) {
+    async load(languageHint, explicitLanguage, folder, timezone, systemRegion, options = {}) {
         this.folder = folder
         this.systemRegion = typeof systemRegion == 'string' && /^[A-Za-z]{2}$/.test(systemRegion) ? systemRegion.toLowerCase() : null
         const hints = this.normalizeLanguageHints(languageHint)
@@ -215,24 +215,32 @@ class Language extends EventEmitter {
         this.timezone = timezone
         await this.findLanguages().catch(err => console.error(err));
         this.locale = 'en';
-        let utexts, texts = await this.loadLanguage('en').catch(e => {
+        const candidates = (this.userAvailableLocales || []).filter(loc => loc !== 'en')
+        const [texts, ...candidateTexts] = await Promise.all([
+            this.loadLanguage('en').catch(e => {
             if (typeof menu !== 'undefined') {
                 menu.displayErr(e)
             } else {
                 console.error(e)
             }
-        }); // english will be a base/fallback language for any key missing in translation chosen
+                return null
+            }),
+            ...candidates.map(locale => this.loadLanguage(locale).catch(() => null))
+        ])
         if (!texts) texts = {}
-        await this.asyncSome(this.userAvailableLocales || ['en'], async (loc) => {
-            if (loc == 'en')
-                return true;
-            utexts = await this.loadLanguage(loc).catch(err => console.error(err));
-            if (utexts) {
-                this.locale = loc;
-                return true;
-            }
-        });
-        await this.findCountryCode();
+        const candidateIndex = candidateTexts.findIndex(Boolean)
+        const utexts = candidateIndex >= 0 ? candidateTexts[candidateIndex] : null
+        if (utexts) {
+            this.locale = candidates[candidateIndex]
+        }
+        if (options.deferCountry) {
+            this.countryReady = this.findCountryCode().catch(err => {
+                console.error('Country detection failed:', err)
+                return config.get('country') || 'us'
+            })
+        } else {
+            await this.findCountryCode()
+        }
         if (moment?.tz?.setDefault && this.timezone?.name) {
             moment.tz.setDefault(this.timezone.name);
         }
@@ -256,6 +264,15 @@ class Language extends EventEmitter {
         this.ready.done()
         console.log('lang.load done')
         return texts;
+    }
+    async ensureCountryCode() {
+        if (this.countryReady) {
+            await this.countryReady
+            this.countryReady = null
+        } else if (!this.countryCode) {
+            await this.findCountryCode()
+        }
+        return this.countryCode
     }
     applyTexts(texts) {
         this.textKeys = Object.keys(texts).map(k => k.toUpperCase()); // avoid a bad language file to mess with our class reserved properties
@@ -320,20 +337,21 @@ class Language extends EventEmitter {
         }
         return this._availableLocalesMap;
     }
-    async loadLanguage(locale) {        
-        let file = path.join(this.folder, locale + '.json');
-        let stat = await fs.promises.stat(file).catch(err => console.error(err));
-        if (stat && stat.size) {
-            let obj, content = await fs.promises.readFile(file, 'utf8');
-            try {
-                obj = parse(content);
-                return obj;
-            }
-            catch (err) {
-                throw err;
-            }
-        } else {
-            throw 'Language file ' + file + ' unavailable';
+    async loadLanguage(locale) {
+        const file = path.join(this.folder, locale + '.json')
+        let content
+        try {
+            content = await fs.promises.readFile(file, 'utf8')
+        } catch (err) {
+            if (err.code !== 'ENOENT') console.error('Language file read failed:', file, err)
+            return null
+        }
+        if (!content.trim()) return null
+        try {
+            return parse(content)
+        } catch (err) {
+            console.error('Language file parse failed:', file, err)
+            return null
         }
     }
 }

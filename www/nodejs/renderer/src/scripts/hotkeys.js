@@ -50,11 +50,11 @@ class GamepadHandler {
             if (gamepad) {
                 const buttonX = gamepad.buttons[0] || {}
                 const buttonO = gamepad.buttons[1] || gamepad.buttons[5] || {}
-                if (buttonX.pressed && this.canEmitEvent(lastActionTime.buttonX)) {
+                if (this.enabled && buttonX.pressed && this.canEmitEvent(lastActionTime.buttonX)) {
                     this.emit('x')
                     lastActionTime.buttonX = now
                 }
-                if (buttonO.pressed && this.canEmitEvent(lastActionTime.buttonO)) {
+                if (this.enabled && buttonO.pressed && this.canEmitEvent(lastActionTime.buttonO)) {
                     this.emit('o')
                     lastActionTime.buttonO = now
                 }
@@ -62,19 +62,19 @@ class GamepadHandler {
                 const dpadDown = gamepad.buttons[13] || {}
                 const dpadLeft = gamepad.buttons[14] || {}
                 const dpadRight = gamepad.buttons[15] || {}
-                if (dpadUp.pressed && this.canEmitEvent(lastActionTime.dpadUp)) {
+                if (this.enabled && dpadUp.pressed && this.canEmitEvent(lastActionTime.dpadUp)) {
                     this.emit('up')
                     lastActionTime.dpadUp = now
                 }
-                if (dpadDown.pressed && this.canEmitEvent(lastActionTime.dpadDown)) {
+                if (this.enabled && dpadDown.pressed && this.canEmitEvent(lastActionTime.dpadDown)) {
                     this.emit('down')
                     lastActionTime.dpadDown = now
                 }
-                if (dpadLeft.pressed && this.canEmitEvent(lastActionTime.dpadLeft)) {
+                if (this.enabled && dpadLeft.pressed && this.canEmitEvent(lastActionTime.dpadLeft)) {
                     this.emit('left')
                     lastActionTime.dpadLeft = now
                 }
-                if (dpadRight.pressed && this.canEmitEvent(lastActionTime.dpadRight)) {
+                if (this.enabled && dpadRight.pressed && this.canEmitEvent(lastActionTime.dpadRight)) {
                     this.emit('right')
                     lastActionTime.dpadRight = now
                 }
@@ -83,16 +83,16 @@ class GamepadHandler {
                 const leftStickX = gamepad.axes[0]
                 const leftStickY = gamepad.axes[1]
                 
-                if (leftStickX < -threshold && this.canEmitEvent(lastActionTime.leftStick)) {
+                if (this.enabled && leftStickX < -threshold && this.canEmitEvent(lastActionTime.leftStick)) {
                     this.emit('left')
                     lastActionTime.leftStick = now
-                } else if (leftStickX > threshold && this.canEmitEvent(lastActionTime.leftStick)) {
+                } else if (this.enabled && leftStickX > threshold && this.canEmitEvent(lastActionTime.leftStick)) {
                     this.emit('right')
                     lastActionTime.leftStick = now
-                } else if (leftStickY < -threshold && this.canEmitEvent(lastActionTime.leftStick)) {
+                } else if (this.enabled && leftStickY < -threshold && this.canEmitEvent(lastActionTime.leftStick)) {
                     this.emit('up')
                     lastActionTime.leftStick = now
-                } else if (leftStickY > threshold && this.canEmitEvent(lastActionTime.leftStick)) {
+                } else if (this.enabled && leftStickY > threshold && this.canEmitEvent(lastActionTime.leftStick)) {
                     this.emit('down')
                     lastActionTime.leftStick = now
                 }
@@ -120,6 +120,12 @@ export class Hotkeys {
     constructor() {
         this.handler = new HotkeysHandler()
         this.gamepadHandler = new GamepadHandler()
+        this.handler.enabled = !document.body.classList.contains('wizard-pending')
+        this.gamepadHandler.enabled = this.handler.enabled
+        main.on('wizard-pending', pending => {
+            this.handler.enabled = !pending
+            this.gamepadHandler.enabled = !pending
+        })
         this.gamepadHandler.on('up', this.arrowUpPressed.bind(this))
         this.gamepadHandler.on('down', this.arrowDownPressed.bind(this))
         this.gamepadHandler.on('left', this.arrowLeftPressed.bind(this))
@@ -144,6 +150,7 @@ export class Hotkeys {
     }
     start(hotkeys) {
         this.end()
+        this.gamepadHandler.enabled = !document.body.classList.contains('wizard-pending')
         if (typeof(hotkeys) == 'object') {
             for (let key in hotkeys) {
                 if (Array.isArray(hotkeysActions[hotkeys[key]])) {
@@ -161,6 +168,7 @@ export class Hotkeys {
     }
     end() {
         this.handler.stop()
+        this.gamepadHandler.enabled = false
         this.shortcuts.forEach(s => this.handler.remove(s))
     }
     getHotkeyAction(action, nowrap) {
@@ -185,6 +193,7 @@ export class Hotkeys {
         return window.streamer && [0, '0', '0px'].includes(window.getComputedStyle(main.streamer.controls).getPropertyValue('bottom'))
     }
     tabPressed() {
+        if (document.body.classList.contains('wizard-pending')) return
         if (main.omni.active()) {
             main.omni.hide()
         } else {

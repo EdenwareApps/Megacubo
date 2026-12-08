@@ -10,6 +10,7 @@ import { PIP } from 'tv.megacubo.pip';
 import { registerPlugin } from '@capacitor/core';
 
 const AppUpdater = registerPlugin('AppUpdater')
+const HubCheckout = registerPlugin('HubCheckout')
 
 const clipboard = async text => {
 	if(typeof text === 'string') {
@@ -26,5 +27,5 @@ window.capacitor = {
 	NativeFileDownloader,
 	clipboard, PIP,
 	BackgroundMode,
-	AppUpdater
+	AppUpdater, HubCheckout
 }

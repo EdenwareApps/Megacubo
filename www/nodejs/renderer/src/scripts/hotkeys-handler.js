@@ -140,6 +140,7 @@ export class HotkeysHandler {
         this.active = this.lists[list]
         if (this.isStarted) return
         this.keydownListener = e => {
+            if (this.enabled === false) return
             if (!this.pressed[e.which]) {
                 this.run('down', e)
             }
@@ -148,6 +149,7 @@ export class HotkeysHandler {
         }
         this.keyupListener = e => {
             this.pressed[e.which] = false
+            if (this.enabled === false) return
             this.run('up', e)
         }
         document.addEventListener('keydown', this.keydownListener)

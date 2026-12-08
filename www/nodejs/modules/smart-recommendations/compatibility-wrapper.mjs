@@ -1667,6 +1667,9 @@ class SmartRecommendationsCompatibility extends EventEmitter {
             }
             entries.unshift(entry)
         } else if (!path) {
+            if (!this.initialized || global.wizardPending || global.wizard?.active) {
+                return entries
+            }
             // Home page integration
             const viewSizeX = global.config?.get('view-size')?.landscape?.x || 4
             const viewSizeY = global.config?.get('view-size')?.landscape?.y || 3
@@ -1683,7 +1686,17 @@ class SmartRecommendationsCompatibility extends EventEmitter {
 
                 let recommendations = []
                 if (amount > 0) {
-                    recommendations = await this.featuredEntries(amount - metaEntriesCount)
+                    // Let the home menu open even while the channel catalog or VOD cache is still loading.
+                    // Recommendation updates trigger a new render once data is available.
+                    let timeout
+                    try {
+                        recommendations = await Promise.race([
+                            this.featuredEntries(amount - metaEntriesCount),
+                            new Promise(resolve => { timeout = setTimeout(resolve, 1500, []) })
+                        ])
+                    } finally {
+                        clearTimeout(timeout)
+                    }
                 }
 
                 if (recommendations.length) {

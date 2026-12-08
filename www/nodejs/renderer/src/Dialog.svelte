@@ -44,6 +44,7 @@
             let element = null;
             main.emit("dialog-start");
             document.body.classList.add("dialog");
+            if (content.id === 'wizard-welcome') main.emit('wizard-visible')
             if (!main.menu) return;
             const firstOption = content.opts && content.opts[0];
             const defaultIndex = content.defaultIndex || (firstOption ? firstOption.id : null);
@@ -492,6 +493,7 @@
     }
 
     onMount(() => {
+        main.on('wizard-pending', pending => document.body.classList.toggle('wizard-pending', !!pending))
         main.on("info", (a, b, c) => info(a, b, null, c));
         main.on("dialog", (entries, callbackId, defaultIndex, mandatoryParam, dialogId) => {
             dialog(entries, callbackId, defaultIndex, mandatoryParam, dialogId)

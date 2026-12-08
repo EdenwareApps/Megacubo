@@ -21,11 +21,14 @@ class Wizard extends EventEmitter {
         this.active = true;
         try {
             await this.showWelcomeScreen();
+            await lang.ensureCountryCode?.();
             if (!lang.isTrusted) {
                 await options.country([lang.countryCode, ...lang.alternateCountries], true, true);
             }
             await this.performance();
             await this.lists();
+            // Automatic startup is implemented only by the desktop Electron app.
+            if (!paths.android) await this.askAutostart();
             config.set('setup-completed', true);
         } finally {
             this.active = false;
@@ -63,13 +66,23 @@ class Wizard extends EventEmitter {
             await options.performance(true);
         }
     }
+    async askAutostart() {
+        const opts = [
+            { template: 'question', text: lang.AUTOSTART_TITLE || 'Keep Megacubo close at hand', fa: 'fas fa-power-off' },
+            { template: 'message', text: lang.AUTOSTART_MESSAGE || 'Start Megacubo when your computer starts. It will stay in the system tray unless fullscreen startup is selected.' },
+            { template: 'option', text: lang.AUTOSTART_ENABLE || 'Activate automatic startup', id: 'enable', fa: 'fas fa-check-circle' },
+            { template: 'option', text: lang.AUTOSTART_SKIP || 'Not now', id: 'skip', fa: 'fas fa-times-circle' }
+        ];
+        const choice = await menu.dialog(opts, 'enable', true);
+        config.set('autostart-enabled', choice === 'enable');
+    }
     async showWelcomeScreen() {
         const opts = [
             { template: 'question', text: lang.WELCOME_TO_MEGACUBO, fa: 'fas fa-star' },
             { template: 'message', text: lang.WELCOME_MESSAGE },
             { template: 'option', text: lang.CONTINUE, id: 'continue', fa: 'fas fa-arrow-right' }
         ];
-        await menu.dialog(opts, 'continue', true);
+        await menu.dialog(opts, 'continue', true, 'wizard-welcome');
     }
 
     async showModeSelection() {

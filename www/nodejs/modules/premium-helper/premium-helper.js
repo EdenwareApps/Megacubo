@@ -184,7 +184,7 @@ class PremiumHelper {
         return parsed.toString();
     }
     open() {
-        renderer.ui.emit('open-external-url', this.buyUrl());
+        renderer.ui.emit('open-premium-checkout', this.buyUrl(), lang.countryCode);
     }
     entry() {
         return {

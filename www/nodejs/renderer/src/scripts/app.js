@@ -55,7 +55,9 @@ function configUpdated() {
                     }
                     break
                 case 'miniplayer':
-                    window['winActions'].enter()
+                    if (!main.systemAutostart) {
+                        window['winActions'].enter()
+                    }
                     break
             }
         }
@@ -179,6 +181,7 @@ export const initApp = async () => {
         })
     })
     main.on('open-external-url', url => winActions.openExternalURL(url))
+    main.on('open-premium-checkout', (url, country) => winActions.openPremiumCheckout(url, country))
     main.on('open-external-file', (url, mimetype) => openExternalFile(url, mimetype))
     main.on('load-js', src => {
         console.warn('LOADJS ' + src)
@@ -333,6 +336,13 @@ export const initApp = async () => {
         main.on('ask-exit', () => winActions.askExit())
         main.on('ask-restart', () => winActions.askRestart())
         main.on('exit', force => winActions.exit(force))
+        main.on('system-startup-tray', () => {
+            if (parent.electron?.tray?.goToTray) {
+                parent.electron.tray.goToTray()
+            } else {
+                console.error('System startup tray is unavailable')
+            }
+        })
         main.on('background-mode-lock', name => {
             if (player) winActions.backgroundModeLock(name)
         })
@@ -352,8 +362,11 @@ export const initApp = async () => {
                 allowClose: true,
                 closeTitle: main.lang.CLOSE || 'X'
             })
-            winActions.setBackgroundMode(true) // enable once at startup to prevent service not registered crash
-            setTimeout(() => winActions.setBackgroundMode(false), 5000)
+            // Keep the Android background service active through startup. A fixed
+            // shutdown timer here races with the first app lifecycle transition;
+            // on TV devices that can send the activity to the background a few
+            // seconds after launch. AndroidWinActions manages later transitions.
+            winActions.setBackgroundMode(true)
         } else {
             document.body.addEventListener('dblclick', event => {
                 const valid = event.clientY < (window.innerHeight / 10)
@@ -436,6 +449,12 @@ export const initApp = async () => {
     }
 
     if (wrap) {
+        wrap.addEventListener('click', event => {
+            if (!document.body.classList.contains('wizard-pending')) return
+            if (event.target.closest('#dialog, .dialog-wrap')) return
+            event.preventDefault()
+            event.stopImmediatePropagation()
+        }, true)
         wrap.addEventListener('mousemove', e => menu.closeOnHover(e))
 
         let autoScrollInterval = 0, autoScrollDirection = 'down'
@@ -511,6 +530,7 @@ export const initApp = async () => {
     }
     ffmpeg.bind()
 
+    main.emit('renderer-app-ready')
     main.localEmit('renderer')
 }
 

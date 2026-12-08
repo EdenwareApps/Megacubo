@@ -12,3 +12,21 @@ index fa957cb..5d0ffbb 100644
      }
  
      public static String getMiscFileJS(ArrayList<String> paths, Context context) {
+diff --git a/node_modules/@capacitor/android/capacitor/src/main/java/com/getcapacitor/Bridge.java b/node_modules/@capacitor/android/capacitor/src/main/java/com/getcapacitor/Bridge.java
+index c594b1d..e4def22 100644
+--- a/node_modules/@capacitor/android/capacitor/src/main/java/com/getcapacitor/Bridge.java
++++ b/node_modules/@capacitor/android/capacitor/src/main/java/com/getcapacitor/Bridge.java
+@@ -901,11 +901,11 @@ public class Bridge {
+     }
+ 
+     public void triggerJSEvent(final String eventName, final String target) {
+-        eval("window.Capacitor.triggerEvent(\"" + eventName + "\", \"" + target + "\")", (s) -> {});
++        eval("if (window.Capacitor && typeof window.Capacitor.triggerEvent === 'function') window.Capacitor.triggerEvent(\"" + eventName + "\", \"" + target + "\")", (s) -> {});
+     }
+ 
+     public void triggerJSEvent(final String eventName, final String target, final String data) {
+-        eval("window.Capacitor.triggerEvent(\"" + eventName + "\", \"" + target + "\", " + data + ")", (s) -> {});
++        eval("if (window.Capacitor && typeof window.Capacitor.triggerEvent === 'function') window.Capacitor.triggerEvent(\"" + eventName + "\", \"" + target + "\", " + data + ")", (s) -> {});
+     }
+ 
+     public void triggerWindowJSEvent(final String eventName) {

@@ -27,6 +27,25 @@ class WindowActions extends EventEmitter {
 		super()
 		this.backgroundModeLocks = []
 	}
+	async openPremiumCheckout(url, country) {
+		const checkout = window.capacitor?.HubCheckout
+		const target = normalizeExternalURL(url)
+		if (!checkout || !target) return this.openExternalURL(url)
+		const parsed = new URL(target)
+		if (parsed.origin !== 'https://edenware.app' || parsed.username || parsed.password ||
+			!/^\/hub\/pay\/[a-z0-9_-]+\/?$/i.test(parsed.pathname)) return this.openExternalURL(url)
+		if (this.openingPremiumCheckout) return
+		this.openingPremiumCheckout = true
+		try {
+			const result = await checkout.open({ url: target, country })
+			if (result?.opened) return true
+		} catch {
+			// Builds without the native plugin still use the configured checkout.
+		} finally {
+			this.openingPremiumCheckout = false
+		}
+		return this.openExternalURL(url)
+	}
 	openExternalURL(url) {
 		const target = normalizeExternalURL(url)
 		if (!target) {

@@ -87,16 +87,15 @@ findElectronExecutable().then(electronPath => {
         const params = []
         const buildMode = readBuildModeFromBundle(mainBundlePath);
         if(debug) {
-            params.push(...[
-                '--inspect',
-                '--no-sandbox',
-                '--enable-logging=stderr',
-                '--trace-warnings',
-                '--remote-debugging-port=9222'
-            ])
+            // Node flags go before the app entry point. Chromium flags belong
+            // after it, where Electron forwards them to the browser process.
+            params.push('--inspect', '--trace-warnings')
         }
         const passedParamsOffset = process.argv.findLastIndex(arg => arg.includes('node') || arg.includes('megacubo')) + 1
         params.push(mainBundlePath);
+        if (debug) {
+            params.push('--no-sandbox', '--enable-logging=stderr', '--remote-debugging-port=9222')
+        }
         if(passedParamsOffset && passedParamsOffset < process.argv.length) {
             params.push('--')
             params.push(...process.argv.slice(passedParamsOffset))
@@ -107,6 +106,9 @@ findElectronExecutable().then(electronPath => {
         };
         // Give main process more heap to reduce OOM (env is inherited by Electron)
         const env = { ...process.env }
+        // Some tooling sets this flag to execute Electron as plain Node.js.
+        // It disables the Electron APIs and prevents the app window from opening.
+        delete env.ELECTRON_RUN_AS_NODE
         if (!env.NODE_OPTIONS || !env.NODE_OPTIONS.includes('max-old-space-size')) {
             env.NODE_OPTIONS = (env.NODE_OPTIONS || '').trim()
                 ? `${env.NODE_OPTIONS} --max-old-space-size=2048`

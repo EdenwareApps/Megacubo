@@ -582,7 +582,11 @@ class Manager extends ManagerFetch {
     }
 
     // similar retry dialog when public mode finishes without any lists
-    async onPublicIdle(info = {}) {
+    async onPublicIdle() {
+        if (global.wizardPending || global.wizard?.active || !config.get('setup-completed')) {
+            this.publicIdlePending = true;
+            return;
+        }
         if (this.publicRetryPromptOpen) {
             return;
         }
@@ -1022,11 +1026,15 @@ class Manager extends ManagerFetch {
     }
 
     handleWizardComplete() {
-        if (global.wizardPending || (global.wizard && global.wizard.active)) {
+        if (global.wizardPending || global.wizard?.active || !config.get('setup-completed')) {
             return;
         }
         // Re-run the latest progress state once the wizard is out of the way
         this.updateProgress(this.master?.state || {})
+        if (this.publicIdlePending) {
+            this.publicIdlePending = false;
+            this.onPublicIdle().catch(err => console.error('public idle after wizard failed:', err));
+        }
     }
 
     areRecommendationsPlaceholders() {

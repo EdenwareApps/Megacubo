@@ -31,9 +31,11 @@ class BridgeClient extends EventEmitter {
 		})
 		this.once('main-ready', (config, lang) => {
 			this.isReady.main = true
-			this.config = config
+			this.systemAutostart = Boolean(config?._systemAutostart)
+			const { _systemAutostart, ...rendererConfig } = config || {}
+			this.config = rendererConfig
 			this.localEmit('lang', lang)
-			this.localEmit('config', Object.keys(config), config)
+			this.localEmit('config', Object.keys(rendererConfig), rendererConfig)
 		})
 		if (window.capacitor) {
 			this.configureAndroidChannel()
@@ -127,7 +129,11 @@ class BridgeClient extends EventEmitter {
 		this.emit('get-lang-callback', 
 			hints.join(', '), 
 			timezone,
-			window.navigator.userAgent
+			window.navigator.userAgent,
+			navigator.onLine,
+			window.capacitor?.Plugins?.HubCheckout?.getPreferredSystemLanguages
+				? window.capacitor.Plugins.HubCheckout.getPreferredSystemLanguages().then(result => result?.languages ? result : null).catch(() => null)
+				: null
 		)
 	}
     emit(...args) {
