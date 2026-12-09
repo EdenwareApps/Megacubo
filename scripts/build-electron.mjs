@@ -114,7 +114,7 @@ sourceDirs.forEach(dir => {
 console.log('📄 Creating package.json for the app...');
 const appPackageJson = {
   name: 'megacubo-app',
-  version: '17.6.2',
+  version: JSON.parse(readFileSync(join(rootDir, 'package.json'), 'utf8')).version,
   main: 'dist/main.js',
   icon: '../www/icon.png',
   dependencies: {}
@@ -245,6 +245,10 @@ const appDistDir = join(appDir, 'dist');
 const premiumJsPath = join(appDistDir, 'premium.js');
 const premiumJscPath = join(appDistDir, 'premium.jsc');
 
+// Skip bytecode protection when this build has no premium bundle.
+if (!existsSync(premiumJsPath)) {
+  console.log('  No premium.js found; skipping bytecode compilation.');
+} else {
 // Check if bytenode is available
 const bytenodePath = join(appDistDir, 'node_modules', 'bytenode');
 if (!existsSync(bytenodePath)) {
@@ -334,6 +338,8 @@ if (existsSync(join(appDir, 'dist', 'premium.jsc'))) {
 } else {
   console.error('  ❌ premium.jsc not found after compilation!');
   process.exit(1);
+}
+
 }
 
 // Function to download and prepare ffmpeg binaries
@@ -734,8 +740,9 @@ switch (targetPlatform) {
     installerCommand = `npx electron-builder --config electron-builder.config.mjs --win msi --publish=never --prepackaged "${unpackedDir}"`;
     break;
   case 'linux':
-    // Gerar todos os formatos Linux: AppImage, Snap e Flatpak
-    installerCommand = `npx electron-builder --config electron-builder.config.mjs --linux AppImage snap flatpak --publish=never --prepackaged "${unpackedDir}"`;
+    // Generate only requested Linux targets; default to all supported formats.
+    const linuxTargets = process.env.LINUX_TARGETS || 'AppImage snap flatpak';
+    installerCommand = `npx electron-builder --config electron-builder.config.mjs --linux ${linuxTargets} --publish=never --prepackaged "${unpackedDir}"`;
     break;
   case 'mac':
     installerCommand = `npx electron-builder --config electron-builder.config.mjs --mac dmg --publish=never --prepackaged "${unpackedDir}"`;

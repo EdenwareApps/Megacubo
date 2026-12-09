@@ -166,18 +166,20 @@ export default {
     const appOutDir = context.appOutDir;
     const premiumJsPath = join(appOutDir, 'dist', 'premium.js');
     const premiumJscPath = join(appOutDir, 'dist', 'premium.jsc');
+    const platformNodeName = context.platform?.nodeName || process.platform;
+    const electronDistPath = context.electronDistPath || appOutDir;
 
     // Get Electron executable path for current platform
     let electronExecutable;
-    switch (context.platform.nodeName) {
+    switch (platformNodeName) {
       case 'win32':
-        electronExecutable = join(context.electronDistPath, 'electron.exe');
+        electronExecutable = join(electronDistPath, 'electron.exe');
         break;
       case 'darwin':
-        electronExecutable = join(context.electronDistPath, 'Electron.app', 'Contents', 'MacOS', 'Electron');
+        electronExecutable = join(electronDistPath, 'Electron.app', 'Contents', 'MacOS', 'Electron');
         break;
       default: // linux
-        electronExecutable = join(context.electronDistPath, 'electron');
+        electronExecutable = join(electronDistPath, 'electron');
     }
 
     console.log(`  📍 Electron executable: ${electronExecutable}`);
@@ -222,7 +224,7 @@ export default {
     }
 
     // Fix AppImage sandbox issues on Linux by creating a wrapper script
-    if (context.platform.nodeName === 'linux') {
+    if (platformNodeName === 'linux') {
       console.log('  🛠️ Creating AppImage sandbox fix wrapper...');
 
       const appOutDir = context.appOutDir;

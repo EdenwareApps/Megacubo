@@ -419,7 +419,7 @@
       "repo": "Megacubo",
       "releaseType": "release"
     },
-    "buildVersion": "17.6.2",
+    "buildVersion": "17.8.2",
     "compression": "maximum",
     "electronVersion": "45.5.0"
   },
