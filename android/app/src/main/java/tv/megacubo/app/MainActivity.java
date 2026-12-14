@@ -16,7 +16,6 @@ public class MainActivity extends BridgeActivity {
     public void onCreate(Bundle savedInstanceState) {
         // Must be registered before the bridge is created in super.onCreate()
         registerPlugin(AppUpdaterPlugin.class);
-        registerPlugin(HubCheckoutPlugin.class);
         super.onCreate(savedInstanceState);
     }
 

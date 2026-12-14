@@ -7,11 +7,10 @@ import { Share } from '@capacitor/share';
 import { Clipboard } from '@capacitor/clipboard';
 import { BackgroundMode } from '@anuradev/capacitor-background-mode';
 import { PIP } from 'tv.megacubo.pip';
+import { InAppBrowser } from '@capacitor/inappbrowser';
 import { registerPlugin } from '@capacitor/core';
 
 const AppUpdater = registerPlugin('AppUpdater')
-const HubCheckout = registerPlugin('HubCheckout')
-
 const clipboard = async text => {
 	if(typeof text === 'string') {
 		await Clipboard.write({string: text})
@@ -27,5 +26,5 @@ window.capacitor = {
 	NativeFileDownloader,
 	clipboard, PIP,
 	BackgroundMode,
-	AppUpdater, HubCheckout
+	AppUpdater, InAppBrowser
 }

@@ -131,9 +131,7 @@ class BridgeClient extends EventEmitter {
 			timezone,
 			window.navigator.userAgent,
 			navigator.onLine,
-			window.capacitor?.Plugins?.HubCheckout?.getPreferredSystemLanguages
-				? window.capacitor.Plugins.HubCheckout.getPreferredSystemLanguages().then(result => result?.languages ? result : null).catch(() => null)
-				: null
+			null
 		)
 	}
     emit(...args) {

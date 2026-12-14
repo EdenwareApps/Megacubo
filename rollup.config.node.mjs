@@ -251,7 +251,15 @@ if (typeof globalThis.File === 'undefined' || typeof globalThis.Blob === 'undefi
       { src: 'node_modules/mpegts.js/dist/mpegts.js', dest: 'www/nodejs/renderer/dist' },
       { src: 'node_modules/bytenode/**/*', dest: 'www/nodejs/dist/node_modules/bytenode' },
       { src: 'node_modules/@edenware/tv-channels-by-country/channels/*.json', dest: 'www/nodejs/channels' },
-    ] })
+    ] }),
+    {
+      name: 'copy-koffi-package',
+      buildStart() {
+        const destination = path.resolve('www/nodejs/dist/node_modules/koffi');
+        fs.rmSync(destination, { recursive: true, force: true });
+        fs.cpSync(path.resolve('node_modules/koffi'), destination, { recursive: true });
+      }
+    }
   ]
 });
 

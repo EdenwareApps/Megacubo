@@ -164,7 +164,7 @@ class PremiumHelper {
         return this.withInterfaceLang(url);
     }
     /**
-     * The app UI language beats the browser's Accept-Language: the hub checkout
+     * The app UI language beats the browser's Accept-Language: the checkout
      * reads `lang` (interface only -- country, currency and price stay
      * server-side). Unset/unknown locale keeps the previous behavior, and a
      * `lang` already present in the configured URL is never overwritten.
@@ -178,7 +178,7 @@ class PremiumHelper {
         }
         if (!/^(www\.)?(megacubo\.tv|edenware\.app)$/i.test(parsed.hostname)) return url;
         if (parsed.searchParams.get('lang')) return url;
-        // The hub normalizes the code (pt-BR -> pt, uk -> ua) and ignores what
+        // The checkout normalizes the code (pt-BR -> pt, uk -> ua) and ignores what
         // it does not support, so no whitelist is kept here.
         if (lang.locale) parsed.searchParams.set('lang', lang.locale);
         return parsed.toString();

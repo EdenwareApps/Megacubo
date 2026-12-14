@@ -181,7 +181,7 @@ export const initApp = async () => {
         })
     })
     main.on('open-external-url', url => winActions.openExternalURL(url))
-    main.on('open-premium-checkout', (url, country) => winActions.openPremiumCheckout(url, country))
+    main.on('open-premium-checkout', url => winActions.openExternalURL(url))
     main.on('open-external-file', (url, mimetype) => openExternalFile(url, mimetype))
     main.on('load-js', src => {
         console.warn('LOADJS ' + src)

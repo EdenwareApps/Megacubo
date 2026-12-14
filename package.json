@@ -89,6 +89,7 @@
     "@capacitor/assets": "^3.0.5",
     "@capacitor/cli": "^7.6.11",
     "@capacitor/clipboard": "^7.0.4",
+    "@capacitor/inappbrowser": "^2.5.5",
     "@capacitor/keyboard": "^7.0.6",
     "@capacitor/share": "^7.0.4",
     "@eoscz/capacitor-plugin-native-file-downloader": "github:EdenwareApps/capacitor-plugin-native-file-downloader#b27b60a10b6c4b04f0d455aad1f3fa4961d58940",
