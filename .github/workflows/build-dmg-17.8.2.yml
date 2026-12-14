@@ -33,9 +33,10 @@ jobs:
         env:
           CSC_IDENTITY_AUTO_DISCOVERY: 'false'
           ARCH: ${{ matrix.arch }}
+          EXPECTED_VERSION: 17.8.2
         run: |
           set -euo pipefail
-          test "$(node -p "require('./package.json').version")" = 17.8.2
+          test "$(node -p "require('./package.json').version")" = "$EXPECTED_VERSION"
           npx electron-builder --config electron-builder.config.mjs --mac dmg "--$ARCH" --publish=never -c.artifactName='Megacubo-${version}-${arch}.${ext}'
       - name: Verify DMG and bundled application
         env:
