@@ -167,24 +167,23 @@ export default {
     const premiumJsPath = join(appOutDir, 'dist', 'premium.js');
     const premiumJscPath = join(appOutDir, 'dist', 'premium.jsc');
 
-    // Get Electron executable path for current platform
-    let electronExecutable;
-    switch (context.electronPlatformName) {
-      case 'win32':
-        electronExecutable = join(context.electronDistPath, 'electron.exe');
-        break;
-      case 'darwin':
-        electronExecutable = join(context.electronDistPath, 'Electron.app', 'Contents', 'MacOS', 'Electron');
-        break;
-      default: // linux
-        electronExecutable = join(context.electronDistPath, 'electron');
-    }
-
-    console.log(`  📍 Electron executable: ${electronExecutable}`);
-    console.log(`  📁 App directory: ${appOutDir}`);
-
     if (existsSync(premiumJsPath)) {
       try {
+        const electronExecutable = context.electronDistPath
+          ? context.electronPlatformName === 'darwin'
+            ? join(context.electronDistPath, 'Electron.app', 'Contents', 'MacOS', 'Electron')
+            : join(context.electronDistPath, context.electronPlatformName === 'win32' ? 'electron.exe' : 'electron')
+          : context.electronPlatformName === 'darwin'
+            ? join(appOutDir, 'Megacubo.app', 'Contents', 'MacOS', 'Megacubo')
+            : join(appOutDir, context.electronPlatformName === 'win32' ? 'Megacubo.exe' : 'megacubo');
+
+        if (!existsSync(electronExecutable)) {
+          throw new Error(`Electron executable not found: ${electronExecutable}`);
+        }
+
+        console.log(`  📍 Electron executable: ${electronExecutable}`);
+        console.log(`  📁 App directory: ${appOutDir}`);
+
         // Use Electron to compile bytenode (ensures V8 compatibility)
         const compileCommand = `"${electronExecutable}" -e "
           const path = require('path');
