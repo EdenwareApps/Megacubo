@@ -2,7 +2,7 @@ name: Build Megacubo 17.8.2 DMG
 
 on:
   push:
-    branches: [ci/dmg-v17.8.2]
+    branches: [ci/dmg-v17.8.2*]
 
 permissions:
   contents: read
