@@ -155,7 +155,7 @@ export default {
     console.error('🔥🔥🔥 AFTERPACK HOOK EXECUTED! 🔥🔥🔥');
     console.error('✅ Build finished - optimized files!');
     console.error('🔍 DEBUG: afterPack hook called with context:', {
-      platform: context.platform?.nodeName,
+      platform: context.electronPlatformName,
       appOutDir: context.appOutDir,
       electronDistPath: context.electronDistPath
     });
@@ -169,7 +169,7 @@ export default {
 
     // Get Electron executable path for current platform
     let electronExecutable;
-    switch (context.platform.nodeName) {
+    switch (context.electronPlatformName) {
       case 'win32':
         electronExecutable = join(context.electronDistPath, 'electron.exe');
         break;
@@ -222,7 +222,7 @@ export default {
     }
 
     // Fix AppImage sandbox issues on Linux by creating a wrapper script
-    if (context.platform.nodeName === 'linux') {
+    if (context.electronPlatformName === 'linux') {
       console.log('  🛠️ Creating AppImage sandbox fix wrapper...');
 
       const appOutDir = context.appOutDir;
