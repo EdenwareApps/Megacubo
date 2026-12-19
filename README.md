@@ -1,4 +1,4 @@
-# Megacubo
+# Megacubo — Free IPTV & M3U Player
 
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
 [![All Contributors](https://img.shields.io/badge/all_contributors-5-orange.svg?style=flat-square)](#contributors-)
@@ -6,47 +6,47 @@
 
 <p align="center">
   <a href="https://megacubo.tv" target="_blank">
-    <img src="https://static.megacubo.tv/icon-192.png" width="192" alt="Megacubo logo" title="Megacubo logo" />
+    <img src="https://static.megacubo.tv/icon-192.png" width="128" alt="Megacubo logo" />
   </a>
 </p>
 
-<h1 align="center">Megacubo</h1>
+<p align="center"><em>Your favorite streams. One powerful player.</em></p>
+
+Megacubo is a free, open-source IPTV and M3U player for Windows, Linux, macOS and Android. Organize playlists, live streams and radio in one place. The project has been developed since 2008 under the GPL-3.0 license. Megacubo does not sell or host channels; you choose the playlists and sources you use.
 
 <p align="center">
-  <strong>Megacubo is a free, open-source M3U/IPTV player</strong> for Windows, Linux, macOS and Android. It plays playlists and streams that you or the community provide — it does not sell, bundle or host TV content.
+  <a href="https://edenware.app/download/megacubo/windows?profile=home"><strong>Download for free</strong></a>
+  · <a href="https://megacubo.tv/en/premium/">Explore Premium</a>
+  · <a href="https://github.com/EdenwareApps/Megacubo/releases">GitHub Releases</a>
 </p>
+
+## See Megacubo
 
 <p align="center">
-  <a href="https://megacubo.tv">Website</a>
-  ·
-  <a href="https://github.com/EdenwareApps/Megacubo/releases">Releases</a>
-  ·
-  <a href="https://megacubo.tv/en/english/">Download</a>
-  ·
-  <a href="https://github.com/EdenwareApps/Megacubo/issues">Issues</a>
+  <img width="900" src="https://static.megacubo.tv/screenshots/megacubo-home-top.png" alt="Megacubo home screen with live streams and channel navigation" />
 </p>
 
----
+## What you can do
 
-## Why use Megacubo?
+- Watch live streams and listen to radio from your M3U playlists or community sources.
+- Browse compatible program guides (EPG) and organize favorites and viewing history.
+- Keep a stream visible in the miniplayer while using other apps.
+- Use Megacubo on Windows, Linux, macOS and Android.
+- Premium adds live and scheduled recording, compatible video downloads, and casting to compatible TVs.
 
-The internet already contains thousands of publicly available TV channels, radio stations, live streams and community broadcasts from around the world. Many broadcasters distribute their own streams online, including free-to-air channels, public networks and independent media.
+## Quick start
 
-Megacubo helps users organize and access this open media ecosystem in one place through personal playlists and community discovery features. The application itself does not decide what users watch — users are responsible for the sources and playlists they add and access.
+1. Choose your platform: [Windows](https://edenware.app/download/megacubo/windows?profile=home), [Android](https://edenware.app/download/megacubo/android), or [Linux and macOS](https://github.com/EdenwareApps/Megacubo/releases/latest); then install it.
+2. Add an M3U playlist or choose an available community source.
+3. Browse the guide or channel list and start watching.
 
-Many people use Megacubo to:
-- watch free-to-air channels already available in their country
-- access publicly available broadcaster streams
-- organize personal IPTV/M3U playlists
-- watch international public channels
-- listen to radio streams
-- use miniplayer mode while working or studying
-- access community-shared public streams
+For Linux and macOS packages, including separate Apple Silicon and Intel builds, see [GitHub Releases](https://github.com/EdenwareApps/Megacubo/releases/latest). Android APKs are available from the [official download page](https://edenware.app/download/megacubo/android).
 
-Megacubo was designed as a flexible media player focused on accessibility, organization and cross-platform compatibility.
+## Megacubo Premium
 
----
+Record live streams, schedule recordings, download compatible videos and cast to supported devices. The license is a one-time payment with no subscription; the free app remains available.
 
+<<<<<<< Updated upstream
 # Features
 
 - IPTV player with M3U support
@@ -226,123 +226,39 @@ for detailed instructions.
 - [Troubleshooting](https://edenwareapps.github.io/Megacubo/docs/troubleshooting)
 - [FAQ](https://edenwareapps.github.io/Megacubo/docs/faq)
 - [Support](https://edenwareapps.github.io/Megacubo/docs/support)
+=======
+[Explore Premium](https://megacubo.tv/en/premium/)
+>>>>>>> Stashed changes
 
 ## Development
 
-- [Building](https://edenwareapps.github.io/Megacubo/docs/building)
-- [Contributing](https://edenwareapps.github.io/Megacubo/docs/contributing)
+Megacubo is an Electron and Capacitor application. Use Node.js as specified by `.nvmrc`.
 
-## Legal
+```bash
+git clone https://github.com/EdenwareApps/Megacubo.git
+cd Megacubo
+npm install
+npm run prepare
+npm start
+```
 
-- [Legal Notice](https://edenwareapps.github.io/Megacubo/docs/legal)
+Build desktop packages with the matching platform script:
 
----
+```bash
+npm run build:electron:linux
+npm run build:electron:win
+npm run build:electron:mac
+```
 
-# Community Mode
+See the project [build notes](docs/LOCAL_BUILD_NOTES.md) and [user and developer documentation](https://edenwareapps.github.io/Megacubo/docs/introduction/).
 
-Megacubo includes a community mode where users may discover and share publicly available streams and playlists.
+## Community and support
 
-Users remain responsible for:
-- the playlists they add
-- the streams they access
-- compliance with local laws and broadcaster rights
+- [Report a bug or request a feature](https://github.com/EdenwareApps/Megacubo/issues)
+- [User guides and troubleshooting](https://edenwareapps.github.io/Megacubo/docs/introduction/)
+- [Contact support](mailto:contact@megacubo.tv)
+- [Contributing guide](https://edenwareapps.github.io/Megacubo/docs/contributing/)
 
-Megacubo does not host media content itself.
+## License
 
----
-
-# Available Languages
-
-| Language | Code | Language | Code |
-|---|---|---|---|
-| Arabic | `ar` | Bengali | `bn` |
-| Chinese | `zh` | Dutch | `nl` |
-| English | `en` | French | `fr` |
-| German | `de` | Greek | `el` |
-| Hindi | `hi` | Indonesian | `id` |
-| Italian | `it` | Japanese | `ja` |
-| Polish | `pl` | Portuguese | `pt` |
-| Russian | `ru` | Spanish | `es` |
-| Swahili | `sw` | Turkish | `tr` |
-| Ukrainian | `ua` | Urdu | `ur` |
-| Telugu | `te` | Punjabi | `pa` |
-
-Want to help translating Megacubo?
-
-➡️ https://github.com/EdenwareApps/megacubo/tree/master/www/nodejs-project/lang
-
----
-
-# Star History
-
-<!--
-  Star History chart — uses a sealed_token (encrypted GitHub token) because GitHub
-  restricted the stargazers endpoint. If the chart breaks, regenerate it at
-  https://www.star-history.com/ -> "Show real-time chart on your README.md".
--->
-
-<a href="https://www.star-history.com/?repos=EdenwareApps%2FMegacubo&type=date&legend=top-left">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=EdenwareApps/Megacubo&type=date&theme=dark&legend=top-left&sealed_token=VBDYo6A4xqk1EXwysmDPPB5z9ThZqfFd0zGCaMuXH0jxCZl9aKSjPtQJInWb7ioWrlcZAj4Kkb9Pzq5T9DPLj_UNlanqKrCM1nrbSgEgflaQc-ZE3rdb84aoVrH0I0ele22KL_hClWarl7Nm109UA6SN06VxTXldSdzmIbM3Zx4Jr6TXKMXLgXclx6Eo" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=EdenwareApps/Megacubo&type=date&legend=top-left&sealed_token=VBDYo6A4xqk1EXwysmDPPB5z9ThZqfFd0zGCaMuXH0jxCZl9aKSjPtQJInWb7ioWrlcZAj4Kkb9Pzq5T9DPLj_UNlanqKrCM1nrbSgEgflaQc-ZE3rdb84aoVrH0I0ele22KL_hClWarl7Nm109UA6SN06VxTXldSdzmIbM3Zx4Jr6TXKMXLgXclx6Eo" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=EdenwareApps/Megacubo&type=date&legend=top-left&sealed_token=VBDYo6A4xqk1EXwysmDPPB5z9ThZqfFd0zGCaMuXH0jxCZl9aKSjPtQJInWb7ioWrlcZAj4Kkb9Pzq5T9DPLj_UNlanqKrCM1nrbSgEgflaQc-ZE3rdb84aoVrH0I0ele22KL_hClWarl7Nm109UA6SN06VxTXldSdzmIbM3Zx4Jr6TXKMXLgXclx6Eo" />
- </picture>
-</a>
-
----
-
-# Contributing
-
-Big thanks to everyone who contributed to Megacubo.
-
-<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
-<!-- prettier-ignore-start -->
-<!-- markdownlint-disable -->
-<table>
-  <tbody>
-    <tr>
-      <td align="center" valign="top" width="20%"><a href="https://anasyaseen.com/"><img src="https://avatars.githubusercontent.com/u/72883250?v=4" width="80px;" alt=""/><br /><sub><b>Anas Yaseen</b></sub></a></td>
-      <td align="center" valign="top" width="20%"><a href="https://github.com/tarteAuxPommes"><img src="https://avatars.githubusercontent.com/u/2378786?v=4" width="80px;" alt=""/><br /><sub><b>tarteAuxPommes</b></sub></a></td>
-      <td align="center" valign="top" width="20%"><a href="https://github.com/taksssss"><img src="https://avatars.githubusercontent.com/u/26397391?v=4" width="80px;" alt=""/><br /><sub><b>Tak</b></sub></a></td>
-      <td align="center" valign="top" width="20%"><a href="http://membaco.com/"><img src="https://avatars.githubusercontent.com/u/661617?v=4" width="80px;" alt=""/><br /><sub><b>Memba Co.</b></sub></a></td>
-    </tr>
-  </tbody>
-</table>
-
-<!-- markdownlint-restore -->
-<!-- prettier-ignore-end -->
-
-<!-- ALL-CONTRIBUTORS-LIST:END -->
-
-Please feel free to:
-- open issues
-- submit pull requests
-- improve translations
-- improve documentation
-- contribute channel metadata
-- report bugs
-- suggest features
-
----
-
-# Support
-
-## GitHub Issues
-
-https://github.com/EdenwareApps/Megacubo/issues
-
-## Official Website
-
-https://megacubo.tv
-
-## Email
-
-contact@megacubo.tv
-
----
-
-# Disclaimer
-
-Megacubo is a media player application.
-
-The project does not provide, host or own TV channels or copyrighted streams. Users are responsible for the playlists, streams and content sources they access through the software.
+Megacubo is distributed under the [GNU General Public License v3.0](LICENSE).
