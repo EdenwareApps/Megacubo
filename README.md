@@ -78,3 +78,55 @@ See the project [build notes](docs/LOCAL_BUILD_NOTES.md) and [user and developer
 ## License
 
 Megacubo is distributed under the [GNU General Public License v3.0](LICENSE).
+
+---
+
+# Star History
+
+<!--
+  Star History chart — uses a sealed_token (encrypted GitHub token) because GitHub
+  restricted the stargazers endpoint. If the chart breaks, regenerate it at
+  https://www.star-history.com/ -> "Show real-time chart on your README.md".
+-->
+
+<a href="https://www.star-history.com/?repos=EdenwareApps%2FMegacubo&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=EdenwareApps/Megacubo&type=date&theme=dark&legend=top-left&sealed_token=VBDYo6A4xqk1EXwysmDPPB5z9ThZqfFd0zGCaMuXH0jxCZl9aKSjPtQJInWb7ioWrlcZAj4Kkb9Pzq5T9DPLj_UNlanqKrCM1nrbSgEgflaQc-ZE3rdb84aoVrH0I0ele22KL_hClWarl7Nm109UA6SN06VxTXldSdzmIbM3Zx4Jr6TXKMXLgXclx6Eo" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=EdenwareApps/Megacubo&type=date&legend=top-left&sealed_token=VBDYo6A4xqk1EXwysmDPPB5z9ThZqfFd0zGCaMuXH0jxCZl9aKSjPtQJInWb7ioWrlcZAj4Kkb9Pzq5T9DPLj_UNlanqKrCM1nrbSgEgflaQc-ZE3rdb84aoVrH0I0ele22KL_hClWarl7Nm109UA6SN06VxTXldSdzmIbM3Zx4Jr6TXKMXLgXclx6Eo" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=EdenwareApps/Megacubo&type=date&legend=top-left&sealed_token=VBDYo6A4xqk1EXwysmDPPB5z9ThZqfFd0zGCaMuXH0jxCZl9aKSjPtQJInWb7ioWrlcZAj4Kkb9Pzq5T9DPLj_UNlanqKrCM1nrbSgEgflaQc-ZE3rdb84aoVrH0I0ele22KL_hClWarl7Nm109UA6SN06VxTXldSdzmIbM3Zx4Jr6TXKMXLgXclx6Eo" />
+ </picture>
+</a>
+
+---
+
+# Contributing
+
+Big thanks to everyone who contributed to Megacubo.
+
+<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<!-- prettier-ignore-start -->
+<!-- markdownlint-disable -->
+<table>
+  <tbody>
+    <tr>
+      <td align="center" valign="top" width="20%"><a href="https://anasyaseen.com/"><img src="https://avatars.githubusercontent.com/u/72883250?v=4" width="80px;" alt=""/><br /><sub><b>Anas Yaseen</b></sub></a></td>
+      <td align="center" valign="top" width="20%"><a href="https://github.com/tarteAuxPommes"><img src="https://avatars.githubusercontent.com/u/2378786?v=4" width="80px;" alt=""/><br /><sub><b>tarteAuxPommes</b></sub></a></td>
+      <td align="center" valign="top" width="20%"><a href="https://github.com/taksssss"><img src="https://avatars.githubusercontent.com/u/26397391?v=4" width="80px;" alt=""/><br /><sub><b>Tak</b></sub></a></td>
+      <td align="center" valign="top" width="20%"><a href="http://membaco.com/"><img src="https://avatars.githubusercontent.com/u/661617?v=4" width="80px;" alt=""/><br /><sub><b>Memba Co.</b></sub></a></td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- markdownlint-restore -->
+<!-- prettier-ignore-end -->
+
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
+Please feel free to:
+- open issues
+- submit pull requests
+- improve translations
+- improve documentation
+- contribute channel metadata
+- report bugs
+- suggest features
