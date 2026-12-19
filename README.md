@@ -1,9 +1,5 @@
 # Megacubo — Free IPTV & M3U Player
 
-<!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
-[![All Contributors](https://img.shields.io/badge/all_contributors-5-orange.svg?style=flat-square)](#contributors-)
-<!-- ALL-CONTRIBUTORS-BADGE:END -->
-
 <p align="center">
   <a href="https://megacubo.tv" target="_blank">
     <img src="https://static.megacubo.tv/icon-192.png" width="128" alt="Megacubo logo" />
@@ -12,7 +8,7 @@
 
 <p align="center"><em>Your favorite streams. One powerful player.</em></p>
 
-Megacubo is a free, open-source IPTV and M3U player for Windows, Linux, macOS and Android. Organize playlists, live streams and radio in one place. The project has been developed since 2008 under the GPL-3.0 license. Megacubo does not sell or host channels; you choose the playlists and sources you use.
+Megacubo is a free, open-source IPTV and M3U player for Windows, Linux, macOS and Android, with optional Premium features like recording and casting. Organize playlists, live streams and radio in one place. The project has been developed since 2008 under the GPL-3.0 license.
 
 <p align="center">
   <a href="https://edenware.app/download/megacubo/windows?profile=home"><strong>Download for free</strong></a>
@@ -75,10 +71,6 @@ See the project [build notes](docs/LOCAL_BUILD_NOTES.md) and [user and developer
 - [Contact support](mailto:contact@megacubo.tv)
 - [Contributing guide](https://edenwareapps.github.io/Megacubo/docs/contributing/)
 
-## License
-
-Megacubo is distributed under the [GNU General Public License v3.0](LICENSE).
-
 ---
 
 # Star History
@@ -99,34 +91,16 @@ Megacubo is distributed under the [GNU General Public License v3.0](LICENSE).
 
 ---
 
-# Contributing
+## Support the Project ☕❤️
 
-Big thanks to everyone who contributed to Megacubo.
+Megacubo is an independent, [open-source project maintained](LICENSE) by a single developer **since 2008**. No large corporations, no intrusive ads, and no trackers — just a free player built with passion. 
 
-<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
-<!-- prettier-ignore-start -->
-<!-- markdownlint-disable -->
-<table>
-  <tbody>
-    <tr>
-      <td align="center" valign="top" width="20%"><a href="https://anasyaseen.com/"><img src="https://avatars.githubusercontent.com/u/72883250?v=4" width="80px;" alt=""/><br /><sub><b>Anas Yaseen</b></sub></a></td>
-      <td align="center" valign="top" width="20%"><a href="https://github.com/tarteAuxPommes"><img src="https://avatars.githubusercontent.com/u/2378786?v=4" width="80px;" alt=""/><br /><sub><b>tarteAuxPommes</b></sub></a></td>
-      <td align="center" valign="top" width="20%"><a href="https://github.com/taksssss"><img src="https://avatars.githubusercontent.com/u/26397391?v=4" width="80px;" alt=""/><br /><sub><b>Tak</b></sub></a></td>
-      <td align="center" valign="top" width="20%"><a href="http://membaco.com/"><img src="https://avatars.githubusercontent.com/u/661617?v=4" width="80px;" alt=""/><br /><sub><b>Memba Co.</b></sub></a></td>
-    </tr>
-  </tbody>
-</table>
+If Megacubo is useful in your daily routine, please consider supporting its development:
 
-<!-- markdownlint-restore -->
-<!-- prettier-ignore-end -->
+<p align="center">
+  <a href="https://github.com/sponsors/EdenwareApps">
+    <img src="https://img.shields.io/badge/Sponsor-EdenwareApps-ea4aaa?style=for-the-badge&logo=github-sponsors" alt="Sponsor Megacubo" />
+  </a>
+</p>
 
-<!-- ALL-CONTRIBUTORS-LIST:END -->
-
-Please feel free to:
-- open issues
-- submit pull requests
-- improve translations
-- improve documentation
-- contribute channel metadata
-- report bugs
-- suggest features
+Your support helps cover server and infrastructure costs, keeping the project alive and independent for everyone.
