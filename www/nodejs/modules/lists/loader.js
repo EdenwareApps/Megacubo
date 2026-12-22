@@ -16,6 +16,8 @@ import { randomUUID } from 'node:crypto'
 import { resolveListDatabaseKey } from "./tools.js";
 import { touchListMetaFile } from "./list-meta.js";
 
+const COMMUNITY_STARTUP_DEADLINE_MS = 45000;
+
 class ListsLoader extends EventEmitter {
     constructor(master, opts = {}) {
         super();
@@ -46,11 +48,13 @@ class ListsLoader extends EventEmitter {
         this.publicListsActive = config.get('public-lists');
         this.communityListsAmount = master.communityListsAmount;
         this.notifiedCommunityIdle = false;
+        this.communityStartupDeadline = null;
         // Cache for relevantKeywords to avoid recalculating repeatedly
         this.cachedKeywords = null;
         this.keywordsCacheExpiry = 0;
         this.setupListeners();
         this.enqueue(this.myLists, 1);
+        this.armCommunityStartupDeadline();
         this.process().catch(err => console.error('Error processing lists', err));
         this.setupRecommendationsListeners();
     }
@@ -68,6 +72,7 @@ class ListsLoader extends EventEmitter {
         });
         this.master.on('satisfied', () => this.adjustConcurrency(1));
         this.master.on('unsatisfied', () => this.adjustConcurrency(this.defaultParsingConcurrency));
+        this.master.on('satisfied', () => this.clearCommunityStartupDeadline());
     }
 
     getNextFileToParse() {
@@ -184,6 +189,64 @@ class ListsLoader extends EventEmitter {
         this.process();
     }
 
+    armCommunityStartupDeadline() {
+        this.clearCommunityStartupDeadline();
+        const needsCommunity = Math.max(this.communityListsAmount - this.myLists.length, 0) > 0;
+        const needsPublic = Boolean(this.publicListsActive);
+        if ((!needsCommunity && !needsPublic) || this.master.satisfied || global.isExiting) return;
+        this.communityStartupDeadline = setTimeout(() => {
+            this.communityStartupDeadline = null;
+            if (this.master.satisfied || global.isExiting) return;
+            const knownLists = this.master.discovery.knownLists || [];
+            const communitySources = knownLists.filter(list => list.type === 'community');
+            const publicSources = knownLists.filter(list => list.type === 'public');
+            const loadedCommunityCount = this.master.loadedListsCount('community');
+            const loadedPublicCount = this.master.loadedListsCount('public');
+            const loadedOwnCount = this.master.loadedListsCount('own');
+            console.warn('[lists.loader] source startup deadline reached', {
+                timeoutMs: COMMUNITY_STARTUP_DEADLINE_MS,
+                loadedCommunityLists: loadedCommunityCount,
+                discoveredCommunitySources: communitySources.length,
+                loadedPublicLists: loadedPublicCount,
+                discoveredPublicSources: publicSources.length,
+                pending: this.getQueueStats()
+            });
+
+            if (needsCommunity && loadedCommunityCount === 0 && !this.notifiedCommunityIdle) {
+                // No usable community result is a failed search, not successful
+                // partial startup. Reuse the existing prompt with Retry.
+                this.notifiedCommunityIdle = true;
+                this.emit('community-idle', {
+                    urls: communitySources.map(list => list.url),
+                    cached: [],
+                    missingMeta: 0,
+                    listsCount: communitySources.length,
+                    timedOut: true,
+                    timestamp: Date.now()
+                });
+            } else if (!needsCommunity && needsPublic && loadedOwnCount === 0 && loadedPublicCount === 0 && !this.notifiedPublicIdle) {
+                this.notifiedPublicIdle = true;
+                this.emit('public-idle', {
+                    urls: publicSources.map(list => list.url),
+                    cached: [],
+                    missingMeta: 0,
+                    listsCount: publicSources.length,
+                    timedOut: true,
+                    timestamp: Date.now()
+                });
+            }
+            this.master.sourceStartupTimedOut = true;
+            this.master.updaterFinished(true);
+            this.master.updateState();
+        }, COMMUNITY_STARTUP_DEADLINE_MS);
+        this.communityStartupDeadline.unref?.();
+    }
+
+    clearCommunityStartupDeadline() {
+        if (this.communityStartupDeadline) clearTimeout(this.communityStartupDeadline);
+        this.communityStartupDeadline = null;
+    }
+
     /** Queue stats for debugging: download/parse waiting + in-progress */
     getQueueStats() {
         return {
@@ -208,6 +271,8 @@ class ListsLoader extends EventEmitter {
         if (this.communityListsAmount !== newCommunityAmount || this.publicListsActive !== newPublicLists) {
             this.master.processedLists.clear();
             this.communityListsAmount = newCommunityAmount;
+            this.master.sourceStartupTimedOut = false;
+            this.armCommunityStartupDeadline();
             this.publicListsActive = newPublicLists;
             this.reset();
             if (!newCommunityAmount) this.cancelProcesses('community');

@@ -211,7 +211,7 @@
    "GET_LIST": "الحصول على قائمة",
    "GET_LIST_EXTERNAL": "احصل على قائمة مع مزود IPTV",
    "GET_LIST_EXTERNAL_INFO": "يتم إعادة توجيهك إلى مزود IPTV خارجي.",
-   "GET_PREMIUM_FOR_FREE": "احصل على وضع المتميز مجاناً",
+   "GET_PREMIUM_FOR_FREE": "احصل عليه مجاناً",
    "GOING_NEXT": "ذاهب إلى القادم...",
    "GOING_NEXT_SECS_X": "الذهاب إلى التالي خلال {0} ثانية...",
    "GOING_PREVIOUS": "الذهاب إلى السابق...",
@@ -615,5 +615,11 @@
    "AUTOSTART_TITLE": "إبقاء Megacubo في متناول اليد",
    "AUTOSTART_MESSAGE": "قم بتشغيل Megacubo عند بدء تشغيل جهاز الكمبيوتر الخاص بك. سيتم فتح التطبيق في المشغل العائم عند تمكينه.",
    "AUTOSTART_ENABLE": "تفعيل بدء التشغيل التلقائي",
-   "AUTOSTART_SKIP": "ليس الآن"
+   "AUTOSTART_SKIP": "ليس الآن",
+   "PREMIUM_FEATURE_ATTEMPT_RECORDING": "افتح التسجيل وغير ذلك الكثير مع Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_CASTING": "افتح البث على جهاز التلفزيون الخاص بك وغير ذلك الكثير مع Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_SCHEDULING": "افتح جداول التسجيل وغير ذلك الكثير مع Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_KEY_MAPPING": "افتح خرائط المفاتيح وغير ذلك الكثير مع Premium.",
+   "TELEMETRY_ANONYMOUS_STATS": "مشاركة إحصائيات الاستخدام المجهولة",
+   "TELEMETRY_ANONYMOUS_STATS_HINT": "إحصائيات مجمعة ومجهولة فقط - لا يوجد حساب أو مفتاح ترخيص أو قوائم قنوات. يمكنك إيقاف هذا في أي وقت."
 }

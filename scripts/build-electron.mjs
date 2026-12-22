@@ -26,7 +26,7 @@ if (targetPlatform === 'linux') {
 
 // 1. Prepare clean-app folder
 console.log('🧹 Preparing clean-app folder...');
-rmSync(join(rootDir, 'temp'), { recursive: true, force: true });
+rmSync(join(rootDir, 'temp', 'clean-app'), { recursive: true, force: true });
 mkdirSync(join(rootDir, 'temp', 'clean-app'), { recursive: true });
 mkdirSync(join(rootDir, 'temp', 'clean-app', 'dist'), { recursive: true });
 
@@ -56,7 +56,7 @@ dataDirs.forEach(dir => {
   const src = join(rootDir, 'www', 'nodejs', 'dist', dir);
   const dest = join(rootDir, 'temp', 'clean-app', 'dist', dir);
   try {
-    execSync(`cp -r "${src}" "${dest}"`, { stdio: 'pipe' });
+    cpSync(src, dest, { recursive: true });
     console.log(`  ✓ dist/${dir}`);
   } catch (e) {
     console.warn(`  ⚠ ${dir} not found`);
@@ -72,7 +72,7 @@ const hasPremium = existsSync(sourcePremiumPath);
 
 if (hasPremium) {
   try {
-    execSync(`cp -r "${join(rootDir, 'www', 'nodejs', 'dist', 'node_modules')}" "${join(rootDir, 'temp', 'clean-app', 'dist')}"`, { stdio: 'pipe' });
+    cpSync(join(rootDir, 'www', 'nodejs', 'dist', 'node_modules'), join(rootDir, 'temp', 'clean-app', 'dist', 'node_modules'), { recursive: true });
     console.log(`  ✓ dist/node_modules`);
   } catch (e) {
     console.warn(`  ⚠ node_modules not found`);
@@ -103,7 +103,7 @@ sourceDirs.forEach(dir => {
   const src = join(rootDir, 'www', 'nodejs', dir);
   const dest = join(rootDir, 'temp', 'clean-app', dir);
   try {
-    execSync(`cp -r "${src}" "${dest}"`, { stdio: 'pipe' });
+    cpSync(src, dest, { recursive: true });
     console.log(`  ✓ ${dir}/`);
   } catch (e) {
     console.warn(`  ⚠ ${dir} not found`);
@@ -114,7 +114,7 @@ sourceDirs.forEach(dir => {
 console.log('📄 Creating package.json for the app...');
 const appPackageJson = {
   name: 'megacubo-app',
-  version: '17.6.2',
+  version: JSON.parse(readFileSync(join(rootDir, 'package.json'), 'utf8')).version,
   main: 'dist/main.js',
   icon: '../www/icon.png',
   dependencies: {}
@@ -251,7 +251,7 @@ if (!existsSync(bytenodePath)) {
   console.warn('  ⚠ Bytenode not found in app dist, copying...');
   const sourceBytenode = join(rootDir, 'node_modules', 'bytenode');
   if (existsSync(sourceBytenode)) {
-    execSync(`cp -r "${sourceBytenode}" "${bytenodePath}"`, { stdio: 'pipe' });
+    cpSync(sourceBytenode, bytenodePath, { recursive: true });
     console.log('  ✓ Bytenode copied to app');
   } else {
     console.error('  ❌ Bytenode not found in source!');
@@ -756,7 +756,7 @@ try {
 
 // 11. Clean temp folder
 console.log('🧹 Cleaning temporary files...');
-rmSync(join(rootDir, 'temp'), { recursive: true, force: true });
+rmSync(join(rootDir, 'temp', 'clean-app'), { recursive: true, force: true });
 
 console.log('✅ Optimized build finished (NO ASAR)!');
 console.log('📊 Check installer size in dist/');

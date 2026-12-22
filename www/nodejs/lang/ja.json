@@ -211,7 +211,7 @@
    "GET_LIST": "リストを取得します",
    "GET_LIST_EXTERNAL": "IPTVプロバイダーからリストを入手",
    "GET_LIST_EXTERNAL_INFO": "外部のIPTVプロバイダーのサイトに移動します。",
-   "GET_PREMIUM_FOR_FREE": "プレミアムを無料で入手してください",
+   "GET_PREMIUM_FOR_FREE": "無料で入手",
    "GOING_NEXT": "次の項目に移動中…",
    "GOING_NEXT_SECS_X": "{0}秒後に次の項目へ移動します…",
    "GOING_PREVIOUS": "前の項目に移動中…",
@@ -615,5 +615,11 @@
    "AUTOSTART_TITLE": "Megacuboをすぐに使えるようにする",
    "AUTOSTART_MESSAGE": "パソコンの起動時にMegacuboを自動で開きます。有効にすると、アプリはフローティングプレーヤーで開きます。",
    "AUTOSTART_ENABLE": "自動起動を有効にする",
-   "AUTOSTART_SKIP": "今はしない"
+   "AUTOSTART_SKIP": "今はしない",
+   "PREMIUM_FEATURE_ATTEMPT_RECORDING": "Premium を使用すると、録音などのロックを解除できます。",
+   "PREMIUM_FEATURE_ATTEMPT_CASTING": "Premium を使用すると、テレビへのキャストなどの機能を利用できるようになります。",
+   "PREMIUM_FEATURE_ATTEMPT_SCHEDULING": "Premium を使用すると、録画スケジュールなどのロックを解除できます。",
+   "PREMIUM_FEATURE_ATTEMPT_KEY_MAPPING": "Premium を使用すると、キー マッピングなどのロックを解除できます。",
+   "TELEMETRY_ANONYMOUS_STATS": "匿名の使用状況統計を共有する",
+   "TELEMETRY_ANONYMOUS_STATS_HINT": "集計された匿名の統計のみ。アカウント、ライセンス キー、チャンネル リストは含まれません。これはいつでもオフにできます。"
 }

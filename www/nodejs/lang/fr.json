@@ -219,7 +219,7 @@
    "GET_LIST": "Obtenir une liste",
    "GET_LIST_EXTERNAL": "Obtenez une liste avec un fournisseur IPTV",
    "GET_LIST_EXTERNAL_INFO": "Vous êtes redirigé vers un fournisseur IPTV externe.",
-   "GET_PREMIUM_FOR_FREE": "Obtenez Premium gratuitement",
+   "GET_PREMIUM_FOR_FREE": "Obtenir gratuitement",
    "GOING_NEXT": "Aller au prochain...",
    "GOING_NEXT_SECS_X": "Aller au suivant en {0} secondes...",
    "GOING_PREVIOUS": "Aller au précédent...",
@@ -615,5 +615,11 @@
    "AUTOSTART_TITLE": "Gardez Megacubo à portée de main",
    "AUTOSTART_MESSAGE": "Démarrez Megacubo au démarrage de votre ordinateur. L'application s'ouvrira dans le lecteur flottant lorsqu'elle sera activée.",
    "AUTOSTART_ENABLE": "Activer le démarrage automatique",
-   "AUTOSTART_SKIP": "Pas maintenant"
+   "AUTOSTART_SKIP": "Pas maintenant",
+   "PREMIUM_FEATURE_ATTEMPT_RECORDING": "Débloquez l'enregistrement et bien plus encore avec Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_CASTING": "Débloquez le casting sur votre téléviseur et bien plus encore avec Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_SCHEDULING": "Débloquez des programmes d'enregistrement et bien plus encore avec Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_KEY_MAPPING": "Débloquez le mappage des touches et bien plus encore avec Premium.",
+   "TELEMETRY_ANONYMOUS_STATS": "Partager des statistiques d'utilisation anonymes",
+   "TELEMETRY_ANONYMOUS_STATS_HINT": "Statistiques agrégées et anonymes uniquement – ​​pas de compte, de clé de licence ou de liste de chaînes. Vous pouvez désactiver cette option à tout moment."
 }

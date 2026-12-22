@@ -8,6 +8,8 @@ import renderer from '../bridge/bridge.js'
 import ready from '../ready/ready.js'
 import { affiliateNameKeys, normalizeChannelName, translateCategoryName } from '../utils/utils.js'
 
+const CHANNEL_GENERATION_TIMEOUT_MS = 30000;
+
 export class ChannelsList extends EventEmitter {
     constructor(countries, options = {}) {
         super();
@@ -159,7 +161,19 @@ export class ChannelsList extends EventEmitter {
         // Generate channels with error handling
         let generated;
         try {
-            generated = await generate(opts);
+            const generateStartedAt = Date.now()
+            let generationTimer;
+            try {
+                generated = await Promise.race([
+                    generate(opts),
+                    new Promise((_, reject) => {
+                        generationTimer = setTimeout(() => reject(new Error(`Channel generation timed out after ${CHANNEL_GENERATION_TIMEOUT_MS}ms`)), CHANNEL_GENERATION_TIMEOUT_MS);
+                        generationTimer.unref?.();
+                    })
+                ]);
+            } finally {
+                clearTimeout(generationTimer);
+            }
             if (!Array.isArray(generated)) {
                 console.warn('generate() did not return an array:', generated);
                 generated = [];

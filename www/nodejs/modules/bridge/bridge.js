@@ -356,7 +356,10 @@ class Bridge extends BridgeUtils {
     }
 }
 
-if (!Array.isArray(global.bridgeInstanceCallbacks)) {
+if (typeof global.bridgeInstanceReady !== 'boolean') {
+    global.bridgeInstanceReady = false
+}
+if (!global.bridgeInstanceReady && !Array.isArray(global.bridgeInstanceCallbacks)) {
     global.bridgeInstanceCallbacks = []
 }
 
@@ -370,7 +373,7 @@ class BridgeController {
         }
     }
     ready(f, done) {
-        const isReady = !Array.isArray(global.bridgeInstanceCallbacks)
+        const isReady = global.bridgeInstanceReady
         if (typeof (f) == 'function') {
             if (isReady) {
                 f()
@@ -388,7 +391,8 @@ class BridgeController {
             })
         }
         if (!isReady && done === true) {
-            const cbs = global.bridgeInstanceCallbacks
+            const cbs = Array.isArray(global.bridgeInstanceCallbacks) ? global.bridgeInstanceCallbacks : []
+            global.bridgeInstanceReady = true
             global.bridgeInstanceCallbacks = null
             cbs.map(f => {
                 try {

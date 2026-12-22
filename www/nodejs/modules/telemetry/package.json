@@ -1,0 +1,6 @@
+{
+    "name": "telemetry",
+    "type": "module",
+    "exports": "./telemetry.js",
+    "version": "0.0.1"
+}

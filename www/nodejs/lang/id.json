@@ -211,7 +211,7 @@
    "GET_LIST": "Dapatkan daftar",
    "GET_LIST_EXTERNAL": "Dapatkan daftar dengan penyedia IPTV",
    "GET_LIST_EXTERNAL_INFO": "Anda dialihkan ke penyedia IPTV eksternal.",
-   "GET_PREMIUM_FOR_FREE": "Dapatkan premi secara gratis",
+   "GET_PREMIUM_FOR_FREE": "Dapatkan gratis",
    "GOING_NEXT": "Pergi ke yang berikutnya...",
    "GOING_NEXT_SECS_X": "Pergi ke yang berikutnya dalam {0} detik...",
    "GOING_PREVIOUS": "Pergi ke sebelumnya...",
@@ -615,5 +615,11 @@
    "AUTOSTART_TITLE": "Jaga agar Megacubo tetap dekat",
    "AUTOSTART_MESSAGE": "Mulai Megacubo saat komputer Anda mulai. Aplikasi akan terbuka di pemutar mengambang saat diaktifkan.",
    "AUTOSTART_ENABLE": "Aktifkan startup otomatis",
-   "AUTOSTART_SKIP": "Tidak sekarang"
+   "AUTOSTART_SKIP": "Tidak sekarang",
+   "PREMIUM_FEATURE_ATTEMPT_RECORDING": "Buka kunci rekaman dan banyak lagi dengan Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_CASTING": "Buka kunci transmisi ke TV Anda dan banyak lagi dengan Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_SCHEDULING": "Buka kunci jadwal rekaman dan banyak lagi dengan Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_KEY_MAPPING": "Buka kunci pemetaan kunci dan banyak lagi dengan Premium.",
+   "TELEMETRY_ANONYMOUS_STATS": "Bagikan statistik penggunaan anonim",
+   "TELEMETRY_ANONYMOUS_STATS_HINT": "Hanya statistik gabungan dan anonim — tanpa akun, kunci lisensi, atau daftar saluran. Anda dapat menonaktifkannya kapan saja."
 }

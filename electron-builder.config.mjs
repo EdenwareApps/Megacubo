@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync, unlinkSync, existsSync, renameSync } from 'fs';
+import { readFileSync, writeFileSync, unlinkSync, existsSync, renameSync, statSync } from 'fs';
 import { fileURLToPath } from 'url';
 import { dirname, join } from 'path';
 import { execSync } from 'child_process';
@@ -202,8 +202,8 @@ export default {
           env: { ...process.env, ELECTRON_RUN_AS_NODE: '1' }
         });
 
-        // Verify compilation succeeded
-        if (existsSync(premiumJscPath)) {
+        // Verify compilation succeeded and produced non-empty bytecode
+        if (existsSync(premiumJscPath) && statSync(premiumJscPath).size > 0) {
           // Remove the original JavaScript file
           unlinkSync(premiumJsPath);
           console.log('  ✅ Premium bytecode protection applied successfully');
@@ -213,12 +213,14 @@ export default {
         }
 
       } catch (error) {
-        console.error('  ❌ ERROR: Failed to compile premium.jsc with Electron:', error.message);
-        console.error('  📝 This build will continue but premium code is not protected!');
-        // Don't fail the build, just warn - premium still works without protection
+        // Fail closed: never ship Premium source in clear text.
+        throw new Error('Failed to compile premium.jsc with Electron: ' + error.message);
       }
     } else {
-      console.log('  ⚠️ premium.js not found - skipping bytecode compilation');
+      throw new Error('premium.js not found in app output; refusing to build without Premium bytecode');
+    }
+    if (existsSync(premiumJsPath) || existsSync(premiumJsPath + '.map')) {
+      throw new Error('Premium source or sourcemap remains in app output; refusing to build');
     }
 
     // Fix AppImage sandbox issues on Linux by creating a wrapper script

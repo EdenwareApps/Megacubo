@@ -211,7 +211,7 @@
    "GET_LIST": "Pata orodha",
    "GET_LIST_EXTERNAL": "Pata orodha na mtoaji wa IPTV",
    "GET_LIST_EXTERNAL_INFO": "Unaelekezwa kwa mtoaji wa nje wa IPTV.",
-   "GET_PREMIUM_FOR_FREE": "Pata malipo ya bure",
+   "GET_PREMIUM_FOR_FREE": "Pata bila malipo",
    "GOING_NEXT": "Kwenda kwa ijayo...",
    "GOING_NEXT_SECS_X": "Kwenda kwa ijayo katika sekunde {0}...",
    "GOING_PREVIOUS": "Kwenda mapema...",
@@ -615,5 +615,11 @@
    "AUTOSTART_TITLE": "Weka Megacubo karibu",
    "AUTOSTART_MESSAGE": "Anzisha Megacubo kompyuta yako inapoanza. Programu itafunguliwa katika kichezaji kinachoelea ikiwashwa.",
    "AUTOSTART_ENABLE": "Washa uanzishaji kiotomatiki",
-   "AUTOSTART_SKIP": "Si sasa"
+   "AUTOSTART_SKIP": "Si sasa",
+   "PREMIUM_FEATURE_ATTEMPT_RECORDING": "Fungua rekodi na mengi zaidi ukitumia Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_CASTING": "Fungua utumaji kwenye TV yako na mengine mengi ukitumia Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_SCHEDULING": "Fungua ratiba za kurekodi na mengine mengi ukitumia Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_KEY_MAPPING": "Fungua ramani muhimu na mengine mengi ukitumia Premium.",
+   "TELEMETRY_ANONYMOUS_STATS": "Shiriki takwimu za matumizi bila majina",
+   "TELEMETRY_ANONYMOUS_STATS_HINT": "Takwimu zilizojumlishwa, zisizojulikana pekee - hakuna akaunti, ufunguo wa leseni au orodha za vituo. Unaweza kuzima hii wakati wowote."
 }

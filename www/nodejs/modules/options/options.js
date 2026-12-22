@@ -1244,6 +1244,17 @@ class Options extends OptionsExportImport {
         const { parentalControl } = lists;
         let secOpt = parentalControl.entry();
         let opts = [
+            {
+                name: lang.TELEMETRY_ANONYMOUS_STATS,
+                details: lang.TELEMETRY_ANONYMOUS_STATS_HINT,
+                fa: 'fas fa-chart-bar',
+                type: 'check',
+                action: (e, checked) => {
+                    config.set('telemetry-opt-out', !checked);
+                    if (!checked) global.telemetry?.clear?.();
+                },
+                checked: () => !config.get('telemetry-opt-out')
+            },
             { name: lang.BEHAVIOUR, type: 'group', fa: 'fas fa-window-restore', renderer: async () => {
                     let opts = [
                         {

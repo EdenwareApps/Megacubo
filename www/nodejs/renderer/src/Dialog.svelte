@@ -493,7 +493,16 @@
     }
 
     onMount(() => {
-        main.on('wizard-pending', pending => document.body.classList.toggle('wizard-pending', !!pending))
+        main.on('wizard-pending', pending => {
+            const isPending = !!pending;
+            document.body.classList.toggle('wizard-pending', isPending);
+            if (!isPending) {
+                if (currentDialogId === 'wizard-loading') {
+                    console.warn('[Dialog] Closing stale wizard-loading dialog after setup completed');
+                }
+                end(false, 'wizard-loading', true);
+            }
+        });
         main.on("info", (a, b, c) => info(a, b, null, c));
         main.on("dialog", (entries, callbackId, defaultIndex, mandatoryParam, dialogId) => {
             dialog(entries, callbackId, defaultIndex, mandatoryParam, dialogId)
@@ -1136,6 +1145,10 @@
         height: auto;
         line-height: 150%;
     }
+    div.dialog-template-option-detailed-details .premium-original-price {
+        margin-right: 0.35em;
+        opacity: 0.75;
+    }
     .dialog-template-text.selected-parent i,
     .dialog-template-text.selected-parent input,
     .dialog-template-textarea.selected-parent i,
@@ -1707,6 +1720,12 @@
         letter-spacing: 0.01em;
         background: linear-gradient(135deg, #fde68a 0%, #f5c451 100%);
         box-shadow: 0 0.6vmin 1.6vmin rgba(245, 196, 81, 0.28);
+    }
+    div#dialog .dialog-premium-badge .premium-original-price,
+    div#dialog .dialog-template-option-detailed-details .premium-original-price {
+        text-decoration: line-through !important;
+        text-decoration-thickness: 0.1em !important;
+        opacity: 0.78;
     }
     div#dialog .dialog-wrap.dialog-premium .dialog-template-message {
         position: relative;

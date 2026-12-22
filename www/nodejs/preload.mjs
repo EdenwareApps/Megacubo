@@ -257,6 +257,11 @@ class WindowProxy extends EventEmitter {
     }
 }
 const windowProxy = new WindowProxy();
+if (process.versions.electron) {
+    ipcRenderer.on('megacubo-diagnostic-probe', (_, id) => {
+        ipcRenderer.send('megacubo-diagnostic-pong', id);
+    });
+}
 const externalPlayer = new ExternalPlayer();
 const ffmpeg = new FFmpeg();
 const tray = new TrayProxy();

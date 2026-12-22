@@ -211,7 +211,7 @@
    "GET_LIST": "ਇੱਕ ਸੂਚੀ ਪ੍ਰਾਪਤ ਕਰੋ",
    "GET_LIST_EXTERNAL": "IPTV ਸੇਵਾ ਪ੍ਰਦਾਤਾ ਤੋਂ ਸੂਚੀ ਲਵੋ",
    "GET_LIST_EXTERNAL_INFO": "ਤੁਹਾਨੂੰ ਬਾਹਰੀ IPTV ਪ੍ਰਦਾਤਾ ਤੱਕ ਭੇਜਿਆ ਜਾ ਰਿਹਾ ਹੈ.",
-   "GET_PREMIUM_FOR_FREE": "ਮੁਫ਼ਤ ਲਈ ਪ੍ਰੀਮੀਅਮ ਪ੍ਰਾਪਤ ਕਰੋ",
+   "GET_PREMIUM_FOR_FREE": "ਮੁਫ਼ਤ ਪ੍ਰਾਪਤ ਕਰੋ",
    "GOING_NEXT": "ਅਗਲੀ ਆਈਟਮ ਵੱਲ ਜਾ ਰਿਹਾ ਹੈ…",
    "GOING_NEXT_SECS_X": "{0} ਸਕਿੰਟਾਂ ਵਿੱਚ ਅਗਲੀ ਆਈਟਮ ਖੁੱਲ੍ਹੇਗੀ…",
    "GOING_PREVIOUS": "ਪਿਛਲੀ ਆਈਟਮ ਵੱਲ ਜਾ ਰਿਹਾ ਹੈ…",
@@ -615,5 +615,11 @@
    "AUTOSTART_TITLE": "Megacubo ਹਮੇਸ਼ਾ ਤਿਆਰ ਰੱਖੋ",
    "AUTOSTART_MESSAGE": "ਕੰਪਿਊਟਰ ਚਾਲੂ ਹੋਣ 'ਤੇ Megacubo ਆਪਣੇ ਆਪ ਸ਼ੁਰੂ ਕਰੋ। ਇਹ ਵਿਕਲਪ ਚਾਲੂ ਹੋਣ 'ਤੇ ਐਪ ਫਲੋਟਿੰਗ ਪਲੇਅਰ ਵਿੱਚ ਖੁੱਲ੍ਹੇਗੀ।",
    "AUTOSTART_ENABLE": "ਆਪਣੇ ਆਪ ਸ਼ੁਰੂ ਕਰਨਾ ਚਾਲੂ ਕਰੋ",
-   "AUTOSTART_SKIP": "ਹਾਲੇ ਨਹੀਂ"
+   "AUTOSTART_SKIP": "ਹਾਲੇ ਨਹੀਂ",
+   "PREMIUM_FEATURE_ATTEMPT_RECORDING": "ਪ੍ਰੀਮੀਅਮ ਨਾਲ ਰਿਕਾਰਡਿੰਗ ਨੂੰ ਅਨਲੌਕ ਕਰੋ ਅਤੇ ਹੋਰ ਬਹੁਤ ਕੁਝ।",
+   "PREMIUM_FEATURE_ATTEMPT_CASTING": "Premium ਨਾਲ ਆਪਣੇ ਟੀਵੀ 'ਤੇ ਕਾਸਟਿੰਗ ਅਤੇ ਹੋਰ ਬਹੁਤ ਕੁਝ ਨੂੰ ਅਨਲੌਕ ਕਰੋ।",
+   "PREMIUM_FEATURE_ATTEMPT_SCHEDULING": "ਪ੍ਰੀਮੀਅਮ ਨਾਲ ਰਿਕਾਰਡਿੰਗ ਸਮਾਂ-ਸਾਰਣੀਆਂ ਨੂੰ ਅਨਲੌਕ ਕਰੋ ਅਤੇ ਹੋਰ ਬਹੁਤ ਕੁਝ।",
+   "PREMIUM_FEATURE_ATTEMPT_KEY_MAPPING": "ਪ੍ਰੀਮੀਅਮ ਨਾਲ ਕੁੰਜੀ ਮੈਪਿੰਗ ਅਤੇ ਹੋਰ ਬਹੁਤ ਕੁਝ ਨੂੰ ਅਨਲੌਕ ਕਰੋ।",
+   "TELEMETRY_ANONYMOUS_STATS": "ਅਗਿਆਤ ਵਰਤੋਂ ਦੇ ਅੰਕੜੇ ਸਾਂਝੇ ਕਰੋ",
+   "TELEMETRY_ANONYMOUS_STATS_HINT": "ਏਕੀਕ੍ਰਿਤ, ਸਿਰਫ਼ ਅਗਿਆਤ ਅੰਕੜੇ — ਕੋਈ ਖਾਤਾ, ਲਾਇਸੈਂਸ ਕੁੰਜੀ ਜਾਂ ਚੈਨਲ ਸੂਚੀਆਂ ਨਹੀਂ। ਤੁਸੀਂ ਇਸਨੂੰ ਕਿਸੇ ਵੀ ਸਮੇਂ ਬੰਦ ਕਰ ਸਕਦੇ ਹੋ।"
 }

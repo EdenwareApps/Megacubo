@@ -211,7 +211,7 @@
    "GET_LIST": "एक सूची प्राप्त करें",
    "GET_LIST_EXTERNAL": "IPTV प्रदाता से सूची लें",
    "GET_LIST_EXTERNAL_INFO": "आपको एक बाहरी IPTV प्रदाता के पास भेजा जा रहा है।",
-   "GET_PREMIUM_FOR_FREE": "मुफ्त में प्रीमियम प्राप्त करें",
+   "GET_PREMIUM_FOR_FREE": "मुफ्त में प्राप्त करें",
    "GOING_NEXT": "अगले पर जा रहा है…",
    "GOING_NEXT_SECS_X": "{0} सेकंड में अगले पर जा रहा है…",
    "GOING_PREVIOUS": "पिछले पर जा रहा है…",
@@ -615,5 +615,11 @@
    "AUTOSTART_TITLE": "Megacubo को हमेशा तैयार रखें",
    "AUTOSTART_MESSAGE": "कंप्यूटर चालू होने पर Megacubo अपने आप शुरू करें। यह विकल्प चालू होने पर ऐप फ़्लोटिंग प्लेयर में खुलेगा।",
    "AUTOSTART_ENABLE": "अपने आप शुरू करना चालू करें",
-   "AUTOSTART_SKIP": "अभी नहीं"
+   "AUTOSTART_SKIP": "अभी नहीं",
+   "PREMIUM_FEATURE_ATTEMPT_RECORDING": "प्रीमियम के साथ रिकॉर्डिंग अनलॉक करें और भी बहुत कुछ।",
+   "PREMIUM_FEATURE_ATTEMPT_CASTING": "प्रीमियम के साथ अपने टीवी पर कास्टिंग अनलॉक करें और भी बहुत कुछ।",
+   "PREMIUM_FEATURE_ATTEMPT_SCHEDULING": "प्रीमियम के साथ रिकॉर्डिंग शेड्यूल और बहुत कुछ अनलॉक करें।",
+   "PREMIUM_FEATURE_ATTEMPT_KEY_MAPPING": "प्रीमियम के साथ कुंजी मैपिंग और बहुत कुछ अनलॉक करें।",
+   "TELEMETRY_ANONYMOUS_STATS": "अनाम उपयोग आँकड़े साझा करें",
+   "TELEMETRY_ANONYMOUS_STATS_HINT": "केवल एकत्रित, अनाम आँकड़े - कोई खाता, लाइसेंस कुंजी या चैनल सूची नहीं। आप इसे कभी भी बंद कर सकते हैं."
 }

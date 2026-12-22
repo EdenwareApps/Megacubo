@@ -165,20 +165,82 @@ class Language extends EventEmitter {
         }).flat().unique();
     }
     async getActiveCountries(limit=8) {
-        await this.ready()
-        let actives = config.get('countries')
-        if (!Array.isArray(actives) || !actives.length) {
-            let languages = this.countries.getCountryLanguages(this.countryCode)
-            actives = await this.getCountries(languages)
+        try {
+            const countries = await this.resolveActiveCountries(limit)
+            return Array.isArray(countries) && countries.length ? countries : ['us']
+        } catch (err) {
+            console.error('[lang] active country resolution failed; using fallback country:', err)
+            return ['us']
         }
-        actives = this.countries.getNearestPopulous(this.countryCode, actives.filter(c => c != this.countryCode), (limit - 1) || 999)
-        // repeated codes would duplicate channels and country entries downstream
-        const seen = new Set()
-        return [this.countryCode, ...actives].map(c => String(c || '').toLowerCase()).filter(code => {
-            if (!code || seen.has(code)) return false
-            seen.add(code)
-            return true
-        })
+    }
+    async resolveActiveCountries(limit=8) {
+        const countryExists = code => {
+            try {
+                return typeof code === 'string' && this.countries.countryCodeExists(code)
+            } catch (err) {
+                return false
+            }
+        }
+        const normalize = value => {
+            if (typeof value !== 'string') return ''
+            const code = value.trim().toLowerCase()
+            return /^[a-z]{2}$/.test(code) && countryExists(code) ? code : ''
+        }
+
+        let requestedLimit = typeof limit === 'number' ? limit : 8
+        if (!Number.isFinite(requestedLimit) || requestedLimit < 1) requestedLimit = 8
+        requestedLimit = Math.min(Math.floor(requestedLimit), 250)
+
+        // Country detection is deliberately independent of lang.ready and the
+        // shared countryReady promise: callers must never hang on initialization.
+        if (!normalize(this.countryCode)) {
+            await this.findCountryCode().catch(err => {
+                console.warn('[lang] country detection failed while listing active countries:', err)
+            })
+        }
+
+        let primary = normalize(this.countryCode)
+        if (!primary) {
+            let configuredCountry = ''
+            try { configuredCountry = normalize(config.get('country')) } catch (err) {}
+            primary = configuredCountry || normalize(this.systemRegion) || 'us'
+        }
+
+        let configured = []
+        try {
+            const value = config.get('countries')
+            if (Array.isArray(value)) configured = value.map(normalize).filter(Boolean)
+        } catch (err) {
+            console.warn('[lang] configured country list is unavailable:', err)
+        }
+
+        let candidates = configured
+        if (!candidates.length) {
+            try {
+                const languages = this.countries.getCountryLanguages(primary)
+                const inferred = await this.getCountries(Array.isArray(languages) ? languages : [])
+                if (Array.isArray(inferred)) candidates = inferred.map(normalize).filter(Boolean)
+            } catch (err) {
+                console.warn('[lang] country list inference failed:', err)
+            }
+        }
+
+        candidates = [...new Set([primary, ...candidates].map(normalize).filter(Boolean))]
+        let nearby = []
+        try {
+            const result = this.countries.getNearestPopulous(
+                primary,
+                candidates.filter(code => code !== primary),
+                Math.max(requestedLimit - 1, 0)
+            )
+            if (Array.isArray(result)) nearby = result.map(normalize).filter(Boolean)
+        } catch (err) {
+            // Keep valid configured/inferred countries if ranking data is damaged.
+            nearby = candidates.filter(code => code !== primary)
+        }
+
+        const result = [...new Set([primary, ...nearby].map(normalize).filter(Boolean))].slice(0, requestedLimit)
+        return result.length ? result : ['us']
     }
     async getCountriesMap(locale, additionalCountries) {
         const codes = await this.getCountries(locale);

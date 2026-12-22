@@ -211,7 +211,7 @@
    "GET_LIST": "Ottieni un elenco",
    "GET_LIST_EXTERNAL": "Ottieni un elenco con un provider IPTV",
    "GET_LIST_EXTERNAL_INFO": "Vieni reindirizzato a un fornitore IPTV esterno.",
-   "GET_PREMIUM_FOR_FREE": "Ricevi Premium gratis",
+   "GET_PREMIUM_FOR_FREE": "Ottieni gratis",
    "GOING_NEXT": "Andando al prossimo...",
    "GOING_NEXT_SECS_X": "Andando al prossimo in {0} secondi...",
    "GOING_PREVIOUS": "Andando a uno precedente...",
@@ -615,5 +615,11 @@
    "AUTOSTART_TITLE": "Tieni Megacubo a portata di mano",
    "AUTOSTART_MESSAGE": "Avvia Megacubo all'avvio del computer. L'app si aprirà nel player mobile quando abilitata.",
    "AUTOSTART_ENABLE": "Attiva l'avvio automatico",
-   "AUTOSTART_SKIP": "Non adesso"
+   "AUTOSTART_SKIP": "Non adesso",
+   "PREMIUM_FEATURE_ATTEMPT_RECORDING": "Sblocca la registrazione e molto altro con Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_CASTING": "Sblocca la trasmissione sulla tua TV e molto altro con Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_SCHEDULING": "Sblocca programmi di registrazione e molto altro con Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_KEY_MAPPING": "Sblocca la mappatura dei tasti e molto altro con Premium.",
+   "TELEMETRY_ANONYMOUS_STATS": "Condividi statistiche di utilizzo anonime",
+   "TELEMETRY_ANONYMOUS_STATS_HINT": "Solo statistiche aggregate e anonime: nessun account, chiave di licenza o elenchi di canali. Puoi disattivarlo in qualsiasi momento."
 }

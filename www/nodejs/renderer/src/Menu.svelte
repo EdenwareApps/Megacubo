@@ -20,6 +20,7 @@
     let refresh = $state(() => {});
     let viewSize = $state({ x: 0, y: 0, size: 1 });
     let range = $state({start: 0, end: 0, renderStart: 0, renderEnd: 0});
+    let viewportScrollTop = $state(0);
     let isTop = $state(false);
     let isBottom = $state(false);
 
@@ -32,6 +33,7 @@
     let spatialNavigation = $state(null);
     let virtualGrid = $state(null);
     let menubar = $state(null);
+    let wasHomeHeroCollapsed = $state(false);
     let dialog;
 
     // Billboard (hero) mirrors the focused entry — it is purely presentational and
@@ -93,6 +95,22 @@
     })());
     const gridColumns = $derived(Math.max(1, (main?.menu?.gridLayoutX || viewSize.x || 1)));
     const focusedRow = $derived(gridColumns ? Math.floor(selectedIndex / gridColumns) : 0);
+    const firstViewportRow = $derived((() => {
+        const rowHeight = parseFloat(getComputedStyle(document.body).getPropertyValue('--menu-entry-height')) || 1;
+        return Math.floor((viewportScrollTop + 1) / rowHeight);
+    })());
+    // Collapse at the third visible row and keep it collapsed until the
+    // viewport returns to the first or second row. At the end of a short grid,
+    // expanding the viewport can clamp scrollTop back to row two; keep the hero
+    // collapsed while focus is still on a lower row to avoid a layout feedback loop.
+    $effect(() => {
+        if (!onHome || (firstViewportRow <= 1 && focusedRow <= 1)) {
+            wasHomeHeroCollapsed = false;
+        } else {
+            wasHomeHeroCollapsed = true;
+        }
+    });
+    const homeHeroCollapsed = $derived(onHome && wasHomeHeroCollapsed);
     function rowOf(item) {
         return Math.floor((item?.tabindex || 0) / (gridColumns || 1));
     }
@@ -483,7 +501,7 @@
 </script>
 <div id="main">
     {#if focusedItem && onHome}
-    <div id="menu-hero" aria-hidden="true">
+    <div id="menu-hero" class:collapsed={homeHeroCollapsed} aria-hidden="true">
         <div class="hero-backdrop" class:hero-backdrop-default={!focusedArt} style:background-image={`url("${heroBackdropArt}")`}></div>
         <div class="hero-scrim"></div>
         <div class="hero-body">
@@ -538,7 +556,7 @@
         </div>
         <div class="content-out">
             <content role="region" onmousemove={(event) => main?.menu?.closeOnHover?.(event)}>
-                <VirtualGrid width="var(--menu-width)" height="var(--menu-height)" items={items || []} itemWidth={itemWidth} itemHeight={itemHeight} bind:this={virtualGrid} bind:range bind:isTop bind:isBottom bind:refresh>
+                <VirtualGrid width="var(--menu-width)" height="var(--menu-height)" items={items || []} itemWidth={itemWidth} itemHeight={itemHeight} bind:this={virtualGrid} bind:range bind:isTop bind:isBottom bind:viewportScrollTop bind:refresh>
                     {#snippet children(item)}
                     <a href="{item.url}" tabindex="{item.tabindex}" class="{item.class} {selectedIndex == item.tabindex ? 'selected' : ''} {rowOf(item) === focusedRow ? 'focus-row' : ''}" title="{item.name}" aria-label="{item.name}" 
                         data-type="{item.type}" data-path="{item.path}" key="{item.key}"  draggable="false" 
@@ -1559,6 +1577,16 @@ body.home:not(.portrait):not(.video) #menu content svelte-virtual-grid-viewport 
     margin-bottom: 30px;
     align-self: flex-end;
 }
+body.home:not(.portrait):not(.video) #menu content svelte-virtual-grid-viewport:has(+ #arrow) {
+    transition: height 0.25s ease-out, margin-bottom 0.25s ease-out;
+}
+body.home:not(.portrait):not(.video) #menu-hero.collapsed {
+    opacity: 0;
+}
+body.home:not(.portrait):not(.video):has(#menu-hero.collapsed) #menu content svelte-virtual-grid-viewport {
+    height: calc(var(--menu-entry-height) * 3) !important;
+    margin-bottom: 30px;
+}
 body.omni #menu-hero,
 body.video #menu-hero,
 body.portrait #menu-hero {
@@ -1606,6 +1634,9 @@ body.side-menu #menu svelte-virtual-grid-contents a .entry-cover-container {
        ending on a hard line. */
     -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 28px), transparent 100%);
     mask-image: linear-gradient(to bottom, #000 calc(100% - 28px), transparent 100%);
+}
+#menu-hero.collapsed {
+    visibility: hidden;
 }
 #menu-hero .hero-backdrop {
     position: absolute;

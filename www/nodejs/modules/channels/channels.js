@@ -1111,19 +1111,10 @@ class Channels extends ChannelsKids {
 
         const list = this.channelList
         const channel = this.isChannel(name)
-        const affiliates = await list.getAffiliates(list.isAffiliate(name) ? name : channel?.name || name, limit)
-        if (affiliates.length || !channel?.terms?.length) return affiliates
-
-        // Renaming a channel keeps its original search terms. An exact network
-        // name in those terms can still open the station list.
-        const names = channel.terms.filter(term => !term.startsWith('-')).join(' ').split(' | ')
-        for (const candidate of names) {
-            const network = list.canonicalChannelName(candidate)
-            if (network === name || network === candidate) continue
-            const matches = await list.getAffiliates(network, limit)
-            if (matches.length) return matches
-        }
-        return affiliates
+        // Affiliates must come from an explicit retransmits/alias relationship.
+        // Searching a channel's terms for a network name makes sibling names
+        // such as "Globo News" inherit the affiliates of "Globo".
+        return list.getAffiliates(list.isAffiliate(name) ? name : channel?.name || name, limit)
     }
     async get(terms) {
         // Track channels.get() to detect hangs - this is called when opening metaEntry dialog

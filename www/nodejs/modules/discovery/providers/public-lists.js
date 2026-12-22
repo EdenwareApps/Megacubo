@@ -106,21 +106,14 @@ class PublicLists extends EventEmitter {
         super()
         this.master = master
         this.data = {}
+        this.baseListsLoaded = false
         this.type = 'public'
         this.id = 'public-lists'
         this.ready = ready()
         this.countries = countries
 
         this._unsubConfigure = cloud.sync('configure', c => {
-            if (c && c['Free-IPTV-Extras']) {
-                Object.keys(c['Free-IPTV-Extras']).forEach(code => {
-                    const url = c['Free-IPTV-Extras'][code];
-                    if (!this.data[code]) this.data[code] = [];
-                    if (!this.data[code].includes(url)) {
-                        this.data[code].push(url);
-                    }
-                });
-            }
+            this.mergeConfiguredLists(c);
         });
 
         this.load().catch(err => console.error(err))
@@ -128,21 +121,29 @@ class PublicLists extends EventEmitter {
             global.menu.addFilter(this.hook.bind(this))
         })
     }
+    mergeConfiguredLists(configure) {
+        const extras = configure && configure['Free-IPTV-Extras'];
+        if (!extras || typeof extras !== 'object') return;
+        Object.entries(extras).forEach(([code, value]) => {
+            const urls = Array.isArray(value) ? value : [value];
+            if (!this.data[code]) this.data[code] = [];
+            urls.filter(url => typeof url === 'string' && url.trim()).forEach(url => {
+                if (!this.data[code].includes(url)) this.data[code].push(url);
+            });
+        });
+    }
     async load() {
-        if (!Object.keys(this.data).length) {
+        if (!this.baseListsLoaded) {
             Object.keys(FreeTVMap).forEach(code => {
                 if (!this.data[code])
                     this.data[code] = [];
-                this.data[code].push(...FreeTVMap[code].map(n => {
-                    return 'https://github.com/Free-TV/IPTV/raw/master/playlists/' + n;
-                }));
-            });
-            await cloud.get('configure').then(c => {
-                c['Free-IPTV-Extras'] && Object.keys(c['Free-IPTV-Extras']).forEach(code => {
-                    if (!this.data[code])
-                        this.data[code] = [];
-                    this.data[code].push(c['Free-IPTV-Extras'][code]);
+                FreeTVMap[code].map(n => 'https://github.com/Free-TV/IPTV/raw/master/playlists/' + n).forEach(url => {
+                    if (!this.data[code].includes(url)) this.data[code].push(url);
                 });
+            });
+            this.baseListsLoaded = true;
+            await cloud.get('configure').then(c => {
+                this.mergeConfiguredLists(c);
             }).catch(err => console.error(err));
         }
         this.ready.done()

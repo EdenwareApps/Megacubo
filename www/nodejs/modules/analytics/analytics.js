@@ -5,6 +5,7 @@ import options from "../options/options.js";
 import lists from "../lists/lists.js";
 import cloud from "../cloud/cloud.js";
 import paths from '../paths/paths.js'
+import config from '../config/config.js'
 import { ready } from '../bridge/bridge.js'
 
 class AnalyticsBase extends EventEmitter {
@@ -23,6 +24,10 @@ class AnalyticsBase extends EventEmitter {
         return str.join('&');
     }
     async register(action, data) {
+        // Opting out of anonymous statistics also stops this legacy
+        // analytics emitter; the toggle must not promise privacy it
+        // does not deliver.
+        if (config.get('telemetry-opt-out')) return null;
         if (!data) data = {};
         data.uiLocale = lang.locale;
         data.arch = process.arch;

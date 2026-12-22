@@ -121,3 +121,4 @@ www/nodejs/log.txt
 www/nodejs/modules/lists/index.has-multiexists-patch.js
 www/nodejs/modules/lists/loader - Copia.js
 /.rollup-smart-cache
+github-sync.cmd

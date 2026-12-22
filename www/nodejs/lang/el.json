@@ -211,7 +211,7 @@
    "GET_LIST": "Λάβετε μια λίστα",
    "GET_LIST_EXTERNAL": "Λάβετε μια λίστα με έναν πάροχο IPTV",
    "GET_LIST_EXTERNAL_INFO": "Θα μεταφερθείτε σε εξωτερικό πάροχο IPTV.",
-   "GET_PREMIUM_FOR_FREE": "Πάρτε Premium δωρεάν",
+   "GET_PREMIUM_FOR_FREE": "Αποκτήστε δωρεάν",
    "GOING_NEXT": "Μετάβαση στο επόμενο…",
    "GOING_NEXT_SECS_X": "Μετάβαση στο επόμενο σε {0} δευτερόλεπτα…",
    "GOING_PREVIOUS": "Μετάβαση στο προηγούμενο…",
@@ -615,5 +615,11 @@
    "AUTOSTART_TITLE": "Κρατήστε το Megacubo κοντά σας",
    "AUTOSTART_MESSAGE": "Ξεκινήστε το Megacubo όταν ξεκινά ο υπολογιστής σας. Η εφαρμογή θα ανοίξει στο αιωρούμενο πρόγραμμα αναπαραγωγής όταν ενεργοποιηθεί.",
    "AUTOSTART_ENABLE": "Ενεργοποίηση αυτόματης εκκίνησης",
-   "AUTOSTART_SKIP": "Όχι τώρα"
+   "AUTOSTART_SKIP": "Όχι τώρα",
+   "PREMIUM_FEATURE_ATTEMPT_RECORDING": "Ξεκλειδώστε την εγγραφή και πολλά άλλα με το Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_CASTING": "Ξεκλειδώστε τη μετάδοση στην τηλεόρασή σας και πολλά άλλα με το Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_SCHEDULING": "Ξεκλειδώστε τα προγράμματα εγγραφής και πολλά άλλα με το Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_KEY_MAPPING": "Ξεκλειδώστε τη χαρτογράφηση κλειδιών και πολλά άλλα με το Premium.",
+   "TELEMETRY_ANONYMOUS_STATS": "Μοιραστείτε ανώνυμα στατιστικά στοιχεία χρήσης",
+   "TELEMETRY_ANONYMOUS_STATS_HINT": "Μόνο συγκεντρωτικά, ανώνυμα στατιστικά στοιχεία — χωρίς λογαριασμό, κλειδί άδειας χρήσης ή λίστες καναλιών. Μπορείτε να το απενεργοποιήσετε ανά πάσα στιγμή."
 }

@@ -270,9 +270,15 @@ const buildApplication = async () => {
 
   for (const abi of ['arm64', 'arm']) {
     const premiumFilePath = path.join(__dirname, "premium_files", `premium-${abi}.jsc`);
-    if (fs.existsSync(premiumFilePath)) {
-      fs.copyFileSync(premiumFilePath, path.join(DISTRIBUTION_DIRECTORY, `premium-${abi}.jsc`));
+    // Fail closed: an APK must never ship without Premium bytecode,
+    // and must never fall back to premium.js in clear text.
+    if (!fs.existsSync(premiumFilePath) || fs.statSync(premiumFilePath).size === 0) {
+      throw new Error(`Missing or empty Premium bytecode: ${premiumFilePath}. Regenerate it with PRBN make-jsc.cmd before building Android.`);
     }
+    fs.copyFileSync(premiumFilePath, path.join(DISTRIBUTION_DIRECTORY, `premium-${abi}.jsc`));
+  }
+  if (fs.existsSync(path.join(DISTRIBUTION_DIRECTORY, "premium.js")) || fs.existsSync(path.join(DISTRIBUTION_DIRECTORY, "premium.js.map"))) {
+    throw new Error('Premium source or sourcemap remains in Android assets; refusing to build');
   }
 
   // Copy bytenode to Android distribution directory (Android needs only bytenode, not koffi)
@@ -321,4 +327,4 @@ const buildApplication = async () => {
   console.log(`Finished: ${new Date().toLocaleString()}`);
 };
 
-buildApplication().catch(error => console.error("Build failed:", error));
+buildApplication().catch(error => { console.error("Build failed:", error); process.exit(1); });

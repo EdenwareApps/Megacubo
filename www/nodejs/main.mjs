@@ -37,6 +37,7 @@ import cloud from './modules/cloud/cloud.js'
 import './modules/analytics/analytics.js'
 import omni from './modules/omni/omni.js'
 import config from './modules/config/config.js'
+import { createTelemetry, telemetryTransportFromEnv } from './modules/telemetry/telemetry.js'
 import Download from './modules/download/download.js'
 import renderer from './modules/bridge/bridge.js'
 import storage from './modules/storage/storage.js'
@@ -116,6 +117,22 @@ Object.assign(global, {
     storage,
     streamer
 })
+
+// Anonymous, aggregated, opt-out telemetry. The anonymous aggregate
+// endpoint is live (2026-12-22), so transport is ON by default in this
+// build; MEGACUBO_TELEMETRY_ENABLED=0/false disables it, and the in-app
+// opt-out toggle stops counting entirely. See modules/telemetry.
+const telemetryTransport = telemetryTransportFromEnv(process.env)
+global.telemetry = createTelemetry({
+    config,
+    enabled: !/^(0|false)$/i.test(String(process.env.MEGACUBO_TELEMETRY_ENABLED || '').trim()),
+    endpoint: telemetryTransport.endpoint || 'https://edenware.app/stats/api/v1/anonymous-counts',
+    appVersion: paths.manifest.version,
+    platform: process.platform,
+    locale: () => lang.locale
+})
+// Periodic aggregate flush (exit flush alone may not finish async fetch).
+setInterval(() => { try { global.telemetry?.flush?.() } catch (e) {} }, 5 * 60 * 1000).unref?.()
 
 process.env.UV_THREADPOOL_SIZE = 16
 
@@ -245,6 +262,10 @@ process.on('unhandledRejection', (reason, promise) => {
 })
 onexit(() => {
     global.isExiting = true
+    try {
+        global.telemetry?.sessionSummary?.((Date.now() - startupStartedAt) / 1000)
+        global.telemetry?.flush?.()
+    } catch (e) {}
     console.error('APP_EXIT')
     
     
@@ -265,7 +286,7 @@ onexit(() => {
 console.log('App started')
 let initialized, isStreamerReady, isMenuReady, playOnLoaded, tuningHintShown, showingSlowBroadcastDialog
 let setupNeedsWizard = false
-let premiumReady = Promise.resolve()
+let premiumLoadStarted = false
 
 const debug = !isMainModule || process.argv.includes('--inspect')
 
@@ -297,8 +318,40 @@ global.activeEPG = ''
 global.wizardPending = true
 streamer.tuning = null
 const startupStartedAt = Date.now()
-const markStartup = name => console.log('[startup-timing]', name, Date.now() - startupStartedAt, 'ms')
-renderer.ui.on('wizard-visible', () => markStartup('wizard-visible'))
+// Keep startup diagnostics visible in normal runs, where routine logs are muted.
+const diagnosticLog = (...args) => process.stderr.write(`${args.map(arg => typeof arg === 'string' ? arg : JSON.stringify(arg)).join(' ')}\n`)
+const markStartup = (name, details) => diagnosticLog('[startup-timing]', name, `${Date.now() - startupStartedAt} ms`, details || '')
+let previousHeartbeat = Date.now()
+const heartbeatTimer = setInterval(() => {
+    const now = Date.now()
+    const delay = now - previousHeartbeat - 1000
+    previousHeartbeat = now
+    if (delay >= 500) markStartup('event-loop-delay', { delayMs: delay })
+}, 1000)
+heartbeatTimer.unref?.()
+renderer.ui.on('wizard-visible', () => {
+    markStartup('wizard-visible')
+    schedulePremiumLoad()
+})
+const schedulePremiumLoad = () => {
+    if (premiumLoadStarted || paths.android) return
+    premiumLoadStarted = true
+    // Let the first home/wizard paint and respond before loading the Premium bundle
+    // and the native Bright SDK on the main process.
+    const timer = setTimeout(() => {
+        markStartup('premium-load-start')
+        import('./modules/premium-helper/premium-helper.js').then(Premium => {
+            if (Premium) {
+                const p = typeof(Premium.default) == 'function' ? Premium.default : Premium
+                global.premium = new p()
+            }
+            markStartup('premium-load-end')
+        }).catch(err => {
+            console.error('Premium initialization failed:', err)
+        })
+    }, 1000)
+    timer.unref?.()
+}
 const setupCompleted = () => {
     const l = config.get('lists')
     const hasLists = Boolean(l && l.length)
@@ -642,10 +695,9 @@ const setupRendererHandlers = () => {
         }
         global.wizardPending = false
         renderer.ui.emit('wizard-pending', false)
-        premiumReady.finally(() => {
-            menu.start()
-            icons.refresh()
-        })
+        menu.start()
+        icons.refresh()
+        schedulePremiumLoad()
     })
     ui.once('streamer-ready', async () => {
         markStartup('streamer-ready')
@@ -907,11 +959,37 @@ const initElectronWindow = async () => {
         
         // Capture uncaught exceptions in renderer
         window.webContents.on('unresponsive', () => {
-            console.warn('⚠️ Renderer process became unresponsive')
+            global.rendererUnresponsiveAt = Date.now()
+            markStartup('renderer-unresponsive', { sinceStartupMs: Date.now() - startupStartedAt })
         })
         
         window.webContents.on('responsive', () => {
-            console.log('✅ Renderer process became responsive again')
+            const unresponsiveDurationMs = global.rendererUnresponsiveAt ? Date.now() - global.rendererUnresponsiveAt : null
+            global.rendererUnresponsiveAt = null
+            markStartup('renderer-responsive', { sinceStartupMs: Date.now() - startupStartedAt, unresponsiveDurationMs })
+        })
+
+        let rendererProbeId = 0
+        const rendererProbes = new Map()
+        const rendererProbeTimer = setInterval(() => {
+            if (window.isDestroyed() || window.webContents.isLoading()) return
+            const now = Date.now()
+            for (const [id, sentAt] of rendererProbes) {
+                if (now - sentAt >= 10000) {
+                    rendererProbes.delete(id)
+                    markStartup('renderer-probe-timeout', { probeId: id, elapsedMs: now - sentAt })
+                }
+            }
+            const id = ++rendererProbeId
+            rendererProbes.set(id, now)
+            window.webContents.send('megacubo-diagnostic-probe', id)
+        }, 3000)
+        rendererProbeTimer.unref?.()
+        window.webContents.on('ipc-message', (event, channel, id) => {
+            if (channel !== 'megacubo-diagnostic-pong' || !rendererProbes.has(id)) return
+            const elapsedMs = Date.now() - rendererProbes.get(id)
+            rendererProbes.delete(id)
+            if (elapsedMs >= 500) markStartup('renderer-probe-slow', { probeId: id, elapsedMs })
         })
         
         // Capture preload script errors
@@ -1056,6 +1134,7 @@ const init = async (locale, timezone, systemRegion, deferCountryDetection = fals
     await lang.load(locale, config.get('locale'), paths.cwd + '/lang', timezone, systemRegion, { deferCountry: deferCountryDetection }).catch(e => menu.displayErr(e))
     markStartup('translations-loaded')
     console.log('Language loaded.')
+    global.telemetry?.appOpen?.()
     moment.locale([
         lang.locale +'-'+ lang.countryCode,
         lang.locale
@@ -1063,17 +1142,6 @@ const init = async (locale, timezone, systemRegion, deferCountryDetection = fals
     
     global.theme = new Theme()
     
-    // Premium can initialize in the background. It must not hold up main-ready,
-    // because first-time users need to see the setup wizard as soon as language
-    // resources are ready.
-    premiumReady = import('./modules/premium-helper/premium-helper.js').then(Premium => {
-        if (Premium) {
-            const p = typeof(Premium.default) == 'function' ? Premium.default : Premium
-            global.premium = new p()
-        }
-    }).catch(err => {
-        console.error('Premium initialization failed:', err)
-    })
     if (!paths.android) {
         renderer.ready(() => {
             const updateExitPage = () => {

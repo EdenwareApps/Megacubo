@@ -223,8 +223,9 @@ makeNodeBundle({
   input: 'www/nodejs/main.mjs',
   output: { 
     format: 'cjs', 
-    file: 'www/nodejs/dist/main.js', 
-    inlineDynamicImports: true, 
+    dir: 'www/nodejs/dist',
+    entryFileNames: 'main.js',
+    chunkFileNames: 'chunks/[name]-[hash].js',
     sourcemap: false,
     paths: vendorPath,
     // Polyfill Web APIs for Node.js < 20

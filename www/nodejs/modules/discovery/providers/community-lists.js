@@ -24,7 +24,12 @@ class CommunityLists extends EventEmitter {
         if (paths.ALLOW_COMMUNITY_LISTS) {
             const limit = pLimit(2)
             const parseUsersCount = s => parseInt(s.split(' ').shift().replace('.', ''));
-            const solved = [], locs = await lang.getActiveCountries();
+            let locs = await lang.getActiveCountries().catch(err => {
+                console.warn('[CommunityLists] active country lookup failed; falling back to interface country:', err);
+                return [];
+            });
+            if (!Array.isArray(locs) || !locs.length) locs = [lang.countryCode].filter(Boolean);
+            const solved = [];
             await Promise.allSettled(locs.map((loc, i) => {
                 return async () => {
                     const scoreLimit = 1 - (i * (1 / locs.length));

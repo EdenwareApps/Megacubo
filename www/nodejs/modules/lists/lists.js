@@ -714,6 +714,8 @@ class Lists extends ListsEPGTools {
     }
     async retryCommunityLists(opts = {}) {
         const { bypassCache = false } = opts;
+        this.sourceStartupTimedOut = false;
+        this.updaterFinished(false);
         if (bypassCache) {
             const communityProvider = this.discovery.getProvider('community', 'community-lists');
             communityProvider?.setForceRefresh?.(true);
@@ -722,10 +724,11 @@ class Lists extends ListsEPGTools {
         }
         this.loader.resetCommunityIdle();
         try {
-            await this.discovery.reset();
+            await this.discovery.reset(bypassCache);
         } catch (err) {
             console.error('lists.retryCommunityLists discovery reset failed:', err);
         }
+        this.loader.armCommunityStartupDeadline?.();
         this.loader.reset();
     }
 
@@ -917,7 +920,11 @@ class Lists extends ListsEPGTools {
     updaterFinished(isFinished) {
         if(this.isUpdaterFinished != isFinished) {
             this.isUpdaterFinished = isFinished;
-            process.nextTick(() => this.updateState()) // force state update
+            // Completion can change while progress and list count stay identical.
+            // Invalidate the snapshot so updateState() emits satisfied/unsatisfied
+            // and the UI does not keep showing the previous loading state.
+            this.state = null;
+            process.nextTick(() => this.updateState())
         }
         return this.isUpdaterFinished;
     }
@@ -1012,6 +1019,7 @@ class Lists extends ListsEPGTools {
         return ret
     }
     async loadCachedLists(lists, alreadyFiltered = false) {
+        const startupStartedAt = Date.now();
         let hits = 0;
         if (this.debug) {
             console.log('Checking for cached lists...', lists);
@@ -1033,7 +1041,10 @@ class Lists extends ListsEPGTools {
         const communityListsQuota = Math.max(this.communityListsAmount - this.myLists.length, 0);
         const loadedCommunityCount = this.loadedListsCount('community');
         const remainingCommunitySlots = Math.max(communityListsQuota - loadedCommunityCount, 0);
-        await this.computeCachedRelevances(lists);
+        // Personal lists are all retained, so computing their relevance is wasted
+        // startup work. Only community lists need scores for quota selection.
+        const relevanceCandidates = lists.filter(url => !this.myLists.includes(url));
+        await this.computeCachedRelevances(relevanceCandidates);
         const relevances = await this.getCachedRelevances(lists);
         const listInfo = lists.map(url => {
             const origin = this.myLists.includes(url)
@@ -1075,7 +1086,11 @@ class Lists extends ListsEPGTools {
                 }
                 
                 try {
-                    await this.loadList(url);
+                    // Open the validated local JDB immediately. loadList() normally
+                    // checks remote content length first, which would serialize a
+                    // network request ahead of every cached list during startup.
+                    // The loader handles refreshes independently in the background.
+                    await this.loadList(url, 0);
                     hits++;
                 } catch (err) {
                     if(!String(err).match(/destroyed|list discarded|file not found/i)) {
@@ -1092,7 +1107,13 @@ class Lists extends ListsEPGTools {
             console.error('loadCachedLists: Promise.allSettled failed', err);
             return [];
         });
-        console.log('loadCachedLists: settled results', JSON.stringify(settled, null, 2));
+        if (this.debug) {
+            console.log('[lists.startup] cached lists opened', {
+                total: lists.length,
+                opened: hits,
+                durationMs: Date.now() - startupStartedAt
+            });
+        }
         
         // Final trim after all lists are loaded to enforce limits
         this.trim();
@@ -1141,7 +1162,7 @@ class Lists extends ListsEPGTools {
     
     updateState() {
         let progress = 0, satisfyAmount = this.myLists.length
-        const isUpdatingFinished = this.isUpdaterFinished && !this.queue.size
+        const isUpdatingFinished = this.sourceStartupTimedOut || (this.isUpdaterFinished && !this.queue.size)
         const communityListsAmount = this.communityListsAmount
         const progresses = this.myLists.map(url => this.lists[url]?.ready.is() ? 100 : 0)
         const lks = Object.values(this.lists).map(l => {
@@ -1158,7 +1179,11 @@ class Lists extends ListsEPGTools {
         if (satisfyAmount > 3) { // 3 lists should be enough to start tuning
             satisfyAmount = 3
         }
-        if (isUpdatingFinished || !satisfyAmount) {
+        // A complete set of personal lists is enough to make the app usable.
+        // Community/public discovery can continue after the startup dialog closes.
+        const personalListsReady = this.myLists.length > 0 && progresses.length >= this.myLists.length &&
+            progresses.slice(0, this.myLists.length).every(value => value >= 100);
+        if (isUpdatingFinished || !satisfyAmount || personalListsReady) {
             progress = 100
         } else {
             const communityListsQuota = communityListsAmount - this.myLists.length;
@@ -1180,11 +1205,12 @@ class Lists extends ListsEPGTools {
             progress = Math.min(parseInt(sumProgress / (allProgress / 100)), 100)
         }
         
-        if(!this.state || this.state.progress != progress || this.state.length != lks.length) {
+        if(!this.state || this.state.progress != progress || this.state.length != lks.length || this.state.isUpdatingFinished != isUpdatingFinished) {
             const ret = {
                 progress,
                 firstRun: this.isFirstRun,
-                length: lks.length
+                length: lks.length,
+                isUpdatingFinished
             }
             if (progress > 99) {
                 if (!this.satisfied) {
@@ -1902,10 +1928,8 @@ class Lists extends ListsEPGTools {
     }
     
     async getCachedRelevances(urls) {
-        const relevances = {};
-        for (const url of urls) {
-            relevances[url] = await this.getCachedRelevance(url);
-        }
+        const pairs = await Promise.all(urls.map(async url => [url, await this.getCachedRelevance(url)]));
+        const relevances = Object.fromEntries(pairs);
         return relevances;
     }
 

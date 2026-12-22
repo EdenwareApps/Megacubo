@@ -11,6 +11,7 @@
 		range = $bindable(),
 		isTop = $bindable(),
 		isBottom = $bindable(),
+		viewportScrollTop = $bindable(0),
 		refresh = $bindable(() => {})
 	} = $props();
 
@@ -223,10 +224,12 @@
 		const newScrollTop = viewport.scrollTop;
 		if (isFinite(newScrollTop) && newScrollTop >= 0) {
 			scrollTop = newScrollTop;
+			viewportScrollTop = newScrollTop;
 		} else {
 			// Reset to 0 if invalid value detected
 			console.warn('Invalid scrollTop detected:', newScrollTop, 'resetting to 0');
 			scrollTop = 0;
+			viewportScrollTop = 0;
 			viewport.scrollTop = 0;
 		}
 		await refresh();

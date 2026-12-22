@@ -211,7 +211,7 @@
    "GET_LIST": "Verkrijg een lijst",
    "GET_LIST_EXTERNAL": "Koop een lijst met een IPTV -provider",
    "GET_LIST_EXTERNAL_INFO": "U wordt doorgestuurd naar een externe IPTV -provider.",
-   "GET_PREMIUM_FOR_FREE": "Krijg gratis premium",
+   "GET_PREMIUM_FOR_FREE": "Gratis verkrijgen",
    "GOING_NEXT": "Naar de volgende gaan...",
    "GOING_NEXT_SECS_X": "Ga naar de volgende in {0} seconden...",
    "GOING_PREVIOUS": "Ga naar de vorige...",
@@ -615,5 +615,11 @@
    "AUTOSTART_TITLE": "Houd Megacubo bij de hand",
    "AUTOSTART_MESSAGE": "Start Megacubo wanneer uw computer opstart. De app wordt geopend in de zwevende speler wanneer deze is ingeschakeld.",
    "AUTOSTART_ENABLE": "Activeer automatisch opstarten",
-   "AUTOSTART_SKIP": "Niet nu"
+   "AUTOSTART_SKIP": "Niet nu",
+   "PREMIUM_FEATURE_ATTEMPT_RECORDING": "Ontgrendel opnames en nog veel meer met Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_CASTING": "Ontgrendel casten naar uw tv en nog veel meer met Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_SCHEDULING": "Ontgrendel opnameschema's en nog veel meer met Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_KEY_MAPPING": "Ontgrendel sleuteltoewijzing en nog veel meer met Premium.",
+   "TELEMETRY_ANONYMOUS_STATS": "Deel anonieme gebruiksstatistieken",
+   "TELEMETRY_ANONYMOUS_STATS_HINT": "Alleen geaggregeerde, anonieme statistieken - geen account-, licentiesleutel- of kanaallijsten. Je kunt dit op elk gewenst moment uitschakelen."
 }

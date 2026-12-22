@@ -211,7 +211,7 @@
    "GET_LIST": "获取列表",
    "GET_LIST_EXTERNAL": "从IPTV提供商获取列表",
    "GET_LIST_EXTERNAL_INFO": "你将被重定向到外部IPTV提供商。",
-   "GET_PREMIUM_FOR_FREE": "免费获取Premium",
+   "GET_PREMIUM_FOR_FREE": "免费获取",
    "GOING_NEXT": "即将播放下一个...",
    "GOING_NEXT_SECS_X": "{0}秒后播放下一个...",
    "GOING_PREVIOUS": "即将播放上一个...",
@@ -615,5 +615,11 @@
    "AUTOSTART_TITLE": "让 Megacubo 触手可及",
    "AUTOSTART_MESSAGE": "计算机启动时启动 Megacubo。启用后，该应用程序将在浮动播放器中打开。",
    "AUTOSTART_ENABLE": "激活自动启动",
-   "AUTOSTART_SKIP": "现在不要"
+   "AUTOSTART_SKIP": "现在不要",
+   "PREMIUM_FEATURE_ATTEMPT_RECORDING": "使用 Premium 解锁录音及更多功能。",
+   "PREMIUM_FEATURE_ATTEMPT_CASTING": "使用 Premium 解锁电视投射及更多功能。",
+   "PREMIUM_FEATURE_ATTEMPT_SCHEDULING": "使用 Premium 解锁录制时间表及更多功能。",
+   "PREMIUM_FEATURE_ATTEMPT_KEY_MAPPING": "使用 Premium 解锁按键映射及更多功能。",
+   "TELEMETRY_ANONYMOUS_STATS": "分享匿名使用统计数据",
+   "TELEMETRY_ANONYMOUS_STATS_HINT": "仅汇总、匿名统计数据 — 无帐户、许可证密钥或频道列表。您可以随时将其关闭。"
 }

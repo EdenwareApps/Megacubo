@@ -97,6 +97,7 @@
 	"startup-window": "normal",
 	"status-flags-type": false,
 	"subtitles": true,
+	"telemetry-opt-out": false,
 	"theme-name": "",
 	"timeout-secs-energy-saving": 60,
 	"transcoding": true,

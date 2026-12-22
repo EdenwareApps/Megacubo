@@ -211,7 +211,7 @@
    "GET_LIST": "ایک فہرست حاصل کریں",
    "GET_LIST_EXTERNAL": "IPTV فراہم کنندہ سے فہرست لیں",
    "GET_LIST_EXTERNAL_INFO": "آپ کو بیرونی IPTV فراہم کنندہ کے پاس بھیج دیا جارہا ہے۔",
-   "GET_PREMIUM_FOR_FREE": "مفت میں پریمیم حاصل کریں",
+   "GET_PREMIUM_FOR_FREE": "مفت حاصل کریں",
    "GOING_NEXT": "اگلے آئٹم پر جا رہا ہے…",
    "GOING_NEXT_SECS_X": "اگلا آئٹم {0} سیکنڈ میں کھلے گا…",
    "GOING_PREVIOUS": "پچھلے آئٹم پر جا رہا ہے…",
@@ -615,5 +615,11 @@
    "AUTOSTART_TITLE": "Megacubo کو استعمال کے لیے تیار رکھیں",
    "AUTOSTART_MESSAGE": "کمپیوٹر کے ساتھ Megacubo خودکار طور پر شروع کریں۔ یہ اختیار فعال ہونے پر ایپ فلوٹنگ پلیئر میں کھلے گی۔",
    "AUTOSTART_ENABLE": "خودکار آغاز فعال کریں",
-   "AUTOSTART_SKIP": "ابھی نہیں۔"
+   "AUTOSTART_SKIP": "ابھی نہیں۔",
+   "PREMIUM_FEATURE_ATTEMPT_RECORDING": "Premium کے ساتھ ریکارڈنگ کو غیر مقفل کریں اور بہت کچھ۔",
+   "PREMIUM_FEATURE_ATTEMPT_CASTING": "Premium کے ساتھ اپنے TV پر کاسٹنگ کو غیر مقفل کریں اور بہت کچھ۔",
+   "PREMIUM_FEATURE_ATTEMPT_SCHEDULING": "Premium کے ساتھ ریکارڈنگ کے نظام الاوقات اور بہت کچھ کو غیر مقفل کریں۔",
+   "PREMIUM_FEATURE_ATTEMPT_KEY_MAPPING": "پریمیم کے ساتھ کلیدی نقشہ سازی اور بہت کچھ کو غیر مقفل کریں۔",
+   "TELEMETRY_ANONYMOUS_STATS": "گمنام استعمال کے اعدادوشمار کا اشتراک کریں۔",
+   "TELEMETRY_ANONYMOUS_STATS_HINT": "مجموعی، صرف گمنام اعدادوشمار — کوئی اکاؤنٹ، لائسنس کلید یا چینل کی فہرست نہیں۔ آپ اسے کسی بھی وقت آف کر سکتے ہیں۔"
 }

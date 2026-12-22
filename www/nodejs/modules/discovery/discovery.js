@@ -66,9 +66,19 @@ class ListsDiscovery extends EventEmitter {
         if (shouldResetDiscovery) {
             if (force === true) this.lastFullDiscovery = Date.now();
             console.log('🔄 Complete reset: clearing discovery cache and rediscovering lists');
+            const previousLists = this.knownLists.slice();
             this.knownLists = [];
             await this.save();
             await this.update(); // forced rediscovery
+            // A transient provider or network failure must not erase the last
+            // usable source set. Keep the previous entries for any provider type
+            // that returned nothing during this refresh.
+            const discoveredTypes = new Set(this.knownLists.map(list => list.type));
+            const missingTypes = new Set(previousLists.map(list => list.type).filter(type => !discoveredTypes.has(type)));
+            if (missingTypes.size) {
+                this.add(previousLists.filter(list => missingTypes.has(list.type)));
+                console.warn('[discovery] preserved cached sources for providers with no refresh results:', [...missingTypes]);
+            }
             await this.save();
         } else {
             console.log('🔄 Partial reset: maintaining discovery cache, only forcing reprocessing');

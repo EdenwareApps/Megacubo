@@ -211,7 +211,7 @@
    "GET_LIST": "Eine Liste erhalten",
    "GET_LIST_EXTERNAL": "Holen Sie sich eine Liste mit einem IPTV -Anbieter",
    "GET_LIST_EXTERNAL_INFO": "Sie werden in einen externen IPTV -Anbieter umgeleitet.",
-   "GET_PREMIUM_FOR_FREE": "Holen Sie sich Premium kostenlos",
+   "GET_PREMIUM_FOR_FREE": "Kostenlos erhalten",
    "GOING_NEXT": "Gehen Sie zum nächsten...",
    "GOING_NEXT_SECS_X": "Gehen Sie zum nächsten in {0} Sekunden...",
    "GOING_PREVIOUS": "Ich gehe zu früheren...",
@@ -615,5 +615,11 @@
    "AUTOSTART_TITLE": "Halten Sie Megacubo immer griffbereit",
    "AUTOSTART_MESSAGE": "Starten Sie Megacubo, wenn Ihr Computer startet. Die App wird im schwebenden Player geöffnet, wenn sie aktiviert ist.",
    "AUTOSTART_ENABLE": "Aktivieren Sie den automatischen Start",
-   "AUTOSTART_SKIP": "Nicht jetzt"
+   "AUTOSTART_SKIP": "Nicht jetzt",
+   "PREMIUM_FEATURE_ATTEMPT_RECORDING": "Schalten Sie mit Premium Aufnahmen und vieles mehr frei.",
+   "PREMIUM_FEATURE_ATTEMPT_CASTING": "Schalten Sie mit Premium die Übertragung auf Ihren Fernseher und vieles mehr frei.",
+   "PREMIUM_FEATURE_ATTEMPT_SCHEDULING": "Schalten Sie mit Premium Aufnahmepläne und vieles mehr frei.",
+   "PREMIUM_FEATURE_ATTEMPT_KEY_MAPPING": "Schalten Sie mit Premium Tastenzuordnung und vieles mehr frei.",
+   "TELEMETRY_ANONYMOUS_STATS": "Teilen Sie anonyme Nutzungsstatistiken",
+   "TELEMETRY_ANONYMOUS_STATS_HINT": "Nur aggregierte, anonyme Statistiken – keine Konto-, Lizenzschlüssel- oder Kanallisten. Sie können dies jederzeit deaktivieren."
 }

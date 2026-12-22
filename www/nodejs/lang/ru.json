@@ -211,7 +211,7 @@
    "GET_LIST": "Получить список",
    "GET_LIST_EXTERNAL": "Получить список у провайдера IPTV",
    "GET_LIST_EXTERNAL_INFO": "Сейчас откроется сайт стороннего провайдера IPTV.",
-   "GET_PREMIUM_FOR_FREE": "Получить Premium бесплатно",
+   "GET_PREMIUM_FOR_FREE": "Получить бесплатно",
    "GOING_NEXT": "Переход к следующему…",
    "GOING_NEXT_SECS_X": "Переход к следующему через {0} с…",
    "GOING_PREVIOUS": "Переход к предыдущему…",
@@ -615,5 +615,11 @@
    "AUTOSTART_TITLE": "Держите Megacubo под рукой",
    "AUTOSTART_MESSAGE": "Megacubo будет запускаться вместе с компьютером. Если включить эту настройку, приложение откроется в плавающем окне плеера.",
    "AUTOSTART_ENABLE": "Включить автозапуск",
-   "AUTOSTART_SKIP": "Не сейчас"
+   "AUTOSTART_SKIP": "Не сейчас",
+   "PREMIUM_FEATURE_ATTEMPT_RECORDING": "Разблокируйте запись и многое другое с Премиум.",
+   "PREMIUM_FEATURE_ATTEMPT_CASTING": "Разблокируйте трансляцию на свой телевизор и многое другое с Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_SCHEDULING": "Разблокируйте расписания записи и многое другое с Премиум.",
+   "PREMIUM_FEATURE_ATTEMPT_KEY_MAPPING": "Разблокируйте сопоставление клавиш и многое другое с Премиум-версией.",
+   "TELEMETRY_ANONYMOUS_STATS": "Поделитесь анонимной статистикой использования",
+   "TELEMETRY_ANONYMOUS_STATS_HINT": "Только агрегированная анонимная статистика — без учетных записей, лицензионных ключей или списков каналов. Вы можете отключить это в любое время."
 }

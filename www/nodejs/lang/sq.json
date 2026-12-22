@@ -211,7 +211,7 @@
    "GET_LIST": "Merrni një listë",
    "GET_LIST_EXTERNAL": "Merrni një listë nga një ofrues IPTV",
    "GET_LIST_EXTERNAL_INFO": "Do të ridrejtoheni te një ofrues i jashtëm IPTV.",
-   "GET_PREMIUM_FOR_FREE": "Merrni premium falas",
+   "GET_PREMIUM_FOR_FREE": "Merrni falas",
    "GOING_NEXT": "Po kalohet te elementi pasues…",
    "GOING_NEXT_SECS_X": "Elementi pasues hapet pas {0} sekondash…",
    "GOING_PREVIOUS": "Po kalohet te elementi i mëparshëm…",
@@ -615,5 +615,11 @@
    "AUTOSTART_TITLE": "Mbajeni Megacubo gati për përdorim",
    "AUTOSTART_MESSAGE": "Niseni Megacubo bashkë me kompjuterin. Kur kjo mundësi është aktive, aplikacioni hapet në një dritare lundruese.",
    "AUTOSTART_ENABLE": "Aktivizo nisjen automatike",
-   "AUTOSTART_SKIP": "Jo tani"
+   "AUTOSTART_SKIP": "Jo tani",
+   "PREMIUM_FEATURE_ATTEMPT_RECORDING": "Zhbllokoni regjistrimin dhe shumë më tepër me Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_CASTING": "Zhbllokoni transmetimin në televizor dhe shumë më tepër me Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_SCHEDULING": "Zhbllokoni oraret e regjistrimit dhe shumë më tepër me Premium.",
+   "PREMIUM_FEATURE_ATTEMPT_KEY_MAPPING": "Zhbllokoni hartën e çelësave dhe shumë më tepër me Premium.",
+   "TELEMETRY_ANONYMOUS_STATS": "Ndani statistika anonime të përdorimit",
+   "TELEMETRY_ANONYMOUS_STATS_HINT": "Vetëm statistika të përmbledhura, anonime — pa llogari, çelës licence ose lista kanalesh. Mund ta çaktivizosh këtë në çdo kohë."
 }

@@ -499,6 +499,7 @@ class Manager extends ManagerFetch {
         this.master.on('state', info => this.updateProgressLimiter.call(info))
         this.master.on('satisfied', () => {
             // Reset loading dialog flag and force close when lists become satisfied
+            this.loadingDialogTimedOut = false;
             this.hideLoadingDialog()
             this.updateProgress(this.master.state)
         })
@@ -551,7 +552,9 @@ class Manager extends ManagerFetch {
             return;
         }
 
-        const autoRetryContext = this.shouldAutoHandleCommunityRetry();
+        // A deadline means the search already ran for the full startup budget.
+        // Show the retry choice now instead of silently starting more long retries.
+        const autoRetryContext = info.timedOut ? null : this.shouldAutoHandleCommunityRetry();
         if (autoRetryContext) {
             await this.handleCommunityAutoRetry(autoRetryContext.reason);
             return;
@@ -632,6 +635,8 @@ class Manager extends ManagerFetch {
                 { template: 'option', text: lang.RETRY, id: 'retry', fa: 'fas fa-sync-alt' }
             ], 'retry');
 
+            this.master.sourceStartupTimedOut = false;
+            this.master.loader.armCommunityStartupDeadline?.();
             osd.show(lang.LOADING_PUBLIC, 'fa-mega busy-x', 'public-retry', 'persistent');
             // nothing came back, so the cached discovery is probably stale or was built
             // for the wrong countries: rediscover before reloading the lists
@@ -990,15 +995,27 @@ class Manager extends ManagerFetch {
 
     showLoadingDialog() {
         // don't show any loading dialog while the wizard is still active
-        if (global.wizardPending || (global.wizard && global.wizard.active) || this.loadingDialogShown) {
+        if (global.wizardPending || (global.wizard && global.wizard.active) || this.loadingDialogShown || this.loadingDialogTimedOut) {
             return;
         }
 
         this.loadingDialogShown = true;
+        this.loadingDialogTimer = setTimeout(() => {
+            this.loadingDialogTimer = null;
+            if (!this.loadingDialogShown || this.master.satisfied) return;
+            this.loadingDialogTimedOut = true;
+            console.warn('[lists.manager] loading dialog timed out', this.master.loader.getQueueStats());
+            this.hideLoadingDialog();
+        }, 45000);
+        this.loadingDialogTimer.unref?.();
 
         renderer.ready(() => {
+            // A queued renderer-ready callback may run after the loading state ended.
+            if (!this.loadingDialogShown) return;
             if (global.wizardPending || (global.wizard && global.wizard.active)) {
                 this.loadingDialogShown = false; // released, the wizard owns the screen
+                clearTimeout(this.loadingDialogTimer);
+                this.loadingDialogTimer = null;
                 return;
             }
             const mode = this.master.communityListsAmount > 0 ? 'community' : 'public';
@@ -1016,6 +1033,10 @@ class Manager extends ManagerFetch {
 
     hideLoadingDialog() {
         this.loadingDialogShown = false;
+        if (this.loadingDialogTimer) {
+            clearTimeout(this.loadingDialogTimer);
+            this.loadingDialogTimer = null;
+        }
         renderer.ready(() => {
             // the wizard shows the same "Preparing broadcasts" dialog while setup runs, and its
             // close request may be lost when another dialog is on top, so both ids are closed here

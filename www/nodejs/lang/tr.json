@@ -211,7 +211,7 @@
    "GET_LIST": "Bir Liste Al",
    "GET_LIST_EXTERNAL": "IPTV sağlayıcısıyla bir liste alın",
    "GET_LIST_EXTERNAL_INFO": "Harici bir IPTV sağlayıcısına yönlendiriliyorsunuz.",
-   "GET_PREMIUM_FOR_FREE": "Ücretsiz olarak prim alın",
+   "GET_PREMIUM_FOR_FREE": "Ücretsiz edinin",
    "GOING_NEXT": "Bir sonrakie gidiyor...",
    "GOING_NEXT_SECS_X": "{0} saniyelerde bir sonrakine gidiyorum...",
    "GOING_PREVIOUS": "Daha önce gidiyor...",
@@ -330,7 +330,6 @@
    "PERFORMANCE_MODE_MSG": "Cihazınızın belleği düşükse, CPU hızı veya bağlantınızın 5 Mbps'den az olması durumunda, \"{0}\" üzerine aşağıya tıklayın. \n \"{1}\" modu daha etkilidir, ancak cihazınıza ağırlaşabilen daha fazla bellek, batarya ve CPU alır.",
    "PERMANENT_ACTIVATION_KEY": "Kalıcı Aktivasyon Anahtarı",
    "PLAY": "Oynat",
-   "PLAYALTERNATE": "Bu kanal için başka bir yayın bulun",
    "PLAYBACK": "Geri çalma",
    "PLAYBACK_CORRUPTED_STREAM": "Yayın bozulmuş",
    "PLAYBACK_ERROR": "Oynatma hatası",
@@ -616,5 +615,11 @@
    "AUTOSTART_TITLE": "Megacubo'yu yakınınızda tutun",
    "AUTOSTART_MESSAGE": "Bilgisayarınız başladığında Megacubo'yu başlatın. Etkinleştirildiğinde uygulama kayan oynatıcıda açılacaktır.",
    "AUTOSTART_ENABLE": "Otomatik başlatmayı etkinleştir",
-   "AUTOSTART_SKIP": "Şimdi değil"
+   "AUTOSTART_SKIP": "Şimdi değil",
+   "PREMIUM_FEATURE_ATTEMPT_RECORDING": "Premium ile kaydetmenin ve çok daha fazlasının kilidini açın.",
+   "PREMIUM_FEATURE_ATTEMPT_CASTING": "Premium ile TV'nize yayın yapma ve çok daha fazlasının kilidini açın.",
+   "PREMIUM_FEATURE_ATTEMPT_SCHEDULING": "Premium ile kayıt programlarının ve çok daha fazlasının kilidini açın.",
+   "PREMIUM_FEATURE_ATTEMPT_KEY_MAPPING": "Premium ile anahtar eşlemenin ve çok daha fazlasının kilidini açın.",
+   "TELEMETRY_ANONYMOUS_STATS": "Anonim kullanım istatistiklerini paylaşın",
+   "TELEMETRY_ANONYMOUS_STATS_HINT": "Yalnızca toplu, anonim istatistikler; hesap, lisans anahtarı veya kanal listesi yok. Bunu istediğiniz zaman kapatabilirsiniz."
 }
