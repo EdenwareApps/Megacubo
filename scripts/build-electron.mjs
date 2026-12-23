@@ -740,8 +740,10 @@ switch (targetPlatform) {
     installerCommand = `npx electron-builder --config electron-builder.config.mjs --win msi --publish=never --prepackaged "${unpackedDir}"`;
     break;
   case 'linux':
-    // Gerar todos os formatos Linux: AppImage, Snap e Flatpak
-    installerCommand = `npx electron-builder --config electron-builder.config.mjs --linux AppImage snap flatpak --publish=never --prepackaged "${unpackedDir}"`;
+    // Linux CI jobs set LINUX_TARGETS so each runner builds only installed tools.
+    // Keep all three formats as the local default for existing workflows.
+    const linuxTargets = process.env.LINUX_TARGETS || 'AppImage snap flatpak';
+    installerCommand = `npx electron-builder --config electron-builder.config.mjs --linux ${linuxTargets} --publish=never --prepackaged "${unpackedDir}"`;
     break;
   case 'mac':
     installerCommand = `npx electron-builder --config electron-builder.config.mjs --mac dmg --publish=never --prepackaged "${unpackedDir}"`;
