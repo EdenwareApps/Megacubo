@@ -245,6 +245,10 @@ const appDistDir = join(appDir, 'dist');
 const premiumJsPath = join(appDistDir, 'premium.js');
 const premiumJscPath = join(appDistDir, 'premium.jsc');
 
+if (!existsSync(premiumJsPath)) {
+  console.log('ℹ️ premium.js not present; skipping Premium bytecode compilation.');
+} else {
+
 // Check if bytenode is available
 const bytenodePath = join(appDistDir, 'node_modules', 'bytenode');
 if (!existsSync(bytenodePath)) {
@@ -334,6 +338,8 @@ if (existsSync(join(appDir, 'dist', 'premium.jsc'))) {
 } else {
   console.error('  ❌ premium.jsc not found after compilation!');
   process.exit(1);
+}
+
 }
 
 // Function to download and prepare ffmpeg binaries
