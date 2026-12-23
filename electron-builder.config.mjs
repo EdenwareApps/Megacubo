@@ -118,6 +118,10 @@ export default {
     script: null
   },
 
+  linux: {
+    icon: 'www/nodejs/default_icon.png'
+  },
+
   mac: {
     target: [
       {
@@ -339,6 +343,7 @@ exec "${artifactPath}" --no-sandbox --disable-dev-shm-usage --disable-gpu-sandbo
       }
   }
 };
+
 
 
 
