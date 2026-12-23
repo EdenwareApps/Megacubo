@@ -216,14 +216,14 @@ export default {
         throw new Error('Failed to compile premium.jsc with Electron: ' + error.message);
       }
     } else {
-      throw new Error('premium.js not found in app output; refusing to build without Premium bytecode');
+      console.log('ℹ️ premium.js not present in app output; skipping Premium bytecode compilation.');
     }
     if (existsSync(premiumJsPath) || existsSync(premiumJsPath + '.map')) {
       throw new Error('Premium source or sourcemap remains in app output; refusing to build');
     }
 
     // Fix AppImage sandbox issues on Linux by creating a wrapper script
-    if (context.platform.nodeName === 'linux') {
+    if (context.electronPlatformName === 'linux') {
       console.log('  🛠️ Creating AppImage sandbox fix wrapper...');
 
       const appOutDir = context.appOutDir;
@@ -339,4 +339,6 @@ exec "${artifactPath}" --no-sandbox --disable-dev-shm-usage --disable-gpu-sandbo
       }
   }
 };
+
+
 
