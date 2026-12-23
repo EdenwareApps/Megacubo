@@ -352,6 +352,7 @@
       ]
     },
     "linux": {
+      "icon": "www/nodejs/default_icon.png",
       "category": "Video;AudioVideo",
       "synopsis": "An intuitive, multi-language and cross-platform IPTV player",
       "description": "An intuitive, multi-language and cross-platform IPTV player",
@@ -458,3 +459,4 @@
     "website:docs:start": "cd website && npx docusaurus start --host=127.0.0.1 --port=3009"
   }
 }
+
