@@ -72,7 +72,7 @@
     "svelte": "^5.59.2",
     "swipey.js": "^1.0.3",
     "tough-cookie": "^6.1.0",
-    "undici": "^6.29.1",
+    "undici": "^6.29.2",
     "xmltv-stream": "^0.4.2",
     "youtubei.js": "^18.3.0",
     "ytsr": "^3.8.4"
