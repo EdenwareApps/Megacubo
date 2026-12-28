@@ -1244,19 +1244,19 @@ class Options extends OptionsExportImport {
         const { parentalControl } = lists;
         let secOpt = parentalControl.entry();
         let opts = [
-            {
-                name: lang.TELEMETRY_ANONYMOUS_STATS,
-                details: lang.TELEMETRY_ANONYMOUS_STATS_HINT,
-                fa: 'fas fa-chart-bar',
-                type: 'check',
-                action: (e, checked) => {
-                    config.set('telemetry-opt-out', !checked);
-                    if (!checked) global.telemetry?.clear?.();
-                },
-                checked: () => !config.get('telemetry-opt-out')
-            },
             { name: lang.BEHAVIOUR, type: 'group', fa: 'fas fa-window-restore', renderer: async () => {
                     let opts = [
+                        {
+                            name: lang.TELEMETRY_ANONYMOUS_STATS,
+                            details: lang.TELEMETRY_ANONYMOUS_STATS_HINT,
+                            fa: 'fas fa-chart-bar',
+                            type: 'check',
+                            action: (e, checked) => {
+                                config.set('telemetry-opt-out', !checked);
+                                if (!checked) global.telemetry?.clear?.();
+                            },
+                            checked: () => !config.get('telemetry-opt-out')
+                        },
                         {
                             name: lang.RESUME_PLAYBACK, type: 'check',
                             action: (data, checked) => config.set('resume', checked),
@@ -1410,6 +1410,12 @@ class Options extends OptionsExportImport {
                     if (!paths.android) {
                         opts.push(...[
                             {
+                                name: lang.CLOSE_TO_TRAY,
+                                type: 'check',
+                                action: (_, checked) => config.set('close-to-tray', checked),
+                                checked: () => config.get('close-to-tray')
+                            },
+                            {
                                 name: lang.SPEAK_NOTIFICATIONS,
                                 type: 'check',
                                 action: (_, value) => {
@@ -1452,9 +1458,6 @@ class Options extends OptionsExportImport {
                             }
                         ])
                     }
-                    opts.push({ name: lang.ADVANCED, fa: 'fas fa-cogs', type: 'action', action: () => {
-                        global.menu.open(lang.OPTIONS +'/'+ lang.ADVANCED).catch(err => console.error(err))
-                    }})
                     return opts
                 } },
             { name: lang.PERFORMANCE_MODE, details: lang.SELECT, fa: 'fas fa-tachometer-alt', type: 'action', action: () => this.performance() },

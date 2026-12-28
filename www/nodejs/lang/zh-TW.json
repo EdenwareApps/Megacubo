@@ -127,6 +127,7 @@
    "CLEAR_CACHE_WARNING": "清除臨時檔案（{0}）後，清單和圖示將再次下載，這將使程式在接下來的幾分鐘內變慢。你要繼續嗎？",
    "CLICK_HERE": "點擊這裡",
    "CLOSE": "關閉",
+   "CLOSE_TO_TRAY": "關閉時保持在系統匣",
    "COMMUNITY_LISTS": "社區清單",
    "COMMUNITY_THANKS_YOU": "Megacubo使用者社區感謝你。",
    "COMPAT_MODE": "相容模式",

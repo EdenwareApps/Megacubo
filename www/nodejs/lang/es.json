@@ -127,6 +127,7 @@
    "CLEAR_CACHE_WARNING": "Al borrar los archivos temporales ({0}) las listas y los iconos se descargarán nuevamente, esto ralentizará el programa durante los próximos minutos. ¿Desea continuar?",
    "CLICK_HERE": "haga clic aquí",
    "CLOSE": "Cerrar",
+   "CLOSE_TO_TRAY": "Mantener en la bandeja del sistema al cerrar",
    "COMMUNITY_LISTS": "Listas de la comunidad",
    "COMMUNITY_THANKS_YOU": "La comunidad de usuarios de Megacubo te agradece.",
    "COMPAT_MODE": "Modo de compatibilidad",

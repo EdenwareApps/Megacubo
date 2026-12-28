@@ -127,6 +127,7 @@
    "CLEAR_CACHE_WARNING": "En nettoyant les fichiers temporaires ({0}), les listes et les icônes seront à nouveau téléchargées, cela ralentira le programme pendant les prochaines minutes. Voulez-vous poursuivre?",
    "CLICK_HERE": "cliquez ici",
    "CLOSE": "Fermer",
+   "CLOSE_TO_TRAY": "Rester dans la barre système lors de la fermeture",
    "COMMUNITY_LISTS": "Listes de communauté",
    "COMMUNITY_THANKS_YOU": "Communauté utilisateur Megacubo vous remercie.",
    "COMPAT_MODE": "Le mode de compatibilité",

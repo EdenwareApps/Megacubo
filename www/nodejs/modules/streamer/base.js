@@ -350,12 +350,9 @@ class StreamerBase extends StreamerTools {
             if (!err && this.active.failed) {
                 err = 'failed';
             }
-            if (!err) { // stopped with no error
-                let longWatchingThreshold = 15 * 60, watchingDuration = (time() - this.active.commitTime);
-                if (this.active.commitTime && watchingDuration > longWatchingThreshold) {
-                    renderer.ui.emit('streamer-long-watching', watchingDuration);
-                    this.emit('streamer-long-watching', watchingDuration);
-                }
+            const watchingDuration = time() - this.active.commitTime;
+            if (this.active.commitTime && watchingDuration >= 10 * 60) {
+                this.emit('watched', watchingDuration);
             }
             this.active.stopping = true; // its failures are not to be reported anymore
             this.active.destroy();

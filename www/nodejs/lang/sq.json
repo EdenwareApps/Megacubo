@@ -119,6 +119,7 @@
    "CLEAR_CACHE_WARNING": "Pas fshirjes së skedarëve të përkohshëm ({0}), listat dhe ikonat do të shkarkohen përsëri. Aplikacioni mund të punojë më ngadalë për disa minuta. Dëshironi të vazhdoni?",
    "CLICK_HERE": "Klikoni këtu",
    "CLOSE": "Mbyll",
+   "CLOSE_TO_TRAY": "Mbeten në sistem tray kur u finiten",
    "COMMUNITY_LISTS": "Listat e komunitetit",
    "COMMUNITY_THANKS_YOU": "Komuniteti i përdoruesve të Megacubo ju falënderon.",
    "COMPAT_MODE": "Modaliteti i pajtueshmërisë",

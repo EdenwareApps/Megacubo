@@ -119,6 +119,7 @@
    "CLEAR_CACHE_WARNING": "Po usunięciu plików tymczasowych ({0}) listy i ikony zostaną pobrane ponownie. Przez kilka minut aplikacja może działać wolniej. Czy chcesz kontynuować?",
    "CLICK_HERE": "Kliknij tutaj",
    "CLOSE": "Zamknij",
+   "CLOSE_TO_TRAY": "Zachowaj w系统nie tray przy zamykaniu",
    "COMMUNITY_LISTS": "Listy społeczności",
    "COMMUNITY_THANKS_YOU": "Społeczność użytkowników Megacubo dziękuje za pomoc.",
    "COMPAT_MODE": "Tryb zgodności",

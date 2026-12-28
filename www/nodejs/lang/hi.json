@@ -119,6 +119,7 @@
    "CLEAR_CACHE_WARNING": "अस्थायी फ़ाइलें ({0}) हटाने पर सूचियाँ और आइकन दोबारा डाउनलोड होंगे। कुछ मिनटों के लिए ऐप धीमा हो सकता है। क्या आप जारी रखना चाहते हैं?",
    "CLICK_HERE": "यहाँ क्लिक करें",
    "CLOSE": "बंद करें",
+   "CLOSE_TO_TRAY": "System tray-mainde band karein",
    "COMMUNITY_LISTS": "सामुदायिक सूचियाँ",
    "COMMUNITY_THANKS_YOU": "Megacubo का उपयोगकर्ता समुदाय आपका धन्यवाद करता है।",
    "COMPAT_MODE": "संगतता मोड",

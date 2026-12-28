@@ -128,6 +128,10 @@ class WindowActions extends EventEmitter {
 	}
 	exit(force){
 		console.log('exit('+ force +')')
+		if(!force && main.config['close-to-tray'] && parent.electron?.tray?.goToTray){
+			parent.electron.tray.goToTray()
+			return
+		}
 		if(main.streamer && main.streamer.active){
 			main.streamer.stop()
 		}

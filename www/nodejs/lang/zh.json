@@ -119,6 +119,7 @@
    "CLEAR_CACHE_WARNING": "清除临时文件（{0}）后，列表和图标将再次下载，这将使程序在接下来的几分钟内变慢。你要继续吗？",
    "CLICK_HERE": "点击这里",
    "CLOSE": "关闭",
+   "CLOSE_TO_TRAY": "保持在系统托盘",
    "COMMUNITY_LISTS": "社区列表",
    "COMMUNITY_THANKS_YOU": "Megacubo用户社区感谢你。",
    "COMPAT_MODE": "兼容模式",

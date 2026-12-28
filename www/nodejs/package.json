@@ -4,7 +4,7 @@
   "icon": "./default_icon.png",
   "version": "17.8.3",
   "megacubo": {
-    "revision": "17586"
+    "revision": "17587"
   },
   "main": "dist/main.js",
   "type": "commonjs",

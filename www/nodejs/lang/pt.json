@@ -61,6 +61,7 @@
    "AUTOMATIC_RECORDING_CH_HINT_X": "Grave automaticamente os programas do canal \"{0}\" que correspondam ao nome ou às palavras-chave informadas.",
    "AUTOMATIC_RECORDING_NO_CH_HINT": "Grave automaticamente os programas de qualquer canal que correspondam ao nome ou às palavras-chave informadas.",
    "AUTO_MINIPLAYER": "Ativar Miniplayer automaticamente",
+   "CLOSE_TO_TRAY": "Continuar na bandeja ao fechar",
    "AUTO_TUNING": "Sintonia automática",
    "BACK": "Voltar",
    "BACKGROUND": "Fundo",

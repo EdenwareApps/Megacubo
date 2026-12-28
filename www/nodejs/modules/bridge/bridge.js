@@ -68,6 +68,8 @@ class ElectronChannel extends BaseChannel {
         require('electron').ipcMain.on('message', (...args) => this.onMessage(args[1]))
     }
     customEmit(...args) {
+        // Use structured clone when args contain no Electron-unsupported types
+        // and caps simplicity: keep current prepare() path for compatibility
         this.window && !this.window.closed && this.window.webContents.send('message', prepare(args))
     }
 }

@@ -65,6 +65,7 @@
    "AUTOSTART_ENABLE": "Activate automatic startup",
    "AUTOSTART_SKIP": "Not now",
    "AUTO_MINIPLAYER": "Activate Miniplayer automatically",
+   "CLOSE_TO_TRAY": "Keep running in system tray when closed",
    "AUTO_TUNING": "Auto tuning",
    "BACK": "Back",
    "BACKGROUND": "Background",

@@ -162,7 +162,7 @@ const touchListener = (msg) => {
     postMessage({ id: 0, type: 'event', data: 'storage-touch:' + JSON.stringify(msg) })
 }
 const changeListener = () => {
-    postMessage({ id: 0, type: 'event', data: 'config-change' })
+    postMessage({ id: 0, type: 'event', data: 'config-change', keys: Object.keys(config.changed || {}) })
 }
 config.on('change', changeListener)
 storage.on('storage-touch', touchListener)

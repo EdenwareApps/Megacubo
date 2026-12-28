@@ -326,7 +326,7 @@ class WorkerDriver extends EventEmitter {
             }
         })
         this.configChangeListener = () => {
-            this.worker && this.worker.postMessage({ method: 'configChange', id: 0 });
+            this.worker && this.worker.postMessage({ method: 'configChange', id: 0, data: { keys: Object.keys(config.changed || {}) } });
         };
         this.langChangeListener = () => {
             const lang = getLangObject()
@@ -923,19 +923,23 @@ export default class ThreadWorkerDriver extends WorkerDriver {
                 return
             } else {
                 let args = []
-                let pos = (ret.data.length > 32 ? ret.data.substr(0, 32) : ret.data).indexOf(':');
-                if (pos != -1) {
-                    let evtType = ret.data.substr(0, pos);
-                    let evtContent = ret.data.substr(pos + 1);
-                    if (evtContent.length) {
-                        evtContent = parse(evtContent);
-                    }
-                    if (typeof(evtContent) == 'object' && evtContent.type == 'Buffer') {
-                        evtContent = Buffer.from(evtContent.data);
-                    }
-                    args = [evtType, evtContent];
+                if (ret.event) {
+                    args = [ret.event.type, ret.event.content]
                 } else {
-                    args = [ret.data];
+                    let pos = (ret.data.length > 32 ? ret.data.substr(0, 32) : ret.data).indexOf(':');
+                    if (pos != -1) {
+                        let evtType = ret.data.substr(0, pos);
+                        let evtContent = ret.data.substr(pos + 1);
+                        if (evtContent.length) {
+                            evtContent = parse(evtContent);
+                        }
+                        if (typeof(evtContent) == 'object' && evtContent.type == 'Buffer') {
+                            evtContent = Buffer.from(evtContent.data);
+                        }
+                        args = [evtType, evtContent];
+                    } else {
+                        args = [ret.data];
+                    }
                 }
                 const name = this.resolve(ret.file)
                 this.debug && console.log('🔍 MultiWorker: Resolving event:', { name, hasInstance: !!this.instances[name], args })

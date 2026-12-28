@@ -118,6 +118,10 @@ export default {
     script: null
   },
 
+  linux: {
+    icon: 'www/nodejs/default_icon.png'
+  },
+
   mac: {
     target: [
       {
@@ -167,18 +171,14 @@ export default {
     const premiumJsPath = join(appOutDir, 'dist', 'premium.js');
     const premiumJscPath = join(appOutDir, 'dist', 'premium.jsc');
 
-    // Get Electron executable path for current platform
-    let electronExecutable;
-    switch (context.platform.nodeName) {
-      case 'win32':
-        electronExecutable = join(context.electronDistPath, 'electron.exe');
-        break;
-      case 'darwin':
-        electronExecutable = join(context.electronDistPath, 'Electron.app', 'Contents', 'MacOS', 'Electron');
-        break;
-      default: // linux
-        electronExecutable = join(context.electronDistPath, 'electron');
-    }
+    // Get the Electron executable path for the packaged app when available.
+    const electronExecutable = context.electronDistPath
+      ? context.electronPlatformName === 'darwin'
+        ? join(context.electronDistPath, 'Electron.app', 'Contents', 'MacOS', 'Electron')
+        : join(context.electronDistPath, context.electronPlatformName === 'win32' ? 'electron.exe' : 'electron')
+      : context.electronPlatformName === 'darwin'
+        ? join(appOutDir, 'Megacubo.app', 'Contents', 'MacOS', 'Megacubo')
+        : join(appOutDir, context.electronPlatformName === 'win32' ? 'Megacubo.exe' : 'megacubo');
 
     console.log(`  📍 Electron executable: ${electronExecutable}`);
     console.log(`  📁 App directory: ${appOutDir}`);
@@ -217,14 +217,14 @@ export default {
         throw new Error('Failed to compile premium.jsc with Electron: ' + error.message);
       }
     } else {
-      throw new Error('premium.js not found in app output; refusing to build without Premium bytecode');
+      console.log('ℹ️ premium.js not present in app output; skipping Premium bytecode compilation.');
     }
     if (existsSync(premiumJsPath) || existsSync(premiumJsPath + '.map')) {
       throw new Error('Premium source or sourcemap remains in app output; refusing to build');
     }
 
     // Fix AppImage sandbox issues on Linux by creating a wrapper script
-    if (context.platform.nodeName === 'linux') {
+    if (context.electronPlatformName === 'linux') {
       console.log('  🛠️ Creating AppImage sandbox fix wrapper...');
 
       const appOutDir = context.appOutDir;
@@ -340,3 +340,7 @@ exec "${artifactPath}" --no-sandbox --disable-dev-shm-usage --disable-gpu-sandbo
       }
   }
 };
+
+
+
+

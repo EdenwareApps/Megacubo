@@ -75,6 +75,7 @@ class Wizard extends EventEmitter {
         ];
         const choice = await menu.dialog(opts, 'enable', true);
         config.set('autostart-enabled', choice === 'enable');
+        if (choice === 'enable') config.set('close-to-tray', true);
     }
     async showWelcomeScreen() {
         const opts = [
